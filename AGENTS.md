@@ -16,15 +16,18 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 
 - Static site on GitHub Pages, built in CI from `data/`. Search runs in the browser (MiniSearch); no server. See `docs/adr/0002-static-site-on-github-pages.md`.
 - Build is Python (`uv`): validate JSON, build the index, render pages with Jinja2. Frontend is plain JS with MiniSearch, no npm.
-- Polish inflection: a build-time `form → lemma` map from Morfeusz2, applied to both index and query; fuzzy and prefix matching as fallback. See `docs/adr/0003-polish-morphology-via-build-time-form-map.md`.
-- "API" = static JSON published with the site: `api/issues.json`, `api/issues/YYYY-MM.json`, `api/search-index.json`, `api/series.json`.
+- Polish inflection: a build-time `form → lemma` map from Morfeusz2, applied to both index and query; fuzzy and prefix matching as fallback. The map ships as `api/form-map.json`; the tokenization rule is written down in `ziarno_index.morphology` and mirrored in `static/search.js`, so change both together. See `docs/adr/0003-polish-morphology-via-build-time-form-map.md`.
+- "API" = static JSON published with the site: `api/issues.json`, `api/issues/YYYY-MM.json`, `api/search-index.json`, `api/form-map.json`, `api/series.json` (the search index and the form map are internal to the search page).
 - Pages: the search page and one page per issue (`/numery/YYYY-MM/`). No page per article.
-- Search state lives in the URL query string. Ranking: relevance, then newest. Field weights: title > series > tags > authors > notes.
+- Search state lives in the URL query string: `q`, `kategoria`, `forma`, `seria` (`tak` = only episodes), `od`, `do`, plus `tag` and `autor` set by clicking a tag or an author on a result. Each filter change pushes a history entry; consecutive keystrokes share one. Ranking: relevance, then newest. Field weights: title > series > tags > authors > notes.
 - Series: the build groups episodes by `series.original_title`, else by normalized `series.title` + `kind`. `data/series.json` holds manual corrections (merge, split, canonical title) and is created only when the first correction is needed.
 
 ## Development
 
-- Install and test: `uv sync`, then `uv run pytest` (Python 3.14, pinned in `.python-version`).
+- Install and test: `uv sync`, `uv run playwright install chromium` (once), then `uv run pytest` (Python 3.14, pinned in `.python-version`). With a preinstalled Chromium of another Playwright version, point `PLAYWRIGHT_CHROMIUM_EXECUTABLE` at its binary instead of installing.
+- Tests: Seam A (`tests/test_build.py`) inspects the build output; Seam B (`tests/test_search_page.py`) serves the built fixture site and drives the search page with Playwright.
+- The search page (`templates/home.html`, `static/search.js`) uses MiniSearch vendored in `static/vendor/` (pinned in `build.MINISEARCH_VERSION`, no npm). To upgrade, replace the file with the new `dist/umd/index.js` and bump the constant.
+- Build and preview the site: `uv run ziarno build`, `uv run ziarno preview` (output in `_site/`).
 - Issue validation lives in `ziarno_index.validation` (`validate_issue`, `load_tag_vocabulary`). The skill's `validate.py` and the build both call it; do not duplicate the checks.
 - Tests read only `tests/fixtures/data/`, never `data/issues/`, so new real issues never change test results.
 

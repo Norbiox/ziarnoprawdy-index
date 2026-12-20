@@ -1,0 +1,101 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+body {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+a:focus-visible {
+  outline: 3px solid;
+  outline-offset: 2px;
+}
+#spis-tresci li {
+  margin-bottom: 0.5rem;
+}
+#spis-tresci .tytul {
+  font-weight: 600;
+}
+#spis-tresci li > span:not(.tytul) {
+  margin-left: 0.5rem;
+  font-size: 0.9em;
+}
+#spis-tresci li > a {
+  margin-left: 0.5rem;
+}
+.sasiednie {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+#wyszukiwanie label {
+  display: block;
+  font-weight: 600;
+}
+#q {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem;
+  font: inherit;
+}
+#q:focus-visible {
+  outline: 3px solid;
+  outline-offset: 2px;
+}
+#wyniki {
+  padding-left: 0;
+  list-style: none;
+}
+#wyniki li {
+  margin-bottom: 1rem;
+}
+#wyniki .tytul {
+  display: block;
+  font-weight: 600;
+}
+#wyniki li > :not(.tytul) {
+  margin-right: 0.75rem;
+  font-size: 0.9em;
+}
+#wyniki .tagi {
+  font-style: italic;
+}
+#filtry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.5rem 1rem;
+  margin: 0.75rem 0 0;
+}
+#filtry select,
+#filtry button {
+  font: inherit;
+}
+#filtry select {
+  display: block;
+  max-width: 100%;
+}
+#wybrane:empty {
+  display: none;
+}
+#wybrane {
+  font-weight: 600;
+}
+#wyniki .tagi button,
+#wyniki .autorzy button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline dotted;
+  cursor: pointer;
+}
+:is(select, button, input[type="checkbox"]):focus-visible {
+  outline: 3px solid;
+  outline-offset: 2px;
+}
