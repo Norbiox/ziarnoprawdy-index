@@ -1,0 +1,56 @@
+# Ziarno Prawdy Index
+
+Search for articles of the monthly magazine "Ziarno Prawdy" (ziarnoprawdy.pl). A user searches by phrase or keyword, filters by category, form, series and year, and gets a list of articles with issue, page and a link to the issue PDF. The site UI is in Polish.
+
+Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`. Use those terms in code, issues and commits.
+
+## Data
+
+- `data/issues/YYYY-MM.json`: one file per issue, schema `ziarno-prawdy/issue/1.0` (`.claude/skills/extract-magazine/schema.json`). These files are the single source of truth.
+- `data/tags.md`: the tag vocabulary. New tags arrive as `warnings` in issue JSON; a human adds them here.
+- Indexed fields: `title`, `title_clean`, `title_variants`, `tags`, `authors`, `series`, `notes`. Full article text is never indexed or vectorized.
+- `issue.urls`: ziarnoprawdy.pl links first, then the Google Drive link. PDF page anchor: `#page=N`.
+- PDF sources: ziarnoprawdy.pl "Archiwum PDF" (2018+, gaps and wrong labels) and the canonical Google Drive folder named in the `extract-magazine` skill (2010–2025, private).
+
+## Architecture
+
+- Static site on GitHub Pages, built in CI from `data/`. Search runs in the browser (MiniSearch); no server. See `docs/adr/0002-static-site-on-github-pages.md`.
+- Build is Python (`uv`): validate JSON, build the index, render pages with Jinja2. Frontend is plain JS with MiniSearch, no npm.
+- Polish inflection: a build-time `form → lemma` map from Morfeusz2, applied to both index and query; fuzzy and prefix matching as fallback. See `docs/adr/0003-polish-morphology-via-build-time-form-map.md`.
+- "API" = static JSON published with the site: `api/issues.json`, `api/issues/YYYY-MM.json`, `api/search-index.json`, `api/series.json`.
+- Pages: the search page and one page per issue (`/numery/YYYY-MM/`). No page per article.
+- Search state lives in the URL query string. Ranking: relevance, then newest. Field weights: title > series > tags > authors > notes.
+- Series: the build groups episodes by `series.original_title`, else by normalized `series.title` + `kind`. `data/series.json` holds manual corrections (merge, split, canonical title) and is created only when the first correction is needed.
+
+## Data workflow
+
+1. Run `/extract-magazine` for one issue (latest, by month, or from Drive).
+2. Save the output as `data/issues/YYYY-MM.json`.
+3. Run `uv run --with jsonschema python3 .claude/skills/extract-magazine/validate.py data/issues/YYYY-MM.json`.
+4. Open a PR. The human reviews `warnings` and adds new tags to `data/tags.md` in the same PR.
+5. Merge deploys the site.
+
+An **accepted issue** (merged JSON) is human-owned: fix it by hand, never overwrite it with a fresh extraction. A deliberate re-extraction goes through a PR so the diff shows the manual edits it would lose. See `docs/adr/0001-issue-json-in-git-is-source-of-truth.md`.
+
+Archive backfill (2010–2025): chronological from 2010 so each issue sees earlier series; one subagent per issue, one PR per year; the agent fetches each PDF on demand from Drive. Quality gate per year: `validate.py` passes, every warning reviewed, two random issues checked by hand against the PDF.
+
+## Conventions
+
+- Code, comments, docs, commits: English. UI text and data values: Polish.
+- Decisions that are hard to reverse go to `docs/adr/` (see `docs/agents/domain.md`).
+
+## Agent skills
+
+Workflow follows Matt Pocock's skills (`mattpocock-skills` plugin): `/grill-with-docs` to design, `/to-spec` and `/to-tickets` to plan, `/tdd` to build, `/code-review` and `/pr` to ship. Frontend design work uses the `impeccable` plugin. Both are enabled in `.claude/settings.json`.
+
+### Issue tracker
+
+GitHub Issues in `Norbiox/ziarnoprawdy-index`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five labels (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `docs/adr/` at the root. See `docs/agents/domain.md`.

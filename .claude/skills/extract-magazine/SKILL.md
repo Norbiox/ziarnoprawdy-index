@@ -9,7 +9,7 @@ Wyjście: jeden blok ```json zgodny ze schematem `ziarno-prawdy/issue/1.0` (szab
 
 Nie streszczaj ani nie przepisuj treści artykułów. Treść czytasz wyłącznie po to, by ustalić autora, formę, serię i tagi.
 
-Pliki referencyjne skilla: `tags.md` – słownik znanych tagów. Przeczytaj go przed tagowaniem.
+Pliki referencyjne: `data/tags.md` (w katalogu głównym repo) – słownik znanych tagów. Przeczytaj go przed tagowaniem.
 
 ## Skąd wziąć PDF
 
@@ -22,7 +22,10 @@ Pliki referencyjne skilla: `tags.md` – słownik znanych tagów. Przeczytaj go 
 3. **„Ostatni numer”, „numer z <miesiąc> <rok>” albo numer wydania** – pobierz https://ziarnoprawdy.pl/ (to jest strona „Archiwum PDF”). Zbierz wszystkie linki do PDF o nazwie `{numer}{MiesiącPoAngielsku}{RRRR}[pol|pl|-1].pdf`, np. `…/wp-content/uploads/2026/10/382October2026.pdf`.
    - Ostatni numer = link z najwyższym numerem wydania z nazwy pliku. Nie kieruj się kolejnością na stronie, polskimi etykietami miesięcy ani folderem `uploads/RRRR/MM` – bywają błędne.
    - Konkretny miesiąc = dopasuj angielską nazwę miesiąca i rok w nazwie pliku.
-   - Pobierz wybrany PDF; `urls` = `[link]`. Jeśli PDF nie da się pobrać, zatrzymaj się i podaj link użytkownikowi, by go załączył.
+   - Pobierz wybrany PDF; `urls` = `[link]`. Jeśli PDF nie da się pobrać, spróbuj Google Drive (punkt 4), a gdy to też zawiedzie, zatrzymaj się i podaj link użytkownikowi, by go załączył.
+4. **Numer z Google Drive** (archiwum 2010–2025, także numery bez linku online) – znajdź plik w kanonicznym folderze Drive „Ziarno Prawdy” (ID `1F6incsueRIcWoRCvpWIaNLSZrEFJdlQs`, podfoldery per rok) po nazwie pliku: 2010 `MM_RRRR.pdf`, 2011–2014 `RRRR_MM.pdf`, od 2015 `{numer}{MiesiącPoAngielsku}{RRRR}[pl|pol|-1].pdf`. Pobierz go. `source_file` = nazwa pliku. `urls`: dopasuj link z ziarnoprawdy.pl jak w punkcie 1.
+
+**Link do Drive w każdym numerze.** Po ustaleniu `urls` znajdź ten sam numer w kanonicznym folderze Drive i dopisz na końcu `urls` link `https://drive.google.com/file/d/{id}/view`. Linki z ziarnoprawdy.pl zawsze stoją przed linkiem Drive. Brak pliku w Drive albo brak dostępu → pomiń link i dopisz ostrzeżenie.
 
 ## Procedura
 
@@ -30,7 +33,7 @@ Pliki referencyjne skilla: `tags.md` – słownik znanych tagów. Przeczytaj go 
 2. **Okładka.** Tytuły z bloku „W tym numerze” zapisz w `cover_highlights` dokładnie tak, jak są wydrukowane.
 3. **Spis treści (strona 2).** Każda pozycja = jeden obiekt w `articles`, w kolejności ze spisu. `title` przepisz dosłownie ze spisu, łącznie z oznaczeniem części i literówkami. Numer strony to liczba na końcu wiersza; tytuł może zawierać własny wielokropek („Na początku Bóg stworzył... meduzę”), nie myl go z kropkami prowadzącymi.
 4. **Każdy artykuł.** Otwórz stronę `page` i przeczytaj nagłówek oraz pierwsze akapity (w razie potrzeby koniec artykułu – tam bywa nota o źródle). Ustal pola z sekcji niżej.
-5. **Walidacja przed oddaniem.** Sprawdź: liczba pozycji = liczba wierszy spisu; każda kategoria z listy występuje co najmniej raz; strony rosną niemalejąco; każda pozycja ma 3–7 tagów; `id` są unikalne; każdy tag spoza `tags.md` (poza postaciami) ma ostrzeżenie.
+5. **Walidacja przed oddaniem.** Sprawdź: liczba pozycji = liczba wierszy spisu; każda kategoria z listy występuje co najmniej raz; strony rosną niemalejąco; każda pozycja ma 3–7 tagów; `id` są unikalne; każdy tag spoza `data/tags.md` (poza postaciami) ma ostrzeżenie.
 
 ## Pola artykułu
 
@@ -75,13 +78,13 @@ Wypełnij `series`, gdy pozycja jest odcinkiem większej całości: oznaczenie w
 - `part` – liczba całkowita; słownie → liczba (pierwsza=1 … dwudziesta=20, dwudziesta pierwsza=21 itd.). Litery (A, B, C, D) zostaw jako string. Brak numeru części → `null`.
 - `chapter` – numer rozdziału, jeśli podany w tytule lub nagłówku, inaczej `null`.
 - `part_label` – oznaczenie dokładnie jak w spisie, np. „część dziesiąta”, „rozdział 2, część trzecia”.
-- Jeśli użytkownik podał rejestr znanych serii (lub JSON-y poprzednich numerów), a odcinek do którejś pasuje (ten sam `original_title`, albo ten sam autor i kolejny numer części), użyj dokładnie tamtej pisowni `title`.
+- Rejestr znanych serii: `api/series.json` z opublikowanej strony (jeśli istnieje) albo pole `series` w JSON-ach poprzednich numerów w `data/issues/`. Jeśli odcinek do którejś pasuje (ten sam `original_title`, albo ten sam autor i kolejny numer części), użyj dokładnie tamtej pisowni `title`.
 
 ### Tagi
 
 3–7 tagów na artykuł, opisujących **o czym** jest tekst (temat, adresat, postać), nie jego formę ani kategorię (nie taguj „opowiadanie”, „dla dzieci”, „poezja” – to już są pola).
 
-- Najpierw tagi z `tags.md`, w dokładnie tamtej pisowni. Mianownik liczby pojedynczej, małe litery, wielka tylko w nazwach własnych.
+- Najpierw tagi z `data/tags.md`, w dokładnie tamtej pisowni. Mianownik liczby pojedynczej, małe litery, wielka tylko w nazwach własnych.
 - Nowe tagi dodawaj bez limitu, gdy słownik nie pokrywa tematu. Każdy nowy tag zgłoś w `warnings` w formie: `Nowy tag: „<tag>” (<id artykułu>, …)` – jeden wpis na tag, ze wszystkimi artykułami, w których wystąpił.
 - Postać biblijna lub historyczna, która jest głównym tematem tekstu, może być tagiem (np. „Jeremiasz”, „Menno Simons”) i nie wymaga ostrzeżenia.
 - Pierwszy tag = najważniejszy temat.

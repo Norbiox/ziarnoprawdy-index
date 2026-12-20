@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 310,
+    "year": 2020,
+    "month": 10,
+    "pages": 36,
+    "source_file": "310October2020.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/310October2020.pdf",
+      "https://drive.google.com/file/d/1Z1sbq3dhRD1nUFjahzdhGwtSVk-hBH65/view"
+    ],
+    "cover_highlights": [
+      "Pogłębianie naszego chrześcijańskiego życia",
+      "Chrześcijańska zbroja i jej cel",
+      "Głowa domu",
+      "Posłuszeństwo",
+      "Kto zjada wieloryba",
+      "Trzy Marysie"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2020-10-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Pogłębianie naszego chrześcijańskiego życia",
+      "title_clean": "Pogłębianie naszego chrześcijańskiego życia",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczniostwo",
+        "Pismo Święte",
+        "Jezus Chrystus",
+        "posłuszeństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Punktualne lądowanie (część dziesiąta)",
+      "title_clean": "Punktualne lądowanie",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Punktualne lądowanie",
+        "original_title": null,
+        "kind": "book",
+        "part": 10,
+        "chapter": null,
+        "part_label": "część dziesiąta"
+      },
+      "tags": [
+        "Kościół",
+        "służba",
+        "samodyscyplina",
+        "komunikacja"
+      ],
+      "notes": [
+        "o przygotowaniu i wygłaszaniu kazań"
+      ]
+    },
+    {
+      "id": "2020-10-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Nasz niebiański Ojciec",
+      "title_clean": "Nasz niebiański Ojciec",
+      "page": 9,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "Jezus Chrystus",
+        "uwielbienie",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, lipiec 2018"
+      ]
+    },
+    {
+      "id": "2020-10-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Chrześcijańska zbroja i jej cel",
+      "title_clean": "Chrześcijańska zbroja i jej cel",
+      "page": 10,
+      "authors": [
+        "Josh McClung"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokusa",
+        "wiara",
+        "Pismo Święte",
+        "modlitwa"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Głowa rodziny (część pierwsza)",
+      "title_clean": "Głowa rodziny",
+      "title_variants": [
+        "Głowa domu"
+      ],
+      "page": 12,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "dom"
+      ],
+      "notes": [
+        "nagłówek: Fragment książki Potrójny sznur"
+      ]
+    },
+    {
+      "id": "2020-10-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Błogosławieństwa pośród ucisków",
+      "title_clean": "Błogosławieństwa pośród ucisków",
+      "page": 15,
+      "authors": [
+        "Leon Leinbach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "wiara",
+        "Boża opatrzność",
+        "Nowy Testament"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Rury bambusowe, Miasto Soli, i Pochylone Domy (część druga)",
+      "title_clean": "Rury bambusowe, Miasto Soli, i Pochylone Domy",
+      "page": 17,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Rury bambusowe, Miasto Soli, i Pochylone Domy",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "sól",
+        "historia",
+        "nauka"
+      ],
+      "notes": [
+        "podtytuł: Historia soli w Azji, Afryce i Europie"
+      ]
+    },
+    {
+      "id": "2020-10-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Śpiewający pielgrzym",
+      "title_clean": "Śpiewający pielgrzym",
+      "page": 19,
+      "authors": [
+        "Marilyn Senterfitt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "biografia",
+        "uwielbienie",
+        "misjonarze"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34"
+      ]
+    },
+    {
+      "id": "2020-10-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Uszy – dar od Boga",
+      "title_clean": "Uszy – dar od Boga",
+      "page": 20,
+      "authors": [
+        "Nancy Smith"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "zdrowie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Apetyt",
+      "title_clean": "Apetyt",
+      "page": 21,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "uczniostwo",
+        "samodyscyplina"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Posłuszeństwo",
+      "title_clean": "Posłuszeństwo",
+      "page": 23,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "Pismo Święte",
+        "Jezus Chrystus"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Pozór pobożności",
+      "title_clean": "Pozór pobożności",
+      "page": 24,
+      "authors": [
+        "Cephas Kauffman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świętość",
+        "fałszywa nauka",
+        "prawda"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Kto zjada wieloryba?",
+      "title_clean": "Kto zjada wieloryba?",
+      "title_variants": [
+        "Kto zjada wieloryba"
+      ],
+      "page": 25,
+      "authors": [
+        "Rebecca Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "grzech",
+        "pokusa"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Nieuważny Marcin",
+      "title_clean": "Nieuważny Marcin",
+      "page": 27,
+      "authors": [
+        "Cheyenna Kabot"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "samodyscyplina",
+        "posłuszeństwo rodzicom",
+        "dom"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Trzy Marysie",
+      "title_clean": "Trzy Marysie",
+      "page": 28,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "Kościół",
+        "dzieciństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część druga)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 30,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "nawrócenie",
+        "rodzina",
+        "przebaczenie",
+        "młodość"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej"
+      ]
+    },
+    {
+      "id": "2020-10-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Dzień w służbie Zbawiciela",
+      "title_clean": "Dzień w służbie Zbawiciela",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "służba",
+        "Jezus Chrystus",
+        "radość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-10-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Jezus dał samego siebie",
+      "title_clean": "Jezus dał samego siebie",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "krzyż",
+        "łaska",
+        "zbawienie"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "Nowy tag: „sól” (2020-10-07)",
+    "Autor nieustalony: 2020-10-03, 2020-10-05"
+  ]
+}
