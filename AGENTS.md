@@ -7,7 +7,7 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 ## Data
 
 - `data/issues/YYYY-MM.json`: one file per issue, schema `ziarno-prawdy/issue/1.0` (`.claude/skills/extract-magazine/schema.json`). These files are the single source of truth.
-- `data/tags.md`: the tag vocabulary. New tags arrive as `warnings` in issue JSON; a human adds them here.
+- `data/tags.md`: the tag vocabulary. New tags arrive as `warnings` in issue JSON; the agent that opens the PR adds them here (or replaces them with vocabulary tags), and a human reviews the diff.
 - Indexed fields: `title`, `title_clean`, `title_variants`, `tags`, `authors`, `series`, `notes`. Full article text is never indexed or vectorized.
 - `issue.urls`: ziarnoprawdy.pl links first, then the Google Drive link. PDF page anchor: `#page=N`.
 - `issue.thumbnail_url`: the cover thumbnail the skill copies from the issue's entry on ziarnoprawdy.pl; absent for issues only on Drive.
@@ -37,7 +37,7 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 1. Run `/extract-magazine` for one issue (latest, by month, or from Drive).
 2. Save the output as `data/issues/YYYY-MM.json`.
 3. Run `uv run python .claude/skills/extract-magazine/validate.py data/issues/YYYY-MM.json`.
-4. Open a PR. The human reviews `warnings` and adds new tags to `data/tags.md` in the same PR.
+4. Resolve the new tags: add each to `data/tags.md` or replace it with a vocabulary tag, then delete its `Nowy tag` warning. Open a PR; the human reviews the remaining `warnings` and the `data/tags.md` diff.
 5. Merge deploys the site.
 
 An **accepted issue** (merged JSON) is human-owned: fix it by hand, never overwrite it with a fresh extraction. A deliberate re-extraction goes through a PR so the diff shows the manual edits it would lose. See `docs/adr/0001-issue-json-in-git-is-source-of-truth.md`.

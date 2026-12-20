@@ -84,5 +84,5 @@ One-time setup: in the repository settings, under **Pages → Build and deployme
 
 1. Run the `extract-magazine` skill for the issue.
 2. Save the result as `data/issues/YYYY-MM.json` and run the validator.
-3. Open a pull request. Review the `warnings` and add new tags to `data/tags.md`.
+3. Add the new tags to `data/tags.md` (or replace them with vocabulary tags) and delete their `Nowy tag` warnings. Open a pull request; the reviewer checks the remaining `warnings` and the `data/tags.md` diff.
 4. Merge. The site redeploys.

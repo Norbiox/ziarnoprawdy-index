@@ -31,15 +31,17 @@ Years run strictly in order: year N starts after the PR of year N-1 is merged, s
 5. **Reconcile tags.** For every new tag (one outside `data/tags.md`) in this year's files:
    1. If it is a synonym or a variant of a vocabulary tag, replace it with that tag.
    2. Else, if new tags across the year are variants of one another (number, word order, near-synonyms), merge them into one spelling.
-   Update the `Nowy tag: „…” (…)` warnings to match, one entry per remaining new tag with all its article ids. Record every change as `tag: old → new (ids)`.
+   3. Else, if a broader vocabulary tag on the same article already covers it (a species next to „zwierzęta”, a disease next to „choroba”) and the article keeps 3 tags without it, drop it.
+   4. Else, add it to `data/tags.md`, at the end of the tag line under the section heading that fits. You are the vocabulary's curator; the reviewer checks the diff.
+   Delete the `Nowy tag: „…” (…)` warnings of every tag this step replaced, dropped or added. Record every change as `tag: old → new (ids)`, `tag: old → dropped (ids)` or `tags.md: + tag (section)`. Done when every tag outside `data/tags.md` is a person or a place.
 
 6. **Verify.** Run `uv run python .claude/skills/extract-magazine/validate.py` on this year's new files and `uv run ziarno build`. In `_site/api/series.json`, check that series continued from earlier years list their earlier episodes. Done when validation and the build pass.
 
 7. **Pick the hand check.** Choose 2 of this year's new files at random (`shuf -n 2`). For each, build a checklist: one line per article with its title, `page`, a PDF link with `#page=N` (the Drive link from `issue.urls`), and the fields to check: title, page, author, form, series.
 
-8. **PR.** Commit this year's files on `backfill-RRRR` ("Backfill RRRR archive issues (#<year issue>)"), push, and write the PR body with `/pr`. The year issue is the sub-issue of #17 titled "Backfill RRRR". The body lists:
+8. **PR.** Commit this year's files and `data/tags.md` on `backfill-RRRR` ("Backfill RRRR archive issues (#<year issue>)"), push, and write the PR body with `/pr`. The year issue is the sub-issue of #17 titled "Backfill RRRR". The body lists:
    - issues added, absent months (and the ones still missing after the ziarnoprawdy.pl fallback), conflicts, the manual extraction list;
-   - every warning, grouped by issue, new tags first;
-   - the series, author and tag changes from steps 4–5;
+   - every warning, grouped by issue;
+   - the series, author and tag changes from steps 4–5, the tags added to `data/tags.md` grouped by section;
    - the hand-check checklist from step 7;
-   - the reviewer's task: add the remaining new tags to `data/tags.md` in this PR.
+   - the reviewer's task: review the `data/tags.md` diff and the tag changes; check the two hand-check issues against the PDF.
