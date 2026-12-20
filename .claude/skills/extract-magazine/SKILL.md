@@ -1,5 +1,5 @@
 ---
-name: ziarno-prawdy-ekstrakcja
+name: extract-magazine
 description: Konwertuje numer miesięcznika Ziarno Prawdy do JSON (spis treści, kategoria, autor, forma, seria, tagi). Wejście: PDF, link do PDF albo prośba o ostatni numer.
 ---
 
