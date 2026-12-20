@@ -614,3 +614,33 @@ def test_filters_fit_a_phone_screen_without_horizontal_scrolling(page, site_url)
     expect(results_list(page)).to_have_count(1)
 
     assert page.evaluate("document.documentElement.scrollWidth") <= 360
+
+
+def test_removing_the_tag_filter_keeps_the_query_and_other_filters(page, site_url):
+    page.goto(site_url + "?q=Jezus&kategoria=Poezja&tag=pokusa")
+
+    page.get_by_role("button", name="Usuń tag: pokusa").click()
+
+    assert url_params(page) == {"q": ["Jezus"], "kategoria": ["Poezja"]}
+    expect(page.locator("#wybrane")).not_to_contain_text("pokusa")
+
+
+def test_removing_the_author_filter_keeps_the_query_and_other_filters(page, site_url):
+    page.goto(site_url + "?q=Jezus&tag=pokusa&autor=Rebecca+Martin")
+
+    page.get_by_role("button", name="Usuń autora: Rebecca Martin").click()
+
+    assert url_params(page) == {"q": ["Jezus"], "tag": ["pokusa"]}
+    expect(page.locator("#wybrane")).to_have_text("Tag: pokusa×")
+
+
+def test_back_button_restores_a_removed_tag_filter(page, site_url):
+    page.goto(site_url + "?tag=pokusa")
+    expect(results_list(page)).to_have_count(5)
+    page.get_by_role("button", name="Usuń tag: pokusa").click()
+    expect(results_list(page)).to_have_count(0)
+
+    page.go_back()
+
+    expect(page.locator("#wybrane")).to_contain_text("Tag: pokusa")
+    expect(results_list(page)).to_have_count(5)

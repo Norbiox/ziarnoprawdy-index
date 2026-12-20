@@ -221,9 +221,27 @@
     update();
   }
 
+  // An active tag or author filter, with a button that removes only that filter.
+  function chip(text, removeLabel, control) {
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.textContent = "×";
+    remove.setAttribute("aria-label", removeLabel);
+    remove.addEventListener("click", () => {
+      control.value = "";
+      commit(false);
+    });
+    const el = span("chip", text);
+    el.append(remove);
+    return el;
+  }
+
   function update() {
-    const labels = [["Tag", tag.value], ["Autor", author.value]].filter(([, value]) => value);
-    chosen.textContent = labels.map(([label, value]) => `${label}: ${value}`).join(", ");
+    chosen.replaceChildren(
+      ...[["Tag", "tag", tag], ["Autor", "autora", author]]
+        .filter(([, , control]) => control.value)
+        .map(([label, accusative, control]) => chip(`${label}: ${control.value}`, `Usuń ${accusative}: ${control.value}`, control)),
+    );
     render(hits());
   }
   input.addEventListener("input", () => commit(true));
