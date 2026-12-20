@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T20:30:00Z",
+  "title": "Design System: Ziarno Prawdy Index",
+  "extensions": {
+    "colorMeta": {
+      "slate": {
+        "role": "primary",
+        "displayName": "Wordmark Slate",
+        "tonalRamp": [
+          "#1e272f",
+          "#2f4151",
+          "#3d5c75",
+          "#4c7fa8",
+          "#769cbc",
+          "#a3b9cc",
+          "#cdd7df",
+          "#f0f2f5"
+        ]
+      },
+      "slate-deep": {
+        "role": "primary",
+        "displayName": "Deep Slate",
+        "tonalRamp": [
+          "#1d272f",
+          "#2e4152",
+          "#3c5c77",
+          "#4a7fab",
+          "#759cbd",
+          "#a2bacd",
+          "#ccd7e0",
+          "#f0f2f5"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Warm Ink",
+        "tonalRamp": [
+          "#272626",
+          "#403f3f",
+          "#5a5858",
+          "#7c7979",
+          "#9a9898",
+          "#b8b7b7",
+          "#d7d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Secondary Grey",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#e2e2e2"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field Stroke",
+        "tonalRamp": [
+          "#23262a",
+          "#394047",
+          "#4e5a65",
+          "#687b8d",
+          "#8b9aa7",
+          "#afb8c0",
+          "#d2d6da",
+          "#f1f2f3"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Pale Panel",
+        "tonalRamp": [
+          "#232629",
+          "#3a4045",
+          "#505962",
+          "#6b7a89",
+          "#8e99a4",
+          "#b1b8be",
+          "#d3d6d9",
+          "#f6f7f8"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#ffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The single page H1; 1.75rem under 40rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Archive year headings and section titles."
+      },
+      "category-heading": {
+        "displayName": "Category heading",
+        "purpose": "Slate, underlined category groups in an issue's contents."
+      },
+      "entry-title": {
+        "displayName": "Entry title",
+        "purpose": "Title of a text, linking to its PDF page (1.05rem on issue pages)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "18px base for all running text; 16px under 40rem."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Category, form, series, authors, tags."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Filter labels and the header tagline."
+      }
+    },
+    "shadows": [
+      {
+        "name": "current-underline",
+        "value": "inset 0 -2px #2c4a63",
+        "purpose": "Underline for the current menu item; not elevation."
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #2c4a63; outline-offset: 2px",
+        "purpose": "Every focusable element; the search input pulls it to -1px."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "40rem",
+        "purpose": "Below: two-column filters, smaller H1 and menu."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Search Bar",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Joined search input and slate submit button, full column width.",
+      "html": "<form class=\"ds-pole\" onsubmit=\"return false\"><input class=\"ds-q\" type=\"search\" placeholder=\"np. przebaczenie, modlitwa, Bercot\" aria-label=\"Szukaj\"><button class=\"ds-btn-primary\">Szukaj</button></form>",
+      "css": ":host{--slate:#2c4a63;--slate-deep:#1f3649;--ink:#272626;--ink-2:#595959;--rule:#e2e2e2;--field:#b9c3cc;--soft:#f6f7f8;font:400 1.125rem/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);}.ds-pole{display:flex}.ds-q{flex:1;min-width:0;padding:.8rem 1rem;border:1px solid var(--field);border-right:0;border-radius:.2rem 0 0 .2rem;font:inherit;color:var(--ink)}.ds-q::placeholder{color:#6b6b6b}.ds-q:focus-visible{outline:3px solid var(--slate);outline-offset:-1px}.ds-btn-primary{padding:0 1.4rem;border:0;border-radius:0 .2rem .2rem 0;background:var(--slate);color:#fff;font:inherit;font-weight:600;cursor:pointer}.ds-btn-primary:hover{background:var(--slate-deep)}.ds-btn-primary:focus-visible{outline:3px solid var(--slate);outline-offset:2px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action (clear filters); inverts to slate on hover.",
+      "html": "<button class=\"ds-btn-outline\">Wyczyść filtry</button>",
+      "css": ":host{--slate:#2c4a63;--slate-deep:#1f3649;--ink:#272626;--ink-2:#595959;--rule:#e2e2e2;--field:#b9c3cc;--soft:#f6f7f8;font:400 1.125rem/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);}.ds-btn-outline{min-height:2.75rem;padding:0 .75rem;border:1px solid var(--slate);border-radius:.2rem;background:#fff;color:var(--slate);font:inherit;font-size:1rem;cursor:pointer}.ds-btn-outline:hover{background:var(--slate);color:#fff}.ds-btn-outline:focus-visible{outline:3px solid var(--slate);outline-offset:2px}"
+    },
+    {
+      "name": "Filter Select",
+      "kind": "input",
+      "refersTo": "select",
+      "description": "Labelled select inside the filter grid.",
+      "html": "<label class=\"ds-label\">Kategoria <select class=\"ds-select\"><option>Wszystkie</option><option>Dla rodziców</option></select></label>",
+      "css": ":host{--slate:#2c4a63;--slate-deep:#1f3649;--ink:#272626;--ink-2:#595959;--rule:#e2e2e2;--field:#b9c3cc;--soft:#f6f7f8;font:400 1.125rem/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);}.ds-label{display:grid;gap:.2rem;font-size:.9rem;color:var(--ink-2);max-width:14rem}.ds-select{min-height:2.75rem;width:100%;padding:0 .5rem;border:1px solid var(--field);border-radius:.2rem;background:#fff;color:var(--ink);font:inherit;font-size:1rem}.ds-select:focus-visible{outline:3px solid var(--slate);outline-offset:2px}"
+    },
+    {
+      "name": "Site Menu",
+      "kind": "nav",
+      "description": "Plain ink text menu; current page in slate with a 2px underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Bezpłatna prenumerata</a><a href=\"#\">Archiwum PDF</a><a href=\"#\" aria-current=\"page\">Wyszukiwarka</a><a href=\"#\">Archiwum numerów</a><a href=\"#\">Kontakt</a></nav>",
+      "css": ":host{--slate:#2c4a63;--slate-deep:#1f3649;--ink:#272626;--ink-2:#595959;--rule:#e2e2e2;--field:#b9c3cc;--soft:#f6f7f8;font:400 1.125rem/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);}.ds-nav{display:flex;flex-wrap:wrap;gap:0 1.5rem;font-size:1rem}.ds-nav a{padding:.4rem 0;color:var(--ink);text-decoration:none}.ds-nav a:hover,.ds-nav a[aria-current]{color:var(--slate)}.ds-nav a[aria-current]{font-weight:600;box-shadow:inset 0 -2px var(--slate)}.ds-nav a:focus-visible{outline:3px solid var(--slate);outline-offset:2px}"
+    },
+    {
+      "name": "Filter Panel",
+      "kind": "card",
+      "refersTo": "filter-panel",
+      "description": "Disclosure with a slate summary over a pale panel of controls.",
+      "html": "<details class=\"ds-panel\" open><summary>Filtry</summary><div class=\"ds-panel-body\"><label>Forma <select><option>Wszystkie</option></select></label><label>Od roku <select><option>—</option></select></label></div></details>",
+      "css": ":host{--slate:#2c4a63;--slate-deep:#1f3649;--ink:#272626;--ink-2:#595959;--rule:#e2e2e2;--field:#b9c3cc;--soft:#f6f7f8;font:400 1.125rem/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);}.ds-panel summary{width:max-content;min-height:2.75rem;padding:.5rem 0;color:var(--slate);font-weight:600;cursor:pointer}.ds-panel-body{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;padding:1rem;border:1px solid var(--rule);border-radius:.2rem;background:var(--soft)}.ds-panel-body label{display:grid;gap:.2rem;font-size:.9rem;color:var(--ink-2)}.ds-panel-body select{min-height:2.75rem;border:1px solid var(--field);border-radius:.2rem;background:#fff;font:inherit;font-size:1rem}"
+    },
+    {
+      "name": "Result Entry",
+      "kind": "custom",
+      "description": "Signature list item: cover slot in the margin, PDF title link, issue and page, grey meta, tag link-buttons; hairline above.",
+      "html": "<ol class=\"ds-results\"><li><span class=\"ds-cover\"></span><a class=\"ds-title\" href=\"#\">Przebaczanie w małżeństwie</a><small class=\"ds-src\"><a href=\"#\">Kwiecień 2025 (nr 364)</a>, s. 13</small><span class=\"ds-meta\">Dla rodziców · Artykuł</span><span class=\"ds-tags\"><button>przebaczenie</button>, <button>małżeństwo</button></span></li></ol>",
+      "css": ":host{--slate:#2c4a63;--slate-deep:#1f3649;--ink:#272626;--ink-2:#595959;--rule:#e2e2e2;--field:#b9c3cc;--soft:#f6f7f8;font:400 1.125rem/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);}.ds-results{margin:0;padding:0;list-style:none}.ds-results li{position:relative;min-height:6.4rem;padding:1.1rem 0 1.1rem 4.5rem;border-top:1px solid var(--rule)}.ds-cover{position:absolute;top:1.25rem;left:0;width:3.5rem;aspect-ratio:231/300;border:1px solid var(--rule);background:var(--soft)}.ds-title{display:block;font-size:1.2rem;font-weight:600;line-height:1.35}.ds-results a{color:var(--slate);text-underline-offset:.18em}.ds-results a:hover{color:var(--slate-deep)}.ds-src{display:block;font-size:1rem}.ds-meta{font-size:.95rem;color:var(--ink-2)}.ds-tags{display:block;font-size:.95rem}.ds-tags button{min-height:1.9rem;padding:0;border:0;background:none;color:var(--slate);font:inherit;text-decoration:underline;text-underline-offset:.18em;cursor:pointer}.ds-tags button:hover{color:var(--slate-deep)}.ds-results :focus-visible{outline:3px solid var(--slate);outline-offset:2px}"
+    },
+    {
+      "name": "Category Heading",
+      "kind": "custom",
+      "description": "Slate category heading with a 2px slate underline, used in an issue's table of contents.",
+      "html": "<h3 class=\"ds-cat\">Słowo od redakcji</h3>",
+      "css": ":host{--slate:#2c4a63;--slate-deep:#1f3649;--ink:#272626;--ink-2:#595959;--rule:#e2e2e2;--field:#b9c3cc;--soft:#f6f7f8;font:400 1.125rem/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);}.ds-cat{margin:0;padding-bottom:.4rem;border-bottom:2px solid var(--slate);font-size:1.35rem;line-height:1.25;color:var(--slate)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "One More Page of the Magazine",
+    "overview": "The index has no identity of its own. It borrows the shell of ziarnoprawdy.pl: white ground, the magazine's slate wordmark on the left, a plain text menu on the right, slate links, hairline grey rules, a pale grey footer. A reader arriving from the magazine's site should not notice they have left it. ziarnoprawdy.pl alone sets the craft bar; anything that would look out of place in that plain WordPress-theme manner is out of place here.\n\nThe system is quiet, text-first and dense in the way a table of contents is dense. One narrow reading column (46rem) holds a heading, one line of intro, the search field, the filters and a flat list of entries. Every entry ends in a link that opens the issue PDF on the right page; the interface exists to get out of the way of that link. Colour is almost entirely ink on white, with slate doing every job that needs to be noticed: links, the one filled button, the current menu item, focus, selection.\n\nThe only image is borrowed too: the magazine's cover thumbnail beside each result, hotlinked from ziarnoprawdy.pl, with an empty cover-shaped frame standing in when an issue has none. The logo is the magazine's own raster wordmark, also hotlinked. Nothing is drawn, illustrated or generated for this site.",
+    "keyCharacteristics": [
+      "White page, slate (#2c4a63) as the single accent, ink-grey text, #e2e2e2 hairlines.",
+      "One system sans stack at an 18px base (16px under 40rem) for everything; hierarchy by size and weight only.",
+      "Flat: no shadows, no gradients; grouping by hairline rules and one pale grey panel.",
+      "Barely rounded corners (0.2rem) on form controls and panels; everything else square.",
+      "Underlined slate links everywhere, including tag and author buttons inside results.",
+      "Polish UI copy with Polish typography („…”, ·, —)."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Slate is the only hue. A new state or emphasis uses slate, deep slate or weight; never a second colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Borrowed Palette Rule",
+        "body": "Every colour comes from ziarnoprawdy.pl's theme. A new token must be observed on the magazine's site first.",
+        "section": "colors"
+      },
+      {
+        "name": "The Weight-Not-Face Rule",
+        "body": "Hierarchy comes from size and weight in the one sans stack. No second family, no italics for emphasis, no decorative caps.",
+        "section": "typography"
+      },
+      {
+        "name": "The 18px Floor Rule",
+        "body": "Body text is 1.125rem; nothing readable drops below 0.9rem. Older readers on phones are the baseline, not the edge case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Group with a 1px hairline or the pale panel, never with a shadow or a card lift.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** use slate (#2c4a63) for every interactive or current-state signal, and deep slate (#1f3649) only for hover.",
+      "**Do** keep content in the 46rem column and the header and footer in the 72rem shell.",
+      "**Do** separate list entries with 1px #e2e2e2 hairlines and group controls in the #f6f7f8 panel.",
+      "**Do** keep links underlined (0.18em offset), including link-styled buttons inside results.",
+      "**Do** keep touch targets at least 2.75rem tall for controls and 1.9rem for inline link-buttons.",
+      "**Do** keep a cover-shaped frame (231:300) for issues with no thumbnail.",
+      "**Do** end every entry in a link to the PDF page."
+    ],
+    "donts": [
+      "**Don't** introduce a second accent colour, a gradient or a shadow for elevation.",
+      "**Don't** add a second typeface or a custom display face; the magazine's raster wordmark is the only branded type.",
+      "**Don't** invent a separate identity, logo treatment or illustration for the index.",
+      "**Don't** wrap results in cards; they are a flat list under hairlines.",
+      "**Don't** round anything beyond 0.2rem.",
+      "**Don't** set readable text below 0.9rem."
+    ]
+  }
+}

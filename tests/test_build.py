@@ -125,20 +125,19 @@ def links(li):
     return [(a.get_text(strip=True), a["href"]) for a in li.find_all("a")]
 
 
-def test_direct_pdf_link_opens_the_article_page_and_drive_copy_is_secondary(site):
+def test_title_links_to_the_article_page_and_the_drive_copy_is_not_shown(site):
     doc = page(site, "numery/2025-04")
 
     assert links(entry(doc, "Boży głos")) == [
-        ("PDF", "https://ziarnoprawdy.pl/wp-content/uploads/2025/04/364April2025.pdf#page=5"),
-        ("kopia", "https://drive.google.com/file/d/16p-Kv9icqXlnyaxtU7A4cDFzEgvWK_-0/view"),
+        ("Boży głos", "https://ziarnoprawdy.pl/wp-content/uploads/2025/04/364April2025.pdf#page=5"),
     ]
 
 
-def test_drive_link_as_the_only_source_is_primary_without_page_anchor(site):
+def test_drive_link_as_the_only_source_is_the_title_link_without_page_anchor(site):
     doc = page(site, "numery/2014-07")
 
     assert links(entry(doc, "Doskonały Ojciec")) == [
-        ("PDF", "https://drive.google.com/file/d/1B0Bhx5HCJewrLvJemcrwjv4wvxOhRr24/view"),
+        ("Doskonały Ojciec", "https://drive.google.com/file/d/1B0Bhx5HCJewrLvJemcrwjv4wvxOhRr24/view"),
     ]
 
 

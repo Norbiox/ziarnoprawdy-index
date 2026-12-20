@@ -1,4 +1,8 @@
 (async function () {
+  // The filters start folded away unless the URL already sets one.
+  const panel = document.getElementById("panel-filtrow");
+  const params = new URLSearchParams(location.search);
+  panel.open = ["kategoria", "forma", "seria", "od", "do", "tag", "autor"].some((name) => params.get(name));
   const input = document.getElementById("q");
   const list = document.getElementById("wyniki");
   const status = document.getElementById("liczba-wynikow");
@@ -61,6 +65,8 @@
     el.addEventListener("click", () => {
       input.value = "";
       control.value = value;
+      // Show the filter just set, so it can be seen and cleared.
+      panel.open = true;
       commit(false);
     });
     return el;

@@ -7,9 +7,30 @@
 <link rel="stylesheet" href="{{ root }}style.css">
 </head>
 <body>
-<header><a href="{{ root }}">Ziarno Prawdy – wyszukiwarka</a></header>
-<main>
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+<header class="naglowek">
+<div class="naglowek-in">
+<div>
+<a class="logo" href="{{ root or "./" }}"><img src="https://ziarnoprawdy.pl/wp-content/uploads/2024/09/Untitled-1.png" alt="Ziarno Prawdy – wyszukiwarka" width="522" height="64"></a>
+<p class="haslo">Czasopismo, które zachęca</p>
+</div>
+<nav aria-label="Główna">
+<a href="https://ziarnoprawdy.pl/index.php/bezplatna-prenumerata/">Bezpłatna prenumerata</a>
+<a href="https://ziarnoprawdy.pl/">Archiwum PDF</a>
+<a href="{{ root or "./" }}"{% if current == "search" %} aria-current="page"{% endif %}>Wyszukiwarka</a>
+<a href="{{ root }}numery/"{% if current == "archive" %} aria-current="page"{% endif %}>Archiwum numerów</a>
+<a href="https://ziarnoprawdy.pl/index.php/kontakt/">Kontakt</a>
+</nav>
+</div>
+</header>
+<main id="tresc">
 {% block content %}{% endblock %}
 </main>
+<footer class="stopka">
+<div class="stopka-in">
+<span>Nieoficjalna wyszukiwarka tekstów miesięcznika „Ziarno Prawdy”.</span>
+<a href="https://ziarnoprawdy.pl/index.php/kontakt/">Kontakt z redakcją</a>
+</div>
+</footer>
 </body>
 </html>

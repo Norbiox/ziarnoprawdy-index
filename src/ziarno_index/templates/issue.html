@@ -22,7 +22,11 @@
 <ul>
 {% for article in articles %}
 <li>
+{% if primary %}
+<a class="tytul" href="{{ primary_href(primary, article.page) }}">{{ article.title }}</a>
+{% else %}
 <span class="tytul">{{ article.title }}</span>
+{% endif %}
 <span class="strona">s. {{ article.page }}</span>
 <span class="forma">{{ form_labels[article.form] }}</span>
 {% set episode = episodes.get(article.id) %}
@@ -31,12 +35,6 @@
 {% endif %}
 {% if article.authors %}
 <span class="autorzy">{{ article.authors | join(", ") }}</span>
-{% endif %}
-{% if primary %}
-<a href="{{ primary_href(primary, article.page) }}" aria-label="PDF: {{ article.title }}">PDF</a>
-{% endif %}
-{% if copy %}
-<a href="{{ copy }}" aria-label="Kopia PDF: {{ article.title }}">kopia</a>
 {% endif %}
 </li>
 {% endfor %}

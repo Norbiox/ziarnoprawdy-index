@@ -1,10 +1,11 @@
 {% extends "base.html" %}
+{% set current = "archive" %}
 {% block title %}Archiwum numerów{% endblock %}
 {% block content %}
 <h1>Archiwum numerów</h1>
 {% for year, entries in years %}
 <h2>{{ year }}</h2>
-<ul>
+<ul class="miesiace">
 {% for e in entries %}
 <li><a href="{{ e.key }}/">{{ e.month }}{% if e.number %} (nr {{ e.number }}){% endif %}</a></li>
 {% endfor %}
