@@ -24,7 +24,7 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 
 ## Development
 
-- Install and test: `uv sync`, then `uv run pytest` (Python 3.12, pinned in `.python-version`).
+- Install and test: `uv sync`, then `uv run pytest` (Python 3.14, pinned in `.python-version`).
 - Issue validation lives in `ziarno_index.validation` (`validate_issue`, `load_tag_vocabulary`). The skill's `validate.py` and the build both call it; do not duplicate the checks.
 - Tests read only `tests/fixtures/data/`, never `data/issues/`, so new real issues never change test results.
 

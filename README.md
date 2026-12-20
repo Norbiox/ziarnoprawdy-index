@@ -29,7 +29,7 @@ Only titles, tags, authors, series and short notes are indexed. The full text of
 
 ## Running locally
 
-Requires [uv](https://docs.astral.sh/uv/). Python 3.12 is pinned in `.python-version`; uv installs it if needed.
+Requires [uv](https://docs.astral.sh/uv/). Python 3.14 is pinned in `.python-version`; uv installs it if needed.
 
 Install dependencies and run the tests:
 
