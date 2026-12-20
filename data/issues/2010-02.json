@@ -1,0 +1,502 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2010,
+    "month": 2,
+    "pages": 44,
+    "source_file": "02_2010.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1WsVLa8upjM3vCBEPCYm4tcTj_yGyKZsu/view"
+    ],
+    "cover_highlights": [
+      "Niesienie torby mamie",
+      "Ofiara czy zwycięzca?",
+      "Radość z chrześcijańskiego rodzicielstwa",
+      "Siedem pereł dla Boga",
+      "Bóg zasiał ziarna"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2010-02-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Niesienie torby mamie",
+      "title_clean": "Niesienie torby mamie",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "pokora",
+        "praca",
+        "zazdrość",
+        "radość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2010-02-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Ofiara czy zwycięzca?",
+      "title_clean": "Ofiara czy zwycięzca?",
+      "page": 5,
+      "authors": [
+        "David M. Fisher"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwycięstwo",
+        "odpowiedzialność",
+        "wiara",
+        "pokusa",
+        "postać biblijna"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2005"
+      ]
+    },
+    {
+      "id": "2010-02-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Spojrzenia na Słowo",
+      "title_clean": "Spojrzenia na Słowo",
+      "page": 8,
+      "authors": [
+        "D. L. Moody"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "wdzięczność",
+        "modlitwa",
+        "wiara",
+        "nadzieja"
+      ],
+      "notes": [
+        "dwa krótkie fragmenty z dzieła D. L. Moody i jego dzieło (W. H. Daniel, 1875)"
+      ]
+    },
+    {
+      "id": "2010-02-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "„Wyprostujcie opadłe ręce”",
+      "title_clean": "Wyprostujcie opadłe ręce",
+      "page": 9,
+      "authors": [
+        "C.N."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "współczucie",
+        "modlitwa",
+        "społeczność",
+        "cierpienie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2005"
+      ]
+    },
+    {
+      "id": "2010-02-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Sidła pożądliwego spojrzenia",
+      "title_clean": "Sidła pożądliwego spojrzenia",
+      "page": 12,
+      "authors": [
+        "Wayne Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokusa",
+        "czystość",
+        "grzech",
+        "świętość",
+        "samodyscyplina"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, czerwiec 2007"
+      ]
+    },
+    {
+      "id": "2010-02-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Rzeka Jordan",
+      "title_clean": "Rzeka Jordan",
+      "page": 14,
+      "authors": [
+        "James Schuler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "Duch Święty",
+        "wychowanie dzieci",
+        "rodzina",
+        "Elizeusz"
+      ],
+      "notes": [
+        "podtytuł: Moc w służbie (2 Królewska 2,8-15)",
+        "przedruk z Home Horizons, luty 2008"
+      ]
+    },
+    {
+      "id": "2010-02-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Radość z chrześcijańskiego rodzicielstwa",
+      "title_clean": "Radość z chrześcijańskiego rodzicielstwa",
+      "page": 15,
+      "authors": [
+        "Timothy J. Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "radość",
+        "wychowanie dzieci",
+        "rodzina",
+        "karcenie",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, styczeń 2008"
+      ]
+    },
+    {
+      "id": "2010-02-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "„Mogę zrobić to, co mi polecono”",
+      "title_clean": "Mogę zrobić to, co mi polecono",
+      "page": 18,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "karcenie",
+        "wychowanie dzieci",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "przedruk z Blackboard Bulletin, październik 2006",
+        "na str. 19 krótka anegdota bez tytułu o wytrwałości (chłopiec odśnieżający drogę babci)"
+      ]
+    },
+    {
+      "id": "2010-02-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Aptekarz",
+      "title_clean": "Aptekarz",
+      "page": 20,
+      "authors": [
+        "Carey Snyder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mądrość",
+        "uczciwość",
+        "świadectwo",
+        "Stary Testament",
+        "komunikacja"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2010-02-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Tkacz",
+      "title_clean": "Tkacz",
+      "page": 21,
+      "authors": [
+        "Carey Snyder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "odpowiedzialność",
+        "wieczność",
+        "służba",
+        "Stary Testament"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2010-02-11",
+      "order": 11,
+      "category": "Część historyczna",
+      "title": "Bóg jest dawcą",
+      "title_clean": "Bóg jest dawcą",
+      "page": 22,
+      "authors": [
+        "John Wesley"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "łaska",
+        "Bóg",
+        "uwielbienie",
+        "Duch Święty",
+        "modlitwa"
+      ],
+      "notes": [
+        "z pism Johna Wesleya: Renew My Heart, Daily Wisdom from the Writings of John Wesley"
+      ]
+    },
+    {
+      "id": "2010-02-12",
+      "order": 12,
+      "category": "Część historyczna",
+      "title": "Mamy Zbawcę",
+      "title_clean": "Mamy Zbawcę",
+      "page": 23,
+      "authors": [
+        "John Wesley"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "Jezus Chrystus",
+        "wiara",
+        "przebaczenie",
+        "pokuta"
+      ],
+      "notes": [
+        "z pism Johna Wesleya: Renew My Heart, Daily Wisdom from the Writings of John Wesley"
+      ]
+    },
+    {
+      "id": "2010-02-13",
+      "order": 13,
+      "category": "Część praktyczna",
+      "title": "Na początku Bóg stworzył brzozy",
+      "title_clean": "Na początku Bóg stworzył brzozy",
+      "page": 24,
+      "authors": [
+        "Kevin Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "rośliny",
+        "przyroda",
+        "nauka"
+      ],
+      "notes": [
+        "cykl „Na początku Bóg stworzył”",
+        "ramka: Brzozowe fakty",
+        "przedruk z Nature Friend Magazine"
+      ]
+    },
+    {
+      "id": "2010-02-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Siedem pereł dla Boga",
+      "title_clean": "Siedem pereł dla Boga",
+      "page": 26,
+      "authors": [
+        "Mary Hake"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "prześladowanie",
+        "wczesny Kościół",
+        "wiara",
+        "macierzyństwo",
+        "Felicita"
+      ],
+      "notes": [
+        "na podstawie Zwierciadła męczenników, str. 109-111",
+        "przedruk z Partners, październik 2005"
+      ]
+    },
+    {
+      "id": "2010-02-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Wizyta przy pustym grobie",
+      "title_clean": "Wizyta przy pustym grobie",
+      "page": 29,
+      "authors": [
+        "Roger L. Berry"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwychwstanie",
+        "Jezus Chrystus",
+        "nawrócenie",
+        "świadectwo"
+      ],
+      "notes": [
+        "przedruk z Companions, maj 2006"
+      ]
+    },
+    {
+      "id": "2010-02-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Siekiera, która pływała",
+      "title_clean": "Siekiera, która pływała",
+      "page": 30,
+      "authors": [
+        "Merlin Moyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szafarstwo",
+        "uczciwość",
+        "odpowiedzialność",
+        "Stary Testament",
+        "Elizeusz"
+      ],
+      "notes": [
+        "podtytuł: Zarys studium biblijnego (2 Księga Królewska 6,1-7)",
+        "przedruk z The Christian School Builder, styczeń 2008"
+      ]
+    },
+    {
+      "id": "2010-02-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Bóg zasiał ziarna",
+      "title_clean": "Bóg zasiał ziarna",
+      "page": 31,
+      "authors": [
+        "Detwiler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Boża opatrzność",
+        "wiara",
+        "wdzięczność",
+        "ogród"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, sierpień 2008",
+        "str. 33: obrazek z zagadką – znajdź 10 ukrytych ptaków"
+      ]
+    },
+    {
+      "id": "2010-02-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Historia Sary Whitcher",
+      "title_clean": "Historia Sary Whitcher",
+      "page": 34,
+      "authors": [
+        "Elizabeth Yates"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Sary Whitcher",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "Część 2"
+      },
+      "tags": [
+        "rodzina",
+        "dzieciństwo",
+        "Boża opatrzność",
+        "zwierzęta",
+        "modlitwa"
+      ],
+      "notes": [
+        "podtytuł: Gdzie jest Sara?",
+        "zakończenie w następnym numerze",
+        "©1994 BJU Press"
+      ]
+    },
+    {
+      "id": "2010-02-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Do moich drzwi zapukał",
+      "title_clean": "Do moich drzwi zapukał",
+      "page": 43,
+      "authors": [
+        "Ewa Furmańska"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "nawrócenie",
+        "miłość",
+        "radość",
+        "pokój"
+      ],
+      "notes": [
+        "z tomiku Odnalazłam szczęście w Tobie"
+      ]
+    },
+    {
+      "id": "2010-02-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Codzienne skarby duchowe",
+      "title_clean": "Codzienne skarby duchowe",
+      "page": 44,
+      "authors": [
+        "Lester Troyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "myśli",
+        "modlitwa",
+        "Kościół",
+        "społeczność"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "Spis treści (str. 2) nie odpowiada treści numeru (skopiowany ze stycznia 2010); pozycje zbudowano z nagłówków i banerów kategorii w PDF, zgodnie z blokiem „W tym wydaniu” z okładki",
+    "Pozycja spoza spisu: 2010-02-03 „Spojrzenia na Słowo” (wstawka na str. 8, autor przyjęty z noty: D. L. Moody)",
+    "2010-02-17: podpis „—Pani Detwiler”, wpisano „Detwiler” bez imienia",
+    "2010-02-18: original_title nieznany (nota podaje tylko polski tytuł „Historia Sary Whitcher”); 2010-02-08: brak podpisu autora",
+    "Nowy tag: „zwycięstwo” (2010-02-02)",
+    "Nowy tag: „odpowiedzialność” (2010-02-02, 2010-02-10, 2010-02-16)",
+    "Nowy tag: „zniechęcenie” (2010-02-04)",
+    "Nowy tag: „czystość” (2010-02-05)",
+    "Nowy tag: „mądrość” (2010-02-09)",
+    "Nowy tag: „myśli” (2010-02-20)"
+  ]
+}
