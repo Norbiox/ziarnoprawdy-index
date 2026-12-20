@@ -21,19 +21,32 @@ Only titles, tags, authors, series and short notes are indexed. The full text of
 |---|---|
 | `data/issues/` | One JSON file per issue |
 | `data/tags.md` | Tag vocabulary |
+| `src/ziarno_index/` | Python package: validation (later: build) |
+| `tests/` | pytest suite; `tests/fixtures/data/` is a fixed copy of the data used by tests |
 | `.claude/skills/extract-magazine/` | Extraction instructions, JSON schema and validator |
 | `GLOSSARY.md` | Project vocabulary |
 | `docs/adr/` | Architecture decisions |
 
 ## Running locally
 
-TODO: the build and the site do not exist yet.
+Requires [uv](https://docs.astral.sh/uv/). Python 3.12 is pinned in `.python-version`; uv installs it if needed.
+
+Install dependencies and run the tests:
+
+```bash
+uv sync
+uv run pytest
+```
+
+`uv run pytest` alone also works: it creates the environment on first use.
 
 Validate issue files:
 
 ```bash
-uv run --with jsonschema python3 .claude/skills/extract-magazine/validate.py data/issues/*.json
+uv run python .claude/skills/extract-magazine/validate.py data/issues/*.json
 ```
+
+TODO: the build and the site do not exist yet.
 
 ## Deployment
 

@@ -22,11 +22,17 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 - Search state lives in the URL query string. Ranking: relevance, then newest. Field weights: title > series > tags > authors > notes.
 - Series: the build groups episodes by `series.original_title`, else by normalized `series.title` + `kind`. `data/series.json` holds manual corrections (merge, split, canonical title) and is created only when the first correction is needed.
 
+## Development
+
+- Install and test: `uv sync`, then `uv run pytest` (Python 3.12, pinned in `.python-version`).
+- Issue validation lives in `ziarno_index.validation` (`validate_issue`, `load_tag_vocabulary`). The skill's `validate.py` and the build both call it; do not duplicate the checks.
+- Tests read only `tests/fixtures/data/`, never `data/issues/`, so new real issues never change test results.
+
 ## Data workflow
 
 1. Run `/extract-magazine` for one issue (latest, by month, or from Drive).
 2. Save the output as `data/issues/YYYY-MM.json`.
-3. Run `uv run --with jsonschema python3 .claude/skills/extract-magazine/validate.py data/issues/YYYY-MM.json`.
+3. Run `uv run python .claude/skills/extract-magazine/validate.py data/issues/YYYY-MM.json`.
 4. Open a PR. The human reviews `warnings` and adds new tags to `data/tags.md` in the same PR.
 5. Merge deploys the site.
 
