@@ -236,8 +236,37 @@ main {
 }
 #wybrane {
   grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   font-weight: 600;
   font-size: 1rem;
+}
+#wybrane .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-width: 0;
+  padding-left: 0.75rem;
+  border: 1px solid var(--slate);
+  border-radius: 0.2rem;
+  background: #fff;
+  color: var(--slate);
+  overflow-wrap: anywhere;
+}
+#wybrane .chip button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+#wybrane .chip button:hover {
+  background: var(--slate);
+  color: #fff;
 }
 #wybrane:empty {
   display: none;
