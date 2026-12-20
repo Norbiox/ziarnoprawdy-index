@@ -8,6 +8,7 @@ from urllib.parse import urlparse
 from jinja2 import Environment, PackageLoader, select_autoescape
 
 from ziarno_index.morphology import build_form_map, terms
+from ziarno_index.series import build_registry, episodes_by_article
 from ziarno_index.validation import load_tag_vocabulary, validate_issue
 
 STATIC_DIR = Path(__file__).parent / "static"
@@ -91,12 +92,15 @@ def build_site(data_dir: Path, out_dir: Path) -> None:
         for d in issues
     ]
     (api / "issues.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2))
+    registry = build_registry(issues)
+    (api / "series.json").write_text(json.dumps(registry, ensure_ascii=False, indent=2))
+    episodes = episodes_by_article(registry)
     for i, d in enumerate(issues):
         prev = issues[i - 1] if i > 0 else None
         next_ = issues[i + 1] if i + 1 < len(issues) else None
-        _render_issue(d, prev, next_, out_dir)
+        _render_issue(d, prev, next_, episodes, out_dir)
     _render_archive(issues, out_dir)
-    documents = [doc for d in issues for doc in _search_documents(d)]
+    documents = [doc for d in issues for doc in _search_documents(d, episodes)]
     form_map = build_form_map(text for doc in documents for field in SEARCH_FIELDS for text in doc[field])
     (api / "form-map.json").write_text(json.dumps(form_map, ensure_ascii=False))
     for doc in documents:
@@ -147,7 +151,7 @@ def _ref(d: dict | None) -> dict | None:
     return d and {"key": _key(d), "heading": _heading(d)}
 
 
-def _render_issue(d: dict, prev: dict | None, next_: dict | None, out_dir: Path) -> None:
+def _render_issue(d: dict, prev: dict | None, next_: dict | None, episodes: dict[str, dict], out_dir: Path) -> None:
     target = out_dir / "numery" / _key(d)
     target.mkdir(parents=True, exist_ok=True)
     primary, copy = _pdf_links(d["issue"]["urls"])
@@ -162,6 +166,7 @@ def _render_issue(d: dict, prev: dict | None, next_: dict | None, out_dir: Path)
         next=_ref(next_),
         categories=_group_by_category(d["articles"]),
         form_labels=FORM_LABELS,
+        episodes=episodes,
     )
     (target / "index.html").write_text(html)
 
@@ -185,7 +190,7 @@ def _render_home(out_dir: Path) -> None:
     (out_dir / "index.html").write_text(html)
 
 
-def _search_documents(d: dict) -> list[dict]:
+def _search_documents(d: dict, episodes: dict[str, dict]) -> list[dict]:
     """One document per article: display fields plus the raw text of the searchable fields."""
     primary, copy = _pdf_links(d["issue"]["urls"])
     number = d["issue"].get("number")
@@ -202,6 +207,7 @@ def _search_documents(d: dict) -> list[dict]:
             "issue_path": f"numery/{_key(d)}/",
             "pdf": primary and _primary_href(primary, a["page"]),
             "copy": copy,
+            "series": episodes.get(a["id"]),
             "titles": [a["title"], a["title_clean"], *a.get("title_variants", [])],
             "series_titles": _series_titles(a["series"]),
             "tags": a["tags"],
@@ -213,4 +219,4 @@ def _search_documents(d: dict) -> list[dict]:
 
 
 def _series_titles(series: dict | None) -> list[str]:
-    return [t for t in (series["title"], series["original_title"]) if t] if series else []
+    return [t for t in (series["title"], series.get("original_title")) if t] if series else []

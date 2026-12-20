@@ -4,7 +4,7 @@
   const status = document.getElementById("liczba-wynikow");
   const category = document.getElementById("kategoria");
   const form = document.getElementById("forma");
-  const episodes = document.getElementById("seria");
+  const series = document.getElementById("seria");
   const yearFrom = document.getElementById("od");
   const yearTo = document.getElementById("do");
   const tag = document.getElementById("tag");
@@ -32,6 +32,10 @@
   const allYears = Array.from({ length: Math.max(...years) - Math.min(...years) + 1 }, (_, i) => String(Math.min(...years) + i));
   fillOptions(yearFrom, allYears);
   fillOptions(yearTo, allYears);
+  const seriesBySlug = new Map(documents.filter((doc) => doc.series).map((doc) => [doc.series.slug, doc.series.title]));
+  series.append(
+    ...[...seriesBySlug].sort(([, a], [, b]) => a.localeCompare(b, "pl")).map(([slug, title]) => new Option(title, slug)),
+  );
   fillOptions(category, [...new Set(documents.map((doc) => doc.category))].sort((a, b) => a.localeCompare(b, "pl")));
 
   function span(className, text) {
@@ -50,14 +54,14 @@
     return el;
   }
 
-  // Following a tag or an author starts a new browse: the query is dropped, filters stay.
-  function followButton(text, control) {
+  // Following a tag, an author or a series starts a new browse: the query is dropped, filters stay.
+  function followButton(text, control, value = text) {
     const el = document.createElement("button");
     el.type = "button";
     el.textContent = text;
     el.addEventListener("click", () => {
       input.value = "";
-      control.value = text;
+      control.value = value;
       commit(false);
     });
     return el;
@@ -90,6 +94,12 @@
         span("kategoria", doc.category),
         span("forma", doc.form),
       );
+      if (doc.series) {
+        const el = span("seria", "Seria: ");
+        el.append(followButton(doc.series.title, series, doc.series.slug));
+        if (doc.series.part) el.append(`, ${doc.series.part}`);
+        item.append(el);
+      }
       if (doc.authors.length) item.append(buttonList("autorzy", doc.authors, author));
       item.append(buttonList("tagi", doc.tags, tag));
       if (doc.pdf) item.append(link("pdf", "PDF", doc.pdf, `PDF: ${doc.title}`));
@@ -131,7 +141,7 @@
   }
 
   function filtersActive() {
-    return Boolean(category.value || form.value || episodes.checked || yearFrom.value || yearTo.value || tag.value || author.value);
+    return Boolean(category.value || form.value || series.value || yearFrom.value || yearTo.value || tag.value || author.value);
   }
 
   function matchesFilters({ id }) {
@@ -139,7 +149,7 @@
     return (
       (!category.value || doc.category === category.value) &&
       (!form.value || doc.form === form.value) &&
-      (!episodes.checked || doc.series_titles.length > 0) &&
+      (!series.value || (series.value === "tak" ? doc.series !== null : doc.series?.slug === series.value)) &&
       (!yearFrom.value || doc.year >= Number(yearFrom.value)) &&
       (!yearTo.value || doc.year <= Number(yearTo.value)) &&
       (!tag.value || doc.tags.includes(tag.value)) &&
@@ -152,24 +162,26 @@
 
   function hits() {
     if (input.value.trim()) return index.search(query(input.value)).filter(matchesFilters).sort(newestFirstOnTies);
-    return filtersActive() ? newestFirst.filter(matchesFilters) : [];
+    if (!filtersActive()) return [];
+    // One series is browsed in reading order, everything else newest first.
+    const order = series.value && series.value !== "tak" ? documents : newestFirst;
+    return order.filter(matchesFilters);
   }
 
-  // URL parameter → control; the checkbox stores its value ("tak") when checked.
-  const controls = { q: input, kategoria: category, forma: form, seria: episodes, od: yearFrom, do: yearTo, tag, autor: author };
+  // URL parameter → control; `seria` is "tak" (any series) or a series slug.
+  const controls = { q: input, kategoria: category, forma: form, seria: series, od: yearFrom, do: yearTo, tag, autor: author };
 
   function restore(params) {
     for (const [name, control] of Object.entries(controls)) {
       const value = params.get(name) || "";
-      if (control.type === "checkbox") control.checked = value === control.value;
-      else control.value = value;
+      control.value = value;
     }
   }
 
   function currentParams() {
     const params = new URLSearchParams();
     for (const [name, control] of Object.entries(controls)) {
-      const value = control.type === "checkbox" ? (control.checked ? control.value : "") : control.value.trim();
+      const value = control.value.trim();
       if (value) params.set(name, value);
     }
     return params;
@@ -191,7 +203,7 @@
     render(hits());
   }
   input.addEventListener("input", () => commit(true));
-  for (const control of [category, form, episodes, yearFrom, yearTo]) {
+  for (const control of [category, form, series, yearFrom, yearTo]) {
     control.addEventListener("change", () => commit(false));
   }
   document.getElementById("wyczysc").addEventListener("click", () => {

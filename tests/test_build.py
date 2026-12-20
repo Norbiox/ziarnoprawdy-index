@@ -319,3 +319,71 @@ def test_form_map_has_every_form_also_in_its_diacritic_free_spelling(site):
     assert forms["modlitwe"] == ["modlitwa"]
     assert forms["swietosci"] == ["świętość"]
     assert all(fold_key in forms for fold_key in ("laski", "chrzescijanskiego", "poboznosci", "dzielo", "rak"))
+
+
+def series_registry(site):
+    return {s["slug"]: s for s in json.loads((site / "api" / "series.json").read_text())}
+
+
+def test_series_registry_lists_a_series_with_its_episode(site):
+    registry = series_registry(site)
+
+    assert registry["zmiana-na-lepsze"] == {
+        "slug": "zmiana-na-lepsze",
+        "title": "Zmiana na lepsze",
+        "original_title": "A Good Different",
+        "kind": "book",
+        "episodes": [{"article_id": "2014-07-16", "issue": "2014-07", "part": 1, "part_label": "cześć 1"}],
+    }
+
+
+def edit_article(article_id, change):
+    def edit_issue(d):
+        change(next(a for a in d["articles"] if a["id"] == article_id))
+
+    return edit_issue
+
+
+def test_episodes_with_the_same_original_title_form_one_series_titled_by_the_latest_episode(data_copy, tmp_path):
+    data = data_copy(
+        "2020-10",
+        edit_article("2020-10-02", lambda a: a["series"].update(title="Odmiana na lepsze", original_title="A Good Different")),
+    )
+    out = tmp_path / "site"
+    run_build(data, out)
+
+    series = series_registry(out)["zmiana-na-lepsze"]
+
+    assert (series["title"], series["original_title"]) == ("Odmiana na lepsze", "A Good Different")
+    assert series["episodes"] == [
+        {"article_id": "2014-07-16", "issue": "2014-07", "part": 1, "part_label": "cześć 1"},
+        {"article_id": "2020-10-02", "issue": "2020-10", "part": 10, "part_label": "część dziesiąta"},
+    ]
+    assert "odmiana-na-lepsze" not in series_registry(out)
+
+
+def test_episodes_without_original_title_group_by_normalized_title_and_kind(data_copy, tmp_path):
+    data_copy("2025-04", edit_article("2025-04-15", lambda a: a["series"].update(title="Punktualne  lądowanie.")))
+    data = data_copy(
+        "2025-04",
+        edit_article("2025-04-07", lambda a: a["series"].update(title="Punktualne lądowanie", kind="article_series")),
+    )
+    out = tmp_path / "site"
+    run_build(data, out)
+    registry = series_registry(out)
+
+    book = registry["punktualne-ladowanie"]
+    cycle = next(s for s in registry.values() if s["kind"] == "article_series" and s["title"] == "Punktualne lądowanie")
+
+    assert [e["article_id"] for e in book["episodes"]] == ["2020-10-02", "2025-04-15"]
+    assert [e["article_id"] for e in cycle["episodes"]] == ["2025-04-07"]
+    assert cycle["slug"] != book["slug"]
+
+
+def test_issue_page_episode_shows_series_title_and_part(site):
+    doc = page(site, "numery/2020-10")
+
+    episode = entry(doc, "Głowa rodziny (część pierwsza)")
+
+    assert episode.find(class_="seria").get_text(" ", strip=True) == "Seria: Potrójny sznur, część pierwsza"
+    assert entry(doc, "Kto zjada wieloryba?").find(class_="seria") is None
