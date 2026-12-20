@@ -70,6 +70,19 @@ def edited_site_url(serve, tmp_path_factory):
     return serve(data)
 
 
+@pytest.fixture(scope="module")
+def series_site_url(serve, tmp_path_factory):
+    """Fixture data where a 2020 episode continues the 2014 book under a new Polish title."""
+    data = tmp_path_factory.mktemp("series") / "data"
+    shutil.copytree(FIXTURE_DATA, data)
+    path = data / "issues" / "2020-10.json"
+    issue = json.loads(path.read_text())
+    episode = next(a for a in issue["articles"] if a["id"] == "2020-10-02")
+    episode["series"]["original_title"] = "A Good Different"
+    path.write_text(json.dumps(issue, ensure_ascii=False))
+    return serve(data)
+
+
 def search(page: Page, url: str, query: str):
     page.goto(url)
     page.get_by_role("searchbox", name="Szukaj").fill(query)
@@ -127,7 +140,7 @@ def test_title_match_ranks_above_series_tags_authors_and_notes(page, edited_site
 def describe(result):
     return {
         cls: result.locator(f".{cls}").inner_text().strip()
-        for cls in ("tytul", "numer", "strona", "kategoria", "forma", "autorzy", "tagi")
+        for cls in ("tytul", "numer", "strona", "kategoria", "forma", "seria", "autorzy", "tagi")
         if result.locator(f".{cls}").count()
     }
 
@@ -159,6 +172,13 @@ def test_result_of_an_issue_without_number_and_authors_omits_them(page, site_url
         "forma": "Opowiadanie",
         "tagi": "świadectwo, nawrócenie, przyjaźń, odwaga, młodość",
     }
+
+
+def test_episode_result_shows_series_title_and_part(page, site_url):
+    results = search(page, site_url, "Głowa rodziny")
+
+    expect(results.first.locator(".tytul")).to_have_text("Głowa rodziny (część pierwsza)")
+    assert describe(results.first)["seria"] == "Seria: Potrójny sznur, część pierwsza"
 
 
 def links(result):
@@ -337,10 +357,10 @@ def test_form_filter_with_empty_query_lists_all_matches_newest_first(page, site_
     expect(page.get_by_role("status")).to_have_text("3 wyniki")
 
 
-def test_only_episodes_filter_lists_series_episodes(page, site_url):
+def test_any_series_filter_lists_series_episodes(page, site_url):
     page.goto(site_url)
 
-    page.get_by_label("Tylko odcinki serii").check()
+    page.get_by_label("Seria").select_option("tak")
 
     expect(results_list(page).locator(".tytul")).to_have_text([
         "Triumf w czasie prześladowań (rozdział 6, część 1)",
@@ -381,13 +401,23 @@ def test_opening_a_search_url_restores_query_filters_and_results(page, site_url)
     expect(page.get_by_label("Do roku")).to_have_value("2020")
 
 
-def test_opening_a_url_with_only_episodes_restores_the_filter(page, site_url):
+def test_opening_a_url_with_any_series_restores_the_filter(page, site_url):
     page.goto(site_url + "?seria=tak&od=2025")
 
-    expect(page.get_by_label("Tylko odcinki serii")).to_be_checked()
+    expect(page.get_by_label("Seria")).to_have_value("tak")
     expect(results_list(page).locator(".tytul")).to_have_text([
         "Triumf w czasie prześladowań (rozdział 6, część 1)",
         "Niegasnący płomień (część czwarta)",
+    ])
+
+
+def test_opening_a_url_with_a_series_lists_its_episodes_in_order(page, series_site_url):
+    page.goto(series_site_url + "?seria=zmiana-na-lepsze")
+
+    expect(page.get_by_label("Seria")).to_have_value("zmiana-na-lepsze")
+    expect(results_list(page).locator(".tytul")).to_have_text([
+        "Zmiana na lepsze (cześć 1)",
+        "Punktualne lądowanie (część dziesiąta)",
     ])
 
 
@@ -399,7 +429,7 @@ def test_query_and_filter_changes_update_the_url(page, site_url):
     search(page, site_url, "Jezus")
     page.get_by_label("Forma").select_option("Wiersz")
     page.get_by_label("Od roku").select_option("2020")
-    page.get_by_label("Tylko odcinki serii").check()
+    page.get_by_label("Seria").select_option("tak")
 
     assert url_params(page) == {"q": ["Jezus"], "forma": ["Wiersz"], "od": ["2020"], "seria": ["tak"]}
 
@@ -456,6 +486,19 @@ def test_clicking_an_author_lists_all_their_articles(page, edited_site_url):
     assert url_params(page) == {"autor": ["Rebecca Martin"]}
 
 
+def test_clicking_a_series_lists_all_its_episodes_in_order(page, series_site_url):
+    results = search(page, series_site_url, "Punktualne lądowanie")
+
+    results.first.locator(".seria").get_by_role("button", name="Punktualne lądowanie").click()
+
+    expect(page.get_by_role("searchbox", name="Szukaj")).to_have_value("")
+    expect(results_list(page).locator(".tytul")).to_have_text([
+        "Zmiana na lepsze (cześć 1)",
+        "Punktualne lądowanie (część dziesiąta)",
+    ])
+    assert url_params(page) == {"seria": ["zmiana-na-lepsze"]}
+
+
 def test_one_action_clears_all_filters_and_keeps_the_query(page, site_url):
     page.goto(site_url + "?q=Jezus&kategoria=Poezja&forma=Wiersz&seria=tak&od=2015&do=2020&tag=krzy%C5%BC&autor=Jan")
 
@@ -463,9 +506,8 @@ def test_one_action_clears_all_filters_and_keeps_the_query(page, site_url):
 
     expect(results_list(page)).to_have_count(10)
     assert url_params(page) == {"q": ["Jezus"]}
-    for label in ("Kategoria", "Forma", "Od roku", "Do roku"):
+    for label in ("Kategoria", "Forma", "Seria", "Od roku", "Do roku"):
         expect(page.get_by_label(label)).to_have_value("")
-    expect(page.get_by_label("Tylko odcinki serii")).not_to_be_checked()
 
 
 @pytest.mark.parametrize(
@@ -480,13 +522,13 @@ def test_active_tag_or_author_filter_is_shown(page, site_url, params, shown):
 
 def test_reader_sets_a_filter_with_the_keyboard_alone(page, site_url):
     page.goto(site_url)
-    episodes = page.get_by_label("Tylko odcinki serii")
+    series = page.get_by_label("Seria")
     for _ in range(15):
         page.keyboard.press("Tab")
-        if episodes.evaluate("el => el === document.activeElement"):
+        if series.evaluate("el => el === document.activeElement"):
             break
 
-    page.keyboard.press("Space")
+    page.keyboard.press("ArrowDown")
 
     expect(results_list(page)).to_have_count(7)
 

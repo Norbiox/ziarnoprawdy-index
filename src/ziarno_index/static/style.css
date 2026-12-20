@@ -69,11 +69,16 @@ a:focus-visible {
   flex-wrap: wrap;
   align-items: end;
   gap: 0.5rem 1rem;
+  min-width: 0;
   margin: 0.75rem 0 0;
 }
 #filtry select,
 #filtry button {
   font: inherit;
+}
+#filtry label {
+  min-width: 0;
+  max-width: 100%;
 }
 #filtry select {
   display: block;
@@ -86,7 +91,8 @@ a:focus-visible {
   font-weight: 600;
 }
 #wyniki .tagi button,
-#wyniki .autorzy button {
+#wyniki .autorzy button,
+#wyniki .seria button {
   padding: 0;
   border: 0;
   background: none;
@@ -95,7 +101,7 @@ a:focus-visible {
   text-decoration: underline dotted;
   cursor: pointer;
 }
-:is(select, button, input[type="checkbox"]):focus-visible {
+:is(select, button):focus-visible {
   outline: 3px solid;
   outline-offset: 2px;
 }

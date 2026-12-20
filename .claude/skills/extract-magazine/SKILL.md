@@ -78,7 +78,7 @@ Wypełnij `series`, gdy pozycja jest odcinkiem większej całości: oznaczenie w
 - `part` – liczba całkowita; słownie → liczba (pierwsza=1 … dwudziesta=20, dwudziesta pierwsza=21 itd.). Litery (A, B, C, D) zostaw jako string. Brak numeru części → `null`.
 - `chapter` – numer rozdziału, jeśli podany w tytule lub nagłówku, inaczej `null`.
 - `part_label` – oznaczenie dokładnie jak w spisie, np. „część dziesiąta”, „rozdział 2, część trzecia”.
-- Rejestr znanych serii: `api/series.json` z opublikowanej strony (jeśli istnieje) albo pole `series` w JSON-ach poprzednich numerów w `data/issues/`. Jeśli odcinek do którejś pasuje (ten sam `original_title`, albo ten sam autor i kolejny numer części), użyj dokładnie tamtej pisowni `title`.
+- Rejestr znanych serii: https://norbiox.github.io/ziarnoprawdy-index/api/series.json (`api/series.json` z opublikowanej strony; każda seria ma `title`, `original_title`, `kind` i odcinki z numerem części) albo pole `series` w JSON-ach poprzednich numerów w `data/issues/`. Jeśli odcinek do którejś pasuje (ten sam `original_title`, albo ten sam autor i kolejny numer części), użyj dokładnie tamtej pisowni `title`.
 
 ### Tagi
 

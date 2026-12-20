@@ -25,6 +25,10 @@
 <span class="tytul">{{ article.title }}</span>
 <span class="strona">s. {{ article.page }}</span>
 <span class="forma">{{ form_labels[article.form] }}</span>
+{% set episode = episodes.get(article.id) %}
+{% if episode %}
+<span class="seria">Seria: {{ episode.title }}{% if episode.part %}, {{ episode.part }}{% endif %}</span>
+{% endif %}
 {% if article.authors %}
 <span class="autorzy">{{ article.authors | join(", ") }}</span>
 {% endif %}
