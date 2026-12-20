@@ -15,7 +15,7 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 
 ## Architecture
 
-- Static site on GitHub Pages, built in CI from `data/`. Search runs in the browser (MiniSearch); no server. See `docs/adr/0002-static-site-on-github-pages.md`.
+- Static site on GitHub Pages, built in CI from `data/`. Search runs in the browser (MiniSearch); no server. See `docs/adr/0002-static-site-on-github-pages.md`. Pages serves the `gh-pages` branch; each pull request gets a preview at `/pr-preview/pr-N/` (`docs/adr/0004-pages-from-gh-pages-branch-with-pr-previews.md`).
 - Build is Python (`uv`): validate JSON, build the index, render pages with Jinja2. Frontend is plain JS with MiniSearch, no npm.
 - Polish inflection: a build-time `form → lemma` map from Morfeusz2, applied to both index and query; fuzzy and prefix matching as fallback. The map ships as `api/form-map.json`; the tokenization rule is written down in `ziarno_index.morphology` and mirrored in `static/search.js`, so change both together. See `docs/adr/0003-polish-morphology-via-build-time-form-map.md`.
 - "API" = static JSON published with the site: `api/issues.json`, `api/issues/YYYY-MM.json`, `api/search-index.json`, `api/form-map.json`, `api/series.json` (the search index and the form map are internal to the search page).

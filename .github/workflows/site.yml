@@ -2,6 +2,7 @@ name: Site
 
 on:
   pull_request:
+    types: [opened, reopened, synchronize, closed]
   push:
     branches: [master]
   workflow_dispatch:
@@ -15,6 +16,8 @@ concurrency:
 
 jobs:
   build:
+    # A closed PR only needs its preview removed.
+    if: github.event.action != 'closed'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -27,22 +30,53 @@ jobs:
         timeout-minutes: 5
       - run: uv run pytest
       - run: uv run ziarno build --data data --out _site
-      - uses: actions/upload-pages-artifact@v5
-        if: github.event_name != 'pull_request'
+      # Pages serves the gh-pages branch as is; no Jekyll pass.
+      - run: touch _site/.nojekyll
+      - uses: actions/upload-artifact@v7
         with:
+          name: site
           path: _site
+          include-hidden-files: true
 
+  # The live site is the root of the gh-pages branch; PR previews live under pr-preview/.
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
     needs: build
     runs-on: ubuntu-latest
     permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      contents: write
     steps:
-      - uses: actions/configure-pages@v6
-      - id: deployment
-        uses: actions/deploy-pages@v5
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: _site
+      - uses: JamesIves/github-pages-deploy-action@v4.9.0
+        with:
+          folder: _site
+          branch: gh-pages
+          clean-exclude: pr-preview/
+
+  # Previews need a write token, which PRs from forks do not get.
+  preview:
+    if: >-
+      always() && github.event_name == 'pull_request'
+      && github.event.pull_request.head.repo.full_name == github.repository
+      && (needs.build.result == 'success' || github.event.action == 'closed')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        if: github.event.action != 'closed'
+        with:
+          name: site
+          path: _site
+      - uses: rossjrw/pr-preview-action@v1.8.2
+        with:
+          source-dir: _site
+          preview-branch: gh-pages
+          umbrella-dir: pr-preview
