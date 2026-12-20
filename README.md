@@ -21,7 +21,8 @@ Only titles, tags, authors, series and short notes are indexed. The full text of
 |---|---|
 | `data/issues/` | One JSON file per issue |
 | `data/tags.md` | Tag vocabulary |
-| `src/ziarno_index/` | Python package: validation (later: build) |
+| `src/ziarno_index/` | Python package: validation, site build (`build.py`), templates and CSS |
+| `.github/workflows/site.yml` | CI: tests and build on pull requests, deploy to GitHub Pages on `master` |
 | `tests/` | pytest suite; `tests/fixtures/data/` is a fixed copy of the data used by tests |
 | `.claude/skills/extract-magazine/` | Extraction instructions, JSON schema and validator |
 | `GLOSSARY.md` | Project vocabulary |
@@ -46,11 +47,37 @@ Validate issue files:
 uv run python .claude/skills/extract-magazine/validate.py data/issues/*.json
 ```
 
-TODO: the build and the site do not exist yet.
+Build the site from `data/` into `_site/`:
+
+```bash
+uv run ziarno build
+```
+
+The build validates every issue file first and stops with a list of `file: problem` lines if any file is not valid JSON or breaks the schema or the logic rules. Unknown tags do not stop the build. `_site/` is deleted and rebuilt from scratch on every run. Use `--data` and `--out` to change the directories.
+
+Build and serve the site at http://127.0.0.1:8000/:
+
+```bash
+uv run ziarno preview
+```
+
+`--port` changes the port. All internal links are relative, so the site works both at the local root and under `/ziarnoprawdy-index/` on GitHub Pages.
+
+The built site contains:
+
+| Path | Contents |
+|---|---|
+| `index.html` | Home page |
+| `numery/` | Archive: all issues by year |
+| `numery/YYYY-MM/` | Issue page: cover highlights, table of contents by category, PDF links, previous/next issue |
+| `api/issues.json` | One entry per issue: `year`, `month`, `number`, `pages`, `urls`, `article_count`, `path` |
+| `api/issues/YYYY-MM.json` | The issue JSON exactly as stored in `data/issues/` |
 
 ## Deployment
 
-TODO: GitHub Actions workflow that validates JSON on pull requests and deploys to GitHub Pages on merge to `master`.
+The workflow `.github/workflows/site.yml` runs on every pull request: install, `pytest`, build. On push to `master` it also deploys the built site to GitHub Pages: https://norbiox.github.io/ziarnoprawdy-index/.
+
+One-time setup: in the repository settings, under **Pages → Build and deployment → Source**, choose **GitHub Actions**. Without it the deploy job fails.
 
 ## Adding a new issue
 
