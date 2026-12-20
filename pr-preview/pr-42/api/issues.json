@@ -1,0 +1,37 @@
+[
+  {
+    "year": 2014,
+    "month": 7,
+    "number": null,
+    "pages": 44,
+    "urls": [
+      "https://drive.google.com/file/d/1B0Bhx5HCJewrLvJemcrwjv4wvxOhRr24/view"
+    ],
+    "article_count": 18,
+    "path": "numery/2014-07/"
+  },
+  {
+    "year": 2020,
+    "month": 10,
+    "number": 310,
+    "pages": 36,
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/310October2020.pdf",
+      "https://drive.google.com/file/d/1Z1sbq3dhRD1nUFjahzdhGwtSVk-hBH65/view"
+    ],
+    "article_count": 18,
+    "path": "numery/2020-10/"
+  },
+  {
+    "year": 2025,
+    "month": 4,
+    "number": 364,
+    "pages": 36,
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2025/04/364April2025.pdf",
+      "https://drive.google.com/file/d/16p-Kv9icqXlnyaxtU7A4cDFzEgvWK_-0/view"
+    ],
+    "article_count": 17,
+    "path": "numery/2025-04/"
+  }
+]
