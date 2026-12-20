@@ -5,13 +5,16 @@ Tokenization rule, shared with `static/search.js` (keep both in step):
 1. Normalize the text to Unicode NFC and lowercase it.
 2. Split it into words: maximal runs of letters. Everything else (spaces,
    punctuation, digits) separates words.
-3. Map each word through the form map: the word itself, else its folded
-   spelling; a word missing from the map stands for itself.
-4. Fold every resulting term: drop diacritics (NFD, remove combining marks)
-   and replace "ł" with "l".
+3. Turn each word into its terms: the word itself plus its lemmas from the
+   form map (looked up by the word, else by its folded spelling; a word
+   missing from the map has no lemmas).
+4. Fold every term: drop diacritics (NFD, remove combining marks) and replace
+   "ł" with "l". Drop duplicate terms of the same word.
 
-The index and the query both store and match folded lemmas, so diacritic-free
-input, prefixes and typos meet the index in one spelling.
+Lemmas let any form of a word find any other form. The word itself keeps
+fuzzy and prefix matching working on the form the reader actually typed, for
+example a typo in an inflected word whose lemma is too far away. Everything is
+folded, so diacritic-free input meets the index in the same spelling.
 """
 
 import re
@@ -33,11 +36,12 @@ def fold(word: str) -> str:
 
 
 def terms(text: str, form_map: dict[str, list[str]]) -> list[str]:
-    return [
-        fold(term)
-        for word in words(text)
-        for term in form_map.get(word) or form_map.get(fold(word)) or [word]
-    ]
+    return [term for word in words(text) for term in _word_terms(word, form_map)]
+
+
+def _word_terms(word: str, form_map: dict[str, list[str]]) -> list[str]:
+    lemmas = form_map.get(word) or form_map.get(fold(word)) or []
+    return list(dict.fromkeys(fold(term) for term in [word, *lemmas]))
 
 
 def build_form_map(texts: Iterable[str]) -> dict[str, list[str]]:

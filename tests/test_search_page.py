@@ -239,3 +239,17 @@ def test_search_page_fits_a_phone_screen_without_horizontal_scrolling(page, site
     expect(results).to_have_count(10)
 
     assert page.evaluate("document.documentElement.scrollWidth") <= 360
+
+
+# Regression suite for the form map: a query word in another grammatical form,
+# without diacritics, or several such words, still puts the article first.
+POLISH_QUERIES = [
+    ("ogrodzie", "Ogród po dziadku"),
+]
+
+
+@pytest.mark.parametrize("query, title", POLISH_QUERIES)
+def test_polish_query_finds_the_article_whatever_the_word_form(page, site_url, query, title):
+    results = search(page, site_url, query)
+
+    expect(results.locator(".tytul").first).to_have_text(title)

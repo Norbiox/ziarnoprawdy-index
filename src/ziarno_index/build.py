@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 
 from jinja2 import Environment, PackageLoader, select_autoescape
 
-from ziarno_index.morphology import build_form_map
+from ziarno_index.morphology import build_form_map, terms
 from ziarno_index.validation import load_tag_vocabulary, validate_issue
 
 STATIC_DIR = Path(__file__).parent / "static"
@@ -99,6 +99,11 @@ def build_site(data_dir: Path, out_dir: Path) -> None:
     documents = [doc for d in issues for doc in _search_documents(d)]
     form_map = build_form_map(text for doc in documents for field in SEARCH_FIELDS for text in doc[field])
     (api / "form-map.json").write_text(json.dumps(form_map, ensure_ascii=False))
+    for doc in documents:
+        # The searchable fields as folded lemmas (see ziarno_index.morphology).
+        doc["terms"] = {
+            field: " ".join(t for text in doc[field] for t in terms(text, form_map)) for field in SEARCH_FIELDS
+        }
     (api / "search-index.json").write_text(json.dumps(documents, ensure_ascii=False))
     _render_home(out_dir)
     for name in ("style.css", "search.js", f"vendor/minisearch-{MINISEARCH_VERSION}.js"):
