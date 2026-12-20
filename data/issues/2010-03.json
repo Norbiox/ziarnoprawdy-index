@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2010,
+    "month": 3,
+    "pages": 44,
+    "source_file": "03_2010.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1BGqdEb6DyN6_JaBsm8QjghBFbHJeqafS/view"
+    ],
+    "cover_highlights": [
+      "Praktykowanie gościnności",
+      "Pasterz i jego owce",
+      "Modlący się rodzic",
+      "Wchodźcie przez wąską bramę",
+      "Potężne ziarno"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2010-03-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Praktykowanie gościnności",
+      "title_clean": "Praktykowanie gościnności",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "gościnność",
+        "miłość",
+        "służba",
+        "społeczność",
+        "Kościół"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2010-03-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Muchołówka amerykańska",
+      "title_clean": "Muchołówka amerykańska",
+      "page": 5,
+      "authors": [
+        "Jonathan Sarfati"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "rośliny",
+        "ewolucja",
+        "przyroda",
+        "nauka"
+      ],
+      "notes": [
+        "podtytuł: Niesamowity mechanizm nadal zadziwia Darwinistów",
+        "przedruk: Creation Ministries International, CreationOnTheWeb.com"
+      ]
+    },
+    {
+      "id": "2010-03-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Pasterz i jego owce",
+      "title_clean": "Pasterz i jego owce",
+      "title_variants": [
+        "Pasterz i Jego owce"
+      ],
+      "page": 7,
+      "authors": [
+        "Samuel Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "zbawienie",
+        "karcenie",
+        "fałszywa nauka",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z Calvary Messenger",
+        "na str. 10 wstawka: modlitwa o pogodę ducha (Niebuhr)"
+      ]
+    },
+    {
+      "id": "2010-03-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Uprzejmość",
+      "title_clean": "Uprzejmość",
+      "page": 11,
+      "authors": [
+        "Ronald Rohrer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "wychowanie dzieci",
+        "dom",
+        "miłość",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2010-03-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Dawid - pobłażliwy tato",
+      "title_clean": "Dawid - pobłażliwy tato",
+      "page": 13,
+      "authors": [
+        "Nelson G. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "wychowanie dzieci",
+        "karcenie",
+        "Dawid",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2010-03-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Spojrzenie na Słowo",
+      "title_clean": "Spojrzenie na Słowo",
+      "page": 15,
+      "authors": [
+        "D. L. Moody"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "pokusa",
+        "Bóg",
+        "Dawid"
+      ],
+      "notes": [
+        "dwie krótkie myśli: o mocarzach Dawida i o trzech wrogach i trzech Przyjaciołach",
+        "z dzieła D. L. Moody i jego dzieło, W. H. Daniel, 1875"
+      ]
+    },
+    {
+      "id": "2010-03-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Modlący się rodzic",
+      "title_clean": "Modlący się rodzic",
+      "page": 16,
+      "authors": [
+        "Sidney M. Carpenter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "wychowanie dzieci",
+        "rodzina",
+        "wiara"
+      ],
+      "notes": [
+        "przedruk z Light of Life, Vol. 28 No. 1, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2010-03-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Czekając w wierze i posłuszeństwie",
+      "title_clean": "Czekając w wierze i posłuszeństwie",
+      "page": 18,
+      "authors": [
+        "John Wesley"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "łaska",
+        "posłuszeństwo",
+        "wiara",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "z pism Johna Wesleya: Renew My Heart, Daily Wisdom from the Writings of John Wesley, zebrała Alice Russie, 2002"
+      ]
+    },
+    {
+      "id": "2010-03-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wchodźcie przez wąską bramę",
+      "title_clean": "Wchodźcie przez wąską bramę",
+      "page": 19,
+      "authors": [
+        "John Wesley"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczniostwo",
+        "świętość",
+        "pokusa",
+        "zbawienie",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "z pism Johna Wesleya: Renew My Heart, Daily Wisdom from the Writings of John Wesley, zebrała Alice Russie, 2002"
+      ]
+    },
+    {
+      "id": "2010-03-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Wartość historii",
+      "title_clean": "Wartość historii",
+      "page": 20,
+      "authors": [
+        "Dean Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "historia",
+        "edukacja",
+        "historia Kościoła",
+        "grzech"
+      ],
+      "notes": [
+        "z Curriculum News and Cues, sierpień 2007, Rod and Staff Publishers",
+        "na str. 21 wstawka: cytat D. R. Shepsona o wierze"
+      ]
+    },
+    {
+      "id": "2010-03-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Na początku Bóg stworzył kapustę skunksa",
+      "title_clean": "Na początku Bóg stworzył kapustę skunksa",
+      "page": 22,
+      "authors": [
+        "Kevin Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": [
+        "Symplocarpus foetidus",
+        "z Nature Friend Magazine, Dogwood Ridge Outdoors"
+      ]
+    },
+    {
+      "id": "2010-03-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Potężne ziarno",
+      "title_clean": "Potężne ziarno",
+      "page": 24,
+      "authors": [
+        "Lyndon Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "stworzenie",
+        "ogród",
+        "nauka"
+      ],
+      "notes": [
+        "kiełkowanie nasion i instrukcja budowy ramki do obserwacji",
+        "z Nature Friend Magazine, Dogwood Ridge Outdoors"
+      ]
+    },
+    {
+      "id": "2010-03-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Wyczekiwanie naprawy mostu.",
+      "title_clean": "Wyczekiwanie naprawy mostu",
+      "page": 26,
+      "authors": [
+        "Janet Sensenig"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "powtórne przyjście Chrystusa",
+        "wieczność",
+        "rodzina",
+        "cierpliwość"
+      ],
+      "notes": [
+        "z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2010-03-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Wycieczka z dżemem i babeczkami",
+      "title_clean": "Wycieczka z dżemem i babeczkami",
+      "page": 28,
+      "authors": [
+        "Jeanne Zornes"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "współczucie",
+        "ubóstwo",
+        "służba"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2006"
+      ]
+    },
+    {
+      "id": "2010-03-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Czego Karla się nauczyła",
+      "title_clean": "Czego Karla się nauczyła",
+      "page": 31,
+      "authors": [
+        "Diane Smit"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "miłość",
+        "szkoła",
+        "niepełnosprawność"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, marzec 2008"
+      ]
+    },
+    {
+      "id": "2010-03-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Historia Sary Whitcher",
+      "title_clean": "Historia Sary Whitcher",
+      "page": 33,
+      "authors": [
+        "Elizabeth Yates"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Sary Whitcher",
+        "original_title": null,
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "Część 3"
+      },
+      "tags": [
+        "Boża opatrzność",
+        "modlitwa",
+        "dzieciństwo",
+        "zwierzęta",
+        "rodzina"
+      ],
+      "notes": [
+        "rozdziały: Podróżująca Sara (ciąg dalszy), Sen nieznajomego, Koniec poszukiwań",
+        "ostatni odcinek, zakończony słowem KONIEC",
+        "©1994 BJU Press"
+      ]
+    },
+    {
+      "id": "2010-03-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "W ciszy Twojej miłości",
+      "title_clean": "W ciszy Twojej miłości",
+      "page": 43,
+      "authors": [
+        "Ewa Alimowska"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "miłość",
+        "służba",
+        "współczucie",
+        "Jezus Chrystus"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2010-03-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Wpływ zachęty",
+      "title_clean": "Wpływ zachęty",
+      "page": 44,
+      "authors": [
+        "D. L. Moody"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zachęta",
+        "służba",
+        "odwaga"
+      ],
+      "notes": [
+        "z Sword Scrapbook",
+        "anegdota o strażaku ratującym dziecko z pożaru"
+      ]
+    }
+  ],
+  "warnings": [
+    "Plik Drive 03_2010.pdf przekracza 10 MB limit pobierania konektora; ekstrakcję wykonano z tekstu udostępnionego przez Drive (read_file_content), bez renderowania stron. Numery stron wzięto ze stopek z drukowanymi numerami; zgodności indeksu stron PDF z numerami drukowanymi (#page=N) nie dało się sprawdzić.",
+    "Nowy tag: „gościnność” (2010-03-01)",
+    "Nowy tag: „ewolucja” (2010-03-02)",
+    "Nowy tag: „uprzejmość” (2010-03-04)",
+    "Nowy tag: „powtórne przyjście Chrystusa” (2010-03-13)",
+    "Nowy tag: „hojność” (2010-03-14)",
+    "Nowy tag: „ubóstwo” (2010-03-14)",
+    "Nowy tag: „niepełnosprawność” (2010-03-15)",
+    "Nowy tag: „zachęta” (2010-03-18)",
+    "2010-03-06: brak podpisu; autor D. L. Moody przyjęty z noty (fragmenty z książki W. H. Daniela o Moodym) – do sprawdzenia.",
+    "2010-03-18: podpis „—Moody” bez inicjałów; prawdopodobnie D. L. Moody.",
+    "2010-03-08: tekst w zrzucie zaczyna się w środku wywodu (dwie kolumny przemieszane); możliwy ciąg dalszy z poprzedniego numeru – seria nieustalona.",
+    "2010-03-16: odcinek 3 (ostatni) książki Historia Sary Whitcher; nota nie podaje tytułu oryginału, original_title = null – połączyć z poprzednimi odcinkami 2010."
+  ]
+}
