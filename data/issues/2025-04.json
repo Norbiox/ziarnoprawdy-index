@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 364,
+    "year": 2025,
+    "month": 4,
+    "pages": 36,
+    "source_file": "364April2025.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2025/04/364April2025.pdf",
+      "https://drive.google.com/file/d/16p-Kv9icqXlnyaxtU7A4cDFzEgvWK_-0/view"
+    ],
+    "cover_highlights": [
+      "Niech raczej zostanie uzdrowiony",
+      "„Kto jest moim bliźnim?”",
+      "Zegarek",
+      "Przebaczanie w małżeństwie",
+      "Więcej niż tylko praca",
+      "Postawa wobec pracy",
+      "Ujawniony sekret"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2025-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Niech raczej zostanie uzdrowiony",
+      "title_clean": "Niech raczej zostanie uzdrowiony",
+      "page": 3,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "przebaczenie",
+        "Kościół",
+        "dziadkowie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Boży głos",
+      "title_clean": "Boży głos",
+      "page": 5,
+      "authors": [
+        "Herbert Torkelson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prowadzenie Boże",
+        "modlitwa",
+        "Stary Testament",
+        "Eliasz"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "„Kto jest moim bliźnim?”",
+      "title_clean": "„Kto jest moim bliźnim?”",
+      "page": 7,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "współczucie",
+        "służba",
+        "Nowy Testament"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Maria",
+      "title_clean": "Maria",
+      "page": 9,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Maria",
+        "postać biblijna",
+        "Nowy Testament",
+        "pokora"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Dzieło Jego rąk",
+      "title_clean": "Dzieło Jego rąk",
+      "page": 12,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "łaska",
+        "wychowanie dzieci"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Przebaczanie w małżeństwie",
+      "title_clean": "Przebaczanie w małżeństwie",
+      "page": 13,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "małżeństwo",
+        "relacje"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Triumf w czasie prześladowań (rozdział 6, część 1)",
+      "title_clean": "Triumf w czasie prześladowań",
+      "page": 17,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Triumf w czasie prześladowań",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": 6,
+        "part_label": "rozdział 6, część 1"
+      },
+      "tags": [
+        "anabaptyści",
+        "prześladowanie",
+        "reformacja",
+        "Georg Blaurock",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "Zurych, Grüningen 1525"
+      ]
+    },
+    {
+      "id": "2025-04-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Ogród po dziadku",
+      "title_clean": "Ogród po dziadku",
+      "page": 21,
+      "authors": [
+        "Carolyn Gingrich"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "dziadkowie",
+        "praca",
+        "rośliny"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Pomidory",
+      "title_clean": "Pomidory",
+      "page": 22,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "gospodarstwo domowe"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Więcej niż tylko praca",
+      "title_clean": "Więcej niż tylko praca",
+      "page": 24,
+      "authors": [
+        "Jesse Kooistra"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "świadectwo",
+        "służba",
+        "cierpienie"
+      ],
+      "notes": [
+        "kilka krótkich świadectw różnych autorów, m.in. 'Służba w ratownictwie'"
+      ]
+    },
+    {
+      "id": "2025-04-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Dzwonki wietrzne",
+      "title_clean": "Dzwonki wietrzne",
+      "page": 25,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "uwielbienie",
+        "wiara"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Postawa wobec pracy",
+      "title_clean": "Postawa wobec pracy",
+      "page": 26,
+      "authors": [
+        "Andrew Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "uczciwość",
+        "Józef",
+        "postać biblijna"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Zegarek",
+      "title_clean": "Zegarek",
+      "page": 27,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "służba",
+        "dom",
+        "lenistwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Ujawniony sekret",
+      "title_clean": "Ujawniony sekret",
+      "page": 29,
+      "authors": [
+        "Lauren"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "zmartwychwstanie",
+        "ojcostwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Niegasnący płomień (część czwarta)",
+      "title_clean": "Niegasnący płomień",
+      "page": 31,
+      "authors": [
+        "Claudia Esh"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Niegasnący płomień",
+        "original_title": null,
+        "kind": "book",
+        "part": 4,
+        "chapter": 3,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "prześladowanie",
+        "anabaptyści",
+        "wiara",
+        "młodość",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "akcja: Niderlandy, 1568"
+      ]
+    },
+    {
+      "id": "2025-04-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Kiedy moja miłość do Boga słabnie",
+      "title_clean": "Kiedy moja miłość do Boga słabnie",
+      "page": 35,
+      "authors": [
+        "John R. Wreford"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "miłość",
+        "krzyż",
+        "Jezus Chrystus",
+        "wiara"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-04-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Niech wasza światłość świeci",
+      "title_clean": "Niech wasza światłość świeci",
+      "page": 36,
+      "authors": [
+        "Daniel Kauffman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "posłuszeństwo",
+        "Jezus Chrystus",
+        "pokora"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "Podpis autora ucięty w ekstrakcji (—Lauren): 2025-04-14",
+    "Tytuł oryginału nie sprawdzony w końcówce odcinka: 2025-04-15"
+  ]
+}
