@@ -31,11 +31,13 @@ Pliki referencyjne: `data/tags.md` (w katalogu głównym repo) – słownik znan
 
 ## Procedura
 
-1. **Nagłówek numeru.** Rok i miesiąc weź z linii „Czasopismo chrześcijańskie · <miesiąc> <rok> · Nie na sprzedaż” na okładce (nie z nazwy pliku). Jeśli różnią się od nazwy pliku, dopisz ostrzeżenie. `number` weź z nazwy pliku, jeśli zaczyna się od liczby (np. `364April2025.pdf` → 364), w przeciwnym razie `null`. `pages` = numer strony pozycji „Ostatnia strona”.
-2. **Okładka.** Tytuły z bloku „W tym numerze” zapisz w `cover_highlights` dokładnie tak, jak są wydrukowane.
+1. **Nagłówek numeru.** Rok i miesiąc weź z linii „Czasopismo chrześcijańskie · <miesiąc> <rok> · Nie na sprzedaż” na okładce (nie z nazwy pliku). W starszych numerach kolejność i separatory są inne, np. „Czasopismo chrześcijańskie • Nie na sprzedaż • styczeń 2010”. Jeśli różnią się od nazwy pliku, dopisz ostrzeżenie. `number` weź z nazwy pliku, jeśli zaczyna się od numeru wydania (np. `364April2025.pdf` → 364), w przeciwnym razie `null`. Nazwy z lat 2010–2014 (`MM_RRRR.pdf`, `RRRR_MM.pdf`) nie zawierają numeru wydania → `null`. `pages` = numer strony pozycji „Ostatnia strona”.
+2. **Okładka.** Tytuły z bloku „W tym numerze” (w starszych numerach „W tym wydaniu”) zapisz w `cover_highlights` dokładnie tak, jak są wydrukowane.
 3. **Spis treści (strona 2).** Każda pozycja = jeden obiekt w `articles`, w kolejności ze spisu. `title` przepisz dosłownie ze spisu, łącznie z oznaczeniem części i literówkami. Numer strony to liczba na końcu wiersza; tytuł może zawierać własny wielokropek („Na początku Bóg stworzył... meduzę”), nie myl go z kropkami prowadzącymi.
+   - **Spis niezgodny z treścią.** Sprawdź, czy tytuły ze spisu odpowiadają nagłówkom na wskazanych stronach. Spis bywa skopiowany z innego numeru (np. 2010-02 ma spis ze stycznia). Przy niezgodności zbuduj `articles` z nagłówków i banerów kategorii w PDF, sprawdź je z blokiem z okładki, `title` = nagłówek artykułu, i dopisz to jako pierwsze ostrzeżenie.
+   - **Wstawki spoza spisu.** Krótki tekst z własnym tytułem, którego nie ma w spisie, dostaje własną pozycję i ostrzeżenie „spoza spisu”. Wstawkę bez tytułu (anegdota, łamigłówka) opisz tylko w `notes` sąsiedniego artykułu.
 4. **Każdy artykuł.** Otwórz stronę `page` i przeczytaj nagłówek oraz pierwsze akapity (w razie potrzeby koniec artykułu – tam bywa nota o źródle). Ustal pola z sekcji niżej.
-5. **Walidacja przed oddaniem.** Sprawdź: liczba pozycji = liczba wierszy spisu; każda kategoria z listy występuje co najmniej raz; strony rosną niemalejąco; każda pozycja ma 3–7 tagów; `id` są unikalne; każdy tag spoza `data/tags.md` (poza postaciami) ma ostrzeżenie.
+5. **Walidacja przed oddaniem.** Sprawdź: liczba pozycji = liczba wierszy spisu plus wstawki spoza spisu (przy spisie niezgodnym z treścią: liczba nagłówków); każda kategoria z listy występuje co najmniej raz; strony rosną niemalejąco; każda pozycja ma 3–7 tagów; `id` są unikalne; każdy tag spoza `data/tags.md` (poza postaciami) ma ostrzeżenie.
 
 ## Pola artykułu
 
@@ -49,7 +51,7 @@ Pliki referencyjne: `data/tags.md` (w katalogu głównym repo) – słownik znan
 | `title_clean` | tytuł bez oznaczenia części/rozdziału, z poprawioną oczywistą literówką |
 | `title_variants` | inne brzmienia tego samego tytułu z okładki lub nagłówka artykułu, jeśli różnią się od `title_clean` (np. „Nic oprócz liści” vs „Nic poza liśćmi”) |
 | `page` | liczba ze spisu |
-| `authors` | z podpisu „—Imię Nazwisko” przy tytule lub na końcu tekstu; bez myślnika; tłumacza nie wpisuj; brak podpisu → `[]` |
+| `authors` | z podpisu „—Imię Nazwisko” przy tytule lub na końcu tekstu; bez myślnika i tytułów („Dr.”, „ks.”); inicjały zostaw jak w druku. Brak podpisu, a nota wprost nazywa autora tekstu („z pism Johna Wesleya”) → wpisz go. Tłumacza ani kompilatora („Zebrał: …”) nie wpisuj. Brak obu → `[]` |
 | `form` | sekcja „Forma” |
 | `series` | sekcja „Seria”; brak → `null` |
 | `tags` | sekcja „Tagi” |
@@ -79,7 +81,7 @@ Wypełnij `series`, gdy pozycja jest odcinkiem większej całości: oznaczenie w
 - `kind` – `book` (fragmenty książki) albo `article_series` (cykl artykułów, np. „Relacje w Kościele”).
 - `part` – liczba całkowita; słownie → liczba (pierwsza=1 … dwudziesta=20, dwudziesta pierwsza=21 itd.). Litery (A, B, C, D) zostaw jako string. Brak numeru części → `null`.
 - `chapter` – numer rozdziału, jeśli podany w tytule lub nagłówku, inaczej `null`.
-- `part_label` – oznaczenie dokładnie jak w spisie, np. „część dziesiąta”, „rozdział 2, część trzecia”.
+- `part_label` – oznaczenie dokładnie jak w spisie, np. „część dziesiąta”, „rozdział 2, część trzecia”; gdy spis go nie podaje – jak w nagłówku artykułu (np. „Część 1”).
 - Rejestr znanych serii: https://norbiox.github.io/ziarnoprawdy-index/api/series.json (`api/series.json` z opublikowanej strony; każda seria ma `title`, `original_title`, `kind` i odcinki z numerem części) albo pole `series` w JSON-ach poprzednich numerów w `data/issues/`. Jeśli odcinek do którejś pasuje (ten sam `original_title`, albo ten sam autor i kolejny numer części), użyj dokładnie tamtej pisowni `title`.
 
 ### Tagi

@@ -42,7 +42,7 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 
 An **accepted issue** (merged JSON) is human-owned: fix it by hand, never overwrite it with a fresh extraction. A deliberate re-extraction goes through a PR so the diff shows the manual edits it would lose. See `docs/adr/0001-issue-json-in-git-is-source-of-truth.md`.
 
-Archive backfill (2010–2025): chronological from 2010 so each issue sees earlier series; one subagent per issue, one PR per year; the agent fetches each PDF on demand from Drive. Quality gate per year: `validate.py` passes, every warning reviewed, two random issues checked by hand against the PDF.
+Archive backfill (2010–2025): run `/backfill-year RRRR`, one PR per year. Years go in order from 2010, each after the previous year is merged, so it sees earlier tags and series. Within a year, `issue-extractor` agents (`.claude/agents/`) extract issues in parallel from Drive; the coordinator then reconciles series and tags across the year. Quality gate per year: `validate.py` passes, every warning reviewed, two random issues checked by hand against the PDF.
 
 ## Conventions
 
