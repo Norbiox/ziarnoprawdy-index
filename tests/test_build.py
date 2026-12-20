@@ -294,3 +294,28 @@ def test_rebuild_drops_pages_of_removed_issues(tmp_path):
 
     assert not (out / "numery" / "2014-07").exists()
     assert not (out / "api" / "issues" / "2014-07.json").exists()
+
+
+def form_map(site):
+    return json.loads((site / "api" / "form-map.json").read_text())
+
+
+def test_form_map_maps_inflected_forms_of_indexed_words_to_their_lemma(site):
+    forms = form_map(site)
+
+    assert forms["wiary"] == ["wiara"]
+    assert forms["wierze"] == ["wiara"]
+    assert forms["modlitwie"] == ["modlitwa"]
+
+
+def test_form_map_keeps_every_lemma_of_an_ambiguous_form(site):
+    # "soli" is both the genitive of "sól" and the imperative of "solić".
+    assert {"sól", "solić"} <= set(form_map(site)["soli"])
+
+
+def test_form_map_has_every_form_also_in_its_diacritic_free_spelling(site):
+    forms = form_map(site)
+
+    assert forms["modlitwe"] == ["modlitwa"]
+    assert forms["swietosci"] == ["świętość"]
+    assert all(fold_key in forms for fold_key in ("laski", "chrzescijanskiego", "poboznosci", "dzielo", "rak"))

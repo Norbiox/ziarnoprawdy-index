@@ -7,10 +7,12 @@ from urllib.parse import urlparse
 
 from jinja2 import Environment, PackageLoader, select_autoescape
 
+from ziarno_index.morphology import build_form_map
 from ziarno_index.validation import load_tag_vocabulary, validate_issue
 
 STATIC_DIR = Path(__file__).parent / "static"
 MINISEARCH_VERSION = "7.2.0"
+SEARCH_FIELDS = ("titles", "series_titles", "tags", "authors", "notes")
 
 MONTHS = [
     "Styczeń", "Luty", "Marzec", "Kwiecień", "Maj", "Czerwiec",
@@ -94,9 +96,10 @@ def build_site(data_dir: Path, out_dir: Path) -> None:
         next_ = issues[i + 1] if i + 1 < len(issues) else None
         _render_issue(d, prev, next_, out_dir)
     _render_archive(issues, out_dir)
-    (api / "search-index.json").write_text(
-        json.dumps([doc for d in issues for doc in _search_documents(d)], ensure_ascii=False)
-    )
+    documents = [doc for d in issues for doc in _search_documents(d)]
+    form_map = build_form_map(text for doc in documents for field in SEARCH_FIELDS for text in doc[field])
+    (api / "form-map.json").write_text(json.dumps(form_map, ensure_ascii=False))
+    (api / "search-index.json").write_text(json.dumps(documents, ensure_ascii=False))
     _render_home(out_dir)
     for name in ("style.css", "search.js", f"vendor/minisearch-{MINISEARCH_VERSION}.js"):
         (out_dir / name).parent.mkdir(exist_ok=True)
