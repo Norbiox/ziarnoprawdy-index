@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wyszukiwarka – Ziarno Prawdy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+<header class="naglowek">
+<div class="naglowek-in">
+<div>
+<a class="logo" href="./"><img src="https://ziarnoprawdy.pl/wp-content/uploads/2024/09/Untitled-1.png" alt="Ziarno Prawdy – wyszukiwarka" width="522" height="64"></a>
+<p class="haslo">Czasopismo, które zachęca</p>
+</div>
+<nav aria-label="Główna">
+<a href="https://ziarnoprawdy.pl/index.php/bezplatna-prenumerata/">Bezpłatna prenumerata</a>
+<a href="https://ziarnoprawdy.pl/">Archiwum PDF</a>
+<a href="./" aria-current="page">Wyszukiwarka</a>
+<a href="numery/">Archiwum numerów</a>
+<a href="https://ziarnoprawdy.pl/index.php/kontakt/">Kontakt</a>
+</nav>
+</div>
+</header>
+<main id="tresc">
+<h1>Wyszukiwarka tekstów</h1>
+<p class="wstep">Szukaj artykułów, opowiadań i wierszy ze wszystkich numerów „Ziarna Prawdy”. Wynik otwiera PDF na właściwej stronie. Możesz też przejrzeć <a href="numery/">archiwum numerów</a>.</p>
+<form role="search" id="wyszukiwanie" onsubmit="document.getElementById('liczba-wynikow').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return false">
+<label class="ukryte" for="q">Szukaj</label>
+<div class="pole">
+<input type="search" id="q" name="q" autocomplete="off" placeholder="np. przebaczenie, modlitwa, Bercot">
+<button type="submit">Szukaj</button>
+</div>
+<details id="panel-filtrow">
+<summary>Filtry</summary>
+<fieldset id="filtry">
+<legend>Filtry</legend>
+<label>Kategoria <select id="kategoria" name="kategoria"><option value="">Wszystkie</option></select></label>
+<label>Forma <select id="forma" name="forma"><option value="">Wszystkie</option>
+<option>Artykuł</option>
+<option>Opowiadanie</option>
+<option>Wiersz</option>
+<option>Fragment książki</option>
+</select></label>
+<label>Seria <select id="seria" name="seria"><option value="">Wszystkie</option><option value="tak">Dowolna seria</option></select></label>
+<label>Od roku <select id="od" name="od"><option value="">—</option></select></label>
+<label>Do roku <select id="do" name="do"><option value="">—</option></select></label>
+<input type="hidden" id="tag" name="tag">
+<input type="hidden" id="autor" name="autor">
+<span id="wybrane"></span>
+<button type="button" id="wyczysc">Wyczyść filtry</button>
+</fieldset>
+</details>
+</form>
+<p id="liczba-wynikow" role="status"></p>
+<ol id="wyniki" aria-label="Wyniki"></ol>
+<script src="vendor/minisearch-7.2.0.js"></script>
+<script src="search.js"></script>
+</main>
+<footer class="stopka">
+<div class="stopka-in">
+<span>Nieoficjalna wyszukiwarka tekstów miesięcznika „Ziarno Prawdy”.</span>
+<a href="https://ziarnoprawdy.pl/index.php/kontakt/">Kontakt z redakcją</a>
+</div>
+</footer>
+</body>
+</html>
