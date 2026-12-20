@@ -20,12 +20,15 @@ class ValidationReport:
 
 
 def load_tag_vocabulary(path: Path) -> set[str]:
-    return {
-        tag.strip()
-        for line in path.read_text().splitlines()
-        if line and not line.startswith("#") and "," in line
-        for tag in line.split(",")
-    }
+    """Tags are the comma-separated lines under `## ` section headings; the intro above them is prose."""
+    tags: set[str] = set()
+    in_section = False
+    for line in path.read_text().splitlines():
+        if line.startswith("## "):
+            in_section = True
+        elif in_section and line.strip() and not line.startswith("#"):
+            tags.update(tag.strip() for tag in line.split(",") if tag.strip())
+    return tags
 
 
 @cache

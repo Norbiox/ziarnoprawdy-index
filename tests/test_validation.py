@@ -1,4 +1,4 @@
-from ziarno_index.validation import validate_issue
+from ziarno_index.validation import load_tag_vocabulary, validate_issue
 
 
 def test_accepted_issue_has_no_errors(load_issue, vocabulary):
@@ -68,3 +68,17 @@ def test_article_missing_required_fields_is_reported_not_raised(load_issue, voca
         "articles/0: 'page' is a required property",
         "articles/0: 'tags' is a required property",
     ]
+
+
+def test_vocabulary_holds_only_the_tags_under_section_headings(tmp_path):
+    path = tmp_path / "tags.md"
+    path.write_text(
+        "# Słownik tagów\n\n"
+        "Tagi w mianowniku, małymi literami.\n\n"
+        "## Wiara\n"
+        "Bóg, łaska\n\n"
+        "## Historia\n"
+        "potop\n"
+    )
+
+    assert load_tag_vocabulary(path) == {"Bóg", "łaska", "potop"}
