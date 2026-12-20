@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{{ heading }}{% endblock %}
+{% block content %}
+<h1>{{ heading }}</h1>
+{% if issue.number %}
+<p class="numer-wydania">Numer wydania: {{ issue.number }}</p>
+{% endif %}
+{% if issue.cover_highlights %}
+<section id="w-tym-numerze">
+<h2>W tym numerze</h2>
+<ul>
+{% for highlight in issue.cover_highlights %}
+<li>{{ highlight }}</li>
+{% endfor %}
+</ul>
+</section>
+{% endif %}
+<section id="spis-tresci">
+<h2>Spis treści</h2>
+{% for category, articles in categories %}
+<h3>{{ category }}</h3>
+<ul>
+{% for article in articles %}
+<li>
+<span class="tytul">{{ article.title }}</span>
+<span class="strona">s. {{ article.page }}</span>
+<span class="forma">{{ form_labels[article.form] }}</span>
+{% if article.authors %}
+<span class="autorzy">{{ article.authors | join(", ") }}</span>
+{% endif %}
+{% if primary %}
+<a href="{{ primary_href(primary, article.page) }}" aria-label="PDF: {{ article.title }}">PDF</a>
+{% endif %}
+{% if copy %}
+<a href="{{ copy }}" aria-label="Kopia PDF: {{ article.title }}">kopia</a>
+{% endif %}
+</li>
+{% endfor %}
+</ul>
+{% endfor %}
+</section>
+{% if prev or next %}
+<nav aria-label="Sąsiednie numery" class="sasiednie">
+{% if prev %}
+<a rel="prev" href="../{{ prev.key }}/">← {{ prev.heading }}</a>
+{% endif %}
+{% if next %}
+<a rel="next" href="../{{ next.key }}/">{{ next.heading }} →</a>
+{% endif %}
+</nav>
+{% endif %}
+{% endblock %}
