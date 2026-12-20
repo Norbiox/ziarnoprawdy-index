@@ -93,6 +93,16 @@ def test_last_word_matches_as_a_prefix_while_typing(page, site_url):
     ]
 
 
+def test_last_word_without_diacritics_matches_as_a_prefix(page, site_url):
+    results = search(page, site_url, "chrzescijansk")
+
+    expect(results).to_have_count(2)
+    assert sorted(titles(results)) == [
+        "Chrześcijańska zbroja i jej cel",
+        "Pogłębianie naszego chrześcijańskiego życia",
+    ]
+
+
 def test_a_one_letter_typo_still_matches(page, site_url):
     results = search(page, site_url, "pomidiry")
 
@@ -239,3 +249,51 @@ def test_search_page_fits_a_phone_screen_without_horizontal_scrolling(page, site
     expect(results).to_have_count(10)
 
     assert page.evaluate("document.documentElement.scrollWidth") <= 360
+
+
+# Regression suite for the form map: a query word in another grammatical form,
+# without diacritics, or several such words, still puts the article first.
+POLISH_QUERIES = [
+    # Inflected forms of title words.
+    ("ogrodzie", "Ogród po dziadku"),
+    ("pomidorów", "Pomidory"),
+    ("grzech", "Niszczące skutki ukrytego grzechu"),
+    ("dług", "Niebezpieczeństwo długu"),
+    ("matki", "Radosna matka"),
+    ("ojcu", "Doskonały Ojciec"),
+    ("głosem", "Boży głos"),
+    ("zegarka", "Zegarek"),
+    ("apetytem", "Apetyt"),
+    ("krytyki", "Jak sobie radzić z krytyką"),
+    ("arytmetyce", "Biblijna arytmetyka"),
+    ("pielgrzymi", "Śpiewający pielgrzym"),
+    ("wieloryb", "Kto zjada wieloryba?"),
+    ("sekrety", "Ujawniony sekret"),
+    ("płomienia", "Niegasnący płomień (część czwarta)"),
+    ("małżeństwa", "Przebaczanie w małżeństwie"),
+    ("pobożność", "Pozór pobożności"),
+    ("katastrofa", "Lekcje z chilijskiej katastrofy w kopalni miedzi"),
+    ("zbroją", "Chrześcijańska zbroja i jej cel"),
+    # Diacritic-free input.
+    ("swietosc", "Powołani do świętości"),
+    ("blogoslawienstwo", "Błogosławieństwa pośród ucisków"),
+    ("posluszenstwa", "Posłuszeństwo"),
+    ("zbawicielem", "Dzień w służbie Zbawiciela"),
+    ("niebezpieczenstwa dlugow", "Niebezpieczeństwo długu"),
+    # Multi-word queries.
+    ("tęsknota abigail", "Tęsknota za Abigail (część druga)"),
+    ("zmiany na lepsze", "Zmiana na lepsze (cześć 1)"),
+    ("ogrody dziadków", "Ogród po dziadku"),
+    ("postawy wobec prac", "Postawa wobec pracy"),
+    # Other fields: tag, author, series.
+    ("modlitwie", "Chrześcijańska zbroja i jej cel"),
+    ("nancy smith", "Uszy – dar od Boga"),
+    ("potrójnego sznura", "Głowa rodziny (część pierwsza)"),
+]
+
+
+@pytest.mark.parametrize("query, title", POLISH_QUERIES)
+def test_polish_query_finds_the_article_whatever_the_word_form(page, site_url, query, title):
+    results = search(page, site_url, query)
+
+    expect(results.locator(".tytul").first).to_have_text(title)

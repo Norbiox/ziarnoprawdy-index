@@ -2,15 +2,15 @@
   const input = document.getElementById("q");
   const list = document.getElementById("wyniki");
   const status = document.getElementById("liczba-wynikow");
-  const documents = await (await fetch("api/search-index.json")).json();
+  const [documents, formMap] = await Promise.all(
+    ["api/search-index.json", "api/form-map.json"].map(async (url) => (await fetch(url)).json()),
+  );
   const index = new MiniSearch({
     fields: ["titles", "series_titles", "tags", "authors", "notes"],
-    extractField: (doc, field) => [].concat(doc[field]).join(" "),
+    // Documents carry their searchable fields already as folded lemmas.
+    extractField: (doc, field) => (field === "id" ? doc.id : doc.terms[field]),
     searchOptions: {
       boost: { titles: 5, series_titles: 4, tags: 3, authors: 2, notes: 1 },
-      prefix: (term, i, terms) => i === terms.length - 1,
-      // One edit tolerated; shorter words would match too much noise.
-      fuzzy: (term) => (term.length >= 4 ? 1 : 0),
     },
   });
   index.addAll(documents);
@@ -61,11 +61,39 @@
     }));
   }
 
+  // The tokenization rule from ziarno_index/morphology.py; keep both in step.
+  function words(text) {
+    return text.normalize("NFC").toLowerCase().match(/\p{L}+/gu) || [];
+  }
+
+  function fold(word) {
+    return word.normalize("NFD").replace(/\p{M}/gu, "").replace(/ł/g, "l");
+  }
+
+  function wordTerms(word) {
+    const lemmas = formMap[word] || formMap[fold(word)] || [];
+    return [...new Set([word, ...lemmas].map(fold))];
+  }
+
+  // Each query word matches any of its terms. Only the last word is a prefix,
+  // as the reader may still be typing it.
+  function query(text) {
+    const queryWords = words(text);
+    return {
+      queries: queryWords.map((word, i) => ({
+        queries: wordTerms(word),
+        prefix: i === queryWords.length - 1,
+        // One edit tolerated; shorter words would match too much noise.
+        fuzzy: (term) => (term.length >= 4 ? 1 : 0),
+      })),
+    };
+  }
+
   function newestFirstOnTies(a, b) {
     return b.score - a.score || byId.get(b.id).issue_key.localeCompare(byId.get(a.id).issue_key);
   }
 
-  const update = () => render(index.search(input.value).sort(newestFirstOnTies));
+  const update = () => render(index.search(query(input.value)).sort(newestFirstOnTies));
   input.addEventListener("input", update);
   // Text typed while the documents were loading.
   if (input.value) update();
