@@ -75,7 +75,7 @@ jobs:
         with:
           name: site
           path: _site
-      - uses: rossjrw/pr-preview-action@v1.8.2
+      - uses: rossjrw/pr-preview-action@v1.6.3 # v1.7+ rejects SHA-256 commit hashes (#41)
         with:
           source-dir: _site
           preview-branch: gh-pages
