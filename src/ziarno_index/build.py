@@ -192,7 +192,7 @@ def _render_home(out_dir: Path) -> None:
 
 def _search_documents(d: dict, episodes: dict[str, dict]) -> list[dict]:
     """One document per article: display fields plus the raw text of the searchable fields."""
-    primary, copy = _pdf_links(d["issue"]["urls"])
+    primary, _ = _pdf_links(d["issue"]["urls"])
     number = d["issue"].get("number")
     return [
         {
@@ -206,7 +206,7 @@ def _search_documents(d: dict, episodes: dict[str, dict]) -> list[dict]:
             "year": d["issue"]["year"],
             "issue_path": f"numery/{_key(d)}/",
             "pdf": primary and _primary_href(primary, a["page"]),
-            "copy": copy,
+            "thumbnail": d["issue"].get("thumbnail_url"),
             "series": episodes.get(a["id"]),
             "titles": [a["title"], a["title_clean"], *a.get("title_variants", [])],
             "series_titles": _series_titles(a["series"]),

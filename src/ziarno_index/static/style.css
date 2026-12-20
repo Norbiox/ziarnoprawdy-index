@@ -51,15 +51,34 @@ a:focus-visible {
   list-style: none;
 }
 #wyniki li {
+  display: flow-root;
   margin-bottom: 1rem;
 }
-#wyniki .tytul {
+#wyniki li > :is(.okladka, .okladka-link) {
+  float: left;
+  margin: 0.25rem 0.75rem 0 0;
+}
+#wyniki .okladka {
   display: block;
+  width: 3.5rem;
+  height: auto;
+}
+#wyniki .tytul {
   font-weight: 600;
 }
-#wyniki li > :not(.tytul) {
+#wyniki li > :not(.tytul, .okladka, .okladka-link, .zrodlo) {
   margin-right: 0.75rem;
   font-size: 0.9em;
+}
+#wyniki .zrodlo {
+  margin-left: 0.5rem;
+  font-size: 0.85em;
+  font-style: italic;
+}
+/* Title and issue share the first line; the details start on the next one. */
+#wyniki .zrodlo::after {
+  content: "";
+  display: block;
 }
 #wyniki .tagi {
   font-style: italic;

@@ -25,6 +25,8 @@ Pliki referencyjne: `data/tags.md` (w katalogu głównym repo) – słownik znan
    - Pobierz wybrany PDF; `urls` = `[link]`. Jeśli PDF nie da się pobrać, spróbuj Google Drive (punkt 4), a gdy to też zawiedzie, zatrzymaj się i podaj link użytkownikowi, by go załączył.
 4. **Numer z Google Drive** (archiwum 2010–2025, także numery bez linku online) – znajdź plik w kanonicznym folderze Drive „Ziarno Prawdy” (ID `1F6incsueRIcWoRCvpWIaNLSZrEFJdlQs`, podfoldery per rok) po nazwie pliku: 2010 `MM_RRRR.pdf`, 2011–2014 `RRRR_MM.pdf`, od 2015 `{numer}{MiesiącPoAngielsku}{RRRR}[pl|pol|-1].pdf`. Pobierz go. `source_file` = nazwa pliku. `urls`: dopasuj link z ziarnoprawdy.pl jak w punkcie 1.
 
+**Miniatura okładki.** Gdy `urls` ma link z ziarnoprawdy.pl, znajdź na https://ziarnoprawdy.pl/ wpis z tym linkiem i weź `src` obrazka okładki z tego samego wpisu, np. `…/2025/04/364April2025-pdf-231x300.jpg`. Zapisz go w `thumbnail_url`. Nazwa obrazka różna od nazwy PDF we wpisie → dopisz ostrzeżenie. Brak linku z ziarnoprawdy.pl albo brak obrazka → pomiń pole.
+
 **Link do Drive w każdym numerze.** Po ustaleniu `urls` znajdź ten sam numer w kanonicznym folderze Drive i dopisz na końcu `urls` link `https://drive.google.com/file/d/{id}/view`. Linki z ziarnoprawdy.pl zawsze stoją przed linkiem Drive. Brak pliku w Drive albo brak dostępu → pomiń link i dopisz ostrzeżenie.
 
 ## Procedura
@@ -105,6 +107,7 @@ Wypełnij `series`, gdy pozycja jest odcinkiem większej całości: oznaczenie w
     "pages": 36,
     "source_file": "364April2025.pdf",
     "urls": ["https://ziarnoprawdy.pl/wp-content/uploads/2025/04/364April2025.pdf"],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2025/04/364April2025-pdf-231x300.jpg",
     "cover_highlights": ["Niech raczej zostanie uzdrowiony"]
   },
   "articles": [
@@ -133,4 +136,4 @@ Wypełnij `series`, gdy pozycja jest odcinkiem większej całości: oznaczenie w
 }
 ```
 
-Pola opcjonalne `category_label` i `title_variants` pomijaj, gdy są puste. `notes` i `warnings` są zawsze obecne.
+Pola opcjonalne `thumbnail_url`, `category_label` i `title_variants` pomijaj, gdy są puste. `notes` i `warnings` są zawsze obecne.

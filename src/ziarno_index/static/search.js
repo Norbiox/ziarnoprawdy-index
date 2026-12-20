@@ -45,12 +45,11 @@
     return el;
   }
 
-  function link(className, text, href, label) {
+  function link(className, text, href) {
     const el = document.createElement("a");
     el.className = className;
     el.textContent = text;
     el.href = href;
-    if (label) el.setAttribute("aria-label", label);
     return el;
   }
 
@@ -87,10 +86,31 @@
     list.replaceChildren(...hits.map(({ id }) => {
       const doc = byId.get(id);
       const item = document.createElement("li");
+      if (doc.thumbnail) {
+        const cover = document.createElement("img");
+        cover.className = "okladka";
+        cover.src = doc.thumbnail;
+        cover.alt = "";
+        cover.width = 231;
+        cover.height = 300;
+        cover.loading = "lazy";
+        // A missing preview on ziarnoprawdy.pl must not leave a broken image.
+        cover.addEventListener("error", () => (coverLink || cover).remove());
+        // The title already links to the PDF, so this second link stays out of the tab order and the accessibility tree.
+        const coverLink = doc.pdf && link("okladka-link", "", doc.pdf);
+        if (coverLink) {
+          coverLink.tabIndex = -1;
+          coverLink.setAttribute("aria-hidden", "true");
+          coverLink.append(cover);
+        }
+        item.append(coverLink || cover);
+      }
+      const source = document.createElement("small");
+      source.className = "zrodlo";
+      source.append(link("numer", doc.issue, doc.issue_path), ", ", span("strona", `s. ${doc.page}`));
       item.append(
-        span("tytul", doc.title),
-        link("numer", doc.issue, doc.issue_path),
-        span("strona", `s. ${doc.page}`),
+        doc.pdf ? link("tytul", doc.title, doc.pdf) : span("tytul", doc.title),
+        source,
         span("kategoria", doc.category),
         span("forma", doc.form),
       );
@@ -102,8 +122,6 @@
       }
       if (doc.authors.length) item.append(buttonList("autorzy", doc.authors, author));
       item.append(buttonList("tagi", doc.tags, tag));
-      if (doc.pdf) item.append(link("pdf", "PDF", doc.pdf, `PDF: ${doc.title}`));
-      if (doc.copy) item.append(link("kopia", "kopia", doc.copy, `Kopia PDF: ${doc.title}`));
       return item;
     }));
   }
