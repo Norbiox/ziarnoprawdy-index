@@ -36,10 +36,11 @@ Install dependencies and run the tests:
 
 ```bash
 uv sync
+uv run playwright install chromium   # once: browser for the search page tests
 uv run pytest
 ```
 
-`uv run pytest` alone also works: it creates the environment on first use.
+`uv run pytest` alone also works: it creates the environment on first use. The search page tests need the Playwright browser; if a Chromium binary is already installed, set `PLAYWRIGHT_CHROMIUM_EXECUTABLE` to its path instead.
 
 Validate issue files:
 
