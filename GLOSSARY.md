@@ -17,6 +17,10 @@ _Avoid_: issue id, nr
 **Cover highlight**:
 A title printed in the "W tym numerze" block on the cover of an issue.
 
+**Thumbnail**:
+The small cover image of an issue, published next to its PDF on ziarnoprawdy.pl and stored as `issue.thumbnail_url`. Issues only on Drive have none. UI label: „Miniatura”.
+_Avoid_: cover image, preview
+
 **Accepted issue**:
 An issue whose JSON has been reviewed and merged. From then on it changes only through manual edits, never by silent re-extraction.
 

@@ -44,7 +44,8 @@ def site_url(serve):
 @pytest.fixture(scope="module")
 def edited_site_url(serve, tmp_path_factory):
     """Fixture data with edge cases: one rare word in a different field of each article,
-    three articles with the same title in different issues, an issue without URLs,
+    three articles with the same title in different issues, an issue without URLs
+    (but with a thumbnail),
     an author of two articles."""
     data = tmp_path_factory.mktemp("edited") / "data"
     shutil.copytree(FIXTURE_DATA, data)
@@ -188,24 +189,23 @@ def links(result):
     ]
 
 
-def test_direct_pdf_link_opens_the_article_page_and_drive_copy_is_secondary(page, site_url):
+def test_title_links_to_the_article_page_of_the_first_url_and_issue_links_to_its_page(page, site_url):
     results = search(page, site_url, "wieloryba")
 
     expect(results).to_have_count(1)
     assert links(results.first) == [
+        ("Kto zjada wieloryba?", "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/310October2020.pdf#page=25"),
         ("Październik 2020 (nr 310)", "numery/2020-10/"),
-        ("PDF", "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/310October2020.pdf#page=25"),
-        ("kopia", "https://drive.google.com/file/d/1Z1sbq3dhRD1nUFjahzdhGwtSVk-hBH65/view"),
     ]
 
 
-def test_drive_link_as_the_only_source_is_primary_without_page_anchor(page, site_url):
+def test_drive_link_as_the_only_source_is_the_title_link_without_page_anchor(page, site_url):
     results = search(page, site_url, "Wybór Justina")
 
     expect(results).to_have_count(1)
     assert links(results.first) == [
+        ("Wybór Justina", "https://drive.google.com/file/d/1B0Bhx5HCJewrLvJemcrwjv4wvxOhRr24/view"),
         ("Lipiec 2014", "numery/2014-07/"),
-        ("PDF", "https://drive.google.com/file/d/1B0Bhx5HCJewrLvJemcrwjv4wvxOhRr24/view"),
     ]
 
 
@@ -214,6 +214,44 @@ def test_result_of_an_issue_without_urls_links_only_to_the_issue_page(page, edit
 
     expect(results).to_have_count(1)
     assert links(results.first) == [("Październik 2020 (nr 310)", "numery/2020-10/")]
+
+
+def test_result_shows_the_cover_thumbnail_from_ziarnoprawdy_pl(page, site_url):
+    results = search(page, site_url, "wieloryba")
+
+    expect(results.first.locator("img.okladka")).to_have_attribute(
+        "src", "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/310October2020-pdf-231x300.jpg"
+    )
+
+
+def test_thumbnail_links_to_the_same_pdf_page_as_the_title(page, site_url):
+    results = search(page, site_url, "wieloryba")
+
+    expect(results.first.locator("a:has(img.okladka)")).to_have_attribute(
+        "href", "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/310October2020.pdf#page=25"
+    )
+
+
+def test_thumbnail_of_an_issue_without_urls_is_not_a_link(page, edited_site_url):
+    results = search(page, edited_site_url, "wieloryba")
+
+    expect(results.first.locator("img.okladka")).to_have_count(1)
+    expect(results.first.locator("a:has(img.okladka)")).to_have_count(0)
+
+
+def test_thumbnail_comes_from_the_issue_json_not_from_its_pdf_link(page, edited_site_url):
+    results = search(page, edited_site_url, "wieloryba")
+
+    expect(results.first.locator("img.okladka")).to_have_attribute(
+        "src", "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/310October2020-pdf-231x300.jpg"
+    )
+
+
+def test_result_of_an_issue_only_on_drive_has_no_thumbnail(page, site_url):
+    results = search(page, site_url, "Wybór Justina")
+
+    expect(results).to_have_count(1)
+    expect(results.first.locator("img")).to_have_count(0)
 
 
 def test_result_opens_its_issue_page(page, site_url):
