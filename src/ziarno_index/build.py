@@ -179,7 +179,9 @@ def _render_archive(issues: list[dict], out_dir: Path) -> None:
 
 
 def _render_home(out_dir: Path) -> None:
-    html = _env.get_template("home.html").render(root="./", minisearch_version=MINISEARCH_VERSION)
+    html = _env.get_template("home.html").render(
+        root="./", minisearch_version=MINISEARCH_VERSION, forms=FORM_LABELS.values()
+    )
     (out_dir / "index.html").write_text(html)
 
 
@@ -196,6 +198,7 @@ def _search_documents(d: dict) -> list[dict]:
             "category": a["category"],
             "form": FORM_LABELS[a["form"]],
             "issue_key": _key(d),
+            "year": d["issue"]["year"],
             "issue_path": f"numery/{_key(d)}/",
             "pdf": primary and _primary_href(primary, a["page"]),
             "copy": copy,

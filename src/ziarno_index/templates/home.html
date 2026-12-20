@@ -6,6 +6,22 @@
 <form role="search" id="wyszukiwanie" onsubmit="return false">
 <label for="q">Szukaj</label>
 <input type="search" id="q" name="q" autocomplete="off">
+<fieldset id="filtry">
+<legend>Filtry</legend>
+<label>Kategoria <select id="kategoria" name="kategoria"><option value="">Wszystkie</option></select></label>
+<label>Forma <select id="forma" name="forma"><option value="">Wszystkie</option>
+{% for form in forms %}
+<option>{{ form }}</option>
+{% endfor %}
+</select></label>
+<label>Od roku <select id="od" name="od"><option value="">—</option></select></label>
+<label>Do roku <select id="do" name="do"><option value="">—</option></select></label>
+<input type="hidden" id="tag" name="tag">
+<input type="hidden" id="autor" name="autor">
+<span id="wybrane"></span>
+<label><input type="checkbox" id="seria" name="seria" value="tak"> Tylko odcinki serii</label>
+<button type="button" id="wyczysc">Wyczyść filtry</button>
+</fieldset>
 </form>
 <p id="liczba-wynikow" role="status"></p>
 <ol id="wyniki" aria-label="Wyniki"></ol>

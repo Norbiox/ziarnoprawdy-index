@@ -4,6 +4,7 @@ import functools
 import json
 import shutil
 import threading
+from urllib.parse import parse_qs, urlparse
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 import pytest
@@ -43,7 +44,8 @@ def site_url(serve):
 @pytest.fixture(scope="module")
 def edited_site_url(serve, tmp_path_factory):
     """Fixture data with edge cases: one rare word in a different field of each article,
-    three articles with the same title in different issues, an issue without URLs."""
+    three articles with the same title in different issues, an issue without URLs,
+    an author of two articles."""
     data = tmp_path_factory.mktemp("edited") / "data"
     shutil.copytree(FIXTURE_DATA, data)
 
@@ -58,6 +60,7 @@ def edited_site_url(serve, tmp_path_factory):
     edit("2025-04", "2025-04-01", lambda a: a["tags"].append("latarnia"))
     edit("2025-04", "2025-04-02", lambda a: a.update(authors=["Jan Latarnia"]))
     edit("2025-04", "2025-04-03", lambda a: a.update(notes=["latarnia"]))
+    edit("2025-04", "2025-04-03", lambda a: a.update(authors=["Rebecca Martin"]))
     for name, article_id in (("2014-07", "2014-07-02"), ("2020-10", "2020-10-09"), ("2025-04", "2025-04-05")):
         edit(name, article_id, lambda a: a.update(title="Zegar słoneczny", title_clean="Zegar słoneczny"))
     path = data / "issues" / "2020-10.json"
@@ -238,9 +241,14 @@ def test_reader_searches_and_reaches_results_with_the_keyboard_alone(page, site_
 
     page.keyboard.type("wieloryba")
     page.keyboard.press("Enter")
-    page.keyboard.press("Tab")
+    first_link = page.get_by_role("list", name="Wyniki").get_by_role("link").first
+    # The filters sit between the search box and the results.
+    for _ in range(10):
+        page.keyboard.press("Tab")
+        if first_link.evaluate("el => el === document.activeElement"):
+            break
 
-    expect(page.get_by_role("list", name="Wyniki").get_by_role("link").first).to_be_focused()
+    expect(first_link).to_be_focused()
 
 
 def test_search_page_fits_a_phone_screen_without_horizontal_scrolling(page, site_url):
@@ -297,3 +305,195 @@ def test_polish_query_finds_the_article_whatever_the_word_form(page, site_url, q
     results = search(page, site_url, query)
 
     expect(results.locator(".tytul").first).to_have_text(title)
+
+
+def results_list(page: Page):
+    return page.get_by_role("list", name="Wyniki").get_by_role("listitem")
+
+
+def test_category_filter_narrows_query_results(page, site_url):
+    search(page, site_url, "Jezus")
+
+    page.get_by_label("Kategoria").select_option("Poezja")
+
+    expect(results_list(page)).to_have_count(3)
+    assert sorted(titles(results_list(page))) == [
+        "Dzień w służbie Zbawiciela",
+        "Kiedy moja miłość do Boga słabnie",
+        "Sokreates wiedział",
+    ]
+
+
+def test_form_filter_with_empty_query_lists_all_matches_newest_first(page, site_url):
+    page.goto(site_url)
+
+    page.get_by_label("Forma").select_option("Wiersz")
+
+    expect(results_list(page).locator(".tytul")).to_have_text([
+        "Kiedy moja miłość do Boga słabnie",
+        "Dzień w służbie Zbawiciela",
+        "Sokreates wiedział",
+    ])
+    expect(page.get_by_role("status")).to_have_text("3 wyniki")
+
+
+def test_only_episodes_filter_lists_series_episodes(page, site_url):
+    page.goto(site_url)
+
+    page.get_by_label("Tylko odcinki serii").check()
+
+    expect(results_list(page).locator(".tytul")).to_have_text([
+        "Triumf w czasie prześladowań (rozdział 6, część 1)",
+        "Niegasnący płomień (część czwarta)",
+        "Punktualne lądowanie (część dziesiąta)",
+        "Głowa rodziny (część pierwsza)",
+        "Rury bambusowe, Miasto Soli, i Pochylone Domy (część druga)",
+        "Tęsknota za Abigail (część druga)",
+        "Zmiana na lepsze (cześć 1)",
+    ])
+
+
+def test_year_range_from_narrows_query_results(page, site_url):
+    search(page, site_url, "ogród")
+
+    page.get_by_label("Od roku").select_option("2015")
+
+    expect(results_list(page)).to_have_count(3)
+    assert sorted(titles(results_list(page))) == ["Ogród po dziadku", "Pomidory", "Ujawniony sekret"]
+
+
+def test_year_range_to_narrows_query_results(page, site_url):
+    search(page, site_url, "ogród")
+
+    page.get_by_label("Do roku").select_option("2020")
+
+    expect(results_list(page).locator(".tytul")).to_have_text(["Doskonały Ojciec"])
+
+
+def test_opening_a_search_url_restores_query_filters_and_results(page, site_url):
+    page.goto(site_url + "?q=Jezus&kategoria=Ostatnia+strona&forma=Artyku%C5%82&od=2020&do=2020")
+
+    expect(results_list(page).locator(".tytul")).to_have_text(["Jezus dał samego siebie"])
+    expect(page.get_by_role("searchbox", name="Szukaj")).to_have_value("Jezus")
+    expect(page.get_by_label("Kategoria")).to_have_value("Ostatnia strona")
+    expect(page.get_by_label("Forma")).to_have_value("Artykuł")
+    expect(page.get_by_label("Od roku")).to_have_value("2020")
+    expect(page.get_by_label("Do roku")).to_have_value("2020")
+
+
+def test_opening_a_url_with_only_episodes_restores_the_filter(page, site_url):
+    page.goto(site_url + "?seria=tak&od=2025")
+
+    expect(page.get_by_label("Tylko odcinki serii")).to_be_checked()
+    expect(results_list(page).locator(".tytul")).to_have_text([
+        "Triumf w czasie prześladowań (rozdział 6, część 1)",
+        "Niegasnący płomień (część czwarta)",
+    ])
+
+
+def url_params(page: Page) -> dict:
+    return parse_qs(urlparse(page.url).query)
+
+
+def test_query_and_filter_changes_update_the_url(page, site_url):
+    search(page, site_url, "Jezus")
+    page.get_by_label("Forma").select_option("Wiersz")
+    page.get_by_label("Od roku").select_option("2020")
+    page.get_by_label("Tylko odcinki serii").check()
+
+    assert url_params(page) == {"q": ["Jezus"], "forma": ["Wiersz"], "od": ["2020"], "seria": ["tak"]}
+
+
+def test_back_button_restores_the_previous_search(page, site_url):
+    search(page, site_url, "Jezus")
+    page.get_by_label("Forma").select_option("Wiersz")
+    expect(results_list(page)).to_have_count(3)
+
+    page.go_back()
+
+    expect(page.get_by_label("Forma")).to_have_value("")
+    expect(page.get_by_role("searchbox", name="Szukaj")).to_have_value("Jezus")
+    expect(results_list(page)).to_have_count(10)
+
+
+def test_back_button_skips_over_the_letters_of_a_typed_query(page, site_url):
+    page.goto(site_url)
+    page.get_by_role("searchbox", name="Szukaj").press_sequentially("ogród")
+    page.get_by_label("Do roku").select_option("2020")
+
+    page.go_back()
+    expect(page.get_by_role("searchbox", name="Szukaj")).to_have_value("ogród")
+    expect(page.get_by_label("Do roku")).to_have_value("")
+    page.go_back()
+
+    expect(page.get_by_role("searchbox", name="Szukaj")).to_have_value("")
+    expect(results_list(page)).to_have_count(0)
+
+
+def test_clicking_a_tag_lists_all_articles_with_that_tag(page, site_url):
+    results = search(page, site_url, "wieloryba")
+
+    results.first.get_by_role("button", name="pokusa").click()
+
+    expect(page.get_by_role("searchbox", name="Szukaj")).to_have_value("")
+    expect(results_list(page).locator(".tytul")).to_have_text([
+        "Chrześcijańska zbroja i jej cel",
+        "Kto zjada wieloryba?",
+        "Niszczące skutki ukrytego grzechu",
+        "Wypędzanie Egiptu z Izraela",
+        "Lepszy sposób na świętowanie",
+    ])
+    assert url_params(page) == {"tag": ["pokusa"]}
+
+
+def test_clicking_an_author_lists_all_their_articles(page, edited_site_url):
+    results = search(page, edited_site_url, "wieloryba")
+
+    results.first.get_by_role("button", name="Rebecca Martin").click()
+
+    expect(page.get_by_role("searchbox", name="Szukaj")).to_have_value("")
+    expect(results_list(page).locator(".tytul")).to_have_text(["„Kto jest moim bliźnim?”", "Kto zjada wieloryba?"])
+    assert url_params(page) == {"autor": ["Rebecca Martin"]}
+
+
+def test_one_action_clears_all_filters_and_keeps_the_query(page, site_url):
+    page.goto(site_url + "?q=Jezus&kategoria=Poezja&forma=Wiersz&seria=tak&od=2015&do=2020&tag=krzy%C5%BC&autor=Jan")
+
+    page.get_by_role("button", name="Wyczyść filtry").click()
+
+    expect(results_list(page)).to_have_count(10)
+    assert url_params(page) == {"q": ["Jezus"]}
+    for label in ("Kategoria", "Forma", "Od roku", "Do roku"):
+        expect(page.get_by_label(label)).to_have_value("")
+    expect(page.get_by_label("Tylko odcinki serii")).not_to_be_checked()
+
+
+@pytest.mark.parametrize(
+    "params, shown",
+    [("tag=pokusa", "Tag: pokusa"), ("autor=Rebecca+Martin", "Autor: Rebecca Martin")],
+)
+def test_active_tag_or_author_filter_is_shown(page, site_url, params, shown):
+    page.goto(f"{site_url}?{params}")
+
+    expect(page.locator("#filtry")).to_contain_text(shown)
+
+
+def test_reader_sets_a_filter_with_the_keyboard_alone(page, site_url):
+    page.goto(site_url)
+    episodes = page.get_by_label("Tylko odcinki serii")
+    for _ in range(15):
+        page.keyboard.press("Tab")
+        if episodes.evaluate("el => el === document.activeElement"):
+            break
+
+    page.keyboard.press("Space")
+
+    expect(results_list(page)).to_have_count(7)
+
+
+def test_filters_fit_a_phone_screen_without_horizontal_scrolling(page, site_url):
+    page.set_viewport_size({"width": 360, "height": 740})
+    page.goto(site_url + "?kategoria=Cz%C4%99%C5%9B%C4%87+historyczna&autor=Marilyn+Senterfitt&tag=uwielbienie")
+    expect(results_list(page)).to_have_count(1)
+
+    assert page.evaluate("document.documentElement.scrollWidth") <= 360
