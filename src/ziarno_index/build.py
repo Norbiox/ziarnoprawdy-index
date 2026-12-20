@@ -126,17 +126,9 @@ def _is_pdf(url: str) -> bool:
     return urlparse(url).path.lower().endswith(".pdf")
 
 
-def _is_drive(url: str) -> bool:
-    return urlparse(url).hostname == "drive.google.com"
-
-
-def _pdf_links(urls: list[str]) -> tuple[str | None, str | None]:
-    """Returns (primary, Drive copy); the primary link gets a page anchor only if it is a PDF file."""
-    if not urls:
-        return None, None
-    primary, *rest = urls
-    copy = next((u for u in rest if _is_drive(u)), None)
-    return primary, copy
+def _primary_url(urls: list[str]) -> str | None:
+    """The first URL is the issue's PDF link; the Drive copy after it is not shown."""
+    return urls[0] if urls else None
 
 
 def _primary_href(url: str, page: int) -> str:
@@ -154,11 +146,10 @@ def _ref(d: dict | None) -> dict | None:
 def _render_issue(d: dict, prev: dict | None, next_: dict | None, episodes: dict[str, dict], out_dir: Path) -> None:
     target = out_dir / "numery" / _key(d)
     target.mkdir(parents=True, exist_ok=True)
-    primary, copy = _pdf_links(d["issue"]["urls"])
+    primary = _primary_url(d["issue"]["urls"])
     html = _env.get_template("issue.html").render(
         issue=d["issue"],
         primary=primary,
-        copy=copy,
         primary_href=_primary_href,
         root="../../",
         heading=_heading(d),
@@ -185,14 +176,14 @@ def _render_archive(issues: list[dict], out_dir: Path) -> None:
 
 def _render_home(out_dir: Path) -> None:
     html = _env.get_template("home.html").render(
-        root="./", minisearch_version=MINISEARCH_VERSION, forms=FORM_LABELS.values()
+        root="", minisearch_version=MINISEARCH_VERSION, forms=FORM_LABELS.values()
     )
     (out_dir / "index.html").write_text(html)
 
 
 def _search_documents(d: dict, episodes: dict[str, dict]) -> list[dict]:
     """One document per article: display fields plus the raw text of the searchable fields."""
-    primary, _ = _pdf_links(d["issue"]["urls"])
+    primary = _primary_url(d["issue"]["urls"])
     number = d["issue"].get("number")
     return [
         {

@@ -1,11 +1,17 @@
 {% extends "base.html" %}
+{% set current = "search" %}
 {% block title %}Wyszukiwarka{% endblock %}
 {% block content %}
-<h1>Ziarno Prawdy – wyszukiwarka</h1>
-<p>Wyszukiwarka tekstów z miesięcznika „Ziarno Prawdy”. <a href="numery/">Archiwum numerów</a></p>
-<form role="search" id="wyszukiwanie" onsubmit="return false">
-<label for="q">Szukaj</label>
-<input type="search" id="q" name="q" autocomplete="off">
+<h1>Wyszukiwarka tekstów</h1>
+<p class="wstep">Szukaj artykułów, opowiadań i wierszy ze wszystkich numerów „Ziarna Prawdy”. Wynik otwiera PDF na właściwej stronie. Możesz też przejrzeć <a href="numery/">archiwum numerów</a>.</p>
+<form role="search" id="wyszukiwanie" onsubmit="document.getElementById('liczba-wynikow').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return false">
+<label class="ukryte" for="q">Szukaj</label>
+<div class="pole">
+<input type="search" id="q" name="q" autocomplete="off" placeholder="np. przebaczenie, modlitwa, Bercot">
+<button type="submit">Szukaj</button>
+</div>
+<details id="panel-filtrow">
+<summary>Filtry</summary>
 <fieldset id="filtry">
 <legend>Filtry</legend>
 <label>Kategoria <select id="kategoria" name="kategoria"><option value="">Wszystkie</option></select></label>
@@ -22,6 +28,7 @@
 <span id="wybrane"></span>
 <button type="button" id="wyczysc">Wyczyść filtry</button>
 </fieldset>
+</details>
 </form>
 <p id="liczba-wynikow" role="status"></p>
 <ol id="wyniki" aria-label="Wyniki"></ol>

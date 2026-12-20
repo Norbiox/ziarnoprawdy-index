@@ -94,6 +94,37 @@ def titles(results):
     return [t.strip() for t in results.locator(".tytul").all_inner_texts()]
 
 
+def filter_control(page: Page, label: str):
+    """The filter panel starts collapsed: open it, then return the control."""
+    if page.locator("#panel-filtrow").get_attribute("open") is None:
+        page.locator("summary", has_text="Filtry").click()
+    return page.get_by_label(label)
+
+
+@pytest.mark.parametrize("width, height", [(390, 844), (1280, 800)])
+def test_filters_start_collapsed(page, site_url, width, height):
+    page.set_viewport_size({"width": width, "height": height})
+    page.goto(site_url)
+
+    expect(page.get_by_label("Kategoria")).to_be_hidden()
+    page.locator("summary", has_text="Filtry").click()
+    expect(page.get_by_label("Kategoria")).to_be_visible()
+
+
+def test_filters_start_open_when_the_url_sets_one(page, site_url):
+    page.goto(site_url + "?forma=Wiersz")
+
+    expect(page.get_by_label("Forma")).to_be_visible()
+
+
+def test_following_a_tag_opens_the_filters_to_show_it(page, site_url):
+    results = search(page, site_url, "wieloryba")
+
+    results.first.get_by_role("button", name="pokusa").click()
+
+    expect(page.locator("#wybrane")).to_be_visible()
+
+
 def test_typing_a_title_word_lists_the_matching_article(page, site_url):
     results = search(page, site_url, "wieloryba")
 
@@ -372,7 +403,7 @@ def results_list(page: Page):
 def test_category_filter_narrows_query_results(page, site_url):
     search(page, site_url, "Jezus")
 
-    page.get_by_label("Kategoria").select_option("Poezja")
+    filter_control(page, "Kategoria").select_option("Poezja")
 
     expect(results_list(page)).to_have_count(3)
     assert sorted(titles(results_list(page))) == [
@@ -385,7 +416,7 @@ def test_category_filter_narrows_query_results(page, site_url):
 def test_form_filter_with_empty_query_lists_all_matches_newest_first(page, site_url):
     page.goto(site_url)
 
-    page.get_by_label("Forma").select_option("Wiersz")
+    filter_control(page, "Forma").select_option("Wiersz")
 
     expect(results_list(page).locator(".tytul")).to_have_text([
         "Kiedy moja miłość do Boga słabnie",
@@ -398,7 +429,7 @@ def test_form_filter_with_empty_query_lists_all_matches_newest_first(page, site_
 def test_any_series_filter_lists_series_episodes(page, site_url):
     page.goto(site_url)
 
-    page.get_by_label("Seria").select_option("tak")
+    filter_control(page, "Seria").select_option("tak")
 
     expect(results_list(page).locator(".tytul")).to_have_text([
         "Triumf w czasie prześladowań (rozdział 6, część 1)",
@@ -414,7 +445,7 @@ def test_any_series_filter_lists_series_episodes(page, site_url):
 def test_year_range_from_narrows_query_results(page, site_url):
     search(page, site_url, "ogród")
 
-    page.get_by_label("Od roku").select_option("2015")
+    filter_control(page, "Od roku").select_option("2015")
 
     expect(results_list(page)).to_have_count(3)
     assert sorted(titles(results_list(page))) == ["Ogród po dziadku", "Pomidory", "Ujawniony sekret"]
@@ -423,7 +454,7 @@ def test_year_range_from_narrows_query_results(page, site_url):
 def test_year_range_to_narrows_query_results(page, site_url):
     search(page, site_url, "ogród")
 
-    page.get_by_label("Do roku").select_option("2020")
+    filter_control(page, "Do roku").select_option("2020")
 
     expect(results_list(page).locator(".tytul")).to_have_text(["Doskonały Ojciec"])
 
@@ -465,16 +496,16 @@ def url_params(page: Page) -> dict:
 
 def test_query_and_filter_changes_update_the_url(page, site_url):
     search(page, site_url, "Jezus")
-    page.get_by_label("Forma").select_option("Wiersz")
-    page.get_by_label("Od roku").select_option("2020")
-    page.get_by_label("Seria").select_option("tak")
+    filter_control(page, "Forma").select_option("Wiersz")
+    filter_control(page, "Od roku").select_option("2020")
+    filter_control(page, "Seria").select_option("tak")
 
     assert url_params(page) == {"q": ["Jezus"], "forma": ["Wiersz"], "od": ["2020"], "seria": ["tak"]}
 
 
 def test_back_button_restores_the_previous_search(page, site_url):
     search(page, site_url, "Jezus")
-    page.get_by_label("Forma").select_option("Wiersz")
+    filter_control(page, "Forma").select_option("Wiersz")
     expect(results_list(page)).to_have_count(3)
 
     page.go_back()
@@ -487,7 +518,7 @@ def test_back_button_restores_the_previous_search(page, site_url):
 def test_back_button_skips_over_the_letters_of_a_typed_query(page, site_url):
     page.goto(site_url)
     page.get_by_role("searchbox", name="Szukaj").press_sequentially("ogród")
-    page.get_by_label("Do roku").select_option("2020")
+    filter_control(page, "Do roku").select_option("2020")
 
     page.go_back()
     expect(page.get_by_role("searchbox", name="Szukaj")).to_have_value("ogród")
@@ -560,6 +591,12 @@ def test_active_tag_or_author_filter_is_shown(page, site_url, params, shown):
 
 def test_reader_sets_a_filter_with_the_keyboard_alone(page, site_url):
     page.goto(site_url)
+    summary = page.locator("summary", has_text="Filtry")
+    for _ in range(15):
+        page.keyboard.press("Tab")
+        if summary.evaluate("el => el === document.activeElement"):
+            break
+    page.keyboard.press("Enter")
     series = page.get_by_label("Seria")
     for _ in range(15):
         page.keyboard.press("Tab")
