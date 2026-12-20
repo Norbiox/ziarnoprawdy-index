@@ -32,3 +32,35 @@ a:focus-visible {
   gap: 1rem;
   margin-top: 2rem;
 }
+#wyszukiwanie label {
+  display: block;
+  font-weight: 600;
+}
+#q {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem;
+  font: inherit;
+}
+#q:focus-visible {
+  outline: 3px solid;
+  outline-offset: 2px;
+}
+#wyniki {
+  padding-left: 0;
+  list-style: none;
+}
+#wyniki li {
+  margin-bottom: 1rem;
+}
+#wyniki .tytul {
+  display: block;
+  font-weight: 600;
+}
+#wyniki li > :not(.tytul) {
+  margin-right: 0.75rem;
+  font-size: 0.9em;
+}
+#wyniki .tagi {
+  font-style: italic;
+}

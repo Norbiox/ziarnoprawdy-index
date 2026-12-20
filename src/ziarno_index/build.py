@@ -10,6 +10,7 @@ from jinja2 import Environment, PackageLoader, select_autoescape
 from ziarno_index.validation import load_tag_vocabulary, validate_issue
 
 STATIC_DIR = Path(__file__).parent / "static"
+MINISEARCH_VERSION = "7.2.0"
 
 MONTHS = [
     "Styczeń", "Luty", "Marzec", "Kwiecień", "Maj", "Czerwiec",
@@ -93,8 +94,13 @@ def build_site(data_dir: Path, out_dir: Path) -> None:
         next_ = issues[i + 1] if i + 1 < len(issues) else None
         _render_issue(d, prev, next_, out_dir)
     _render_archive(issues, out_dir)
+    (api / "search-index.json").write_text(
+        json.dumps([doc for d in issues for doc in _search_documents(d)], ensure_ascii=False)
+    )
     _render_home(out_dir)
-    shutil.copy(STATIC_DIR / "style.css", out_dir / "style.css")
+    for name in ("style.css", "search.js", f"vendor/minisearch-{MINISEARCH_VERSION}.js"):
+        (out_dir / name).parent.mkdir(exist_ok=True)
+        shutil.copy(STATIC_DIR / name, out_dir / name)
 
 
 def _group_by_category(articles: list[dict]) -> list[tuple[str, list[dict]]]:
@@ -165,4 +171,35 @@ def _render_archive(issues: list[dict], out_dir: Path) -> None:
 
 
 def _render_home(out_dir: Path) -> None:
-    (out_dir / "index.html").write_text(_env.get_template("home.html").render(root="./"))
+    html = _env.get_template("home.html").render(root="./", minisearch_version=MINISEARCH_VERSION)
+    (out_dir / "index.html").write_text(html)
+
+
+def _search_documents(d: dict) -> list[dict]:
+    """One document per article: display fields plus the raw text of the searchable fields."""
+    primary, copy = _pdf_links(d["issue"]["urls"])
+    number = d["issue"].get("number")
+    return [
+        {
+            "id": a["id"],
+            "title": a["title"],
+            "issue": f"{_heading(d)} (nr {number})" if number else _heading(d),
+            "page": a["page"],
+            "category": a["category"],
+            "form": FORM_LABELS[a["form"]],
+            "issue_key": _key(d),
+            "issue_path": f"numery/{_key(d)}/",
+            "pdf": primary and _primary_href(primary, a["page"]),
+            "copy": copy,
+            "titles": [a["title"], a["title_clean"], *a.get("title_variants", [])],
+            "series_titles": _series_titles(a["series"]),
+            "tags": a["tags"],
+            "authors": a["authors"],
+            "notes": a["notes"],
+        }
+        for a in d["articles"]
+    ]
+
+
+def _series_titles(series: dict | None) -> list[str]:
+    return [t for t in (series["title"], series["original_title"]) if t] if series else []

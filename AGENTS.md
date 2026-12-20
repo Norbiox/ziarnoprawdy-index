@@ -24,7 +24,9 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 
 ## Development
 
-- Install and test: `uv sync`, then `uv run pytest` (Python 3.14, pinned in `.python-version`).
+- Install and test: `uv sync`, `uv run playwright install chromium` (once), then `uv run pytest` (Python 3.14, pinned in `.python-version`). With a preinstalled Chromium of another Playwright version, point `PLAYWRIGHT_CHROMIUM_EXECUTABLE` at its binary instead of installing.
+- Tests: Seam A (`tests/test_build.py`) inspects the build output; Seam B (`tests/test_search_page.py`) serves the built fixture site and drives the search page with Playwright.
+- The search page (`templates/home.html`, `static/search.js`) uses MiniSearch vendored in `static/vendor/` (pinned in `build.MINISEARCH_VERSION`, no npm). To upgrade, replace the file with the new `dist/umd/index.js` and bump the constant.
 - Build and preview the site: `uv run ziarno build`, `uv run ziarno preview` (output in `_site/`).
 - Issue validation lives in `ziarno_index.validation` (`validate_issue`, `load_tag_vocabulary`). The skill's `validate.py` and the build both call it; do not duplicate the checks.
 - Tests read only `tests/fixtures/data/`, never `data/issues/`, so new real issues never change test results.
