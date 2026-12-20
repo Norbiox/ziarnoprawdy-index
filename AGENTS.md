@@ -19,7 +19,7 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 - Polish inflection: a build-time `form → lemma` map from Morfeusz2, applied to both index and query; fuzzy and prefix matching as fallback. The map ships as `api/form-map.json`; the tokenization rule is written down in `ziarno_index.morphology` and mirrored in `static/search.js`, so change both together. See `docs/adr/0003-polish-morphology-via-build-time-form-map.md`.
 - "API" = static JSON published with the site: `api/issues.json`, `api/issues/YYYY-MM.json`, `api/search-index.json`, `api/form-map.json`, `api/series.json` (the search index and the form map are internal to the search page).
 - Pages: the search page and one page per issue (`/numery/YYYY-MM/`). No page per article.
-- Search state lives in the URL query string. Ranking: relevance, then newest. Field weights: title > series > tags > authors > notes.
+- Search state lives in the URL query string: `q`, `kategoria`, `forma`, `seria` (`tak` = only episodes), `od`, `do`, plus `tag` and `autor` set by clicking a tag or an author on a result. Each filter change pushes a history entry; consecutive keystrokes share one. Ranking: relevance, then newest. Field weights: title > series > tags > authors > notes.
 - Series: the build groups episodes by `series.original_title`, else by normalized `series.title` + `kind`. `data/series.json` holds manual corrections (merge, split, canonical title) and is created only when the first correction is needed.
 
 ## Development

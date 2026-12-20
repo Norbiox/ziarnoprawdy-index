@@ -64,3 +64,38 @@ a:focus-visible {
 #wyniki .tagi {
   font-style: italic;
 }
+#filtry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.5rem 1rem;
+  margin: 0.75rem 0 0;
+}
+#filtry select,
+#filtry button {
+  font: inherit;
+}
+#filtry select {
+  display: block;
+  max-width: 100%;
+}
+#wybrane:empty {
+  display: none;
+}
+#wybrane {
+  font-weight: 600;
+}
+#wyniki .tagi button,
+#wyniki .autorzy button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline dotted;
+  cursor: pointer;
+}
+:is(select, button, input[type="checkbox"]):focus-visible {
+  outline: 3px solid;
+  outline-offset: 2px;
+}
