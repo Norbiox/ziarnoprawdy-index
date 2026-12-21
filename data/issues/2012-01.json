@@ -1,0 +1,502 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2012,
+    "month": 1,
+    "pages": 44,
+    "source_file": "2012_01.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1vipSYAuFWDu970C6rq3XjLmx9s4csTWv/view"
+    ],
+    "cover_highlights": [
+      "Życie i śmierć",
+      "Miejsce przebywania Boga",
+      "W poszukiwaniu prawdy",
+      "Czystość myśli",
+      "Kiedy młodszy brat jest chory"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2012-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Życie i śmierć",
+      "title_clean": "Życie i śmierć",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "egoizm",
+        "służba",
+        "czas",
+        "Nowy Rok"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2012-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Wieczność Boga",
+      "title_clean": "Wieczność Boga",
+      "page": 5,
+      "authors": [
+        "Francis William Pitt Greenwood"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "wieczność",
+        "śmierć",
+        "nadzieja"
+      ],
+      "notes": [
+        "przedruk z Webster-Franklin Sixth Reader, 1878"
+      ]
+    },
+    {
+      "id": "2012-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Słowo Boże—naszym życiem",
+      "title_clean": "Słowo Boże – naszym życiem",
+      "page": 8,
+      "authors": [
+        "Paul M. Landis"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "wychowanie dzieci",
+        "rodzina",
+        "książki",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, maj 2010"
+      ]
+    },
+    {
+      "id": "2012-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Miejsce przebywania Boga",
+      "title_clean": "Miejsce przebywania Boga",
+      "page": 11,
+      "authors": [
+        "John K. Plett"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Duch Święty",
+        "Bóg",
+        "nawrócenie",
+        "świętość"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, luty 2007"
+      ]
+    },
+    {
+      "id": "2012-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Własne ja",
+      "title_clean": "Własne ja",
+      "page": 13,
+      "authors": [
+        "Genevieve M. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Córki Sary",
+        "original_title": "Daughters of Sarah",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "egoizm",
+        "zgorzknienie",
+        "przebaczenie",
+        "małżeństwo",
+        "rola żony"
+      ],
+      "notes": [
+        "z Daughters of Sarah (Córki Sary) ©1991 Brentwood Christian Press",
+        "artykuł napisany przez kobietę dla kobiet"
+      ]
+    },
+    {
+      "id": "2012-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Język",
+      "title_clean": "Język",
+      "page": 15,
+      "authors": [
+        "Walter F. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Synowie Abrahama",
+        "original_title": "Sons of Abraham",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "komunikacja",
+        "małżeństwo",
+        "rodzina",
+        "samodyscyplina",
+        "rola męża"
+      ],
+      "notes": [
+        "z Sons of Abraham (Synowie Abrahama) ©1998 Brentwood Christian Press"
+      ]
+    },
+    {
+      "id": "2012-01-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Rozwój Braci Szwajcarskich (Część 1)",
+      "title_clean": "Rozwój Braci Szwajcarskich",
+      "page": 17,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozwój Braci Szwajcarskich",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "Część 1"
+      },
+      "tags": [
+        "anabaptyści",
+        "historia Kościoła",
+        "prześladowanie",
+        "emigracja",
+        "Pilgram Marpeck"
+      ],
+      "notes": [
+        "z książki Cup & Cross (Kielich i krzyż), Rod and Staff Publishers",
+        "w nagłówku: Część pierwsza",
+        "Pilgram Marpeck, anabaptyści w Zurychu, St. Gall i Bernie, emigracja do Palatynatu, na Morawy i do Pensylwanii",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2012-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "„A jednak Biblia się nie myli” (Część 2)",
+      "title_clean": "A jednak Biblia się nie myli",
+      "page": 21,
+      "authors": [
+        "Clifford A. Wilson"
+      ],
+      "form": "article",
+      "series": {
+        "title": "A jednak Biblia się nie myli",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "Część 2"
+      },
+      "tags": [
+        "archeologia",
+        "Pismo Święte",
+        "Dawid",
+        "Stary Testament",
+        "śpiew"
+      ],
+      "notes": [
+        "podtytuł: Dawid i krytycy",
+        "przedruk z Bible and Spade, Associates for Biblical Research",
+        "Ras Szamra (Ugarit), Beni Hasan, Ur"
+      ]
+    },
+    {
+      "id": "2012-01-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Biblia",
+      "title_clean": "Biblia",
+      "page": 23,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "śmierć",
+        "nadzieja"
+      ],
+      "notes": [
+        "ramka spoza spisu na str. 23",
+        "przedruk z Webster-Franklin Sixth Reader"
+      ]
+    },
+    {
+      "id": "2012-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Podstawy studium biblijnego",
+      "title_clean": "Podstawy studium biblijnego",
+      "page": 24,
+      "authors": [
+        "George Henderson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "modlitwa",
+        "rozmyślanie",
+        "posłuszeństwo",
+        "Duch Święty"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 32",
+        "przedruk z The Prairie Overcomer, Prairie Bible Institute",
+        "cztery kroki: módl się, badaj, rozmyślaj, bądź posłuszny"
+      ]
+    },
+    {
+      "id": "2012-01-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "W poszukiwaniu prawdy",
+      "title_clean": "W poszukiwaniu prawdy",
+      "page": 27,
+      "authors": [
+        "Jonathan Whitmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "fałszywa nauka",
+        "Pismo Święte",
+        "wiara",
+        "prawda"
+      ],
+      "notes": [
+        "temat przewodni: List św. Judy",
+        "plan studium biblijnego",
+        "przedruk z Companions, styczeń 2010"
+      ]
+    },
+    {
+      "id": "2012-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Czystość myśli",
+      "title_clean": "Czystość myśli",
+      "page": 28,
+      "authors": [
+        "Sheldon Heatwole"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czystość",
+        "myśli",
+        "pokusa",
+        "świętość",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2012-01-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Kiedy wkraczasz w Nowy Rok",
+      "title_clean": "Kiedy wkraczasz w Nowy Rok",
+      "page": 30,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Rok",
+        "czas",
+        "wdzięczność",
+        "zaufanie",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Companions, styczeń 2010"
+      ]
+    },
+    {
+      "id": "2012-01-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Kiedy młodszy brat jest chory",
+      "title_clean": "Kiedy młodszy brat jest chory",
+      "page": 33,
+      "authors": [
+        "Mary"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzeństwo",
+        "choroba",
+        "współczucie",
+        "uprzejmość"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, lipiec 2008"
+      ]
+    },
+    {
+      "id": "2012-01-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Znaleziona droga",
+      "title_clean": "Znaleziona droga",
+      "page": 34,
+      "authors": [
+        "Diane Smit"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "prowadzenie Boże",
+        "rodzina",
+        "dziadkowie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, listopad 2009",
+        "Biblia jako mapa na drogę życia"
+      ]
+    },
+    {
+      "id": "2012-01-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Małe światełko Lestera",
+      "title_clean": "Małe światełko Lestera",
+      "page": 36,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "uprzejmość",
+        "przyjaźń",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, wrzesień 2008"
+      ]
+    },
+    {
+      "id": "2012-01-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Wyścig po ziemię Czirokezów (Część 4)",
+      "title_clean": "Wyścig po ziemię Czirokezów",
+      "page": 37,
+      "authors": [
+        "Barbara Claassen Smucker"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wyścig po ziemię Czirokezów",
+        "original_title": "Cherokee Run",
+        "kind": "book",
+        "part": 4,
+        "chapter": null,
+        "part_label": "Część 4"
+      },
+      "tags": [
+        "emigracja",
+        "anabaptyści",
+        "rodzina",
+        "przebaczenie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "fragment książki Cherokee Run ©1957 Herald Press",
+        "rozdziały 10 i 11 (początek bez numeru rozdziału): wyścig po ziemię, budowa domu z darni, Jeb Taylor",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2012-01-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Jezu, bądź nam hasłem",
+      "title_clean": "Jezu, bądź nam hasłem",
+      "page": 43,
+      "authors": [
+        "B. Schmolk"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "Nowy Rok",
+        "zaufanie",
+        "krzyż"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2012-01-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Życiowa Siła",
+      "title_clean": "Życiowa siła",
+      "page": 44,
+      "authors": [
+        "George Mueller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "rozmyślanie",
+        "błogosławieństwo"
+      ],
+      "notes": [
+        "przedruk z The Speaker's Quote Book ©1997 Roy B. Zuck, Kregel Publications"
+      ]
+    }
+  ],
+  "warnings": [
+    "PDF to skan bez warstwy tekstowej; treść odczytana z obrazów stron",
+    "Wstawka spoza spisu: ramka „Biblia” (str. 23, przedruk z Webster-Franklin Sixth Reader), kategoria przyjęta wg położenia: 2012-01-09",
+    "Brak autora: ramka bez podpisu: 2012-01-09",
+    "Brak autora: opowiadanie bez podpisu (przedruk z Wee Lambs): 2012-01-16",
+    "Autor podpisany tylko imieniem „Mary”: 2012-01-14",
+    "2012-01-07: seria z książki Cup & Cross (Kielich i krzyż), nowy cykl „Rozwój Braci Szwajcarskich” od części 1; w 2011-11-10 i 2011-12-08 ta sama książka zapisana jako seria „Pojawienie się Braci Szwajcarskich” bez original_title – do ujednolicenia",
+    "2012-01-08: seria „A jednak Biblia się nie myli”, część 2; część 1 w 2011-10-07",
+    "Niepewna seria/forma: tekst z książki Daughters of Sarah oznaczony jako book_excerpt bez numeru części, jak w 2011-11-07: 2012-01-05",
+    "Niepewna seria/forma: tekst z książki Sons of Abraham oznaczony jako book_excerpt bez numeru części, jak w 2011-10-06: 2012-01-06",
+    "Seria „Wyścig po ziemię Czirokezów” (Cherokee Run): część 4 obejmuje rozdziały 10 i 11, chapter = null: 2012-01-17"
+  ]
+}

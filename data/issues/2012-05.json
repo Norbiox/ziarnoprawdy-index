@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2012,
+    "month": 5,
+    "pages": 44,
+    "source_file": "2012_05.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/19xhX3eRuEysAs1Z2aZcybVhNUKzDs1d5/view"
+    ],
+    "cover_highlights": [
+      "Klucze do harmonijnych relacji",
+      "Co tworzy piękne małżeństwo?",
+      "Sposób głośny i cichy",
+      "Odkładanie na ostatnią chwilę i tajemnica Ropuchy",
+      "Dobry przykład"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2012-05-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Klucze do harmonijnych relacji",
+      "title_clean": "Klucze do harmonijnych relacji",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "relacje",
+        "pokój",
+        "rola męża",
+        "rola żony",
+        "posłuszeństwo rodzicom",
+        "praca"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 10",
+        "złota reguła (Mt 7,12) i dwustronne przykazania z Kol 3 i Ef 5"
+      ]
+    },
+    {
+      "id": "2012-05-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Grzech oszczerstwa",
+      "title_clean": "Grzech oszczerstwa",
+      "page": 5,
+      "authors": [
+        "Aden Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kłamstwo",
+        "plotka",
+        "przebaczenie",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, wrzesień 2010"
+      ]
+    },
+    {
+      "id": "2012-05-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Tiktaalik (miętus) schodzi ze sceny",
+      "title_clean": "Tiktaalik (miętus) schodzi ze sceny",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ewolucja",
+        "stworzenie",
+        "nauka",
+        "potop"
+      ],
+      "notes": [
+        "przedruk z Answers, lipiec–wrzesień 2010 (Answers in Genesis)",
+        "skamieniałe ślady czworonoga z Polski"
+      ]
+    },
+    {
+      "id": "2012-05-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Największy z Bożych darów",
+      "title_clean": "Największy z Bożych darów",
+      "page": 8,
+      "authors": [
+        "Charles Brubaker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "Jezus Chrystus",
+        "zbawienie",
+        "hojność",
+        "egoizm"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, czerwiec 2010",
+        "dziewięć cech J 3,16"
+      ]
+    },
+    {
+      "id": "2012-05-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Co tworzy piękne małżeństwo?",
+      "title_clean": "Co tworzy piękne małżeństwo?",
+      "page": 11,
+      "authors": [
+        "Nathan Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "rozwód",
+        "uległość"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 30 nr 2"
+      ]
+    },
+    {
+      "id": "2012-05-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Silne rodziny tworzą silne kościoły",
+      "title_clean": "Silne rodziny tworzą silne kościoły",
+      "page": 13,
+      "authors": [
+        "Melvin Burkholder"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Silne rodziny tworzą silne kościoły",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część 1"
+      },
+      "tags": [
+        "rodzina",
+        "Kościół",
+        "wychowanie dzieci",
+        "ojcostwo",
+        "młodość"
+      ],
+      "notes": [
+        "fragment kazania",
+        "przedruk z The Christian Contender, maj 2010"
+      ]
+    },
+    {
+      "id": "2012-05-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Powstanie i rozwój niderlandzkiego anabaptyzmu",
+      "title_clean": "Powstanie i rozwój niderlandzkiego anabaptyzmu",
+      "page": 17,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Powstanie i rozwój niderlandzkiego anabaptyzmu",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "Część pierwsza"
+      },
+      "tags": [
+        "anabaptyści",
+        "historia Kościoła",
+        "reformacja",
+        "fałszywa nauka",
+        "prześladowanie",
+        "Melchior Hofmann"
+      ],
+      "notes": [
+        "z książki Cup & Cross (Kielich i krzyż)",
+        "w nagłówku: Część pierwsza",
+        "Melchior Hofmann, tragedia w Münster",
+        "z przypisami"
+      ]
+    },
+    {
+      "id": "2012-05-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Pisanie chrześcijańskich opowiadań",
+      "title_clean": "Pisanie chrześcijańskich opowiadań",
+      "page": 24,
+      "authors": [
+        "Rhoda Detweiler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pisanie",
+        "książki",
+        "służba",
+        "świadectwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2012-05-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Sposób głośny i cichy",
+      "title_clean": "Sposób głośny i cichy",
+      "page": 25,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "milczenie",
+        "pokora",
+        "gospodarstwo domowe",
+        "macierzyństwo"
+      ],
+      "notes": [
+        "przedruk z Garnered Thoughts",
+        "bohaterka: Jane Riddell"
+      ]
+    },
+    {
+      "id": "2012-05-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Motyka w domu",
+      "title_clean": "Motyka w domu",
+      "page": 27,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przesąd",
+        "strach",
+        "śmierć",
+        "choroba",
+        "zaufanie"
+      ],
+      "notes": [
+        "historia oparta na faktach",
+        "przedruk z Partners, czerwiec 2010"
+      ]
+    },
+    {
+      "id": "2012-05-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Kazanie bez słów",
+      "title_clean": "Kazanie bez słów",
+      "page": 28,
+      "authors": [
+        "Tillie Nauraine"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "świadectwo",
+        "uprzejmość",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "wspomnienie o włóczędze z lat 20. XX wieku",
+        "przedruk z Partners, czerwiec 2010"
+      ]
+    },
+    {
+      "id": "2012-05-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Odkładanie na ostatnią chwilę i tajemnica Ropuchy",
+      "title_clean": "Odkładanie na ostatnią chwilę i tajemnica Ropuchy",
+      "page": 29,
+      "authors": [
+        "Sharon Eby"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "lenistwo",
+        "samodyscyplina",
+        "odpowiedzialność",
+        "praca",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk z Partners, czerwiec 2010"
+      ]
+    },
+    {
+      "id": "2012-05-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Akrobaci z dżungli",
+      "title_clean": "Akrobaci z dżungli",
+      "page": 33,
+      "authors": [
+        "Heather M. Brinson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": [
+        "o gibonach",
+        "przedruk z Story Mates, maj 2010"
+      ]
+    },
+    {
+      "id": "2012-05-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Dobry przykład",
+      "title_clean": "Dobry przykład",
+      "page": 35,
+      "authors": [
+        "Barbara Doerksen"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wpływ",
+        "rodzeństwo",
+        "uprzejmość",
+        "przebaczenie"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, wrzesień 2008"
+      ]
+    },
+    {
+      "id": "2012-05-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Bierz ich, Ursul!",
+      "title_clean": "Bierz ich, Ursul!",
+      "page": 37,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Bierz ich, Ursul!",
+        "original_title": null,
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "prześladowanie",
+        "więzienie",
+        "wiara",
+        "Boża opatrzność",
+        "krzyż"
+      ],
+      "notes": [
+        "z They Would Not Be Silent ©2001 TGS International",
+        "akcja: Rumunia; Gheorghe, Petru i Nicolas aresztowani za studiowanie Biblii",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2012-05-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Wszystko, co dobre",
+      "title_clean": "Wszystko, co dobre",
+      "page": 43,
+      "authors": [
+        "Beti Glazer"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "Boża opatrzność",
+        "zaufanie",
+        "zbawienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2012-05-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "W jaki sposób czytać Biblię",
+      "title_clean": "W jaki sposób czytać Biblię",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "grzech",
+        "krzyż"
+      ],
+      "notes": [
+        "z Quiet Hours in the Sanctuary (The Prairie Overcomer, Prairie Bible Institute)"
+      ]
+    }
+  ],
+  "warnings": [
+    "2012-05-03: brak podpisu autora",
+    "2012-05-09: brak podpisu autora",
+    "2012-05-17: brak podpisu autora; źródło: Quiet Hours in the Sanctuary",
+    "2012-05-06: seria „Silne rodziny tworzą silne kościoły” (część 1), oznaczenie części tylko w nagłówku, nie w spisie",
+    "2012-05-07: przypisano do serii „Kielich i krzyż” (Cup & Cross) jak 2012-01; 2012-02 i 2012-03 tego samego autora i książki mają serię „Rozwój Braci Szwajcarskich” z original_title null – ujednolicić; tu „Część pierwsza” nowego tematu (Niderlandy)",
+    "2012-05-15: opowiadanie z They Would Not Be Silent z „ciąg dalszy nastąpi”; tytuł serii = tytuł odcinka, bo brak polskiego tytułu całości; wcześniejsze fragmenty tej książki (2012-03-17, 2012-04-15) mają series = null",
+    "2012-05-11: forma niepewna – wspomnienie bez dialogów, oznaczone jako story"
+  ]
+}

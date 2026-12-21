@@ -3,19 +3,19 @@
 Tagi w mianowniku liczby pojedynczej, małymi literami; wielka litera tylko w nazwach własnych. Postacie biblijne i historyczne (np. „Jeremiasz”, „Menno Simons”) nie muszą tu być. Nowe tagi dopisuje tutaj agent, który otwiera PR z numerem; człowiek przegląda diff.
 
 ## Wiara i nauka
-Bóg, Jezus Chrystus, Duch Święty, Pismo Święte, zbawienie, łaska, wiara, nawrócenie, grzech, pokuta, przebaczenie, świętość, posłuszeństwo, modlitwa, uwielbienie, prawda, fałszywa nauka, wieczność, niebo, piekło, sąd, zmartwychwstanie, krzyż, prowadzenie Boże, Boża opatrzność, stworzenie, szatan, powtórne przyjście Chrystusa, wstawiennictwo, pojednanie, uzdrowienie, bałwochwalstwo, poświęcenie, zwycięstwo, ateizm, chrzest, usprawiedliwienie
+Bóg, Jezus Chrystus, Duch Święty, Pismo Święte, zbawienie, łaska, wiara, nawrócenie, grzech, pokuta, przebaczenie, świętość, posłuszeństwo, modlitwa, uwielbienie, prawda, fałszywa nauka, wieczność, niebo, piekło, sąd, zmartwychwstanie, krzyż, prowadzenie Boże, Boża opatrzność, stworzenie, szatan, powtórne przyjście Chrystusa, wstawiennictwo, pojednanie, uzdrowienie, bałwochwalstwo, poświęcenie, zwycięstwo, ateizm, chrzest, usprawiedliwienie, błogosławieństwo, miłosierdzie, przesąd
 
 ## Charakter i postawy
-miłość, pokora, pycha, wdzięczność, radość, pokój, nadzieja, cierpliwość, uczciwość, kłamstwo, posłuszeństwo rodzicom, zazdrość, gniew, strach, zmartwienie, samodyscyplina, lenistwo, odwaga, współczucie, służba, egoizm, skromność, czystość, uprzejmość, dobre maniery, hojność, gościnność, szacunek, zaufanie, wytrwałość, zadowolenie, narzekanie, mądrość, odpowiedzialność, oszczędność, akceptacja siebie, myśli, zachęta, zniechęcenie, porażka, samotność, uprzedzenia, stronniczość, dokuczanie, plotka, kradzież, bunt, hipokryzja, sumienie, uległość, wierność, wybór, zgorzknienie, milczenie, trzeźwość
+miłość, pokora, pycha, wdzięczność, radość, pokój, nadzieja, cierpliwość, uczciwość, kłamstwo, posłuszeństwo rodzicom, zazdrość, gniew, strach, zmartwienie, samodyscyplina, lenistwo, odwaga, współczucie, służba, egoizm, skromność, czystość, uprzejmość, dobre maniery, hojność, gościnność, szacunek, zaufanie, wytrwałość, zadowolenie, narzekanie, mądrość, odpowiedzialność, oszczędność, akceptacja siebie, myśli, zachęta, zniechęcenie, porażka, samotność, uprzedzenia, stronniczość, dokuczanie, plotka, kradzież, bunt, hipokryzja, sumienie, uległość, wierność, wybór, zgorzknienie, milczenie, trzeźwość, optymizm, nieśmiałość, wpływ, porządek, osądzanie
 
 ## Życie chrześcijańskie
-Kościół, społeczność, uczniostwo, świadectwo, ewangelizacja, misja, odłączenie od świata, pokusa, cierpienie, prześladowanie, męczeństwo, szafarstwo, pieniądze, dług, praca, odpoczynek, krytyka, relacje, przyjaźń, komunikacja, jedność, bliźni, dziesięcina, ubóstwo, uchodźcy, alkohol, telewizja, bezpieczeństwo, czas, pisanie, książki, śmierć, żałoba, niedziela, ubiór, śpiew, biznes, Kościół a państwo, więzienie, emigracja, uzależnienie, narkotyki
+Kościół, społeczność, uczniostwo, świadectwo, ewangelizacja, misja, odłączenie od świata, pokusa, cierpienie, prześladowanie, męczeństwo, szafarstwo, pieniądze, dług, praca, odpoczynek, krytyka, relacje, przyjaźń, komunikacja, jedność, bliźni, dziesięcina, ubóstwo, uchodźcy, alkohol, telewizja, bezpieczeństwo, czas, pisanie, książki, śmierć, żałoba, niedziela, ubiór, śpiew, biznes, Kościół a państwo, więzienie, emigracja, uzależnienie, narkotyki, rozmyślanie, słuchanie, nakrycie głowy, przebudzenie, kazanie
 
 ## Rodzina
-rodzina, małżeństwo, rola męża, rola żony, macierzyństwo, ojcostwo, wychowanie dzieci, karcenie, dzieciństwo, młodość, starość, dziadkowie, dom, szkoła, edukacja, rodzeństwo, rozwód, męskość
+rodzina, małżeństwo, rola męża, rola żony, macierzyństwo, ojcostwo, wychowanie dzieci, karcenie, dzieciństwo, młodość, starość, dziadkowie, dom, szkoła, edukacja, rodzeństwo, rozwód, męskość, stan wolny
 
 ## Historia
-historia, historia Kościoła, wczesny Kościół, anabaptyści, reformacja, misjonarze, biografia, Stary Testament, Nowy Testament, postać biblijna, Izrael, archeologia, Chiny, islam, komunizm, potop
+historia, historia Kościoła, wczesny Kościół, anabaptyści, reformacja, misjonarze, biografia, Stary Testament, Nowy Testament, postać biblijna, Izrael, archeologia, Chiny, islam, komunizm, potop, Indianie
 
 ## Świat i praktyka
 przyroda, zwierzęta, rośliny, ogród, ciało człowieka, zdrowie, nauka, technologia, gospodarstwo domowe, Wielkanoc, Boże Narodzenie, ewolucja, pogoda, choroba, niepełnosprawność, Nowy Rok, Dzień Matki, astronomia, sport, szycie, przetwory
