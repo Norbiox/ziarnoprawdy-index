@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 3,
+    "pages": 44,
+    "source_file": "2013_03.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1HODZTnfyxozGaYy3XJQw4fDoYeE6EjuK/view"
+    ],
+    "cover_highlights": [
+      "Będę chodził w moim domu w doskonałości serca",
+      "Bóg mówi",
+      "Zwalczyć zarazę",
+      "Ocalić gasnący knot",
+      "Burza śnieżna"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-03-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Będę chodził w moim domu w doskonałości serca”",
+      "title_clean": "„Będę chodził w moim domu w doskonałości serca”",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dom",
+        "świętość",
+        "rodzina",
+        "odłączenie od świata",
+        "telewizja"
+      ],
+      "notes": [
+        "na podstawie Ps 101"
+      ]
+    },
+    {
+      "id": "2013-03-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Prawdziwa mądrość",
+      "title_clean": "Prawdziwa mądrość",
+      "page": 5,
+      "authors": [
+        "Paul E. Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mądrość",
+        "nawrócenie",
+        "radość",
+        "zadowolenie",
+        "Bóg"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, lipiec 2011"
+      ]
+    },
+    {
+      "id": "2013-03-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wulkan błotny w Indonezji nadal aktywny",
+      "title_clean": "Wulkan błotny w Indonezji nadal aktywny",
+      "page": 7,
+      "authors": [
+        "Tas Walker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "potop",
+        "stworzenie",
+        "nauka",
+        "przyroda"
+      ],
+      "notes": [
+        "wulkan błotny Lusi na Jawie, erupcja od 2006",
+        "przedruk z Creation 33(2) 2011"
+      ]
+    },
+    {
+      "id": "2013-03-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Bóg mówi",
+      "title_clean": "Bóg mówi",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "Boża opatrzność",
+        "przyroda",
+        "zbawienie",
+        "grzech"
+      ],
+      "notes": [
+        "katastrofy naturalne a pytanie o Boga",
+        "przedruk ze Star of Hope, czerwiec 2011"
+      ]
+    },
+    {
+      "id": "2013-03-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Podpierając ramiona",
+      "title_clean": "Podpierając ramiona",
+      "page": 10,
+      "authors": [
+        "John Dyck"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kościół",
+        "zachęta",
+        "szacunek",
+        "uległość",
+        "Mojżesz"
+      ],
+      "notes": [
+        "na podstawie 2 M 17 (ręce Mojżesza podtrzymywane przez Aarona i Chura)",
+        "wspieranie przywódców zboru",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Bóg – nasz Ojciec",
+      "title_clean": "Bóg – nasz Ojciec",
+      "page": 11,
+      "authors": [
+        "David A. Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "Bóg",
+        "rodzina",
+        "odpowiedzialność",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Dotrzeć do woli dziecka",
+      "title_clean": "Dotrzeć do woli dziecka",
+      "page": 13,
+      "authors": [
+        "Eldon R. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "karcenie",
+        "posłuszeństwo",
+        "sumienie",
+        "rodzina"
+      ],
+      "notes": [
+        "akceptacja, sprawiedliwość i konsekwencja, przykład rodziców",
+        "przedruk z The Christian School Builder, wrzesień 2011"
+      ]
+    },
+    {
+      "id": "2013-03-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Biblijne jednostki miar i wag",
+      "title_clean": "Biblijne jednostki miar i wag",
+      "page": 16,
+      "authors": [
+        "Daniel Sweigart"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Stary Testament",
+        "Izrael",
+        "historia",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "sykl, talent, gera; zadania z odpowiedziami na str. 19",
+        "ciąg dalszy na str. 18",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wielkie odkrycia archeologii biblijnej: Tabliczki z Mari",
+      "title_clean": "Tabliczki z Mari",
+      "page": 19,
+      "authors": [
+        "Bryant G. Wood"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wielkie odkrycia archeologii biblijnej",
+        "original_title": null,
+        "kind": "article_series",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "archeologia",
+        "Stary Testament",
+        "historia",
+        "Pismo Święte",
+        "Abraham"
+      ],
+      "notes": [
+        "pierwotnie opublikowany w magazynie Bible and Spade",
+        "archiwum z Mari a historie patriarchów"
+      ]
+    },
+    {
+      "id": "2013-03-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Naprawa mebli domowych (część 2.)",
+      "title_clean": "Naprawa mebli domowych",
+      "title_variants": [
+        "Naprawa mebli w domu"
+      ],
+      "page": 20,
+      "authors": [
+        "Fred M. Zimmerman"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Naprawa mebli w domu",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2."
+      },
+      "tags": [
+        "gospodarstwo domowe",
+        "dom",
+        "praca",
+        "oszczędność"
+      ],
+      "notes": [
+        "konserwacja stołów, klejenie krzeseł",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Zwalczyć zarazę",
+      "title_clean": "Zwalczyć zarazę",
+      "page": 21,
+      "authors": [
+        "Philip Britts"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Zwalczyć zarazę",
+        "original_title": null,
+        "kind": "article_series",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rośliny",
+        "choroba",
+        "historia",
+        "nauka",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "zaraza ziemniaka i głód w Irlandii (1845)",
+        "ciąg dalszy nastąpi",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Niebieska czapla –– mądrość w wytrwałości",
+      "title_clean": "Niebieska czapla – mądrość w wytrwałości",
+      "page": 22,
+      "authors": [
+        "J.K.S."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpliwość",
+        "wytrwałość",
+        "zwierzęta",
+        "modlitwa",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Ocalić gasnący knot",
+      "title_clean": "Ocalić gasnący knot",
+      "page": 24,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zachęta",
+        "zniechęcenie",
+        "współczucie",
+        "relacje",
+        "nadzieja"
+      ],
+      "notes": [
+        "na podstawie Iz 42,3",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Przeklęty, a jednak niezwykły",
+      "title_clean": "Przeklęty, a jednak niezwykły",
+      "page": 25,
+      "authors": [
+        "Linda Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "o wężach",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Jeśli Go kochamy, modlimy się chętnie",
+      "title_clean": "Jeśli Go kochamy, modlimy się chętnie",
+      "page": 27,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "miłość",
+        "wierność",
+        "Daniel"
+      ],
+      "notes": [
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-03-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Naprawdę muszę?",
+      "title_clean": "Naprawdę muszę?",
+      "page": 28,
+      "authors": [
+        "Jane Landreth"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "gościnność",
+        "egoizm",
+        "samotność",
+        "rodzina",
+        "współczucie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, październik 2010"
+      ]
+    },
+    {
+      "id": "2013-03-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Budowa naszych ciał",
+      "title_clean": "Budowa naszych ciał",
+      "page": 29,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "uwielbienie",
+        "zdrowie"
+      ],
+      "notes": [
+        "podtytuł: Jesteśmy cudownie stworzeni",
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-03-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Burza śnieżna",
+      "title_clean": "Burza śnieżna",
+      "page": 30,
+      "authors": [
+        "Barbara Doerksen"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pogoda",
+        "modlitwa",
+        "Boża opatrzność",
+        "rodzina",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-03-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Męczennicy z katakumb (część 3)",
+      "title_clean": "Męczennicy z katakumb",
+      "page": 34,
+      "authors": [
+        "Joyce Good"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Męczennicy z katakumb",
+        "original_title": "The Martyr of the Catacombs",
+        "kind": "book",
+        "part": 3,
+        "chapter": 4,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "nawrócenie",
+        "prześladowanie",
+        "zbawienie",
+        "łaska"
+      ],
+      "notes": [
+        "rozdział IV: Katakumby",
+        "akcja: Rzym, katakumby; nawrócenie Marcellusa",
+        "© 1993 Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-03-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Bóg jest życiem moim",
+      "title_clean": "Bóg jest życiem moim",
+      "page": 43,
+      "authors": [
+        "Wincenty Bryćko"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "prowadzenie Boże",
+        "zaufanie",
+        "wdzięczność",
+        "strach"
+      ],
+      "notes": [
+        "z książki Wiersze. Moja wdzięczność Chrystusowi za Ewangelię"
+      ]
+    },
+    {
+      "id": "2013-03-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Przygnębieni",
+      "title_clean": "Przygnębieni",
+      "page": 44,
+      "authors": [
+        "Charles Spurgeon"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "wiara",
+        "zaufanie",
+        "cierpienie"
+      ],
+      "notes": [
+        "z John Ploughman’s Talk"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-03-01, 2013-03-13: podpisy „—James K Nolt” i „—David L Martin” bez kropki po inicjale; zapisano „James K. Nolt” i „David L. Martin” jak w poprzednich numerach",
+    "2013-03-09: podpis „—Bryant G Wood PhD”; zapisano „Bryant G. Wood” bez tytułu",
+    "2013-03-04, 2013-03-15, 2013-03-17: brak podpisu autora",
+    "2013-03-09: tytuł w spisie i nagłówku z przedrostkiem „Wielkie odkrycia archeologii biblijnej:”; seria article_series bez numeru części jak w 2012-12",
+    "2013-03-10: nagłówek artykułu „Naprawa mebli w domu”, w spisie „Naprawa mebli domowych (część 2.)”; seria „Naprawa mebli w domu” (część 2), część 1 w 2013-02-11",
+    "2013-03-11: na końcu tekstu „ciąg dalszy nastąpi”, mimo że artykuł wygląda na zamknięty; seria article_series bez numeru części; w 2013 brak kolejnego odcinka Philipa Brittsa",
+    "2013-03-19: podpis „—Joyce Good” pod tytułem, choć książka The Martyr of the Catacombs jest anonimowa; Joyce Good może być autorką adaptacji – sprawdzić"
+  ]
+}

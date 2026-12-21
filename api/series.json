@@ -608,6 +608,406 @@
         "issue": "2012-12",
         "part": null,
         "part_label": null
+      },
+      {
+        "article_id": "2013-03-09",
+        "issue": "2013-03",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-07-08",
+        "issue": "2013-07",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-08-09",
+        "issue": "2013-08",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "noszenie-krzyza-chrystusowego",
+    "title": "Noszenie krzyża Chrystusowego",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2013-01-08",
+        "issue": "2013-01",
+        "part": 1,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-02-08",
+        "issue": "2013-02",
+        "part": 2,
+        "part_label": "część 2"
+      }
+    ]
+  },
+  {
+    "slug": "meczennicy-z-katakumb",
+    "title": "Męczennicy z katakumb",
+    "original_title": "The Martyr of the Catacombs",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2013-01-17",
+        "issue": "2013-01",
+        "part": 1,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-02-17",
+        "issue": "2013-02",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2013-03-19",
+        "issue": "2013-03",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2013-04-16",
+        "issue": "2013-04",
+        "part": 4,
+        "part_label": "część 4"
+      },
+      {
+        "article_id": "2013-05-20",
+        "issue": "2013-05",
+        "part": 5,
+        "part_label": "część 5"
+      },
+      {
+        "article_id": "2013-06-18",
+        "issue": "2013-06",
+        "part": 6,
+        "part_label": "część 6"
+      },
+      {
+        "article_id": "2013-07-17",
+        "issue": "2013-07",
+        "part": 7,
+        "part_label": "część 7"
+      },
+      {
+        "article_id": "2013-08-19",
+        "issue": "2013-08",
+        "part": 8,
+        "part_label": "część 8"
+      },
+      {
+        "article_id": "2013-09-18",
+        "issue": "2013-09",
+        "part": 9,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-10-19",
+        "issue": "2013-10",
+        "part": 10,
+        "part_label": "część 10"
+      }
+    ]
+  },
+  {
+    "slug": "naprawa-mebli-w-domu",
+    "title": "Naprawa mebli w domu",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2013-02-11",
+        "issue": "2013-02",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2013-03-10",
+        "issue": "2013-03",
+        "part": 2,
+        "part_label": "część 2."
+      }
+    ]
+  },
+  {
+    "slug": "zwalczyc-zaraze",
+    "title": "Zwalczyć zarazę",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2013-03-11",
+        "issue": "2013-03",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "tajemnica-malzenstwa",
+    "title": "Tajemnica małżeństwa",
+    "original_title": "The Mystery of Marriage",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2013-04-04",
+        "issue": "2013-04",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-06-06",
+        "issue": "2013-06",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-07-05",
+        "issue": "2013-07",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-08-06",
+        "issue": "2013-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-09-05",
+        "issue": "2013-09",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-10-06",
+        "issue": "2013-10",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-10-07",
+        "issue": "2013-10",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-11-05",
+        "issue": "2013-11",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-12-06",
+        "issue": "2013-12",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "dajcie-mi-wolnosc-wyznawania-mojej-wiary",
+    "title": "Dajcie mi wolność wyznawania mojej wiary",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2013-05-11",
+        "issue": "2013-05",
+        "part": 1,
+        "part_label": "Część 1"
+      },
+      {
+        "article_id": "2013-06-08",
+        "issue": "2013-06",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2013-07-07",
+        "issue": "2013-07",
+        "part": 3,
+        "part_label": "część 3"
+      }
+    ]
+  },
+  {
+    "slug": "instrukcje-zycia-chrzescijanskiego-i-czlonkostwa-w-kosciele",
+    "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+    "original_title": "Instructions for Christian Living and Church Membership",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2013-06-02",
+        "issue": "2013-06",
+        "part": 1,
+        "part_label": "Lekcja 1"
+      },
+      {
+        "article_id": "2013-08-03",
+        "issue": "2013-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-09-02",
+        "issue": "2013-09",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-10-04",
+        "issue": "2013-10",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-11-04",
+        "issue": "2013-11",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-12-04",
+        "issue": "2013-12",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "wklad-zydow-do-swiatowej-kultury",
+    "title": "Wkład Żydów do światowej kultury",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2013-09-08",
+        "issue": "2013-09",
+        "part": 1,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-10-09",
+        "issue": "2013-10",
+        "part": 2,
+        "part_label": "część 2"
+      }
+    ]
+  },
+  {
+    "slug": "wybor-konrada",
+    "title": "Wybór Konrada",
+    "original_title": "Konrad's Choice",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2013-09-09",
+        "issue": "2013-09",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "wonna-historia",
+    "title": "Wonna historia",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2013-09-11",
+        "issue": "2013-09",
+        "part": 1,
+        "part_label": null
+      },
+      {
+        "article_id": "2013-10-11",
+        "issue": "2013-10",
+        "part": 2,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "coals-of-fire",
+    "title": "Coals of Fire",
+    "original_title": "Coals of Fire",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2013-10-10",
+        "issue": "2013-10",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "zycie-modlitwa",
+    "title": "Życie modlitwą",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2013-11-09",
+        "issue": "2013-11",
+        "part": 1,
+        "part_label": "Część 1"
+      },
+      {
+        "article_id": "2013-12-09",
+        "issue": "2013-12",
+        "part": 2,
+        "part_label": "Część 2"
+      }
+    ]
+  },
+  {
+    "slug": "zasady-przeciwpozarowe-w-kuchni",
+    "title": "Zasady przeciwpożarowe w kuchni",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2013-11-11",
+        "issue": "2013-11",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2013-12-11",
+        "issue": "2013-12",
+        "part": 2,
+        "part_label": "część 2"
+      }
+    ]
+  },
+  {
+    "slug": "rozkochani-w-prawdzie",
+    "title": "Rozkochani w prawdzie",
+    "original_title": "Lovers of the Truth",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2013-11-18",
+        "issue": "2013-11",
+        "part": 1,
+        "part_label": "cześć 1"
+      },
+      {
+        "article_id": "2013-12-19",
+        "issue": "2013-12",
+        "part": 2,
+        "part_label": "Część 2"
       }
     ]
   },
