@@ -1,0 +1,462 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 309,
+    "year": 2020,
+    "month": 9,
+    "pages": 36,
+    "source_file": "309September2020.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/309September2020.pdf",
+      "https://drive.google.com/file/d/1ThPNuReGIghBmeLqhMwV4U5mfmJ8kDQi/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/309September2020-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Nasze „zdjęcia”, „filmy”...",
+      "Duma",
+      "Komplementy",
+      "Przydatna—dla żywych i martwych",
+      "Światło w więzieniu",
+      "Kociaki w ścianie"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2020-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Nasze „zdjęcia”, „filmy” i „obrazy rezonansu magnetycznego”",
+      "title_clean": "Nasze „zdjęcia”, „filmy” i „obrazy rezonansu magnetycznego”",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "charakter",
+        "hipokryzja",
+        "serce",
+        "Pismo Święte",
+        "śpiew"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Pięć rzeczy, które mogą zepsuć dobre kazanie (część dziewiąta)",
+      "title_clean": "Pięć rzeczy, które mogą zepsuć dobre kazanie",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 9,
+        "chapter": null,
+        "part_label": "część dziewiąta"
+      },
+      "tags": [
+        "kazanie",
+        "mowa",
+        "ubiór",
+        "przywództwo"
+      ],
+      "notes": [
+        "nagłówek: Jak efektywnie przemawiać",
+        "przedruk z Plain Speaking © 2007 David W. Bercot, Scroll Publishing",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2020-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Jezus przyszedł na ziemię",
+      "title_clean": "Jezus przyszedł na ziemię",
+      "page": 8,
+      "authors": [
+        "Ephraim Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "pokój",
+        "Duch Święty",
+        "nadzieja"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 15",
+        "przedruk z The Timely Truth, lipiec 2018"
+      ]
+    },
+    {
+      "id": "2020-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Duma",
+      "title_clean": "Duma",
+      "page": 10,
+      "authors": [
+        "Marvin Wise"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pycha",
+        "pokora",
+        "przywództwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "przedruk z The Timely Truth, czerwiec 2018"
+      ]
+    },
+    {
+      "id": "2020-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "„Żony, bądźcie poddane” (część druga)",
+      "title_clean": "„Żony, bądźcie poddane”",
+      "page": 11,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "rola żony",
+        "uległość",
+        "małżeństwo",
+        "komunikacja"
+      ],
+      "notes": [
+        "fragment książki A Threefold Cord © 1996 Gospel Publishers"
+      ]
+    },
+    {
+      "id": "2020-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Komplementy",
+      "title_clean": "Komplementy",
+      "page": 14,
+      "authors": [
+        "Joshua Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "zachęta",
+        "komunikacja",
+        "wdzięczność",
+        "mowa"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-09-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Historyczna wartość",
+      "title_clean": "Historyczna wartość",
+      "page": 16,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "historia",
+        "młodość",
+        "mądrość",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, styczeń 2018"
+      ]
+    },
+    {
+      "id": "2020-09-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Życie Mary Slessor",
+      "title_clean": "Życie Mary Slessor",
+      "page": 17,
+      "authors": [
+        "Jewell Johnson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Mary Slessor",
+        "misjonarze",
+        "biografia",
+        "Afryka",
+        "odwaga"
+      ],
+      "notes": [
+        "Calabar, Afryka Zachodnia, XIX wiek"
+      ]
+    },
+    {
+      "id": "2020-09-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Przydatna dla żywych i martwych (część pierwsza)",
+      "title_clean": "Przydatna dla żywych i martwych",
+      "page": 18,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Przydatna dla żywych i martwych",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "sól",
+        "żywność",
+        "historia",
+        "nauka"
+      ],
+      "notes": [
+        "podtytuł: Historia soli – wszechstronny związek chemiczny",
+        "przedruk z The Christian School Builder, październik 2017"
+      ]
+    },
+    {
+      "id": "2020-09-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Twój język: śmiercionośny albo życiodajny",
+      "title_clean": "Twój język: śmiercionośny albo życiodajny",
+      "page": 19,
+      "authors": [
+        "Dale Stoltzfus"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mowa",
+        "łagodność",
+        "więzienie",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z The Mid-Atlantic Informer"
+      ]
+    },
+    {
+      "id": "2020-09-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Chrześcijańska etyka pracy",
+      "title_clean": "Chrześcijańska etyka pracy",
+      "page": 20,
+      "authors": [
+        "Marvin L. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "lenistwo",
+        "odpoczynek",
+        "niedziela",
+        "szafarstwo"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2020-09-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Światło w więzieniu",
+      "title_clean": "Światło w więzieniu",
+      "page": 22,
+      "authors": [
+        "Melanie Horning"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "prześladowanie",
+        "anabaptyści",
+        "więzienie",
+        "nawrócenie",
+        "miłość"
+      ],
+      "notes": [
+        "akcja: XVI wiek, prześladowania anabaptystów",
+        "przedruk z Partners, wrzesień 2018"
+      ]
+    },
+    {
+      "id": "2020-09-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Śmierć jest zyskiem",
+      "title_clean": "Śmierć jest zyskiem",
+      "page": 25,
+      "authors": [
+        "Aaron Brubaker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "niebo",
+        "zbawienie",
+        "wytrwałość"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, czerwiec 2018"
+      ]
+    },
+    {
+      "id": "2020-09-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Kociaki w ścianie",
+      "title_clean": "Kociaki w ścianie",
+      "page": 26,
+      "authors": [
+        "Dorcas Nolt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "rodzeństwo",
+        "odpowiedzialność",
+        "konsekwencja"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2020-09-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Obietnica dla Pauliny",
+      "title_clean": "Obietnica dla Pauliny",
+      "page": 28,
+      "authors": [
+        "Delphine Ramer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "Pismo Święte",
+        "bezpieczeństwo",
+        "ubóstwo",
+        "zmartwienie"
+      ],
+      "notes": [
+        "akcja: USA, Wielki Kryzys",
+        "przedruk ze Story Mates, październik 2017"
+      ]
+    },
+    {
+      "id": "2020-09-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część pierwsza)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 30,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": 1,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "młodość",
+        "bunt",
+        "rodzina",
+        "odłączenie od świata",
+        "przyjaźń"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "wstęp i rozdział pierwszy",
+        "fragment książki Weeping For Abigail, Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2020-09-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Serca razem połączone",
+      "title_clean": "Serca razem połączone",
+      "page": 35,
+      "authors": [
+        "N. L. Zinzendorf"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "jedność",
+        "miłość",
+        "Kościół",
+        "Jezus Chrystus"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-09-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Gdy ludzie wam będą urągać",
+      "title_clean": "Gdy ludzie wam będą urągać",
+      "page": 36,
+      "authors": [
+        "Daniel Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prześladowanie",
+        "wieczność",
+        "odłączenie od świata",
+        "miłość do wroga"
+      ],
+      "notes": [
+        "przedruk z Salvation Full and Free © Daniel Nisly"
+      ]
+    }
+  ],
+  "warnings": [
+    "Nowy tag: „Afryka” (2020-09-08)",
+    "Autor nieustalony: 2020-09-07",
+    "Seria 2020-09-09 „Przydatna dla żywych i martwych” (historia soli, Joanna F. Martin, część pierwsza) prawdopodobnie ciągnie się w 2020-10-07 pod tytułem „Rury bambusowe, Miasto Soli, i Pochylone Domy (część druga)” – do połączenia"
+  ]
+}

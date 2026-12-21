@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 303,
+    "year": 2020,
+    "month": 3,
+    "pages": 36,
+    "source_file": "303March2020.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/303March2020.pdf",
+      "https://drive.google.com/file/d/1mkY8I9S3fqszODU-6OSApCa9tfIN2ENA/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/303March2020-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Czas siewu i żniw",
+      "Co na prawdę się liczy",
+      "Pielęgnacja ogrodu różanego",
+      "Tyrania miłości własnej",
+      "Wystarczająco cichy"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2020-03-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Czas siewu i żniw",
+      "title_clean": "Czas siewu i żniw",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rolnictwo",
+        "praca",
+        "cierpliwość",
+        "wdzięczność",
+        "przypowieść"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-03-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Co naprawdę się liczy",
+      "title_clean": "Co naprawdę się liczy",
+      "page": 5,
+      "authors": [
+        "Isaac Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "Boża opatrzność",
+        "ciało człowieka",
+        "dusza",
+        "zdrowie",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2020-03-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Zasadniczy punkt",
+      "title_clean": "Zasadniczy punkt",
+      "page": 7,
+      "authors": [
+        "J. D. M."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "zwątpienie",
+        "Jan Chrzciciel",
+        "Jezus Chrystus",
+        "prawda"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, październik 2017"
+      ]
+    },
+    {
+      "id": "2020-03-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Przygotowanie trwa cały tydzień (część trzecia)",
+      "title_clean": "Przygotowanie trwa cały tydzień",
+      "page": 8,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "kazanie",
+        "Pismo Święte",
+        "rozmyślanie",
+        "książki",
+        "przywództwo"
+      ],
+      "notes": [
+        "nagłówek cyklu: Jak efektywnie przemawiać",
+        "z książki Plain Speaking, © 2007 David W. Bercot, Scroll Publishing",
+        "zawiera pytania do dyskusji i ćwiczenia"
+      ]
+    },
+    {
+      "id": "2020-03-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Nowe, wspólne życie (część druga)",
+      "title_clean": "Nowe, wspólne życie",
+      "title_variants": [
+        "Nowe życie razem"
+      ],
+      "page": 11,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "małżeństwo",
+        "pieniądze",
+        "komunikacja",
+        "rola żony",
+        "samotność",
+        "przeprowadzka"
+      ],
+      "notes": [
+        "Fragment książki Potrójny sznur (A Threefold Cord, © 1996 Gospel Publishers)"
+      ]
+    },
+    {
+      "id": "2020-03-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "„Droga Pana jest mocą”",
+      "title_clean": "Droga Pana jest mocą",
+      "page": 14,
+      "authors": [
+        "Jere Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "rodzina",
+        "Boża opatrzność",
+        "dziedzictwo",
+        "zniechęcenie"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 26",
+        "przedruk z Home Horizons, listopad 2017"
+      ]
+    },
+    {
+      "id": "2020-03-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Anabaptyści – ani katolicy, ani protestanci (część pierwsza)",
+      "title_clean": "Anabaptyści – ani katolicy, ani protestanci",
+      "page": 15,
+      "authors": [
+        "William R. McGrath"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Anabaptyści – ani katolicy, ani protestanci",
+        "original_title": "The Anabaptists: Neither Catholics Nor Protestants",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "anabaptyści",
+        "reformacja",
+        "historia Kościoła",
+        "Marcin Luter",
+        "uczniostwo",
+        "łaska"
+      ],
+      "notes": [
+        "z broszury The Anabaptists: Neither Catholics Nor Protestants, Amish Books",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2020-03-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Jaskółka w domu Pana",
+      "title_clean": "Jaskółka w domu Pana",
+      "page": 19,
+      "authors": [
+        "Delphine Ramer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "przedruk z Partners, marzec 2018",
+        "o jaskółkach (rdzawoszyje, dymówki)"
+      ]
+    },
+    {
+      "id": "2020-03-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Pielęgnacja ogrodu różanego",
+      "title_clean": "Pielęgnacja ogrodu różanego",
+      "page": 20,
+      "authors": [
+        "Elton Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2017",
+        "poradnik: róże, nawożenie, przycinanie, ochrona przed zimą"
+      ]
+    },
+    {
+      "id": "2020-03-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Tyrania miłości własnej",
+      "title_clean": "Tyrania miłości własnej",
+      "page": 21,
+      "authors": [
+        "Robert Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "egoizm",
+        "pycha",
+        "pokora",
+        "małżeństwo",
+        "Diotrefes"
+      ],
+      "notes": [
+        "przedruk z Companions, luty 2018"
+      ]
+    },
+    {
+      "id": "2020-03-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Przygotowania (część druga)",
+      "title_clean": "Przygotowania",
+      "page": 22,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "pieniądze",
+        "małżeństwo",
+        "dziesięcina",
+        "dług",
+        "oszczędność",
+        "młodość"
+      ],
+      "notes": [
+        "Fragment książki Potrójny sznur (A Threefold Cord, © 1996 Gospel Publishers)",
+        "budżet młodego małżeństwa"
+      ]
+    },
+    {
+      "id": "2020-03-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "„Bo czymże jest życie wasze?”",
+      "title_clean": "Bo czymże jest życie wasze?",
+      "page": 25,
+      "authors": [
+        "Wendall Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "wieczność",
+        "sąd",
+        "czas",
+        "cel życia"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 37, nr 4"
+      ]
+    },
+    {
+      "id": "2020-03-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Mądrość synów",
+      "title_clean": "Mądrość synów",
+      "page": 26,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mądrość",
+        "pycha",
+        "ojcostwo",
+        "młodość",
+        "bunt"
+      ],
+      "notes": [
+        "tekst do przeczytania: Prz 1,1–9; 3,1–7",
+        "przypowieść o chłopcu Jasiu i jego ojcu"
+      ]
+    },
+    {
+      "id": "2020-03-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Ojciec sierot",
+      "title_clean": "Ojciec sierot",
+      "title_variants": [
+        "Ojciec dla sierot"
+      ],
+      "page": 27,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "sierociniec",
+        "misjonarze",
+        "Bóg",
+        "modlitwa"
+      ],
+      "notes": [
+        "akcja: Kenia",
+        "przedruk z Wee Lambs, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2020-03-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Wystarczająco cichy",
+      "title_clean": "Wystarczająco cichy",
+      "page": 28,
+      "authors": [
+        "Dorcas Nolt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "dziadkowie",
+        "samodyscyplina",
+        "milczenie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, marzec 2018"
+      ]
+    },
+    {
+      "id": "2020-03-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Z Panem na zawsze (część trzecia)",
+      "title_clean": "Z Panem na zawsze",
+      "page": 30,
+      "authors": [
+        "Angela Zehr"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Z Panem na zawsze",
+        "original_title": "Forever with the Lord",
+        "kind": "book",
+        "part": 3,
+        "chapter": 5,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "anabaptyści",
+        "prześladowanie",
+        "Michael Sattler",
+        "rodzina",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "podtytuł: Historia Michaela Sattlera, który zmarł śmiercią męczeńską w 1527 roku",
+        "rozdziały 5–6 (Spotkanie w lesie)",
+        "akcja: okolice Zurychu, 1525",
+        "Fragment książki Forever with the Lord, © 2015 TGS International"
+      ]
+    },
+    {
+      "id": "2020-03-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "W mym upadku",
+      "title_clean": "W mym upadku",
+      "page": 35,
+      "authors": [
+        "Aneta Hotloś"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "grzech",
+        "łaska",
+        "przebaczenie",
+        "zbawienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-03-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Dorastający Jezus – pilny w nauce",
+      "title_clean": "Dorastający Jezus – pilny w nauce",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "mądrość",
+        "młodość",
+        "Pismo Święte",
+        "edukacja"
+      ],
+      "notes": [
+        "tekst biblijny: Iz 61",
+        "przedruk z Light for the Path, Weaverland Mennonite Publications"
+      ]
+    }
+  ],
+  "warnings": [
+    "Numeracja stron: PDF składa się z rozkładówek (19 stron PDF, 36 stron druku); strona druku N leży na stronie PDF ⌊N/2⌋+1 (okładka = str. PDF 1), więc odnośniki #page=N nie trafiają w strony druku",
+    "2020-03-04: series niepewna – „Część trzecia” rozdziału „Przygotowanie trwa cały tydzień” z książki Plain Speaking (nagłówek cyklu „Jak efektywnie przemawiać”); nie wiadomo, czy part liczy części rozdziału czy cyklu; porównać z 2020-10 („Punktualne lądowanie”, David Bercot)",
+    "2020-03-05, 2020-03-11: oba odcinki z książki Potrójny sznur (A Threefold Cord) mają „część druga” w różnych kategoriach; w poprzednich numerach original_title = null – sprawdzić łączenie",
+    "2020-03-07: kind = book przyjęto, bo źródłem jest broszura The Anabaptists: Neither Catholics Nor Protestants (nota „Zaczerpnięto z”, nie „Fragment książki”); forma article",
+    "2020-03-13: forma niepewna (krótka przypowieść o Jasiu jako ilustracja rozważania); przyjęto article",
+    "2020-03-14, 2020-03-18: brak podpisu autora"
+  ]
+}
