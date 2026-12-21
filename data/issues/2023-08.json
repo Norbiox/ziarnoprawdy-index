@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 344,
+    "year": 2023,
+    "month": 8,
+    "pages": 36,
+    "source_file": "344August2023.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/344August2023.pdf",
+      "https://drive.google.com/file/d/1hq_PhMcfHRp6R0HCIVLs5eK7AFZGqiJl/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/344August2023-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Krew Jezusa − rzecz najważniejsza",
+      "Odpowiednia pomoc",
+      "„Jedni pokładają ufność... w koniach”",
+      "Cena wierności",
+      "Wyjątkowe jajko",
+      "Miłość, która pomaga"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2023-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Krew Jezusa − rzecz najważniejsza",
+      "title_clean": "Krew Jezusa − rzecz najważniejsza",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "przebaczenie",
+        "grzech",
+        "łaska",
+        "oczyszczenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Poleganie na sobie i pogardzanie innymi",
+      "title_clean": "Poleganie na sobie i pogardzanie innymi",
+      "page": 5,
+      "authors": [
+        "Robert McDowell"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sprawiedliwość własna",
+        "pycha",
+        "hipokryzja",
+        "osądzanie",
+        "pokora",
+        "jedność"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, maj 2021, Rod and Staff Publishers",
+        "o przypowieści o faryzeuszu i celniku (Łk 18)"
+      ]
+    },
+    {
+      "id": "2023-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Bliższe spojrzenie na przeznaczenie i wybranie",
+      "title_clean": "Bliższe spojrzenie na przeznaczenie i wybranie",
+      "page": 8,
+      "authors": [
+        "Rudy Seibel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "predestynacja",
+        "kalwinizm",
+        "zbawienie",
+        "wybór",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 17",
+        "przedruk z The Christian Contender, kwiecień 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-08-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Odpowiednia pomoc",
+      "title_clean": "Odpowiednia pomoc",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "rola żony",
+        "rola męża",
+        "miłość",
+        "służba",
+        "stan wolny"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 22",
+        "fragment książki Biblical Family Living, ©2020 TGS International",
+        "lekcja z pytaniami do dyskusji"
+      ]
+    },
+    {
+      "id": "2023-08-05",
+      "order": 5,
+      "category": "Część historyczna",
+      "title": "Przełom konstantyński (rozdział 9, część 1)",
+      "title_clean": "Przełom konstantyński",
+      "page": 15,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 9,
+        "part_label": "rozdział 9, część 1"
+      },
+      "tags": [
+        "Kościół a państwo",
+        "historia Kościoła",
+        "wczesny Kościół",
+        "odstępstwo",
+        "Konstantyn Wielki"
+      ],
+      "notes": [
+        "lata 313–325 n.e.",
+        "o powstaniu Kościoła państwowego",
+        "fragment książki From Church History: Resurrection to Reformation, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-08-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Jan Gutenberg",
+      "title_clean": "Jan Gutenberg",
+      "page": 18,
+      "authors": [
+        "Kenneth Auker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "druk",
+        "Jan Gutenberg",
+        "historia",
+        "Pismo Święte",
+        "technologia"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, październik 2019, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-08-07",
+      "order": 7,
+      "category": "Część praktyczna",
+      "title": "Środek przekazu ma znaczenie (rozdział 10)",
+      "title_clean": "Środek przekazu ma znaczenie",
+      "page": 19,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": null,
+        "chapter": 10,
+        "part_label": "rozdział 10"
+      },
+      "tags": [
+        "technologia",
+        "komunikacja",
+        "Pismo Święte",
+        "świadectwo",
+        "wpływ"
+      ],
+      "notes": [
+        "fragment książki Surviving the Tech Tsunami, TGS International, 2019",
+        "o czytaniu z ekranu i z papieru"
+      ]
+    },
+    {
+      "id": "2023-08-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "„Jedni pokładają ufność... w koniach”",
+      "title_clean": "Jedni pokładają ufność... w koniach",
+      "page": 21,
+      "authors": [
+        "Andrew Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zaufanie",
+        "materializm",
+        "Izrael",
+        "Stary Testament",
+        "pieniądze"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, styczeń 2021, Eastern Mennonite Publications",
+        "o Ps 20,7"
+      ]
+    },
+    {
+      "id": "2023-08-09",
+      "order": 9,
+      "category": "Dla młodzieży",
+      "title": "Co Biblia mówi o Bożym celu dla Kościoła?",
+      "title_clean": "Co Biblia mówi o Bożym celu dla Kościoła?",
+      "page": 23,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kościół",
+        "społeczność",
+        "jedność",
+        "uczniostwo",
+        "wierność"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, październik 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-08-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Cena wierności",
+      "title_clean": "Cena wierności",
+      "page": 24,
+      "authors": [
+        "Stacey LaSee"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wierność",
+        "ewangelizacja",
+        "prześladowanie",
+        "hinduizm",
+        "przebaczenie",
+        "nawrócenie"
+      ],
+      "notes": [
+        "akcja: wioska na północy Indii",
+        "relacja z rzeczywistych wydarzeń, imiona zmienione",
+        "przedruk z Companions, wrzesień 2021, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-08-11",
+      "order": 11,
+      "category": "Kącik dla dzieci",
+      "title": "Wyjątkowe jajko",
+      "title_clean": "Wyjątkowe jajko",
+      "page": 27,
+      "authors": [
+        "D. J. S."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "nabożeństwo",
+        "macierzyństwo",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, listopad 2020, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-08-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Miłość, która pomaga",
+      "title_clean": "Miłość, która pomaga",
+      "page": 28,
+      "authors": [
+        "S. M. M."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "bliźni",
+        "służba",
+        "pożar",
+        "społeczność",
+        "miłość"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, maj 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-08-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Fioletowy piórnik",
+      "title_clean": "Fioletowy piórnik",
+      "page": 30,
+      "authors": [
+        "D. R. R."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "egoizm",
+        "rodzeństwo",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, lipiec 2020, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-08-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Pamięci Michaela (część ósma)",
+      "title_clean": "Pamięci Michaela",
+      "page": 31,
+      "authors": [
+        "Wanda Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pamięci Michaela",
+        "original_title": "In Memory of Michael",
+        "kind": "book",
+        "part": 8,
+        "chapter": 8,
+        "part_label": "część ósma"
+      },
+      "tags": [
+        "żałoba",
+        "bezpieczeństwo",
+        "rodzina",
+        "niepełnosprawność",
+        "bliźni"
+      ],
+      "notes": [
+        "rozdział 8: Ścieżka przez las",
+        "fragment książki In Memory of Michael, Christian Light Publications, 1998"
+      ]
+    },
+    {
+      "id": "2023-08-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "To imię",
+      "title_clean": "To imię",
+      "page": 35,
+      "authors": [
+        "Agnieszka Szczepanik"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "imię",
+        "nadzieja",
+        "uwielbienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-08-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "W Bożych rękach",
+      "title_clean": "W Bożych rękach",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "choroba",
+        "cierpienie",
+        "zaufanie",
+        "pokora",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "świadectwo o życiu z chorobą Parkinsona"
+      ]
+    }
+  ],
+  "warnings": [
+    "2023-08-04: brak podpisu autora (fragment książki Biblical Family Living, TGS International); seria jak w 2023-04-06, numer rozdziału nie podany",
+    "2023-08-09: brak podpisu autora",
+    "2023-08-05: nota podaje „From Church History: Resurrection to Reformation”; original_title zapisano jak w poprzednich odcinkach serii",
+    "2023-08-11, 2023-08-12, 2023-08-13: autorzy podpisani tylko inicjałami"
+  ]
+}
