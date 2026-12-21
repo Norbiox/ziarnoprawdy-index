@@ -1,0 +1,504 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 7,
+    "pages": 44,
+    "source_file": "2013_07.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1PZiuiR-DL8QbR9QtB60xpodPpSCW6dQz/view"
+    ],
+    "cover_highlights": [
+      "Oddzielenie dla naszego świętego Boga",
+      "Tabliczki z Nuzi",
+      "Dziobak",
+      "Bóg styka ludzi ze sobą",
+      "Ożywianie gniazda"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-07-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Oddzielenie dla naszego świętego Boga",
+      "title_clean": "Oddzielenie dla naszego świętego Boga",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odłączenie od świata",
+        "świętość",
+        "Bóg",
+        "uwielbienie"
+      ],
+      "notes": [
+        "natura i atrybuty Boga, przymierze z Abrahamem"
+      ]
+    },
+    {
+      "id": "2013-07-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Siwa głowa: Błogosławieństwa i wyzwania",
+      "title_clean": "Siwa głowa: Błogosławieństwa i wyzwania",
+      "page": 5,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "szacunek",
+        "mądrość",
+        "rodzina",
+        "pokora"
+      ],
+      "notes": [
+        "jak przygotować się na starość i doradzać starszym rodzicom",
+        "przedruk z The Christian Contender, luty 2012"
+      ]
+    },
+    {
+      "id": "2013-07-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Bóg Ojciec",
+      "title_clean": "Bóg Ojciec",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "Pismo Święte",
+        "stworzenie",
+        "wiara"
+      ],
+      "notes": [
+        "nagłówek: Instrukcje życia chrześcijańskiego i kościelnego",
+        "lekcja z fragmentami Pisma, pytaniami i tematami do omówienia (atrybuty Boga)",
+        "przedruk z Instructions for Christian Living and Church Membership, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-07-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Siedem celów dla dzieci",
+      "title_clean": "Siedem celów dla dzieci",
+      "page": 13,
+      "authors": [
+        "D.L.R."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "posłuszeństwo",
+        "słuchanie",
+        "karcenie",
+        "mądrość"
+      ],
+      "notes": [
+        "baner kategorii na str. 13: Nauczanie",
+        "przedruk z The Christian School Builder, wrzesień 2011"
+      ]
+    },
+    {
+      "id": "2013-07-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Tajemnica małżeństwa: Plan",
+      "title_clean": "Tajemnica małżeństwa: Plan",
+      "page": 14,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Tajemnica małżeństwa",
+        "original_title": "The Mystery of Marriage",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "pokora",
+        "miłość"
+      ],
+      "notes": [
+        "żona jako pomoc odpowiednia dla męża",
+        "przedruk z The Mystery of Marriage, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2013-07-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wychowuj je!",
+      "title_clean": "Wychowuj je!",
+      "title_variants": [
+        "Wychowujcie je"
+      ],
+      "page": 17,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "posłuszeństwo",
+        "karcenie",
+        "uczciwość",
+        "samodyscyplina"
+      ],
+      "notes": [
+        "krótka wstawka na str. 17",
+        "przedruk z Light of Life, tom 31 nr 4"
+      ]
+    },
+    {
+      "id": "2013-07-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "„Dajcie mi wolność wyznawania mojej wiary” (część 3)",
+      "title_clean": "„Dajcie mi wolność wyznawania mojej wiary”",
+      "page": 18,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Dajcie mi wolność wyznawania mojej wiary",
+        "original_title": null,
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "Kościół a państwo",
+        "anabaptyści",
+        "historia Kościoła",
+        "odłączenie od świata",
+        "prześladowanie"
+      ],
+      "notes": [
+        "anabaptystyczny pogląd na władze świeckie",
+        "z książki Cup & Cross (Kielich i krzyż), Rod and Staff Publishers",
+        "w nagłówku: Część 3",
+        "z przypisami"
+      ]
+    },
+    {
+      "id": "2013-07-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Tabliczki z Nuzi",
+      "title_clean": "Tabliczki z Nuzi",
+      "title_variants": [
+        "Wielkie odkrycia archeologii biblijnej: Tabliczki z Nuzi"
+      ],
+      "page": 21,
+      "authors": [
+        "Bryant G. Wood"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wielkie odkrycia archeologii biblijnej",
+        "original_title": null,
+        "kind": "article_series",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "archeologia",
+        "Stary Testament",
+        "Abraham",
+        "historia",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "podpis: dr Bryant G. Wood",
+        "pierwotnie opublikowany w magazynie Bible and Spade",
+        "przedruk z ABR Newsletter, tom 7, wydanie 10, październik 2007 (Associates for Biblical Research)"
+      ]
+    },
+    {
+      "id": "2013-07-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Dziobak",
+      "title_clean": "Dziobak",
+      "page": 22,
+      "authors": [
+        "Paula Weston"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "ewolucja",
+        "potop",
+        "przyroda"
+      ],
+      "notes": [
+        "podtytuł: Dla ewolucjonistów wciąż więcej pytań niż odpowiedzi",
+        "ramka z informacjami z Encyclopaedia Britannica",
+        "przedruk z Creation 24(2) marzec-maj 2002, Creation Ministries International",
+        "z przypisami"
+      ]
+    },
+    {
+      "id": "2013-07-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Co jest w danej frazie?",
+      "title_clean": "Co jest w danej frazie?",
+      "page": 26,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "ewolucja",
+        "nauka"
+      ],
+      "notes": [
+        "o inteligencji papug (papuga Alex, dr Irene Pepperberg)",
+        "przedruk z Creation 32(2) 2010, Creation Ministries International"
+      ]
+    },
+    {
+      "id": "2013-07-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "On posyła Ducha Świętego",
+      "title_clean": "On posyła Ducha Świętego",
+      "page": 27,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Duch Święty",
+        "sumienie",
+        "grzech",
+        "Jezus Chrystus",
+        "miłość"
+      ],
+      "notes": [
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-07-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Weź moje nogi",
+      "title_clean": "Weź moje nogi",
+      "page": 28,
+      "authors": [
+        "Larry Carpenter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "służba",
+        "pokusa",
+        "młodość",
+        "przyjaźń"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-07-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Ożywianie gniazda",
+      "title_clean": "Ożywianie gniazda",
+      "page": 29,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prowadzenie Boże",
+        "wiara",
+        "cierpliwość",
+        "zwierzęta"
+      ],
+      "notes": [
+        "na podstawie 5 M 32,11-12 (orzeł uczący młode latać)",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-07-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Bóg styka ludzi ze sobą",
+      "title_clean": "Bóg styka ludzi ze sobą",
+      "page": 31,
+      "authors": [
+        "Clara Potts"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "ewangelizacja",
+        "prowadzenie Boże",
+        "dziadkowie",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "narrator: ośmioletni Jonathan i dziadek Joe; nawiązanie do Filipa i Etiopczyka",
+        "przedruk z Story Mates, lipiec 2011, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-07-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Dlaczego powinniśmy kochać Jezusa?",
+      "title_clean": "Dlaczego powinniśmy kochać Jezusa?",
+      "page": 33,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "miłość",
+        "stworzenie",
+        "ciało człowieka"
+      ],
+      "notes": [
+        "przedruk z Love for the Savior",
+        "tekst zapowiada omówienie części ciała ludzkiego"
+      ]
+    },
+    {
+      "id": "2013-07-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Kalwin się dzieli",
+      "title_clean": "Kalwin się dzieli",
+      "page": 33,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "egoizm",
+        "rodzeństwo",
+        "hojność",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "bohaterowie: Kalwin, Albert i Ruby; nowy rower",
+        "przedruk z Wee Lambs, kwiecień 2010, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2013-07-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Męczennicy z katakumb (część 7)",
+      "title_clean": "Męczennicy z katakumb",
+      "page": 35,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Męczennicy z katakumb",
+        "original_title": "The Martyr of the Catacombs",
+        "kind": "book",
+        "part": 7,
+        "chapter": 10,
+        "part_label": "część 7"
+      },
+      "tags": [
+        "prześladowanie",
+        "męczeństwo",
+        "wczesny Kościół",
+        "wiara",
+        "cierpliwość"
+      ],
+      "notes": [
+        "rozdziały: Prześladowania, Areszt",
+        "postacie: Marcellus, Cecylia, Honoriusz, Polio",
+        "Fragment książki The Martyr of the Catacombs, © 1993 Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2013-07-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Księżyc w pełni",
+      "title_clean": "Księżyc w pełni",
+      "page": 43,
+      "authors": [
+        "Hanna Kowalczyk"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "Jezus Chrystus",
+        "zbawienie",
+        "nadzieja"
+      ],
+      "notes": [
+        "z tomu Łaska"
+      ]
+    },
+    {
+      "id": "2013-07-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "A to powiadam, bracia",
+      "title_clean": "A to powiadam, bracia",
+      "page": 44,
+      "authors": [
+        "F. W. Robertson",
+        "Mant"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "praca",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "motto: 1 Kor 7,29",
+        "krótkie cytaty różnych autorów (F. W. Robertson, biskup Mant)"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-07-03, 2013-07-06, 2013-07-10, 2013-07-11, 2013-07-15, 2013-07-16, 2013-07-17: brak podpisu autora; authors = []",
+    "2013-07-04: w spisie w kategorii „Dla rodziców”, ale baner na str. 13 brzmi „Nauczanie”; przyjęto kategorię ze spisu",
+    "2013-07-05: seria „Tajemnica małżeństwa” (The Mystery of Marriage) jak w 2013-04-04, z nagłówka i noty „Zaczerpnięto z”; forma article, brak numeru części",
+    "2013-07-06: tytuł w spisie „Wychowuj je!”, w nagłówku „Wychowujcie je”",
+    "2013-07-07: seria „Dajcie mi wolność wyznawania mojej wiary” (część 3) z książki Cup & Cross; części 1–2 w 2013-05-11 i 2013-06-08; forma article (nota „Zaczerpnięto z”, kategoria historyczna)",
+    "2013-07-08: w spisie sam tytuł „Tabliczki z Nuzi”, w nagłówku z przedrostkiem „Wielkie odkrycia archeologii biblijnej:”; seria article_series bez numeru części jak w 2013-03-09",
+    "2013-07-17: odcinek obejmuje dwa rozdziały; na str. 35 wydrukowano „ROZDZIAŁ XI” (Prześladowania), a na str. 39 „ROZDZIAŁ X” (Areszt) – zapewne błąd druku (IX?); chapter = 10; zgodne z sąsiednimi odcinkami (2013-06-18: rozdział 8, 2013-08-19: rozdziały XI–XII)",
+    "2013-07-19: dwa krótkie cytaty; „Biskup Mant” zapisano jako „Mant”"
+  ]
+}

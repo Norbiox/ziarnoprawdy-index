@@ -1,0 +1,485 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 2,
+    "pages": 44,
+    "source_file": "2013_02.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/17mvevwP14R8HMIpcNspnMC2O-s4Sj1kd/view"
+    ],
+    "cover_highlights": [
+      "Nauczaj własnym życiem",
+      "Jak żyć z rozczarowaniem?",
+      "Nagroda z oczkami",
+      "Jeśli kochamy Jezusa, kochamy Biblię",
+      "Światłość we wnętrzu"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-02-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Nauczaj własnym życiem",
+      "title_clean": "Nauczaj własnym życiem",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "uczciwość",
+        "wpływ",
+        "Hiob",
+        "wierność"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 8"
+      ]
+    },
+    {
+      "id": "2013-02-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Świadectwo krwi",
+      "title_clean": "Świadectwo krwi",
+      "page": 5,
+      "authors": [
+        "I. David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "sumienie",
+        "grzech",
+        "sąd",
+        "przebaczenie"
+      ],
+      "notes": [
+        "Kain i krew Chrystusa",
+        "przedruk z Light of Life, tom 30 nr 2, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2013-02-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Powracająca fala opatrzności",
+      "title_clean": "Powracająca fala opatrzności",
+      "page": 7,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "błogosławieństwo",
+        "egoizm",
+        "służba"
+      ],
+      "notes": [
+        "na podstawie Kzn 11,1",
+        "zawiera wiersz o dawaniu",
+        "przedruk z Family Life, listopad 2010, Pathway Publishers"
+      ]
+    },
+    {
+      "id": "2013-02-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Boża wola odnośnie przeznaczenia ludzkości",
+      "title_clean": "Boża wola odnośnie przeznaczenia ludzkości",
+      "page": 9,
+      "authors": [
+        "Eli Kauffman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "łaska",
+        "miłosierdzie",
+        "Bóg"
+      ],
+      "notes": [
+        "na podstawie 1 Tm 2,1–6"
+      ]
+    },
+    {
+      "id": "2013-02-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Rodzinne uwielbienie, które ma znaczenie",
+      "title_clean": "Rodzinne uwielbienie, które ma znaczenie",
+      "page": 10,
+      "authors": [
+        "Matthew Carpenter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "rodzina",
+        "ojcostwo",
+        "modlitwa",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-02-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Jak żyć z rozczarowaniem?",
+      "title_clean": "Jak żyć z rozczarowaniem?",
+      "page": 12,
+      "authors": [
+        "John Charlton"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "rodzina",
+        "wychowanie dzieci",
+        "cierpliwość",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-02-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Przywiązanie w domu",
+      "title_clean": "Przywiązanie w domu",
+      "page": 14,
+      "authors": [
+        "J. Luke Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "odłączenie od świata",
+        "uczniostwo",
+        "poświęcenie",
+        "świadectwo"
+      ],
+      "notes": [
+        "materializm a priorytety rodziców",
+        "przedruk z The Christian Contender, czerwiec 2010"
+      ]
+    },
+    {
+      "id": "2013-02-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Noszenie krzyża Chrystusowego (część 2)",
+      "title_clean": "Noszenie krzyża Chrystusowego",
+      "page": 15,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Noszenie krzyża Chrystusowego",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "męczeństwo",
+        "prześladowanie",
+        "anabaptyści",
+        "krzyż",
+        "uczniostwo"
+      ],
+      "notes": [
+        "podtytuł: Anabaptystyczny pogląd na uczniostwo",
+        "teologia męczeństwa",
+        "z książki Cup & Cross (Kielich i krzyż), Rod and Staff Publishers",
+        "z przypisami"
+      ]
+    },
+    {
+      "id": "2013-02-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Skopana z powodu Chrystusa",
+      "title_clean": "Skopana z powodu Chrystusa",
+      "title_variants": [
+        "Skopana za Chrystusa"
+      ],
+      "page": 20,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "prześladowanie",
+        "dzieciństwo",
+        "ewangelizacja",
+        "świadectwo"
+      ],
+      "notes": [
+        "podpis: wybrane",
+        "z książki Touching Incidents and Remarkable Answers ©2007 TGS International"
+      ]
+    },
+    {
+      "id": "2013-02-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Nagroda z oczkami",
+      "title_clean": "Nagroda z oczkami",
+      "page": 21,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "historia",
+        "ogród",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "historia ziemniaka",
+        "zapowiedź kontynuacji w następnym numerze",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-02-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Naprawa mebli w domu (część 1)",
+      "title_clean": "Naprawa mebli w domu",
+      "page": 24,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Naprawa mebli w domu",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część 1"
+      },
+      "tags": [
+        "gospodarstwo domowe",
+        "dom",
+        "praca",
+        "oszczędność"
+      ],
+      "notes": [
+        "naprawa szaf i komód",
+        "ciąg dalszy nastąpi",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-02-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Potężne morze",
+      "title_clean": "Potężne morze",
+      "page": 26,
+      "authors": [
+        "Gene Lehmann"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "przyroda",
+        "Boża opatrzność",
+        "Bóg"
+      ],
+      "notes": [
+        "fale i prądy oceaniczne",
+        "przedruk z Companions, wrzesień 2010, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-02-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Jeśli kochamy Jezusa, kochamy Biblię",
+      "title_clean": "Jeśli kochamy Jezusa, kochamy Biblię",
+      "page": 28,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "niepełnosprawność",
+        "cierpienie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-02-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Nasz Orędownik",
+      "title_clean": "Nasz Orędownik",
+      "page": 29,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "wstawiennictwo",
+        "niebo",
+        "miłość"
+      ],
+      "notes": [
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-02-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Talenty",
+      "title_clean": "Talenty",
+      "page": 31,
+      "authors": [
+        "Cynthia Grabill"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "akceptacja siebie",
+        "służba",
+        "szkoła",
+        "starość"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, kwiecień 2011, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-02-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Światłość we wnętrzu",
+      "title_clean": "Światłość we wnętrzu",
+      "page": 33,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "nawrócenie",
+        "czystość",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, sierpień 2010, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-02-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Męczennicy z katakumb (część 2)",
+      "title_clean": "Męczennicy z katakumb",
+      "page": 35,
+      "authors": [
+        "Joyce Good"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Męczennicy z katakumb",
+        "original_title": "The Martyr of the Catacombs",
+        "kind": "book",
+        "part": 2,
+        "chapter": 2,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "prześladowanie",
+        "męczeństwo",
+        "odwaga",
+        "wiara"
+      ],
+      "notes": [
+        "rozdziały II–III (Obóz pretorianów)",
+        "akcja: Rzym",
+        "Fragment książki The Martyr of the Catacombs © 1993 Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-02-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Ten, kto za bogactwem leci",
+      "title_clean": "Ten, kto za bogactwem leci",
+      "page": 43,
+      "authors": [
+        "Wincenty Bryćko"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "bałwochwalstwo",
+        "niebo",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "z książki Wiersze. Moja wdzięczność Chrystusowi za Ewangelię"
+      ]
+    },
+    {
+      "id": "2013-02-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Lekcja prawdy Kamienia z Rosetty",
+      "title_clean": "Lekcja prawdy Kamienia z Rosetty",
+      "page": 44,
+      "authors": [
+        "Evan H. Hopkins"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "archeologia",
+        "Boża opatrzność",
+        "cierpienie"
+      ],
+      "notes": [
+        "przedruk z The Prairie Overcomer, Prairie Bible Institute"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-02-03: brak podpisu autora",
+    "2013-02-09: brak autora (podpis „— wybrane”); nagłówek „Skopana za Chrystusa”, w spisie „Skopana z powodu Chrystusa”",
+    "2013-02-10: brak podpisu autora; tekst zapowiada kontynuację o ziemniakach w następnym numerze, ale bez oznaczenia części; 2013-03-11 (Philip Britts, zaraza ziemniaka) i 2013-04-08 (Joanna F. Martin, ziemniak) mają innych autorów, więc series = null",
+    "2013-02-11: brak podpisu autora; seria „Naprawa mebli w domu” (część 1) z oznaczenia „(część 1)” i „ciąg dalszy nastąpi”; część 2 w 2013-03-10 podpisana „Fred M. Zimmerman”",
+    "2013-02-13, 2013-02-14: brak podpisu autora (oba z Love for the Savior)",
+    "2013-02-08: seria „Noszenie krzyża Chrystusowego” (część 2), book_excerpt; część 1 w 2013-01-08; konwencja z 2011: seria Cup & Cross nazwana tytułem rozdziału, original_title = null",
+    "2013-02-17: podpis „—Joyce Good” przy fragmencie The Martyr of the Catacombs (oryginał anonimowy – prawdopodobnie adaptacja); odcinek obejmuje rozdziały II i III, chapter = 2"
+  ]
+}
