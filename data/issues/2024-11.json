@@ -1,0 +1,446 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 359,
+    "year": 2024,
+    "month": 11,
+    "pages": 36,
+    "source_file": "359November2024.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2025/01/359November2024.pdf",
+      "https://drive.google.com/file/d/1J80puQYZ_XavvIvFfPJbiKU5bMdkfNex/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2025/01/359November2024-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Modlitwa Pańska",
+      "Boże światło",
+      "Prawdziwie szczęśliwy związek",
+      "Naturalne umiejętności",
+      "Drugi wujek Randy",
+      "Zgubione okulary",
+      "Trąd Kamilki"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-11-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Modlitwa Pańska",
+      "title_clean": "Modlitwa Pańska",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Bóg",
+        "Królestwo Boże",
+        "przebaczenie",
+        "pokusa"
+      ],
+      "notes": [
+        "omówienie modlitwy „Ojcze nasz” (Mt 6,9-13)"
+      ]
+    },
+    {
+      "id": "2024-11-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Święto Odkupienia",
+      "title_clean": "Święto Odkupienia",
+      "page": 5,
+      "authors": [
+        "Bruce Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pojednanie",
+        "Stary Testament",
+        "Żydzi",
+        "Jezus Chrystus",
+        "grzech"
+      ],
+      "notes": [
+        "Dzień Odkupienia (Jom Kipur), kozioł ofiarny, Rok Jubileuszowy",
+        "przedruk z The Eastern Mennonite Testimony, wrzesień 2022"
+      ]
+    },
+    {
+      "id": "2024-11-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Boże światło",
+      "title_clean": "Boże światło",
+      "page": 6,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "światłość",
+        "Jezus Chrystus",
+        "przemiana",
+        "szatan",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, marzec 2023"
+      ]
+    },
+    {
+      "id": "2024-11-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Święto Pięćdziesiątnicy",
+      "title_clean": "Święto Pięćdziesiątnicy",
+      "page": 8,
+      "authors": [
+        "Bruce Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Duch Święty",
+        "Kościół",
+        "Stary Testament",
+        "Żydzi",
+        "prawo Boże"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 30",
+        "przedruk z The Eastern Mennonite Testimony, lipiec 2022"
+      ]
+    },
+    {
+      "id": "2024-11-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Poważaj swego męża",
+      "title_clean": "Poważaj swego męża",
+      "page": 9,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola żony",
+        "szacunek",
+        "małżeństwo",
+        "uległość",
+        "Sara"
+      ],
+      "notes": [
+        "zaczerpnięto z Building Your Marriage, Biblical Family Living, TGS International, 2020",
+        "Sara jako przykład poważania męża (1 P 3,1-6)"
+      ]
+    },
+    {
+      "id": "2024-11-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Prawdziwie szczęśliwy związek",
+      "title_clean": "Prawdziwie szczęśliwy związek",
+      "page": 12,
+      "authors": [
+        "Mary Miller"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola żony",
+        "rola męża",
+        "uległość",
+        "przywództwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, maj 2022"
+      ]
+    },
+    {
+      "id": "2024-11-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Rozwój „radykalnego skrzydła” (rozdział 4, część pierwsza)",
+      "title_clean": "Rozwój „radykalnego skrzydła”",
+      "page": 15,
+      "authors": [
+        "Andrew V. Ste. Marie",
+        "Mike Atnip"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Marsz naprzód ze Słowem!",
+        "original_title": "March Forward with the Word",
+        "kind": "book",
+        "part": null,
+        "chapter": 4,
+        "part_label": "rozdział 4, część pierwsza"
+      },
+      "tags": [
+        "Konrad Grebel",
+        "anabaptyści",
+        "chrzest",
+        "reformacja",
+        "historia Kościoła",
+        "Ulrich Zwingli"
+      ],
+      "notes": [
+        "listy Grebela do Vadiana i Thomasa Müntzera, 1523–1524; Wilhelm Reublin, Andreas Karlstadt",
+        "ramka „O co ta awantura?” o chrzcie niemowląt i obywatelstwie",
+        "fragment książki March Forward with the Word: The Life of Conrad Grebel, Sermon on the Mount Publishing, 2016"
+      ]
+    },
+    {
+      "id": "2024-11-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Naturalne umiejętności",
+      "title_clean": "Naturalne umiejętności",
+      "page": 20,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "talenty",
+        "dary duchowe",
+        "szafarstwo",
+        "Kościół",
+        "akceptacja siebie"
+      ],
+      "notes": [
+        "anegdota o D. L. Moodym",
+        "zaczerpnięto z What the Bible Says About Financial Stewardship, Following Jesus in Everyday Life, TGS International, 2014"
+      ]
+    },
+    {
+      "id": "2024-11-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Słonecznikowa lekcja",
+      "title_clean": "Słonecznikowa lekcja",
+      "page": 21,
+      "authors": [
+        "Ruby Roth"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "Jezus Chrystus",
+        "wytrwałość",
+        "starość",
+        "powtórne przyjście Chrystusa"
+      ],
+      "notes": [
+        "przedruk z Companions, czerwiec 2022"
+      ]
+    },
+    {
+      "id": "2024-11-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Głos wieku i doświadczenia",
+      "title_clean": "Głos wieku i doświadczenia",
+      "page": 22,
+      "authors": [
+        "Wesley Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "mądrość",
+        "szacunek",
+        "młodość",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony, październik 2022"
+      ]
+    },
+    {
+      "id": "2024-11-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Drugi wujek Randy",
+      "title_clean": "Drugi wujek Randy",
+      "page": 24,
+      "authors": [
+        "R. Bontrager"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "wdzięczność",
+        "rodzina",
+        "pomysłowość",
+        "samotność"
+      ],
+      "notes": [
+        "Święto Dziękczynienia, rodzinny zjazd w Karolinie Południowej",
+        "przedruk z Partners, listopad 2022"
+      ]
+    },
+    {
+      "id": "2024-11-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Zgubione okulary",
+      "title_clean": "Zgubione okulary",
+      "page": 27,
+      "authors": [
+        "Sarah Brubacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "kłamstwo",
+        "przebaczenie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, sierpień 2022"
+      ]
+    },
+    {
+      "id": "2024-11-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Trąd Kamilki",
+      "title_clean": "Trąd Kamilki",
+      "page": 28,
+      "authors": [
+        "Kerensa J. Eby"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "choroba",
+        "komunikacja",
+        "zaufanie"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, grudzień 2022"
+      ]
+    },
+    {
+      "id": "2024-11-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Bartek pomaga",
+      "title_clean": "Bartek pomaga",
+      "page": 29,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "praca",
+        "odpowiedzialność",
+        "zwierzęta",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, sierpień 2022"
+      ]
+    },
+    {
+      "id": "2024-11-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Kropla miłosierdzia (część dziesiąta)",
+      "title_clean": "Kropla miłosierdzia",
+      "page": 31,
+      "authors": [
+        "Becky McGurrin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Kropla miłosierdzia",
+        "original_title": "A Drop of Mercy",
+        "kind": "book",
+        "part": 10,
+        "chapter": 15,
+        "part_label": "część dziesiąta"
+      },
+      "tags": [
+        "bezbronność",
+        "wojna",
+        "przysięga",
+        "miłosierdzie",
+        "zemsta"
+      ],
+      "notes": [
+        "rozdział piętnasty",
+        "konfiskata dobytku Christophera Sauera; dezerter z armii kontynentalnej",
+        "fragment książki A Drop of Mercy, Christian Light Publications, 2017"
+      ]
+    },
+    {
+      "id": "2024-11-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Wiersz na Święto Dziękczynienia",
+      "title_clean": "Wiersz na Święto Dziękczynienia",
+      "page": 35,
+      "authors": [
+        "Paul Laurence Dunbar"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "Boża opatrzność",
+        "łaska",
+        "miłosierdzie",
+        "uwielbienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2024-11-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Buntownicy z natury",
+      "title_clean": "Buntownicy z natury",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bunt",
+        "grzech",
+        "łaska",
+        "miłosierdzie",
+        "pokusa"
+      ],
+      "notes": [
+        "Rdz 3,4-6; Ef 2,1-10"
+      ]
+    }
+  ],
+  "warnings": [
+    "2024-11-05: brak podpisu autora; tekst z Building Your Marriage (Biblical Family Living, TGS International, 2020), oznaczony „Zaczerpnięto z”, nie „Fragment książki” – form = article, seria jak w 2024-05",
+    "2024-11-07: brak polskiego tytułu książki; series.title = tytuł oryginału „March Forward with the Word” (The Life of Conrad Grebel), jak w 2024-07 i 2024-08",
+    "2024-11-02, 2024-11-04: dwa artykuły Bruce'a Stauffera o świętach Starego Testamentu (The Eastern Mennonite Testimony, 2022) bez oznaczenia części – możliwy cykl, series = null",
+    "2024-11-14: brak podpisu autora"
+  ]
+}
