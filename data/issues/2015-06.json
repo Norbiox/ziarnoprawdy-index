@@ -1,0 +1,457 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 246,
+    "year": 2015,
+    "month": 6,
+    "pages": 44,
+    "source_file": "246June2015.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1Jomgi7AAfPziQn6vzIakmAaHn9RoDWIp/view"
+    ],
+    "cover_highlights": [
+      "Budujące wpływy",
+      "O przesądach, nauce i wierze",
+      "Dylemat Jasona",
+      "Czym oddychamy?",
+      "Troszcząc się o Coco"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2015-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Budujące wpływy",
+      "title_clean": "Budujące wpływy",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wpływ",
+        "przyjaźń",
+        "odłączenie od świata",
+        "zachęta",
+        "posłuszeństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2015-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Pokój",
+      "title_clean": "Pokój",
+      "page": 5,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokój",
+        "zaufanie",
+        "zmartwienie",
+        "choroba"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2015-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "O przesądach, nauce i wierze",
+      "title_clean": "O przesądach, nauce i wierze",
+      "page": 6,
+      "authors": [
+        "Joseph F. Hursh"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przesąd",
+        "nauka",
+        "wiara",
+        "Pismo Święte",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 21",
+        "przedruk z The Christian Contender, styczeń 2013"
+      ]
+    },
+    {
+      "id": "2015-06-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Jak przygotowywać kazania",
+      "title_clean": "Jak przygotowywać kazania",
+      "page": 11,
+      "authors": [
+        "Donald Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kazanie",
+        "Pismo Święte",
+        "rozmyślanie",
+        "przywództwo",
+        "modlitwa"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 24",
+        "przedruk z The Christian Contender, kwiecień 2013"
+      ]
+    },
+    {
+      "id": "2015-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Dylemat Jasona",
+      "title_clean": "Dylemat Jasona",
+      "page": 13,
+      "authors": [
+        "Stanley Rudolph"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "kłamstwo",
+        "sumienie",
+        "ojcostwo",
+        "rozeznanie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2015-06-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Miara pełni Chrystusowej",
+      "title_clean": "Miara pełni Chrystusowej",
+      "page": 15,
+      "authors": [
+        "Jason Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dojrzałość duchowa",
+        "łaska",
+        "prawda",
+        "wychowanie dzieci",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, luty 2013"
+      ]
+    },
+    {
+      "id": "2015-06-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Zadatki na dżentelmena",
+      "title_clean": "Zadatki na dżentelmena",
+      "page": 17,
+      "authors": [
+        "Kenneth Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męskość",
+        "dobre maniery",
+        "porządek",
+        "wychowanie dzieci",
+        "szacunek"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 32",
+        "przedruk z The Christian School Builder, październik 2013"
+      ]
+    },
+    {
+      "id": "2015-06-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Gwóźdź i burza z piorunami (część 2)",
+      "title_clean": "Gwóźdź i burza z piorunami",
+      "page": 18,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wybór Konrada",
+        "original_title": "Konrad's Choice",
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "anabaptyści",
+        "prześladowanie",
+        "więzienie",
+        "historia Kościoła",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "fragment z Konrad's Choice",
+        "akcja: Tyrol, droga na Morawy"
+      ]
+    },
+    {
+      "id": "2015-06-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Jestem sercem Karola",
+      "title_clean": "Jestem sercem Karola",
+      "page": 22,
+      "authors": [
+        "Daniel C. Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "zdrowie",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2015-06-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Czym oddychamy?",
+      "title_clean": "Czym oddychamy?",
+      "page": 23,
+      "authors": [
+        "Dawn Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "zdrowie",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2015-06-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Mroczne dni Nelly (część 6)",
+      "title_clean": "Mroczne dni Nelly",
+      "page": 25,
+      "authors": [
+        "Sarah Smith"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Mroczne dni Nelly",
+        "original_title": "Nelly's Dark Days",
+        "kind": "book",
+        "part": 6,
+        "chapter": 11,
+        "part_label": "część 6"
+      },
+      "tags": [
+        "alkohol",
+        "uzależnienie",
+        "pokuta",
+        "nawrócenie",
+        "ojcostwo"
+      ],
+      "notes": [
+        "rozdziały XI–XII: Jedyne schronienie, Wierny postanowieniu",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2015-06-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Boże okna błogosławieństwa",
+      "title_clean": "Boże okna błogosławieństwa",
+      "page": 29,
+      "authors": [
+        "Gabriel Good"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "dziesięcina",
+        "błogosławieństwo",
+        "pieniądze",
+        "szafarstwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2015-06-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Nie można się modlić bez Boga",
+      "title_clean": "Nie można się modlić bez Boga",
+      "page": 30,
+      "authors": [
+        "Ruby Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "pokora",
+        "wiara",
+        "Bóg"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2015-06-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Gdzie jest Figa?",
+      "title_clean": "Gdzie jest Figa?",
+      "page": 31,
+      "authors": [
+        "Sharon Lee Roberts"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "modlitwa",
+        "Boża opatrzność",
+        "przyjaźń"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, październik 2013"
+      ]
+    },
+    {
+      "id": "2015-06-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Troszcząc się o Coco",
+      "title_clean": "Troszcząc się o Coco",
+      "page": 33,
+      "authors": [
+        "Wendell Diefenbacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "Jezus Chrystus",
+        "zaufanie",
+        "współczucie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, styczeń 2013",
+        "ostronos Coco"
+      ]
+    },
+    {
+      "id": "2015-06-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Dobra odmiana (część 12)",
+      "title_clean": "Dobra odmiana",
+      "page": 35,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Zmiana na lepsze",
+        "original_title": "A Good Different",
+        "kind": "book",
+        "part": 12,
+        "chapter": 24,
+        "part_label": "część 12"
+      },
+      "tags": [
+        "miłość",
+        "nawrócenie",
+        "ubóstwo",
+        "Afryka",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "rozdziały 24–25",
+        "ciąg dalszy nastąpi",
+        "Fragment książki A Good Different ©2011 TGS International"
+      ]
+    },
+    {
+      "id": "2015-06-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Odpuszczone są me winy",
+      "title_clean": "Odpuszczone są me winy",
+      "page": 43,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "grzech",
+        "zbawienie",
+        "radość"
+      ],
+      "notes": [
+        "Śpiewnik Pielgrzyma, pieśń nr 242"
+      ]
+    },
+    {
+      "id": "2015-06-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Byle w Panu",
+      "title_clean": "Byle w Panu",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "odłączenie od świata",
+        "posłuszeństwo",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Martyrs Mirror"
+      ]
+    }
+  ],
+  "warnings": [
+    "2015-06-08: seria „Wybór Konrada” (Konrad's Choice); „część 2” numeruje opowieść „Gwóźdź i burza z piorunami”, nie całą książkę; część 1 prawdopodobnie w 2015-05",
+    "2015-06-11: autor podpisany „Sarah Smith” (prawdziwe nazwisko Hesba Stretton)",
+    "2015-06-17: brak autora; pieśń ze Śpiewnika Pielgrzyma nr 242",
+    "2015-06-18: brak podpisu autora; nota podaje tylko źródło Martyrs Mirror",
+    "Nowy tag: „Afryka” (2015-06-16)"
+  ]
+}

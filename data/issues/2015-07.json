@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 247,
+    "year": 2015,
+    "month": 7,
+    "pages": 44,
+    "source_file": "247July2015.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/16cSf0G7VNRcAPOnSovSkTu6n-dqbc65I/view"
+    ],
+    "cover_highlights": [
+      "Szukajmy Boga i służmy Mu",
+      "Zgubieni i odnalezieni",
+      "Znęcanie się jest jak tornado",
+      "Wspomnienia opiekunki dla dziecka",
+      "Hałaśliwa Celinka"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2015-07-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Szukajmy Boga i służmy Mu",
+      "title_clean": "Szukajmy Boga i służmy Mu",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "wiara",
+        "Mojżesz",
+        "odłączenie od świata",
+        "nawrócenie"
+      ],
+      "notes": [
+        "na przykładzie Mojżesza, Hbr 11"
+      ]
+    },
+    {
+      "id": "2015-07-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Żyjąc do góry nogami w świecie stojącym na głowie",
+      "title_clean": "Żyjąc do góry nogami w świecie stojącym na głowie",
+      "page": 5,
+      "authors": [
+        "Clifford Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odłączenie od świata",
+        "stworzenie",
+        "małżeństwo",
+        "prawo Boże",
+        "przywództwo",
+        "praca"
+      ],
+      "notes": [
+        "Boże zasady z Księgi Rodzaju a współczesne społeczeństwo",
+        "przedruk z Light of Life, tom 32 nr 3 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-07-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Świadectwo widoczne w naszym codziennym zajęciu",
+      "title_clean": "Świadectwo widoczne w naszym codziennym zajęciu",
+      "page": 7,
+      "authors": [
+        "Lloyd L. Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "świadectwo",
+        "uczciwość",
+        "hipokryzja",
+        "biznes"
+      ],
+      "notes": [
+        "na podstawie Listu do Tytusa",
+        "przedruk z The Christian Contender, sierpień 2012"
+      ]
+    },
+    {
+      "id": "2015-07-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Zgubieni i odnalezieni",
+      "title_clean": "Zgubieni i odnalezieni",
+      "page": 9,
+      "authors": [
+        "Rodney Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "miłosierdzie",
+        "pokuta",
+        "Bóg",
+        "przypowieść"
+      ],
+      "notes": [
+        "na podstawie Łk 15: zgubiona owca, drachma, syn marnotrawny",
+        "przedruk z The Christian Contender, sierpień 2012"
+      ]
+    },
+    {
+      "id": "2015-07-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Znęcanie się jest jak tornado",
+      "title_clean": "Znęcanie się jest jak tornado",
+      "page": 13,
+      "authors": [
+        "Amy Lou"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przemoc",
+        "dzieciństwo",
+        "uzdrowienie",
+        "rodzina",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z Family Life, październik 2013 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2015-07-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wspomnienia opiekunki do dziecka",
+      "title_clean": "Wspomnienia opiekunki do dziecka",
+      "title_variants": [
+        "Wspomnienia opiekunki dla dziecka"
+      ],
+      "page": 14,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "śmierć",
+        "wychowanie dzieci",
+        "żałoba",
+        "praca"
+      ],
+      "notes": [
+        "prawdziwa historia ze zmienionymi szczegółami, opowiedziana przez autorkę",
+        "przedruk z Family Life, listopad 2012 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2015-07-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Chciałbym, żeby moja mama nie paliła",
+      "title_clean": "Chciałbym, żeby moja mama nie paliła",
+      "page": 16,
+      "authors": [
+        "Thomas B. Hart"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uzależnienie",
+        "macierzyństwo",
+        "zdrowie",
+        "ciało człowieka"
+      ],
+      "notes": [
+        "zwierzenia chłopca spisane przez Roya Smitha w The Christian Advocate",
+        "ciąg dalszy na str. 20",
+        "Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2015-07-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Dar",
+      "title_clean": "Dar",
+      "page": 17,
+      "authors": [
+        "Rosalie Jones"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "historia Kościoła",
+        "prześladowanie",
+        "wdzięczność",
+        "męczeństwo"
+      ],
+      "notes": [
+        "sceny z różnych epok: Efez ok. 90, Smyrna 170, Sycylia 450, Marburg 1235, Anglia 1537, Korea Płn. ok. 2003, 2013",
+        "przedruk z Companions, wrzesień 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-07-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Przycinanie i prowadzenie drzewek brzoskwiniowych",
+      "title_clean": "Przycinanie i prowadzenie drzewek brzoskwiniowych",
+      "page": 21,
+      "authors": [
+        "Stanley Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "karcenie"
+      ],
+      "notes": [
+        "uprawa brzoskwiń, Hbr 12,11",
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-07-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Co powiesz na kubek herbaty?",
+      "title_clean": "Co powiesz na kubek herbaty?",
+      "page": 23,
+      "authors": [
+        "Dawn Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "gospodarstwo domowe",
+        "przetwory"
+      ],
+      "notes": [
+        "uprawa i suszenie ziół na herbatę, mięta",
+        "przedruk z Family Life, luty 2013 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2015-07-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Mroczne dni Nelly (część 7)",
+      "title_clean": "Mroczne dni Nelly",
+      "page": 25,
+      "authors": [
+        "Sarah Smith"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Mroczne dni Nelly",
+        "original_title": "Nelly's Dark Days",
+        "kind": "book",
+        "part": 7,
+        "chapter": 13,
+        "part_label": "część 7"
+      },
+      "tags": [
+        "alkohol",
+        "nawrócenie",
+        "rodzina",
+        "łaska",
+        "uzależnienie"
+      ],
+      "notes": [
+        "Fragment Nelly's Dark Days, wydanie pierwsze 1870, dobro publiczne",
+        "rozdział XIII: Był umarły, a znów ożył",
+        "brak noty „ciąg dalszy nastąpi”"
+      ]
+    },
+    {
+      "id": "2015-07-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Szacunek",
+      "title_clean": "Szacunek",
+      "page": 29,
+      "authors": [
+        "Darren Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szacunek",
+        "uprzejmość",
+        "młodość",
+        "relacje",
+        "miłość"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, sierpień 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-07-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Słowa życia",
+      "title_clean": "Słowa życia",
+      "page": 30,
+      "authors": [
+        "Rachelle Bohlander"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mowa",
+        "zachęta",
+        "zniechęcenie",
+        "współczucie"
+      ],
+      "notes": [
+        "Prz 18,21",
+        "przedruk z Companions, sierpień 2012 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-07-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Bądź jak Izaak",
+      "title_clean": "Bądź jak Izaak",
+      "page": 31,
+      "authors": [
+        "Sharon Lee Roberts"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Izaak",
+        "przebaczenie",
+        "bliźni",
+        "kradzież",
+        "pokój"
+      ],
+      "notes": [
+        "skradziony rower",
+        "przedruk z Wee Lambs, styczeń 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-07-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Pogawędka z dziećmi",
+      "title_clean": "Pogawędka z dziećmi",
+      "page": 32,
+      "authors": [
+        "Sylvia"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "zwierzęta",
+        "stworzenie",
+        "nauka"
+      ],
+      "notes": [
+        "o zmyśle węchu",
+        "przedruk z Blackboard Bulletin, listopad 2012 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2015-07-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Hałaśliwa Celinka",
+      "title_clean": "Hałaśliwa Celinka",
+      "page": 34,
+      "authors": [
+        "Laraine Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dobre maniery",
+        "posłuszeństwo rodzicom",
+        "karcenie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, luty 2013"
+      ]
+    },
+    {
+      "id": "2015-07-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Dobra odmiana (część 13)",
+      "title_clean": "Dobra odmiana",
+      "page": 35,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Zmiana na lepsze",
+        "original_title": "A Good Different",
+        "kind": "book",
+        "part": 13,
+        "chapter": 26,
+        "part_label": "część 13"
+      },
+      "tags": [
+        "nawrócenie",
+        "strach",
+        "przesąd",
+        "wiara",
+        "Kenia"
+      ],
+      "notes": [
+        "Fragment książki A Good Different ©2011 TGS International",
+        "rozdziały 26–27",
+        "ciąg dalszy nastąpi",
+        "akcja: Kenia, Joyce i Musikali"
+      ]
+    },
+    {
+      "id": "2015-07-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Któż jest Bogiem, jeśli nie nasz Pan",
+      "title_clean": "Któż jest Bogiem, jeśli nie nasz Pan",
+      "page": 43,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "uwielbienie",
+        "zaufanie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "autor nieznany"
+      ]
+    },
+    {
+      "id": "2015-07-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Najlepsza inwestycja",
+      "title_clean": "Najlepsza inwestycja",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "szafarstwo",
+        "wieczność",
+        "poświęcenie"
+      ],
+      "notes": [
+        "bogaty młodzieniec",
+        "zaczerpnięto z Kingdom Focused Finances ©2010 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2015-07-06: brak podpisu autora (nota tylko „od autorki”); na okładce tytuł „Wspomnienia opiekunki dla dziecka”",
+    "2015-07-07: podpis „Thomas B. Hart”, ale tekst opisany jako zwierzenia spisane przez Roya Smitha; sprawdź autora",
+    "2015-07-08: forma „story” niepewna – fabularyzowane sceny historyczne z dialogami",
+    "2015-07-11: chapter = 13 (ROZDZIAŁ XIII); brak noty „ciąg dalszy nastąpi” – możliwy ostatni odcinek",
+    "2015-07-19: brak podpisu autora; nota podaje tylko źródło Kingdom Focused Finances"
+  ]
+}

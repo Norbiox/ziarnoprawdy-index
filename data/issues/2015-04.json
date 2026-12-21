@@ -1,0 +1,540 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 244,
+    "year": 2015,
+    "month": 4,
+    "pages": 44,
+    "source_file": "244April2015.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1SKel-zylKYjzy9k-FHGD6oAQunBjmmNQ/view"
+    ],
+    "cover_highlights": [
+      "Stojąc w wyłomie",
+      "Pięć metrów w dół",
+      "Namaczanie wody",
+      "Gdy wiedział tylko Bóg",
+      "Po prostu bądź przyjacielem"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2015-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Stojąc w wyłomie",
+      "title_clean": "Stojąc w wyłomie",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wstawiennictwo",
+        "służba",
+        "pojednanie",
+        "świadectwo",
+        "odwaga"
+      ],
+      "notes": [
+        "na podstawie Ez 22,30"
+      ]
+    },
+    {
+      "id": "2015-04-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Cele zmartwychwstania",
+      "title_clean": "Cele zmartwychwstania",
+      "page": 5,
+      "authors": [
+        "Bill Sommers"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwychwstanie",
+        "Jezus Chrystus",
+        "zwycięstwo",
+        "grzech",
+        "nadzieja",
+        "Wielkanoc"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, luty 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Czy nie lepiej nam wrócić do Egiptu?",
+      "title_clean": "Czy nie lepiej nam wrócić do Egiptu?",
+      "page": 6,
+      "authors": [
+        "Ron Storer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odłączenie od świata",
+        "narzekanie",
+        "odstępstwo",
+        "Izrael",
+        "Stary Testament"
+      ],
+      "notes": [
+        "na podstawie 4 Mojżeszowej 14,3"
+      ]
+    },
+    {
+      "id": "2015-04-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Rozważanie Listu do Filipian",
+      "title_clean": "Rozważanie Listu do Filipian",
+      "page": 10,
+      "authors": [
+        "David L. Burkholder"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Rozważanie Listu do Filipian",
+        "original_title": null,
+        "kind": "article_series",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "Paweł",
+        "Nowy Testament",
+        "Jezus Chrystus",
+        "pokora",
+        "radość"
+      ],
+      "notes": [
+        "studium biblijne z pytaniami do dyskusji",
+        "pierwsza lekcja: Głoszenie Chrystusa, Flp 1,15-26",
+        "ciąg dalszy na str. 21"
+      ]
+    },
+    {
+      "id": "2015-04-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Pięć metrów w dół",
+      "title_clean": "Pięć metrów w dół",
+      "page": 13,
+      "authors": [
+        "Lucinda J. Miller"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "modlitwa",
+        "bezpieczeństwo",
+        "rodzina",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk z Companions, październik 2013 (Christian Light Publications)",
+        "mąż schodzi do studni"
+      ]
+    },
+    {
+      "id": "2015-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Zrozumieć rozwój dziecka",
+      "title_clean": "Zrozumieć rozwój dziecka",
+      "page": 16,
+      "authors": [
+        "Paul M. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "dzieciństwo",
+        "karcenie",
+        "psychologia",
+        "ciało człowieka"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, maj 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-04-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Choćby matka zapomniała …",
+      "title_clean": "Choćby matka zapomniała",
+      "page": 18,
+      "authors": [
+        "Connie Brubacher"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "bezpieczeństwo",
+        "ojcostwo",
+        "macierzyństwo",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "na podstawie Iz 49,15",
+        "przedruk z Companions, październik 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-04-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Piękne stopy",
+      "title_clean": "Piękne stopy",
+      "page": 19,
+      "authors": [
+        "Mary Ellen Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Hudson Taylor",
+        "misjonarze",
+        "Chiny",
+        "ewangelizacja",
+        "służba"
+      ],
+      "notes": [
+        "z książki The Horse That Worked for God ©2010 Vision Publishers"
+      ]
+    },
+    {
+      "id": "2015-04-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Dieta Bell",
+      "title_clean": "Dieta Bell",
+      "page": 20,
+      "authors": [
+        "Mary Ellen Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Isobel Kuhn",
+        "misjonarze",
+        "Chiny",
+        "samodyscyplina",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "z książki The Horse That Worked for God ©2010 Vision Publishers"
+      ]
+    },
+    {
+      "id": "2015-04-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Białe cuda Boże",
+      "title_clean": "Białe cuda Boże",
+      "page": 22,
+      "authors": [
+        "Chloe Raines"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda",
+        "kolor"
+      ],
+      "notes": [
+        "albinosy",
+        "przedruk z Nature Friend Magazine"
+      ]
+    },
+    {
+      "id": "2015-04-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Namaczanie wody",
+      "title_clean": "Namaczanie wody",
+      "page": 22,
+      "authors": [
+        "Lester E. Showalter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nauka",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "doświadczenie z wodą, olejem i detergentem",
+        "przedruk z Nature Friend Magazine"
+      ]
+    },
+    {
+      "id": "2015-04-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Rada, jak dawać rady",
+      "title_clean": "Rada, jak dawać rady",
+      "page": 23,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "komunikacja",
+        "relacje",
+        "mądrość",
+        "uprzejmość",
+        "małżeństwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 31",
+        "przedruk z Deeper Life Ministries Newsletter, marzec-kwiecień 2012"
+      ]
+    },
+    {
+      "id": "2015-04-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Mroczne dni Nelly (część 4)",
+      "title_clean": "Mroczne dni Nelly",
+      "page": 25,
+      "authors": [
+        "Sarah Smith"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Mroczne dni Nelly",
+        "original_title": "Nelly's Dark Days",
+        "kind": "book",
+        "part": 4,
+        "chapter": 7,
+        "part_label": "część 4"
+      },
+      "tags": [
+        "alkohol",
+        "uzależnienie",
+        "ubóstwo",
+        "rodzina",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "Fragment Nelly's Dark Days, wydanie pierwsze 1870, dobro publiczne",
+        "rozdziały 7–8",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2015-04-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Duchowy wzrok",
+      "title_clean": "Duchowy wzrok",
+      "page": 28,
+      "authors": [
+        "David Snyder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dojrzałość duchowa",
+        "rozeznanie",
+        "Pismo Święte",
+        "ewangelizacja",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, kwiecień 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-04-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "„Piękno w Jego czasie”",
+      "title_clean": "Piękno w Jego czasie",
+      "page": 29,
+      "authors": [
+        "Anthony Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "Boża opatrzność",
+        "nadzieja",
+        "cierpliwość",
+        "stworzenie"
+      ],
+      "notes": [
+        "na podstawie Koh 3,11",
+        "przedruk z Home Horizons, kwiecień 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-04-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Gdy wiedział tylko Bóg",
+      "title_clean": "Gdy wiedział tylko Bóg",
+      "page": 30,
+      "authors": [
+        "Sheila J. Petre"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "dziadkowie",
+        "choroba",
+        "modlitwa",
+        "śpiew"
+      ],
+      "notes": [
+        "przedruk z Partners, październik 2013"
+      ]
+    },
+    {
+      "id": "2015-04-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Karolek i piorun",
+      "title_clean": "Karolek i piorun",
+      "page": 32,
+      "authors": [
+        "R. Brubacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "Pismo Święte",
+        "pogoda",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "werset Ps 56,4",
+        "przedruk ze Story Mates, październik 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-04-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Po prostu bądź przyjacielem",
+      "title_clean": "Po prostu bądź przyjacielem",
+      "page": 33,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "żałoba",
+        "śmierć",
+        "współczucie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, styczeń 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-04-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Dobra odmiana (część 10)",
+      "title_clean": "Dobra odmiana",
+      "page": 35,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Zmiana na lepsze",
+        "original_title": "A Good Different",
+        "kind": "book",
+        "part": 10,
+        "chapter": 20,
+        "part_label": "część 10"
+      },
+      "tags": [
+        "małżeństwo",
+        "rodzina",
+        "odwaga",
+        "Kenia"
+      ],
+      "notes": [
+        "Fragment książki A Good Different",
+        "rozdziały 20–21",
+        "ciąg dalszy nastąpi",
+        "akcja: Kenia, Joyce i Musikali"
+      ]
+    },
+    {
+      "id": "2015-04-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Gdy spojrzę tylko na cudowny krzyż",
+      "title_clean": "Gdy spojrzę tylko na cudowny krzyż",
+      "page": 43,
+      "authors": [
+        "Isaac Watts"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "Jezus Chrystus",
+        "uwielbienie",
+        "poświęcenie",
+        "pokora"
+      ],
+      "notes": [
+        "Śpiewnik Pielgrzyma, pieśń nr 255"
+      ]
+    },
+    {
+      "id": "2015-04-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Dawajcie a będzie wam dane",
+      "title_clean": "Dawajcie, a będzie wam dane",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "ubóstwo",
+        "szafarstwo",
+        "pieniądze",
+        "błogosławieństwo"
+      ],
+      "notes": [
+        "zaczerpnięto z Sheer Off, dobro publiczne; From The Other Side of the Wall ©2001 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2015-04-04: seria „Rozważanie Listu do Filipian” bez numeru części; brak wcześniejszych odcinków w rejestrze, sprawdź powiązanie z innymi numerami 2015",
+    "2015-04-13: autor podpisany „Sarah Smith” (prawdziwe nazwisko Hesby Stretton); część 4 bez wcześniejszych odcinków w rejestrze",
+    "2015-04-21: brak podpisu autora; nota podaje tylko źródło Sheer Off / From The Other Side of the Wall"
+  ]
+}
