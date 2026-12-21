@@ -493,7 +493,7 @@
     "Brak autora: ramka bez podpisu: 2012-01-09",
     "Brak autora: opowiadanie bez podpisu (przedruk z Wee Lambs): 2012-01-16",
     "Autor podpisany tylko imieniem „Mary”: 2012-01-14",
-    "2012-01-07: seria z książki Cup & Cross (Kielich i krzyż), nowy cykl „Rozwój Braci Szwajcarskich” od części 1; w 2011-11-10 i 2011-12-08 ta sama książka zapisana jako seria „Pojawienie się Braci Szwajcarskich” bez original_title – do ujednolicenia",
+    "2012-01-07: seria „Rozwój Braci Szwajcarskich” (część 1) z książki Cup & Cross; konwencja z 2011: seria Cup & Cross nazwana tytułem rozdziału, original_title = null",
     "2012-01-08: seria „A jednak Biblia się nie myli”, część 2; część 1 w 2011-10-07",
     "Niepewna seria/forma: tekst z książki Daughters of Sarah oznaczony jako book_excerpt bez numeru części, jak w 2011-11-07: 2012-01-05",
     "Niepewna seria/forma: tekst z książki Sons of Abraham oznaczony jako book_excerpt bez numeru części, jak w 2011-10-06: 2012-01-06",

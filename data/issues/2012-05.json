@@ -434,8 +434,8 @@
     "2012-05-09: brak podpisu autora",
     "2012-05-17: brak podpisu autora; źródło: Quiet Hours in the Sanctuary",
     "2012-05-06: seria „Silne rodziny tworzą silne kościoły” (część 1), oznaczenie części tylko w nagłówku, nie w spisie",
-    "2012-05-07: przypisano do serii „Kielich i krzyż” (Cup & Cross) jak 2012-01; 2012-02 i 2012-03 tego samego autora i książki mają serię „Rozwój Braci Szwajcarskich” z original_title null – ujednolicić; tu „Część pierwsza” nowego tematu (Niderlandy)",
-    "2012-05-15: opowiadanie z They Would Not Be Silent z „ciąg dalszy nastąpi”; tytuł serii = tytuł odcinka, bo brak polskiego tytułu całości; wcześniejsze fragmenty tej książki (2012-03-17, 2012-04-15) mają series = null",
+    "2012-05-07: seria „Powstanie i rozwój niderlandzkiego anabaptyzmu” (część 1); konwencja z 2011: seria Cup & Cross nazwana tytułem rozdziału, original_title = null",
+    "2012-05-15: opowiadanie z They Would Not Be Silent z „ciąg dalszy nastąpi”; seria „Bierz ich, Ursul!”, original_title = null jak „Pusta kobieta” i „Listy z Syberii”, by nie łączyć różnych historii z antologii; kontynuacji nie ma w 2012-06 ani 2012-07",
     "2012-05-11: forma niepewna – wspomnienie bez dialogów, oznaczone jako story"
   ]
 }

@@ -467,7 +467,7 @@
   ],
   "warnings": [
     "2012-11-02: na końcu artykułu wstawka „Pamiętne kazanie…” z podpisem „—Pewien 51–letni ojciec”; autor = podpis przy tytule (Caleb E. Crider)",
-    "2012-11-07: rozdział książki Cup & Cross bez numeru części; series.part = null, sprawdzić łączenie z odcinkami „Kielich i krzyż” z 2012-01/05/07",
+    "2012-11-07: pojedynczy rozdział książki Cup & Cross bez numeru części; series = null",
     "2012-11-16: kolorowanka bez podpisu autora",
     "2012-11-17: odcinek zawiera rozdziały 9 i 10; chapter = 9"
   ]

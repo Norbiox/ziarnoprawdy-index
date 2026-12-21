@@ -469,7 +469,7 @@
   ],
   "warnings": [
     "2012-07-04: nagłówek „Fragment klasycznej książki Kena Hama – Why Won’t They Listen?”; autor Ken Ham z noty, brak podpisu; series = null, bo pojedynczy fragment (przedruk z Answers)",
-    "2012-07-08: „Część 1” rozdziału „Słowo Boże jest proste” z książki Cup & Cross (Michael S. Martin); 2012-01 ma już Kielich i krzyż część 1 – numeracja części dotyczy rozdziału, sprawdzić łączenie z odcinkami „Rozwój Braci Szwajcarskich” (original_title null)",
+    "2012-07-08: seria „Słowo Boże jest proste” (część 1) z książki Cup & Cross; konwencja z 2011: seria Cup & Cross nazwana tytułem rozdziału, original_title = null; część 2 mogła być w brakującym 2012-08",
     "2012-07-09: brak numeru lekcji; seria dopasowana po original_title S.A.L.T. Micro-Finance Solutions (2011-08)",
     "2012-07-12: forma article mimo kategorii Dla młodzieży; w tekście wstawiony krótki wiersz „Nad kartami świętej Księgi”",
     "2012-07-15: podpis „—E. Martin”, tylko inicjał imienia"

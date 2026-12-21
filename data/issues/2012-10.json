@@ -498,7 +498,7 @@
   ],
   "warnings": [
     "2012-10-08: brak podpisu autora",
-    "2012-10-09: brak podpisu autora; autor Michael S. Martin przyjęty z noty „Zaczerpnięto z książki Cup & Cross” (jak w 2012-01, 2012-05, 2012-07); brak numeru części",
+    "2012-10-09: brak podpisu autora; autor Michael S. Martin z noty „Zaczerpnięto z książki Cup & Cross”; pojedynczy rozdział bez numeru części, series = null",
     "2012-10-14: podpis „—John Hudson Tiner”, ale nota źródłowa wskazuje The Webster-Franklin Sixth Reader z 1878 r.; autor do sprawdzenia",
     "2012-10-16: brak widocznego podpisu; w warstwie tekstowej str. 33 jest ukryty podpis „—Charles Lowell” (jak w 2012-09); authors = []",
     "2012-10-18: odcinek zawiera rozdziały 7 i 8; chapter = 7",
