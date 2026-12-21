@@ -1,0 +1,474 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2014,
+    "month": 10,
+    "pages": 44,
+    "source_file": "2014_10.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1BO27JMRD3qpV7JgGcjxDPf3sQLO14sV2/view"
+    ],
+    "cover_highlights": [
+      "Z tym prawem można żyć",
+      "Jak motywować dzieci...",
+      "Droga do domu",
+      "Zacheusz i jabłka",
+      "Ulubione zajęcie taty"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2014-10-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Z tym prawem można żyć",
+      "title_clean": "Z tym prawem można żyć",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "prawo Boże",
+        "pokój",
+        "bezpieczeństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-10-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Boże królestwo pokoju (część 3)",
+      "title_clean": "Boże królestwo pokoju",
+      "page": 5,
+      "authors": [
+        "Dale Burkholder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Boże królestwo pokoju",
+        "original_title": "The Peaceable Kingdom of God",
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "bezbronność",
+        "wczesny Kościół",
+        "anabaptyści",
+        "Kościół a państwo",
+        "pokój"
+      ],
+      "notes": [
+        "podtytuł: W jaki sposób Kościół się broni?",
+        "fragment The Peaceable Kingdom of God, Grace Press"
+      ]
+    },
+    {
+      "id": "2014-10-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Atrybuty i natura prawdziwego Boga",
+      "title_clean": "Atrybuty i natura prawdziwego Boga",
+      "page": 8,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "świętość",
+        "Trójca",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "źródło: Bible Helps"
+      ]
+    },
+    {
+      "id": "2014-10-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Okno odpocznienia dla świętych",
+      "title_clean": "Okno odpocznienia dla świętych",
+      "page": 13,
+      "authors": [
+        "Gabriel Good"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpoczynek",
+        "posłuszeństwo",
+        "pokój",
+        "służba"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-10-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Jak motywować dzieci do czerpania radości z pracy",
+      "title_clean": "Jak motywować dzieci do czerpania radości z pracy",
+      "page": 14,
+      "authors": [
+        "James Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "praca",
+        "radość",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-10-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Dzielna kobieta",
+      "title_clean": "Dzielna kobieta",
+      "page": 16,
+      "authors": [
+        "David M. Fisher"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rola żony",
+        "dom",
+        "gospodarstwo domowe",
+        "mowa",
+        "małżeństwo"
+      ],
+      "notes": [
+        "rozważanie Prz 31,10–31",
+        "przedruk z Light of Life, tom 33 nr 1, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2014-10-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Mężowie, pilnujcie się w waszym duchu",
+      "title_clean": "Mężowie, pilnujcie się w waszym duchu",
+      "page": 18,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "wierność",
+        "czystość",
+        "zaufanie"
+      ],
+      "notes": [
+        "przedruk z Calvary Messenger"
+      ]
+    },
+    {
+      "id": "2014-10-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Droga do domu (część 1)",
+      "title_clean": "Droga do domu",
+      "page": 20,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wybór Konrada",
+        "original_title": "Konrad's Choice",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część 1"
+      },
+      "tags": [
+        "prześladowanie",
+        "anabaptyści",
+        "rodzina",
+        "historia Kościoła",
+        "zaufanie"
+      ],
+      "notes": [
+        "akcja: Szwajcaria, Eggiwyl, 1671; rodzina Schenk",
+        "fragment Konrad's Choice, Eastern Mennonite Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2014-10-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Wydawanie pieniędzy",
+      "title_clean": "Wydawanie pieniędzy",
+      "page": 23,
+      "authors": [
+        "Glenn E. Auker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "zadowolenie",
+        "szafarstwo",
+        "oszczędność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-10-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Praca rzetelna albo żadna",
+      "title_clean": "Praca rzetelna albo żadna",
+      "page": 25,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "praca",
+        "uczciwość",
+        "odpowiedzialność",
+        "świadectwo"
+      ],
+      "notes": [
+        "przedruk z Blackboard Bulletin, październik 2011, Pathway Publishers"
+      ]
+    },
+    {
+      "id": "2014-10-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Zacheusz i jabłka",
+      "title_clean": "Zacheusz i jabłka",
+      "page": 26,
+      "authors": [
+        "Danette Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "uczciwość",
+        "kradzież",
+        "Zacheusz"
+      ],
+      "notes": [
+        "przedruk z Companions, listopad 2010, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2014-10-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Co takiego jest w imieniu?",
+      "title_clean": "Co takiego jest w imieniu?",
+      "page": 27,
+      "authors": [
+        "Neoma Foreman"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "imię",
+        "Ozeasz",
+        "szkoła",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Partners, kwiecień 2012, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2014-10-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Czy jesteś „niższym światłem”?",
+      "title_clean": "Czy jesteś „niższym światłem”?",
+      "page": 29,
+      "title_variants": [
+        "Czy jesteś „Niższym światłem”?"
+      ],
+      "authors": [
+        "E. Lamar Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "światłość",
+        "wpływ",
+        "śpiew"
+      ],
+      "notes": [
+        "nawiązanie do pieśni Philipa P. Blissa „Let the Lower Lights Be Burning”"
+      ]
+    },
+    {
+      "id": "2014-10-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Szkolne spodnie wujka Janka",
+      "title_clean": "Szkolne spodnie wujka Janka",
+      "page": 30,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "ubóstwo",
+        "wdzięczność",
+        "starość",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 31 nr 4, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2014-10-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Ulubione zajęcie taty",
+      "title_clean": "Ulubione zajęcie taty",
+      "page": 32,
+      "authors": [
+        "Naomi Wiederkehr"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "miłość",
+        "Bóg",
+        "ogród"
+      ],
+      "notes": [
+        "przedruk z Story Mates, czerwiec 2012, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2014-10-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Kto wyższy?",
+      "title_clean": "Kto wyższy?",
+      "page": 32,
+      "authors": [
+        "L. G. S."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "zwierzęta",
+        "pycha",
+        "pokora"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, luty 2012, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2014-10-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Dobra odmiana (część 4)",
+      "title_clean": "Dobra odmiana",
+      "page": 34,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Zmiana na lepsze",
+        "original_title": "A Good Different",
+        "kind": "book",
+        "part": 4,
+        "chapter": 8,
+        "part_label": "część 4"
+      },
+      "tags": [
+        "ubóstwo",
+        "młodość",
+        "macierzyństwo",
+        "cierpienie",
+        "misja"
+      ],
+      "notes": [
+        "rozdziały 8–9",
+        "akcja: Kenia",
+        "fragment A Good Different, ©2011 TGS International",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2014-10-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Taki dzień",
+      "title_clean": "Taki dzień",
+      "page": 43,
+      "authors": [
+        "Wacław Pomorski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "ewangelizacja",
+        "odwaga",
+        "milczenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-10-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Czy powinienem umiłować swoje życie...?",
+      "title_clean": "Czy powinienem umiłować swoje życie...?",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "anabaptyści",
+        "młodość",
+        "niebo"
+      ],
+      "notes": [
+        "słowa czternastoletniego chłopca przed męczeńską śmiercią w 1529 roku",
+        "źródło: Martyrs' Mirror"
+      ]
+    }
+  ],
+  "warnings": [
+    "2014-10-02: nagłówek artykułu na str. 5 drukuje „Część 1”, spis treści „część 3”; przyjęto część 3 (poprzednie odcinki: 2014-08 część 1, 2014-09 część 2)",
+    "2014-10-07: brak podpisu autora",
+    "2014-10-10: brak podpisu autora; forma story (anegdota z dialogami) – do potwierdzenia",
+    "2014-10-14: brak podpisu autora",
+    "2014-10-08: odcinek przypisany do serii „Wybór Konrada” (Konrad's Choice, jak 2014-01-09 „Wybrany na żołnierza”); „Droga do domu” to nowa opowieść z tej książki, numeracja części dotyczy tej opowieści",
+    "2014-10-17: polski tytuł w spisie „Dobra odmiana”, tytuł serii „Zmiana na lepsze” zgodnie z rejestrem (A Good Different)",
+    "2014-10-19: autor to anonimowy czternastoletni męczennik, źródło Martyrs' Mirror – authors puste"
+  ]
+}

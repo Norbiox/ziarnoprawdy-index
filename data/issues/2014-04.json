@@ -1,0 +1,544 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2014,
+    "month": 4,
+    "pages": 44,
+    "source_file": "2014_04.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1fwh4pVdrTsvMYbc_CyxmMoEbjMpSleE0/view"
+    ],
+    "cover_highlights": [
+      "Chrystus zwycięzca!",
+      "Przywództwo przez przykład",
+      "Halo, to ja krtań Janki",
+      "Piewca głębin",
+      "Pusty fotel"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2014-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Chrystus zwycięzca!",
+      "title_clean": "Chrystus zwycięzca!",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "zwycięstwo",
+        "Wielkanoc",
+        "krzyż",
+        "zmartwychwstanie"
+      ],
+      "notes": [
+        "wjazd Jezusa do Jerozolimy na oślicy, okrzyki „hosanna”"
+      ]
+    },
+    {
+      "id": "2014-04-02",
+      "order": 2,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Blisko Jezusa",
+      "title_clean": "Blisko Jezusa",
+      "page": 4,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "uczniostwo",
+        "rozmyślanie",
+        "samotność"
+      ],
+      "notes": [
+        "krótki tekst, domena publiczna"
+      ]
+    },
+    {
+      "id": "2014-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Niesprzeciwianie się złu",
+      "title_clean": "Niesprzeciwianie się złu",
+      "page": 5,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "bezbronność",
+        "Kościół a państwo",
+        "przebaczenie",
+        "męczeństwo",
+        "anabaptyści"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium",
+        "przykład Dirka Willemsa (1569)",
+        "przedruk z Instructions for Christian Living and Church Membership (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2014-04-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Przywództwo poprzez przykład",
+      "title_clean": "Przywództwo poprzez przykład",
+      "title_variants": [
+        "Przywództwo przez przykład"
+      ],
+      "page": 8,
+      "authors": [
+        "Orville Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przywództwo",
+        "wpływ",
+        "rodzina",
+        "zaufanie",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, lipiec 2012"
+      ]
+    },
+    {
+      "id": "2014-04-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Czuwajcie!",
+      "title_clean": "Czuwajcie!",
+      "page": 11,
+      "authors": [
+        "Anthony C. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "powtórne przyjście Chrystusa",
+        "sąd",
+        "świadectwo",
+        "wieczność"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 28 nr 1"
+      ]
+    },
+    {
+      "id": "2014-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Pracujemy na to, czego chcemy",
+      "title_clean": "Pracujemy na to, czego chcemy",
+      "page": 12,
+      "authors": [
+        "Lester E. Showalter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "edukacja",
+        "służba",
+        "praca",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, luty 2012"
+      ]
+    },
+    {
+      "id": "2014-04-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Problem bliźniaczek",
+      "title_clean": "Problem bliźniaczek",
+      "page": 15,
+      "authors": [
+        "Heidi"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szkoła",
+        "Pismo Święte",
+        "narzekanie",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "bliźniaczki uczą się wersetów na pamięć",
+        "przedruk z The Christian Pathway, październik 2011"
+      ]
+    },
+    {
+      "id": "2014-04-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Wyznanie",
+      "title_clean": "Wyznanie",
+      "page": 16,
+      "authors": [
+        "P.H.N."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "przebaczenie",
+        "wychowanie dzieci",
+        "bunt",
+        "szkoła"
+      ],
+      "notes": [
+        "były uczeń wyznaje nauczycielowi dawną nienawiść",
+        "ciąg dalszy na str. 22",
+        "przedruk z The Christian Example, lipiec 2011"
+      ]
+    },
+    {
+      "id": "2014-04-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Huteryci (część 4)",
+      "title_clean": "Huteryci",
+      "page": 19,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Huteryci",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 4,
+        "chapter": null,
+        "part_label": "część 4"
+      },
+      "tags": [
+        "huteryci",
+        "anabaptyści",
+        "historia Kościoła",
+        "edukacja",
+        "zdrowie"
+      ],
+      "notes": [
+        "okres pokoju (złota era) 1554–1595, szkoły i lekarze huteryccy",
+        "przedruk z Cup & Cross: An Introduction to Anabaptist History (Rod and Staff Publishers)",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2014-04-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Halo, to ja, krtań Janki",
+      "title_clean": "Halo, to ja, krtań Janki",
+      "title_variants": [
+        "Halo, to ja krtań Janki"
+      ],
+      "page": 23,
+      "authors": [
+        "Charlotte Eby"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "mowa",
+        "zdrowie",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2014-04-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Piewca głębiny",
+      "title_clean": "Piewca głębiny",
+      "title_variants": [
+        "Piewca głębin"
+      ],
+      "page": 24,
+      "authors": [
+        "Sonia A. Randall"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "śpiew",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": [
+        "o śpiewie humbaków",
+        "przedruk z Nature Friend Magazine"
+      ]
+    },
+    {
+      "id": "2014-04-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Pusty fotel",
+      "title_clean": "Pusty fotel",
+      "page": 26,
+      "authors": [
+        "Laura Smucker"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "żałoba",
+        "śmierć",
+        "choroba",
+        "rodzina",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "dziewczynka traci matkę chorą na raka",
+        "przedruk z Partners, kwiecień 2012"
+      ]
+    },
+    {
+      "id": "2014-04-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Uwięzieni!",
+      "title_clean": "Uwięzieni!",
+      "page": 30,
+      "authors": [
+        "Ollie Ann Porche Voelker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "o toku białogrzbietym zamurowującym się w dziupli",
+        "przedruk z Nature Friend Magazine"
+      ]
+    },
+    {
+      "id": "2014-04-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Bogaty młodzieniec",
+      "title_clean": "Bogaty młodzieniec",
+      "page": 32,
+      "authors": [
+        "J. F. Willing"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "uczniostwo",
+        "egoizm",
+        "młodość",
+        "poświęcenie"
+      ],
+      "notes": [
+        "przedruk z From Fifteen To Twenty Five, domena publiczna"
+      ]
+    },
+    {
+      "id": "2014-04-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Nasze wspaniałe ciało",
+      "title_clean": "Nasze wspaniałe ciało",
+      "page": 33,
+      "authors": [
+        "Al Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "Kościół",
+        "służba",
+        "jedność",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, sierpień 2012"
+      ]
+    },
+    {
+      "id": "2014-04-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Dzieci w Biblii",
+      "title_clean": "Dzieci w Biblii",
+      "page": 34,
+      "authors": [
+        "Shirley Pope Waite"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dzieciństwo",
+        "postać biblijna",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "łamigłówka: połącz dziecko z wydarzeniem"
+      ]
+    },
+    {
+      "id": "2014-04-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Natan opowiada różne historie",
+      "title_clean": "Natan opowiada różne historie",
+      "page": 34,
+      "authors": [
+        "Norma Plank"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "akceptacja siebie",
+        "zadowolenie",
+        "zwierzęta",
+        "starość",
+        "zachęta"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, czerwiec 2012"
+      ]
+    },
+    {
+      "id": "2014-04-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Święto Wniebowstąpienia",
+      "title_clean": "Święto Wniebowstąpienia",
+      "page": 36,
+      "authors": [
+        "Martha Kauffman Weaver"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Wniebowstąpienie",
+        "powtórne przyjście Chrystusa",
+        "Jezus Chrystus",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, maj 2010"
+      ]
+    },
+    {
+      "id": "2014-04-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Rozkochani w prawdzie (część 6)",
+      "title_clean": "Rozkochani w prawdzie",
+      "page": 37,
+      "authors": [
+        "Naomi Rosenberry"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozkochani w prawdzie",
+        "original_title": "Lovers of the Truth",
+        "kind": "book",
+        "part": 6,
+        "chapter": 15,
+        "part_label": "część 6"
+      },
+      "tags": [
+        "anabaptyści",
+        "niewolnictwo",
+        "Kościół",
+        "jedność",
+        "prześladowanie"
+      ],
+      "notes": [
+        "rozdziały 15 „Kościół Boży”, 16 „Joaniusz planuje podróż” i 17 „Stefan pisze list”",
+        "akcja: Tesalonika, bracia greccy planują podróż na Morawy",
+        "Fragment książki Lovers of The Truth (Eastern Mennonite Publications)",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2014-04-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Wezwanie do pokuty",
+      "title_clean": "Wezwanie do pokuty",
+      "page": 43,
+      "authors": [
+        "Agnieszka Szczepanik"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "grzech",
+        "sąd",
+        "krzyż",
+        "przebaczenie"
+      ],
+      "notes": [
+        "podtytuł: wg proroka Amosa (5 r.)"
+      ]
+    },
+    {
+      "id": "2014-04-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Naśladowanie Chrystusa",
+      "title_clean": "Naśladowanie Chrystusa",
+      "page": 44,
+      "authors": [
+        "John Coblentz"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "uczniostwo",
+        "cierpienie",
+        "prześladowanie",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z The Upward Call (Christian Light Publications)"
+      ]
+    }
+  ],
+  "warnings": [
+    "Plik 2014_04.pdf w Drive przekracza 10 MB limitu pobierania konektora; PDF nie został pobrany, tekst odczytano przez read_file_content (bez obrazów stron). Numery stron wzięte ze spisu i stopek „N Ziarno Prawdy • kwiecień 2014”; nie dało się sprawdzić, czy indeks strony PDF równa się numerowi drukowanemu (#page=N).",
+    "Autor nieustalony: 2014-04-02 (domena publiczna, bez podpisu), 2014-04-03 (przedruk z Instructions for Christian Living)",
+    "Przypisanie podpisów na str. 34 niepewne (kolumny przemieszane w tekście): „Norma Plank” → 2014-04-17, „Shirley Pope Waite” → 2014-04-16",
+    "Podpis „—Heidi” stoi w tekście między końcem 2014-04-07 a początkiem 2014-04-08; przypisany do 2014-04-07",
+    "Autorstwo wiersza niepewne: pod 2014-04-20 stoi „Agnieszka Szczepanik Wykorzystano za pozwoleniem” bez myślnika",
+    "Rozdział 2014-04-19: pole chapter = 15, odcinek obejmuje rozdziały 15–17"
+  ]
+}
