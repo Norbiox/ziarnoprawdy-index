@@ -1,0 +1,492 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 289,
+    "year": 2019,
+    "month": 1,
+    "pages": 36,
+    "source_file": "289January2019.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1Q1qna8a9BmjJggLqohOZeK_iUV0gZq4i/view"
+    ],
+    "cover_highlights": [
+      "Dążenie do celu",
+      "Życie wieczne",
+      "Przed nami kolejny rok",
+      "Historia naszego kalendarza",
+      "Nie przeklinaj króla",
+      "Sto procent"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2019-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Dążenie do celu",
+      "title_clean": "Dążenie do celu",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cel życia",
+        "wytrwałość",
+        "Nowy Rok",
+        "wiara",
+        "uczniostwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2019-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Życie wieczne",
+      "title_clean": "Życie wieczne",
+      "page": 5,
+      "authors": [
+        "Dennis H. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wieczność",
+        "zbawienie",
+        "nawrócenie",
+        "wiara",
+        "piekło"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, marzec 2017"
+      ]
+    },
+    {
+      "id": "2019-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Całkowite poświęcenie",
+      "title_clean": "Całkowite poświęcenie",
+      "page": 6,
+      "authors": [
+        "J. D. M."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "poświęcenie",
+        "Nowy Rok",
+        "zwycięstwo",
+        "wiara",
+        "Duch Święty"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, luty 2017"
+      ]
+    },
+    {
+      "id": "2019-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Czy jesteś ozdobą nauki Boga?",
+      "title_clean": "Czy jesteś ozdobą nauki Boga?",
+      "page": 7,
+      "authors": [
+        "Paul Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "łaska",
+        "posłuszeństwo",
+        "postać biblijna",
+        "rola żony"
+      ],
+      "notes": [
+        "fragment kazania",
+        "przedruk z The Timely Truth, listopad 2016"
+      ]
+    },
+    {
+      "id": "2019-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Skuteczny wpływ rodziców",
+      "title_clean": "Skuteczny wpływ rodziców",
+      "page": 12,
+      "authors": [
+        "Isaac Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "małżeństwo",
+        "wpływ",
+        "bojaźń Boża",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 35, nr 2"
+      ]
+    },
+    {
+      "id": "2019-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Przed nami kolejny rok",
+      "title_clean": "Przed nami kolejny rok",
+      "page": 13,
+      "authors": [
+        "Laurence Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Rok",
+        "wychowanie dzieci",
+        "czas",
+        "zadowolenie",
+        "dom"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2013"
+      ]
+    },
+    {
+      "id": "2019-01-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Porady dla młodych",
+      "title_clean": "Porady dla młodych",
+      "page": 14,
+      "authors": [
+        "Paul M. Landis"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "wychowanie dzieci",
+        "mądrość",
+        "słuchanie",
+        "małżeństwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, kwiecień 2016"
+      ]
+    },
+    {
+      "id": "2019-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Historia naszego kalendarza",
+      "title_clean": "Historia naszego kalendarza",
+      "page": 15,
+      "authors": [
+        "Jonathan Good"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kalendarz",
+        "czas",
+        "historia",
+        "astronomia"
+      ],
+      "notes": [
+        "kalendarz juliański i gregoriański",
+        "przedruk z Home Horizons, sierpień 2016"
+      ]
+    },
+    {
+      "id": "2019-01-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wartość poznawania historii",
+      "title_clean": "Wartość poznawania historii",
+      "page": 16,
+      "authors": [
+        "P.N.K."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "historia",
+        "czas",
+        "Pismo Święte",
+        "wieczność",
+        "Menno Simons"
+      ],
+      "notes": [
+        "przedruk z The Literature Lamplighter"
+      ]
+    },
+    {
+      "id": "2019-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Co ilustruje bydło?",
+      "title_clean": "Co ilustruje bydło?",
+      "page": 18,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "Pismo Święte",
+        "zadowolenie",
+        "bliźni",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z Companions, luty 2016"
+      ]
+    },
+    {
+      "id": "2019-01-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Więcej lekcji od bydła",
+      "title_clean": "Więcej lekcji od bydła",
+      "page": 19,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "bałwochwalstwo",
+        "poświęcenie",
+        "miłość",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "prawdziwa historia farmera z Walii uratowanego przez krowy",
+        "przedruk z Companions, luty 2016"
+      ]
+    },
+    {
+      "id": "2019-01-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Bezpieczeństwo - wybór stylu życia",
+      "title_clean": "Bezpieczeństwo – wybór stylu życia",
+      "page": 21,
+      "authors": [
+        "Luke Shertzer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "porządek",
+        "niedbalstwo",
+        "praca",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, luty 2005"
+      ]
+    },
+    {
+      "id": "2019-01-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Peor—góra widzenia",
+      "title_clean": "Peor – góra widzenia",
+      "page": 22,
+      "authors": [
+        "Glen Ray Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "odłączenie od świata",
+        "Kościół",
+        "przywództwo",
+        "Bileam"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, grudzień 2015"
+      ]
+    },
+    {
+      "id": "2019-01-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Lewi—„Kto jest za Panem?”",
+      "title_clean": "Lewi – „Kto jest za Panem?”",
+      "page": 23,
+      "authors": [
+        "Allen Brubaker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "Lewi",
+        "bałwochwalstwo",
+        "świętość",
+        "oczyszczenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2016"
+      ]
+    },
+    {
+      "id": "2019-01-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Nie przeklinaj króla",
+      "title_clean": "Nie przeklinaj króla",
+      "page": 24,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "władza",
+        "Kościół a państwo",
+        "szacunek",
+        "uległość",
+        "mowa"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, styczeń 2016"
+      ]
+    },
+    {
+      "id": "2019-01-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Sto procent",
+      "title_clean": "Sto procent",
+      "page": 26,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szkoła",
+        "pokora",
+        "talenty",
+        "przyjaźń",
+        "akceptacja siebie"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, październik 2016"
+      ]
+    },
+    {
+      "id": "2019-01-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Asia gotuje",
+      "title_clean": "Asia gotuje",
+      "page": 28,
+      "authors": [
+        "Karla Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "gospodarstwo domowe",
+        "służba",
+        "rodzina",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, kwiecień 2016"
+      ]
+    },
+    {
+      "id": "2019-01-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Wiatr pośród palm (część pierwsza)",
+      "title_clean": "Wiatr pośród palm",
+      "page": 30,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wiatr pośród palm",
+        "original_title": "Wind in the Cohunes",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "Belize",
+        "misja",
+        "Indianie",
+        "rodzina",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "wstęp oraz rozdziały 1–2",
+        "akcja: wioska Red Bank w Belize, Indianie Kekchi"
+      ]
+    },
+    {
+      "id": "2019-01-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Kolejny rok dla Ciebie",
+      "title_clean": "Kolejny rok dla Ciebie",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Nowy Rok",
+        "poświęcenie",
+        "służba",
+        "wierność"
+      ],
+      "notes": [
+        "źródło: Wiersze Brzasku nr 4"
+      ]
+    },
+    {
+      "id": "2019-01-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Dobroć Jezusa",
+      "title_clean": "Dobroć Jezusa",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "świętość",
+        "świadectwo",
+        "krzyż"
+      ],
+      "notes": [
+        "przedruk z A Commentary on the Whole Bible"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak numeru 289 (styczeń 2019) w archiwum PDF na ziarnoprawdy.pl – urls zawiera tylko link do Drive, bez thumbnail_url",
+    "Nowy tag: „Belize” (2019-01-18)",
+    "2019-01-04: autor z podpisu „fragment kazania Paula Horsta” – wpisano Paul Horst",
+    "2019-01-16: brak podpisu autora",
+    "2019-01-19: brak podpisu autora (źródło: Wiersze Brzasku nr 4)",
+    "2019-01-20: brak podpisu autora (zaczerpnięto z A Commentary on the Whole Bible)",
+    "2019-01-18: nowa seria „Wiatr pośród palm” (Wind in the Cohunes), brak wcześniejszych odcinków w data/issues/; odcinek obejmuje wstęp i rozdziały 1–2, chapter = null"
+  ]
+}

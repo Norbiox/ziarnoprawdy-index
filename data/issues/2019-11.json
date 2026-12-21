@@ -1,0 +1,504 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 299,
+    "year": 2019,
+    "month": 11,
+    "pages": 36,
+    "source_file": "299November2019.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/299November2019.pdf",
+      "https://drive.google.com/file/d/19-yB4KD1mvQ8A-wY94VhjseJbyPJvOr5/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/299November2019-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Czystego serca",
+      "Bezinteresowna miłość",
+      "Realistyczne oczekiwania",
+      "Dziękczynienie jest właściwe",
+      "Gdy młodzi budzą wiarę w innych",
+      "Boży plan"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2019-11-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Czystego serca",
+      "title_clean": "Czystego serca",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "serce",
+        "czystość",
+        "oczyszczenie",
+        "świętość",
+        "Kazanie na Górze"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2019-11-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Kaznodzieja a krytyka",
+      "title_clean": "Kaznodzieja a krytyka",
+      "page": 5,
+      "authors": [
+        "John D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krytyka",
+        "kazanie",
+        "przywództwo",
+        "Kościół",
+        "pokora"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, styczeń 2018"
+      ]
+    },
+    {
+      "id": "2019-11-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Bóg cię kocha, przyjacielu!",
+      "title_clean": "Bóg cię kocha, przyjacielu!",
+      "page": 7,
+      "authors": [
+        "Robert McDowell"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "zbawienie",
+        "krzyż",
+        "łaska",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 37 nr 4, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2019-11-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Rozmowa twarzą w twarz",
+      "title_clean": "Rozmowa twarzą w twarz",
+      "page": 8,
+      "authors": [
+        "Steve L. Hershberger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "komunikacja",
+        "technologia",
+        "relacje",
+        "społeczność"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 14",
+        "przedruk z The Christian Contender, sierpień 2017"
+      ]
+    },
+    {
+      "id": "2019-11-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Bezinteresowna miłość",
+      "title_clean": "Bezinteresowna miłość",
+      "page": 9,
+      "authors": [
+        "John D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "egoizm",
+        "rodzina",
+        "małżeństwo",
+        "owoc Ducha"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 37 nr 3, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2019-11-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "„Prawie jak twój ojciec”",
+      "title_clean": "„Prawie jak twój ojciec”",
+      "page": 10,
+      "authors": [
+        "Delmer Leinbach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "charakter",
+        "Bóg",
+        "miłosierdzie",
+        "świadectwo",
+        "uprzejmość"
+      ],
+      "notes": [
+        "podobieństwo dzieci Bożych do Ojca niebieskiego",
+        "przedruk z Home Horizons, październik 2017"
+      ]
+    },
+    {
+      "id": "2019-11-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Akceptacja Allena",
+      "title_clean": "Akceptacja Allena",
+      "page": 11,
+      "authors": [
+        "Ellen Steinhaur"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "modlitwa",
+        "rola męża",
+        "akceptacja",
+        "krytyka"
+      ],
+      "notes": [
+        "rodzinna modlitwa; żona uczy się doceniać męża",
+        "przedruk z Companions, czerwiec 2017"
+      ]
+    },
+    {
+      "id": "2019-11-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "„Oto dzieci są dziedzictwem Pana”",
+      "title_clean": "„Oto dzieci są dziedzictwem Pana”",
+      "page": 13,
+      "authors": [
+        "Darrel Ebersole"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "dziedzictwo",
+        "rodzina",
+        "błogosławieństwo",
+        "imię"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, październik 2017"
+      ]
+    },
+    {
+      "id": "2019-11-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wierność braterska (część trzecia)",
+      "title_clean": "Wierność braterska",
+      "page": 15,
+      "authors": [
+        "Jakob Hutter"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wierność braterska",
+        "original_title": "Brotherly Faithfulness",
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "prześladowanie",
+        "huteryci",
+        "anabaptyści",
+        "wierność",
+        "nadzieja"
+      ],
+      "notes": [
+        "podtytuł: Listy z czasów prześladowań",
+        "List III, Auspitz na Morawach 1534, do uwięzionych w Hohenwart",
+        "Zaczerpnięto z Brotherly Faithfulness © 1979 Plough Publishing House"
+      ]
+    },
+    {
+      "id": "2019-11-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "David Livingstone",
+      "title_clean": "David Livingstone",
+      "page": 17,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "David Livingstone",
+        "pokój",
+        "misjonarze",
+        "łagodność",
+        "niewolnictwo"
+      ],
+      "notes": [
+        "tekst: Jakuba 3,12-18",
+        "przedruk z Daily Truth for Godly Youth ©2006 Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2019-11-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Realistyczne oczekiwania",
+      "title_clean": "Realistyczne oczekiwania",
+      "page": 18,
+      "authors": [
+        "Caleb E. Crider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "relacje",
+        "cierpliwość",
+        "wytrwałość"
+      ],
+      "notes": [
+        "relacje ze współpracownikami",
+        "Zaczerpnięto z Getting Along at Work ©2016 Carlisle Press"
+      ]
+    },
+    {
+      "id": "2019-11-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Dziękczynienie jest właściwe",
+      "title_clean": "Dziękczynienie jest właściwe",
+      "page": 21,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "błogosławieństwo",
+        "zdrowie",
+        "uwielbienie"
+      ],
+      "notes": [
+        "przedruk z Companions, listopad 2016"
+      ]
+    },
+    {
+      "id": "2019-11-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Rut – dobry wpływ gorliwości",
+      "title_clean": "Rut – dobry wpływ gorliwości",
+      "page": 22,
+      "authors": [
+        "Gary Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Rut",
+        "gorliwość",
+        "wierność",
+        "służba",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2017"
+      ]
+    },
+    {
+      "id": "2019-11-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Gdy młodzi budzą wiarę w innych",
+      "title_clean": "Gdy młodzi budzą wiarę w innych",
+      "page": 24,
+      "authors": [
+        "Ethan Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wpływ",
+        "młodość",
+        "przebudzenie",
+        "przyjaźń",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2017, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2019-11-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Siła przyjaźni",
+      "title_clean": "Siła przyjaźni",
+      "page": 25,
+      "authors": [
+        "Robert Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "Jonatan",
+        "Dawid",
+        "pokora",
+        "wiara"
+      ],
+      "notes": [
+        "przedruk z Companions, czerwiec 2017"
+      ]
+    },
+    {
+      "id": "2019-11-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Boży plan",
+      "title_clean": "Boży plan",
+      "page": 26,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "Boża opatrzność",
+        "dziadkowie",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, listopad 2017"
+      ]
+    },
+    {
+      "id": "2019-11-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Spalone rękawiczki",
+      "title_clean": "Spalone rękawiczki",
+      "page": 27,
+      "authors": [
+        "C. M."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "niedbalstwo",
+        "odpowiedzialność",
+        "zadowolenie",
+        "ojcostwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, luty 2017"
+      ]
+    },
+    {
+      "id": "2019-11-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Wiatr pośród palm (część jedenasta)",
+      "title_clean": "Wiatr pośród palm",
+      "page": 29,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wiatr pośród palm",
+        "original_title": "Wind in the Cohunes",
+        "kind": "book",
+        "part": 11,
+        "chapter": 21,
+        "part_label": "część jedenasta"
+      },
+      "tags": [
+        "Kościół",
+        "kazanie",
+        "choroba",
+        "rodzina",
+        "Belize"
+      ],
+      "notes": [
+        "rozdziały 21 (Obłok świadków) i 22",
+        "szkoła biblijna w Mafredi, choroba Rosity",
+        "Zaczerpnięto z książki Wind in the Cohunes © Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2019-11-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Cudnego mi Zbawcę Bóg dał",
+      "title_clean": "Cudnego mi Zbawcę Bóg dał",
+      "page": 35,
+      "authors": [
+        "Fanny Crosby"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "Boża opatrzność",
+        "uwielbienie",
+        "radość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2019-11-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Zwyciężanie dobrem",
+      "title_clean": "Zwyciężanie dobrem",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość do wroga",
+        "przebaczenie",
+        "pokój",
+        "zgorzknienie",
+        "bezbronność"
+      ],
+      "notes": [
+        "From When Others Make Your Life Difficult © 2014 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2019-11-09: seria „Wierność braterska” (Brotherly Faithfulness, listy Jakoba Huttera) bez dopasowania w rejestrze; części pierwsza i druga prawdopodobnie w 2019-09 i 2019-10; forma book_excerpt niepewna",
+    "2019-11-20: brak podpisu autora; tekst z książki When Others Make Your Life Difficult (w 2019-08-21 autor Daniel E. Miller), authors puste",
+    "2019-11-07: forma story niepewna – narracja w pierwszej osobie z dialogami, możliwe świadectwo (article)",
+    "2019-11-11: tekst z książki Getting Along at Work potraktowany jako samodzielny artykuł bez serii"
+  ]
+}
