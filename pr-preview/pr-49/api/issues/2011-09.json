@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2011,
+    "month": 9,
+    "pages": 44,
+    "source_file": "2011_09.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1pZlwajaOKvxDVH-txc-doqb2hr1yNx5-/view"
+    ],
+    "cover_highlights": [
+      "Najtrudniejsze zadanie chrześcijanina",
+      "Biblijna perspektywa na pracę",
+      "Anatomia huraganu",
+      "Razowy chleb",
+      "Piegusek i Kaylee"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2011-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Najtrudniejsze zadanie chrześcijanina",
+      "title_clean": "Najtrudniejsze zadanie chrześcijanina",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "poświęcenie",
+        "wiara",
+        "odłączenie od świata",
+        "pokuta",
+        "Kościół"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 15"
+      ]
+    },
+    {
+      "id": "2011-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Prawdziwa uległość i porozumienie",
+      "title_clean": "Prawdziwa uległość i porozumienie",
+      "page": 5,
+      "authors": [
+        "Ronald Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uległość",
+        "posłuszeństwo",
+        "jedność",
+        "relacje",
+        "Kościół"
+      ],
+      "notes": [
+        "z The Christian Contender, kwiecień 2010 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2011-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Biblijna perspektywa na pracę",
+      "title_clean": "Biblijna perspektywa na pracę",
+      "page": 6,
+      "authors": [
+        "Kevin Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "odpoczynek",
+        "lenistwo",
+        "szafarstwo",
+        "pieniądze"
+      ],
+      "notes": [
+        "z The Christian Contender, kwiecień 2010 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2011-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Oto dobra nowina",
+      "title_clean": "Oto dobra nowina",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "grzech",
+        "Jezus Chrystus",
+        "krzyż",
+        "wiara"
+      ],
+      "notes": [
+        "z Creation 24(2), marzec–maj 2002 (Creation Ministries International)"
+      ]
+    },
+    {
+      "id": "2011-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Krytyka",
+      "title_clean": "Krytyka",
+      "page": 11,
+      "authors": [
+        "Genevieve M. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Córki Sary",
+        "original_title": "Daughters of Sarah",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "krytyka",
+        "małżeństwo",
+        "rola żony",
+        "miłość",
+        "myśli"
+      ],
+      "notes": [
+        "fragment książki Daughters of Sarah, ©1991 Brentwood Christian Press",
+        "napisany dla kobiet przez kobietę"
+      ]
+    },
+    {
+      "id": "2011-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Bunt",
+      "title_clean": "Bunt",
+      "page": 12,
+      "authors": [
+        "Walter F. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Synowie Abrahama",
+        "original_title": "Sons of Abraham",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "bunt",
+        "posłuszeństwo",
+        "rola męża",
+        "rodzina",
+        "grzech"
+      ],
+      "notes": [
+        "fragment książki Sons of Abraham, ©1998 Brentwood Christian Press"
+      ]
+    },
+    {
+      "id": "2011-09-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Pełne ręce roboty",
+      "title_clean": "Pełne ręce roboty",
+      "page": 14,
+      "authors": [
+        "Eileen Ehst"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "wdzięczność",
+        "zachęta",
+        "rodzina",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-09-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Początek reformy Kościoła w Szwajcarii (Część trzecia)",
+      "title_clean": "Początek reformy Kościoła w Szwajcarii",
+      "page": 16,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Początek reformy Kościoła w Szwajcarii",
+        "original_title": null,
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "Część trzecia"
+      },
+      "tags": [
+        "reformacja",
+        "anabaptyści",
+        "historia Kościoła",
+        "chrzest",
+        "Ulrich Zwingli"
+      ],
+      "notes": [
+        "z książki Cup & Cross (Kielich i krzyż), Rod and Staff Publishers",
+        "Zurych 1523–1524: Zwingli, Konrad Grebel, Feliks Mantz, spór o chrzest niemowląt"
+      ]
+    },
+    {
+      "id": "2011-09-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Niesamowite ludzkie ciało",
+      "title_clean": "Niesamowite ludzkie ciało",
+      "page": 22,
+      "authors": [
+        "M. K. Larson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "Bóg",
+        "dzieciństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-09-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Anatomia huraganu",
+      "title_clean": "Anatomia huraganu",
+      "page": 24,
+      "authors": [
+        "Carol Kelly"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pogoda",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "z Nature Friend, październik 2007"
+      ]
+    },
+    {
+      "id": "2011-09-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Arktyczne chrząszcze",
+      "title_clean": "Arktyczne chrząszcze",
+      "page": 25,
+      "authors": [
+        "Luann Wiedeman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": [
+        "z Nature Friend Magazine, marzec 2007"
+      ]
+    },
+    {
+      "id": "2011-09-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Razowy chleb",
+      "title_clean": "Razowy chleb",
+      "page": 26,
+      "authors": [
+        "Darletta F Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "współczucie",
+        "służba",
+        "żałoba",
+        "akceptacja siebie",
+        "przyjaźń"
+      ],
+      "notes": [
+        "dwie równoległe historie: chłopiec z pięcioma chlebami (J 6) i dziewczyna pocieszająca przyjaciółkę po śmierci brata",
+        "z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-09-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Dzięcioł kosmaty – prozaiczna wytrwałość",
+      "title_clean": "Dzięcioł kosmaty – prozaiczna wytrwałość",
+      "page": 27,
+      "authors": [
+        "J.K.S."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wytrwałość",
+        "praca",
+        "zwierzęta",
+        "zniechęcenie",
+        "stworzenie"
+      ],
+      "notes": [
+        "z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-09-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "1 Jana 3",
+      "title_clean": "1 Jana 3",
+      "page": 29,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "miłość",
+        "grzech",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "tekst Pierwszego Listu Jana, rozdział 3"
+      ]
+    },
+    {
+      "id": "2011-09-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Szkolna wycieczka",
+      "title_clean": "Szkolna wycieczka",
+      "page": 30,
+      "authors": [
+        "Cynthia Grabill"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "przyjaźń",
+        "poświęcenie",
+        "współczucie",
+        "szkoła"
+      ],
+      "notes": [
+        "z Story Mates, listopad 2009"
+      ]
+    },
+    {
+      "id": "2011-09-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Piegusek i Kaylee",
+      "title_clean": "Piegusek i Kaylee",
+      "page": 32,
+      "authors": [
+        "Ann Schrag"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzeństwo",
+        "miłość",
+        "egoizm",
+        "zwierzęta",
+        "modlitwa"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-09-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Cierpienie miłości (Część szósta)",
+      "title_clean": "Cierpienie miłości",
+      "page": 34,
+      "authors": [
+        "Edith Witmer"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Cierpienie miłości",
+        "original_title": "The Anguish of Love",
+        "kind": "book",
+        "part": 6,
+        "chapter": null,
+        "part_label": "Część szósta"
+      },
+      "tags": [
+        "rodzina",
+        "choroba",
+        "rodzeństwo",
+        "cierpienie",
+        "młodość"
+      ],
+      "notes": [
+        "fragment książki The Anguish of Love (Rod and Staff Publishers)",
+        "bohater: Michael Metzler; narodziny siostry Bethany"
+      ]
+    },
+    {
+      "id": "2011-09-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Jeżeli pragniesz zmienić świat",
+      "title_clean": "Jeżeli pragniesz zmienić świat",
+      "page": 43,
+      "authors": [
+        "Hanna Kowalczyk"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "miłość",
+        "świadectwo",
+        "ewangelizacja",
+        "Bóg"
+      ],
+      "notes": [
+        "ze zbioru Łaska",
+        "datowany 08.10.2010"
+      ]
+    },
+    {
+      "id": "2011-09-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Codzienne skarby duchowe",
+      "title_clean": "Codzienne skarby duchowe",
+      "page": 44,
+      "authors": [
+        "Lester Troyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "zadowolenie",
+        "odłączenie od świata",
+        "modlitwa",
+        "mądrość"
+      ],
+      "notes": [
+        "z Daily Devotional Treasures",
+        "zbiór krótkich myśli i modlitwa"
+      ]
+    }
+  ],
+  "warnings": [
+    "Autor nieustalony (brak podpisu, przedruk z Creation): 2011-09-04",
+    "Brak autora: tekst biblijny 1 J 3 bez podpisu: 2011-09-14",
+    "Podpis wydrukowany bez kropki: „Darletta F Martin” i „J. K. S”; zapisano jak w druku: 2011-09-12, 2011-09-13",
+    "2011-09-08: seria „Początek reformy Kościoła w Szwajcarii” (część 3), z książki Cup & Cross",
+    "Seria „Córki Sary” / „Synowie Abrahama”: kolejne fragmenty bez numeru części (jak w 2011-01): 2011-09-05, 2011-09-06"
+  ]
+}

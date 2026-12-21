@@ -1,0 +1,547 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 8,
+    "pages": 44,
+    "source_file": "2013_08.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1XWwCobROYFwg9EYMN5BSi27Xn8Dpy4sg/view"
+    ],
+    "cover_highlights": [
+      "„Oto szatan wyprosił sobie, aby was przesiać”",
+      "Następny kęs",
+      "Twarzą do słońca",
+      "Opowieść o dwóch kobietach",
+      "Modlitwa Natalki o winogrona"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Oto szatan wyprosił sobie, aby was przesiać ”",
+      "title_clean": "„Oto szatan wyprosił sobie, aby was przesiać”",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szatan",
+        "pokusa",
+        "pycha",
+        "wstawiennictwo",
+        "Piotr"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 14"
+      ]
+    },
+    {
+      "id": "2013-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Abyście radość mieli",
+      "title_clean": "Abyście radość mieli",
+      "page": 5,
+      "authors": [
+        "Glenn Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przywództwo",
+        "Kościół",
+        "radość",
+        "zachęta",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, październik 2011",
+        "o roli przywódców kościelnych (2 Kor 1,24)"
+      ]
+    },
+    {
+      "id": "2013-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Pismo Święte",
+      "title_clean": "Pismo Święte",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "Pismo Święte",
+        "posłuszeństwo",
+        "prawda"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium",
+        "przedruk z Instructions for Christian Living and Church Membership (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2013-08-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Jak stawić czoła cierpieniu?",
+      "title_clean": "Jak stawić czoła cierpieniu?",
+      "page": 12,
+      "authors": [
+        "Oswald J. Smith"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "Boża opatrzność",
+        "zaufanie",
+        "modlitwa",
+        "miłość"
+      ],
+      "notes": [
+        "przedruk z Herald of His Coming"
+      ]
+    },
+    {
+      "id": "2013-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Cechy, jakich rodzice powinni nauczyć swoje dzieci",
+      "title_clean": "Cechy, jakich rodzice powinni nauczyć swoje dzieci",
+      "page": 15,
+      "authors": [
+        "Daniel Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "szacunek",
+        "posłuszeństwo rodzicom",
+        "uczciwość",
+        "egoizm"
+      ],
+      "notes": [
+        "fragment kazania",
+        "przedruk z The Christian Contender, sierpień 2010"
+      ]
+    },
+    {
+      "id": "2013-08-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Mąż",
+      "title_clean": "Mąż",
+      "page": 16,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Tajemnica małżeństwa",
+        "original_title": "The Mystery of Marriage",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola męża",
+        "małżeństwo",
+        "męskość",
+        "samodyscyplina",
+        "egoizm"
+      ],
+      "notes": [
+        "przedruk z The Mystery of Marriage (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2013-08-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Następny kęs",
+      "title_clean": "Następny kęs",
+      "page": 18,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "wdzięczność",
+        "zadowolenie",
+        "pieniądze",
+        "ubóstwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, listopad 2010",
+        "tekst zaczyna się na str. 17"
+      ]
+    },
+    {
+      "id": "2013-08-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Moi najwięksi bohaterowie",
+      "title_clean": "Moi najwięksi bohaterowie",
+      "page": 19,
+      "authors": [
+        "Clair Schnum"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "misjonarze",
+        "biografia",
+        "przebaczenie",
+        "Paweł",
+        "David Livingstone"
+      ],
+      "notes": [
+        "Artur Moyer, David Livingstone, apostoł Paweł",
+        "przedruk z The Focus, lipiec 2011"
+      ]
+    },
+    {
+      "id": "2013-08-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wielkie odkrycia archeologii biblijnej: Stela Merneptaha",
+      "title_clean": "Stela Merneptaha",
+      "page": 22,
+      "authors": [
+        "Gary Byers"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wielkie odkrycia archeologii biblijnej",
+        "original_title": null,
+        "kind": "article_series",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "archeologia",
+        "Izrael",
+        "Stary Testament",
+        "historia",
+        "Egipt"
+      ],
+      "notes": [
+        "stela faraona Merneptaha – najstarsza wzmianka o Izraelu poza Biblią"
+      ]
+    },
+    {
+      "id": "2013-08-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Zadziwiające jabłko",
+      "title_clean": "Zadziwiające jabłko",
+      "page": 23,
+      "authors": [
+        "Martha Kauffman Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "stworzenie",
+        "zdrowie",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk z Partners, wrzesień 2011"
+      ]
+    },
+    {
+      "id": "2013-08-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Dzięki Bogu za krtań!",
+      "title_clean": "Dzięki Bogu za krtań!",
+      "page": 24,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "wdzięczność",
+        "zdrowie"
+      ],
+      "notes": [
+        "przedruk z Midwest Mennonite Focus"
+      ]
+    },
+    {
+      "id": "2013-08-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Twarzą do słońca!",
+      "title_clean": "Twarzą do słońca!",
+      "title_variants": [
+        "Twarzą do słońca"
+      ],
+      "page": 25,
+      "authors": [
+        "Lorrie Ziemba"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "przyroda",
+        "optymizm",
+        "stworzenie"
+      ],
+      "notes": [
+        "słoneczniki, heliotropizm",
+        "przedruk z Nature Friend Magazine"
+      ]
+    },
+    {
+      "id": "2013-08-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Opowieść o dwóch kobietach",
+      "title_clean": "Opowieść o dwóch kobietach",
+      "page": 26,
+      "authors": [
+        "Jackie Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "skromność",
+        "małżeństwo",
+        "rola żony",
+        "dom"
+      ],
+      "notes": [
+        "wspomnienie autorki: Teresa i ciocia Ida",
+        "przedruk z Companions, listopad 2010"
+      ]
+    },
+    {
+      "id": "2013-08-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Jabłko — pełnia owocowej satysfakcji",
+      "title_clean": "Jabłko — pełnia owocowej satysfakcji",
+      "page": 28,
+      "authors": [
+        "Simeon V. Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "rodzina",
+        "zadowolenie",
+        "Kościół",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "rozważanie Pnp 2,3",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-08-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Peruwiańskie smoki",
+      "title_clean": "Peruwiańskie smoki",
+      "page": 30,
+      "authors": [
+        "Bodie Hodge"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dinozaury",
+        "stworzenie",
+        "ewolucja",
+        "archeologia",
+        "historia"
+      ],
+      "notes": [
+        "Peru, kultura Moche",
+        "ciąg dalszy na str. 34",
+        "przedruk z Answers, październik–grudzień 2010"
+      ]
+    },
+    {
+      "id": "2013-08-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Modlitwa Natalki o winogrona",
+      "title_clean": "Modlitwa Natalki o winogrona",
+      "page": 31,
+      "authors": [
+        "L. D. W."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "wdzięczność",
+        "Boża opatrzność",
+        "choroba"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, marzec 2012"
+      ]
+    },
+    {
+      "id": "2013-08-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Sprawdzian Briana",
+      "title_clean": "Sprawdzian Briana",
+      "page": 32,
+      "authors": [
+        "Alan Cliburn"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pokusa",
+        "uczciwość",
+        "szkoła",
+        "modlitwa"
+      ],
+      "notes": [
+        "ściąganie na teście; 1 Kor 10,13",
+        "przedruk z Partners, czerwiec 2010"
+      ]
+    },
+    {
+      "id": "2013-08-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Szacunek",
+      "title_clean": "Szacunek",
+      "page": 33,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szacunek",
+        "uprzejmość",
+        "uprzedzenia",
+        "Kościół",
+        "rodzina"
+      ],
+      "notes": [
+        "Flp 2,3-5",
+        "przedruk z Wee Lambs, marzec 2012"
+      ]
+    },
+    {
+      "id": "2013-08-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Męczennicy z katakumb (część 8)",
+      "title_clean": "Męczennicy z katakumb",
+      "page": 35,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Męczennicy z katakumb",
+        "original_title": "The Martyr of the Catacombs",
+        "kind": "book",
+        "part": 8,
+        "chapter": 11,
+        "part_label": "część 8"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "męczeństwo",
+        "prześladowanie",
+        "przyjaźń",
+        "wiara"
+      ],
+      "notes": [
+        "rozdział XI: Oferta; rozdział XII: Proces Polia (str. 39)",
+        "Fragment książki The Martyr of the Catacombs, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-08-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Nie jesteś sam",
+      "title_clean": "Nie jesteś sam",
+      "page": 43,
+      "authors": [
+        "Wacław Pomorski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "samotność",
+        "nadzieja",
+        "kłamstwo",
+        "przyjaźń"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2013-08-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Mowa nasza",
+      "title_clean": "Mowa nasza",
+      "page": 44,
+      "authors": [
+        "Sydney Smith",
+        "George Eliot"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mowa",
+        "gniew",
+        "karcenie",
+        "miłość"
+      ],
+      "notes": [
+        "kilka krótkich cytatów różnych autorów",
+        "Jk 1,19"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-08-01: tytuł w spisie ma zbędną spację przed cudzysłowem zamykającym; poprawiono w title_clean",
+    "2013-08-03: seria „Instrukcje życia chrześcijańskiego i członkostwa w kościele” (Instructions for Christian Living and Church Membership) ustalona z nagłówka nad tytułem i noty „Zaczerpnięto z”; forma article, kind book, brak numeru części – do sprawdzenia",
+    "2013-08-05: baner nad artykułem to „Nauczanie”, w spisie pozycja stoi pod „Dla rodziców”; przyjęto kategorię ze spisu",
+    "2013-08-05: autor z noty „Fragment kazania Daniela Stauffera”",
+    "2013-08-06: seria „Tajemnica małżeństwa” (The Mystery of Marriage) ustalona z nagłówka i noty „Zaczerpnięto z”; brak numeru części",
+    "2013-08-07: spis podaje str. 18, ale tekst zaczyna się na str. 17 (pod końcem artykułu „Mąż”); page wg spisu",
+    "2013-08-13: forma article (wspomnienie autorki o prawdziwych osobach, z dialogami) – niepewna, możliwe story",
+    "2013-08-19: odcinek obejmuje rozdziały XI i XII; chapter = 11 (pierwszy rozdział odcinka); autor książki niepodany w druku",
+    "2013-08-21: authors = autorzy podpisanych cytatów; część tekstu bez podpisu",
+    "Stopka na str. 32 ma omyłkowo angielski napis „The Seed of Truth • July 2013”",
+    "Nie ustalono autora: 2013-08-03, 2013-08-07, 2013-08-18, 2013-08-19",
+    "Brak linku z ziarnoprawdy.pl (archiwum online od 2018); urls zawiera tylko link Drive"
+  ]
+}

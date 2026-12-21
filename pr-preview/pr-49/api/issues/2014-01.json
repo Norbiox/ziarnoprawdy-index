@@ -1,0 +1,546 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2014,
+    "month": 1,
+    "pages": 44,
+    "source_file": "2014_01.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1naiOR77JlV23VtMjR_QkB_ijbwzomjR_/view"
+    ],
+    "cover_highlights": [
+      "Wzrastanie w poznaniu Boga",
+      "Wiara determinuje działanie rodziny",
+      "Zaledwie minuta",
+      "Wybrany na żołnierza",
+      "Jeszcze jeden rok?"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2014-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Wzrastanie w poznaniu Boga",
+      "title_clean": "Wzrastanie w poznaniu Boga",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "dojrzałość duchowa",
+        "edukacja",
+        "Nowy Rok",
+        "pokora"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Pewność zbawienia i trwanie w łasce",
+      "title_clean": "Pewność zbawienia i trwanie w łasce",
+      "page": 5,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "zbawienie",
+        "łaska",
+        "wytrwałość",
+        "wiara",
+        "służba"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium",
+        "przedruk z Instructions for Christian Living and Church Membership (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2014-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "„O czym mam głosić, Panie?”",
+      "title_clean": "„O czym mam głosić, Panie?”",
+      "page": 8,
+      "authors": [
+        "James Fox"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kazanie",
+        "modlitwa",
+        "prowadzenie Boże",
+        "Pismo Święte",
+        "przywództwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Miłość chrześcijańska w działaniu",
+      "title_clean": "Miłość chrześcijańska w działaniu",
+      "page": 10,
+      "authors": [
+        "Steve Leid"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "świadectwo",
+        "prześladowanie",
+        "anabaptyści",
+        "bezbronność"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, luty 2012",
+        "otwiera anegdota o anabaptyście Piotrze ze Szwajcarii, któremu młodzieńcy zrywali strzechę"
+      ]
+    },
+    {
+      "id": "2014-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Wiara determinuje działania rodziny",
+      "title_clean": "Wiara determinuje działania rodziny",
+      "title_variants": [
+        "Wiara determinuje działanie rodziny"
+      ],
+      "page": 12,
+      "authors": [
+        "Ray Wenger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "rodzina",
+        "wychowanie dzieci",
+        "posłuszeństwo",
+        "Noe"
+      ],
+      "notes": [
+        "z książki Divine Design For The Family (Plumb Line Press)",
+        "przykłady Noego i Abrahama"
+      ]
+    },
+    {
+      "id": "2014-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Machając przez całe życie",
+      "title_clean": "Machając przez całe życie",
+      "page": 16,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "rodzina",
+        "radość",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z Family Life, maj 2012"
+      ]
+    },
+    {
+      "id": "2014-01-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Aloes – aromat wierności",
+      "title_clean": "Aloes – aromat wierności",
+      "title_variants": [
+        "Aloes—Aromat wierności"
+      ],
+      "page": 16,
+      "authors": [
+        "Simeon V. Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wierność",
+        "uwielbienie",
+        "rodzina",
+        "rośliny",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Home Horizons",
+        "o rodzinnym ołtarzu"
+      ]
+    },
+    {
+      "id": "2014-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Huteryci (część1)",
+      "title_clean": "Huteryci",
+      "page": 18,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Huteryci",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część1"
+      },
+      "tags": [
+        "anabaptyści",
+        "historia Kościoła",
+        "Morawy",
+        "bezbronność",
+        "wspólnota dóbr"
+      ],
+      "notes": [
+        "przedruk z Cup & Cross (Rod and Staff Publishers)",
+        "Hans Hut, Balthasar Hubmaier, Jacob Wiedemann; Nikolsburg, Austerlitz, 1527–1528",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2014-01-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wybrany na żołnierza",
+      "title_clean": "Wybrany na żołnierza",
+      "page": 20,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wybór Konrada",
+        "original_title": "Konrad's Choice",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "anabaptyści",
+        "nawrócenie",
+        "uczniostwo",
+        "bezbronność",
+        "Kościół"
+      ],
+      "notes": [
+        "akcja: Haarlem, ok. 1605",
+        "ciąg dalszy na str. 25",
+        "Fragment książki Konrad's Choice, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Klepsydra życia",
+      "title_clean": "Klepsydra życia",
+      "page": 23,
+      "authors": [
+        "Timothy Stoltzfus"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "Nowy Rok",
+        "śmierć",
+        "wieczność",
+        "szafarstwo"
+      ],
+      "notes": [
+        "przedruk z Keystone Mennonite Fellowship Messenger"
+      ]
+    },
+    {
+      "id": "2014-01-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Zaledwie minuta",
+      "title_clean": "Zaledwie minuta",
+      "page": 25,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "szafarstwo",
+        "mądrość",
+        "wieczność"
+      ],
+      "notes": [
+        "przedruk z Ontario Informer, maj 2011"
+      ]
+    },
+    {
+      "id": "2014-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Uprzejmość w czasie rozmowy",
+      "title_clean": "Uprzejmość w czasie rozmowy",
+      "page": 26,
+      "authors": [
+        "Robert Darrow"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "komunikacja",
+        "uprzejmość",
+        "słuchanie",
+        "dobre maniery",
+        "przyjaźń"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, styczeń 2012"
+      ]
+    },
+    {
+      "id": "2014-01-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "„Odpowiednia pora”",
+      "title_clean": "„Odpowiednia pora”",
+      "page": 26,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "pokuta",
+        "Feliks"
+      ],
+      "notes": [
+        "przedruk z Star of Hope, czerwiec 2012",
+        "na podstawie Dz 24"
+      ]
+    },
+    {
+      "id": "2014-01-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Jeszcze jeden rok?",
+      "title_clean": "Jeszcze jeden rok?",
+      "page": 27,
+      "authors": [
+        "Emily Hewitt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "śmierć",
+        "przebudzenie",
+        "młodość",
+        "zbawienie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2014-01-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Krytyka",
+      "title_clean": "Krytyka",
+      "title_variants": [
+        "Krytycyzm!"
+      ],
+      "page": 28,
+      "authors": [
+        "David Faus"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krytyka",
+        "rozeznanie",
+        "prawda",
+        "miłość"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2014-01-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Piosenka szarego kota",
+      "title_clean": "Piosenka szarego kota",
+      "page": 30,
+      "authors": [
+        "Sarah Kraybill"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "współczucie",
+        "dzieciństwo",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2014-01-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Nowa koleżanka Zuzi",
+      "title_clean": "Nowa koleżanka Zuzi",
+      "page": 32,
+      "authors": [
+        "S. L."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "uprzedzenia",
+        "adopcja",
+        "nieśmiałość"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, styczeń 2012",
+        "o adoptowanej dziewczynce o brązowej skórze"
+      ]
+    },
+    {
+      "id": "2014-01-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Basia się niecierpliwi",
+      "title_clean": "Basia się niecierpliwi",
+      "page": 34,
+      "authors": [
+        "Juanita"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "cierpliwość",
+        "modlitwa",
+        "rodzeństwo",
+        "adopcja"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, luty 2012"
+      ]
+    },
+    {
+      "id": "2014-01-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Rozkochani w prawdzie (część 3)",
+      "title_clean": "Rozkochani w prawdzie",
+      "page": 36,
+      "authors": [
+        "Naomi Rosenberry"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozkochani w prawdzie",
+        "original_title": "Lovers of the Truth",
+        "kind": "book",
+        "part": 3,
+        "chapter": 6,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "anabaptyści",
+        "niewolnictwo",
+        "islam",
+        "prześladowanie",
+        "wiara"
+      ],
+      "notes": [
+        "rozdziały 6–8: Podróż do Tesaloniki, rozdział 7, Stefan w kościele",
+        "akcja: Tesalonika pod panowaniem tureckim",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2014-01-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Przechodzi czas",
+      "title_clean": "Przechodzi czas",
+      "page": 43,
+      "authors": [
+        "Wincenty Bryćko"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "czas",
+        "wieczność",
+        "Bóg",
+        "starość"
+      ],
+      "notes": [
+        "z tomu WIERSZE. Moja wdzięczność Chrystusowi za Ewangelię"
+      ]
+    },
+    {
+      "id": "2014-01-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Bóg ma moc!",
+      "title_clean": "Bóg ma moc!",
+      "page": 44,
+      "authors": [
+        "J. F. Willing"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uzdrowienie",
+        "zdrowie",
+        "wdzięczność",
+        "modlitwa",
+        "radość"
+      ],
+      "notes": [
+        "przedruk z Fifteen to Twenty Five (domena publiczna)"
+      ]
+    }
+  ],
+  "warnings": [
+    "2014-01-02: seria „Instrukcje życia chrześcijańskiego i członkostwa w kościele” ustalona z nagłówka nad tytułem i noty „Zaczerpnięto z Instructions for Christian Living and Church Membership”; brak numeru lekcji",
+    "2014-01-08: nowa seria article_series „Huteryci” (część 1); nota „ciąg dalszy nastąpi”; źródło Cup & Cross bez tytułu oryginału odcinka",
+    "2014-01-09: nota „Fragment książki Konrad's Choice” – przypisano do serii „Wybór Konrada” (jak 2013-09-09), choć bohaterem jest Jan, nie Konrad; brak numeru części",
+    "2014-01-09: nagłówek ciągu dalszego na str. 25 z literówką „wybrany na żołnieża”",
+    "2014-01-15: spis podaje „Krytyka”, nagłówek artykułu na str. 28 – „Krytycyzm!”",
+    "2014-01-19: odcinek obejmuje rozdziały 6–8; chapter = 6 (pierwszy rozdział odcinka)",
+    "2014-01-07: nagłówek artykułu „Aloes—Aromat wierności”; tytuł wg spisu",
+    "Nie ustalono autora: 2014-01-02, 2014-01-06, 2014-01-11, 2014-01-13",
+    "Brak linku z ziarnoprawdy.pl (archiwum online od 2018); urls zawiera tylko link Drive"
+  ]
+}
