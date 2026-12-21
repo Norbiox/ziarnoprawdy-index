@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2011,
+    "month": 11,
+    "pages": 44,
+    "source_file": "2011_11.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1zbHfbfRiBj7LrmRBOrrYCBbjse32ULbe/view"
+    ],
+    "cover_highlights": [
+      "Co wybierasz?",
+      "Czy trudnisz się zamartwianiem?",
+      "Tajemniczy pamiętnik",
+      "Żelazo dla energii",
+      "Palto i batonik"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2011-11-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Co wybierasz?",
+      "title_clean": "Co wybierasz?",
+      "page": 3,
+      "authors": [
+        "Gicu Cotleţ"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wybór",
+        "zbawienie",
+        "posłuszeństwo",
+        "wieczność",
+        "nawrócenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-11-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Z więzienia za pulpit",
+      "title_clean": "Z więzienia za pulpit",
+      "page": 5,
+      "authors": [
+        "Sammy Ferrell"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "więzienie",
+        "wstawiennictwo",
+        "modlitwa",
+        "alkohol",
+        "świadectwo"
+      ],
+      "notes": [
+        "świadectwo byłego więźnia z Georgii (1963–1969) i modlitwy Davida Speighta",
+        "z Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2011-11-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Czy trudnisz się zamartwianiem?",
+      "title_clean": "Czy trudnisz się zamartwianiem?",
+      "page": 8,
+      "authors": [
+        "Mike McDaniel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwienie",
+        "zaufanie",
+        "pokój",
+        "radość",
+        "zdrowie"
+      ],
+      "notes": [
+        "z The Midnight Cry, tom 17 nr 1"
+      ]
+    },
+    {
+      "id": "2011-11-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Jeśli Bóg nie ma upodobania",
+      "title_clean": "Jeśli Bóg nie ma upodobania",
+      "title_variants": [
+        "Jeśli Bóg nie ma upodobania..."
+      ],
+      "page": 11,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sąd",
+        "grzech",
+        "potop",
+        "pokuta",
+        "Bóg"
+      ],
+      "notes": [
+        "pytanie i odpowiedź o potop i Sodomę (Ez 33)",
+        "z The Star of Hope, lipiec 2008 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2011-11-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Tajemniczy pamiętnik",
+      "title_clean": "Tajemniczy pamiętnik",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sąd",
+        "grzech",
+        "przebaczenie",
+        "myśli",
+        "pisanie"
+      ],
+      "notes": [
+        "o pamiętniku Samuela Pepysa",
+        "z The Star of Hope, lipiec 2008 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2011-11-06",
+      "order": 6,
+      "category": "Nauczanie",
+      "title": "„On wydał im Jezusa”",
+      "title_clean": "On wydał im Jezusa",
+      "page": 13,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "Jezus Chrystus",
+        "wybór",
+        "pokuta",
+        "sąd"
+      ],
+      "notes": [
+        "z The Star of Hope, lipiec 2008 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2011-11-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Niewierność",
+      "title_clean": "Niewierność",
+      "page": 14,
+      "authors": [
+        "Genevieve M. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Córki Sary",
+        "original_title": "Daughters of Sarah",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "rola żony",
+        "wierność",
+        "uległość",
+        "plotka"
+      ],
+      "notes": [
+        "z Daughters of Sarah (Córki Sary) ©1991 Brentwood Christian Press",
+        "artykuł napisany przez kobietę dla kobiet"
+      ]
+    },
+    {
+      "id": "2011-11-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Trochę dobrych rad",
+      "title_clean": "Trochę dobrych rad",
+      "page": 16,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "wychowanie dzieci",
+        "uprzejmość",
+        "niebo",
+        "nadzieja"
+      ],
+      "notes": [
+        "kilka krótkich tekstów: „Ciocie są szczególne”, „Jak uspokoić płaczące dziecko” (podpis: Autorka: babcia), „Nie będzie łez w niebie” (podpis: Rosemary)",
+        "z Family Life, październik 2008 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2011-11-09",
+      "order": 9,
+      "category": "Dla rodziców",
+      "title": "„Abyś opowiadał (…) jak obszedłem się z Egipcjanami”",
+      "title_clean": "Abyś opowiadał (…) jak obszedłem się z Egipcjanami",
+      "page": 18,
+      "authors": [
+        "Jonathan Siegrist"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "wychowanie dzieci",
+        "świadectwo",
+        "stworzenie",
+        "Kościół"
+      ],
+      "notes": [
+        "z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-11-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Pojawienie się Braci Szwajcarskich",
+      "title_clean": "Pojawienie się Braci Szwajcarskich",
+      "page": 20,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pojawienie się Braci Szwajcarskich",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "Część pierwsza"
+      },
+      "tags": [
+        "anabaptyści",
+        "historia Kościoła",
+        "reformacja",
+        "chrzest",
+        "prześladowanie",
+        "męczeństwo"
+      ],
+      "notes": [
+        "z książki Cup & Cross (Kielich i krzyż), Rod and Staff Publishers",
+        "Zurych 1525–1527: Konrad Grebel, Feliks Mantz, Jerzy Blaurock, pierwsze chrzty i śmierć Mantza",
+        "w nagłówku: Część pierwsza"
+      ]
+    },
+    {
+      "id": "2011-11-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Żelazo dla energii",
+      "title_clean": "Żelazo dla energii",
+      "page": 25,
+      "authors": [
+        "Lyndon Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "zdrowie",
+        "nauka",
+        "stworzenie"
+      ],
+      "notes": [
+        "krew, hemoglobina, anemia; doświadczenie z sokiem szpinakowym i herbatą"
+      ]
+    },
+    {
+      "id": "2011-11-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Obserwacja meteorów",
+      "title_clean": "Obserwacja meteorów",
+      "page": 26,
+      "authors": [
+        "Kevin Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "przyroda",
+        "stworzenie",
+        "nauka"
+      ],
+      "notes": [
+        "podtytuł: Leonidy",
+        "z Nature Friend Magazine (Dogwood Ridge Outdoors)"
+      ]
+    },
+    {
+      "id": "2011-11-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Napisane dla młodych mężczyzn",
+      "title_clean": "Napisane dla młodych mężczyzn",
+      "page": 28,
+      "authors": [
+        "Marvin E. Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "młodość",
+        "pokusa",
+        "mądrość"
+      ],
+      "notes": [
+        "z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-11-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "1 Jana 5",
+      "title_clean": "1 Jana 5",
+      "title_variants": [
+        "Pierwszy List Jana, rozdział 5"
+      ],
+      "page": 29,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "wiara",
+        "Jezus Chrystus",
+        "grzech",
+        "modlitwa"
+      ],
+      "notes": [
+        "tekst biblijny 1 J 5"
+      ]
+    },
+    {
+      "id": "2011-11-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Nie ma miejsca na nudę",
+      "title_clean": "Nie ma miejsca na nudę",
+      "page": 30,
+      "authors": [
+        "Lynn Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "czas",
+        "służba",
+        "samodyscyplina",
+        "praca"
+      ],
+      "notes": [
+        "z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-11-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Palto i batonik",
+      "title_clean": "Palto i batonik",
+      "page": 32,
+      "authors": [
+        "Faith Sommers"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "przebaczenie",
+        "rodzina",
+        "wdzięczność",
+        "ubóstwo"
+      ],
+      "notes": [
+        "z Story Mates, listopad 2009"
+      ]
+    },
+    {
+      "id": "2011-11-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Buty w śmietniku",
+      "title_clean": "Buty w śmietniku",
+      "page": 34,
+      "authors": [
+        "Sarah Stadeli"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Boża opatrzność",
+        "ubóstwo",
+        "dziadkowie",
+        "szkoła"
+      ],
+      "notes": [
+        "z Wee Lambs, sierpień 2008 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2011-11-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Wyścig po ziemię Czirokezów (część 2)",
+      "title_clean": "Wyścig po ziemię Czirokezów",
+      "page": 35,
+      "authors": [
+        "Barbara Claassen Smucker"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wyścig po ziemię Czirokezów",
+        "original_title": "Cherokee Run",
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "rodzina",
+        "zaufanie",
+        "posłuszeństwo rodzicom",
+        "Boża opatrzność",
+        "przebaczenie"
+      ],
+      "notes": [
+        "fragment książki Cherokee Run ©1957 Herald Press",
+        "plaga szarańczy na farmie, samowar wymieniony za psa",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2011-11-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "We Thank Thee, Lord",
+      "title_clean": "Modlitwa",
+      "title_variants": [
+        "We Thank Thee, Lord"
+      ],
+      "page": 43,
+      "authors": [
+        "Ewa Furmańska"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "cierpienie",
+        "samotność",
+        "miłość",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "na stronie wiersz „Modlitwa”, spis podaje inny tytuł",
+        "z tomu Odnalazłam Szczęście w Tobie"
+      ]
+    },
+    {
+      "id": "2011-11-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Ewangelia Jana (3,1-18)",
+      "title_clean": "Ewangelia Jana (3,1-18)",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "wiara",
+        "Pismo Święte",
+        "Nikodem"
+      ],
+      "notes": [
+        "tekst biblijny J 3,1-18 (rozmowa z Nikodemem)"
+      ]
+    }
+  ],
+  "warnings": [
+    "Spis podaje na str. 43 wiersz „We Thank Thee, Lord”, a na stronie jest wiersz „Modlitwa” (Ewa Furmańska); title wg spisu, title_clean = nagłówek: 2011-11-19",
+    "Autor nieustalony (brak podpisu, przedruk z The Star of Hope): 2011-11-04, 2011-11-05",
+    "Brak autora: kilka krótkich tekstów bez pełnych podpisów („Autorka: babcia”, „Rosemary” – niejasne, czy to podpis czy imię bohaterki): 2011-11-08",
+    "Brak autora: teksty biblijne bez podpisu: 2011-11-14, 2011-11-20",
+    "2011-11-10: seria „Pojawienie się Braci Szwajcarskich” (część 1), z książki Cup & Cross; osobna seria, bo numeracja części zaczyna się od nowa po „Początek reformy Kościoła w Szwajcarii” (części 1–3, 2011-07..09); part_label wzięty z nagłówka, spis go nie podaje",
+    "Seria „Córki Sary”: kolejny fragment bez numeru części: 2011-11-07",
+    "Seria „Wyścig po ziemię Czirokezów” (Cherokee Run): część 2, część 1 zapewne w 2011-10: 2011-11-18"
+  ]
+}

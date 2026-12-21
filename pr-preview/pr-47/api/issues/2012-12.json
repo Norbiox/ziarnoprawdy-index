@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2012,
+    "month": 12,
+    "pages": 44,
+    "source_file": "2012_12.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1T3gHrBpYBUzBeOKTqpoUypPIT6YbDaai/view"
+    ],
+    "cover_highlights": [
+      "On zbawi lud swój od grzechów jego",
+      "O zgarnianiu węgli rozżarzonych",
+      "Lepsze niż marzenia",
+      "Poddać się, aby zwyciężyć",
+      "Rozlane mleko"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2012-12-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„On zbawi lud swój od grzechów jego”",
+      "title_clean": "„On zbawi lud swój od grzechów jego”",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "zbawienie",
+        "Jezus Chrystus",
+        "Boże Narodzenie",
+        "świętość"
+      ],
+      "notes": [
+        "na podstawie Mt 1,21"
+      ]
+    },
+    {
+      "id": "2012-12-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Odstępstwo czy przebudzenie?",
+      "title_clean": "Odstępstwo czy przebudzenie?",
+      "page": 5,
+      "authors": [
+        "Clarence Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "fałszywa nauka",
+        "odłączenie od świata",
+        "posłuszeństwo",
+        "prawda",
+        "sąd"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2010"
+      ]
+    },
+    {
+      "id": "2012-12-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "O zgarnianiu węgli rozżarzonych",
+      "title_clean": "O zgarnianiu węgli rozżarzonych",
+      "page": 9,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "bliźni",
+        "uprzejmość",
+        "przebaczenie"
+      ],
+      "notes": [
+        "na podstawie Rz 12,20 i Prz 25,21–22",
+        "przedruk z Home Horizons, wrzesień 2010"
+      ]
+    },
+    {
+      "id": "2012-12-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Gorycz chwilowej przyjemności",
+      "title_clean": "Gorycz chwilowej przyjemności",
+      "page": 10,
+      "authors": [
+        "Robert McDowell"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "pokuta",
+        "Dawid",
+        "sąd",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 3 nr 2",
+        "na końcu krótki cytat F. W. Robertsona o wykorzystywaniu okazji"
+      ]
+    },
+    {
+      "id": "2012-12-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Lepsze niż marzenia",
+      "title_clean": "Lepsze niż marzenia",
+      "page": 12,
+      "authors": [
+        "Lynn Witmer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "miłość",
+        "egoizm",
+        "komunikacja"
+      ],
+      "notes": [
+        "przedruk z Family Life, sierpień–wrzesień 2010"
+      ]
+    },
+    {
+      "id": "2012-12-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Boża opatrzność i opieka",
+      "title_clean": "Boża opatrzność i opieka",
+      "page": 17,
+      "authors": [
+        "Glenn Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "wychowanie dzieci",
+        "zaufanie",
+        "zmartwienie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2012-12-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Bóg jest miłosierny",
+      "title_clean": "Bóg jest miłosierny",
+      "page": 19,
+      "authors": [
+        "Ronald Stine"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłosierdzie",
+        "Bóg",
+        "wychowanie dzieci",
+        "karcenie",
+        "przebaczenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2012-12-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Korzyści płynące z historii",
+      "title_clean": "Korzyści płynące z historii",
+      "page": 21,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "historia",
+        "Pismo Święte",
+        "Izrael",
+        "prawda"
+      ],
+      "notes": [
+        "na końcu wiersz bez tytułu o przeszłości i pokoleniach",
+        "przedruk z The Christian Contender, maj 2011"
+      ]
+    },
+    {
+      "id": "2012-12-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wielkie odkrycia archeologii biblijnej: Kamień z Rosetty",
+      "title_clean": "Kamień z Rosetty",
+      "page": 24,
+      "authors": [
+        "Gary Byers"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wielkie odkrycia archeologii biblijnej",
+        "original_title": null,
+        "kind": "article_series",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "archeologia",
+        "historia",
+        "Pismo Święte",
+        "Egipt"
+      ],
+      "notes": [
+        "podpis: Gary Byers MA",
+        "tekst ze strony Associates for Biblical Research (BibleArchaeology.org)"
+      ]
+    },
+    {
+      "id": "2012-12-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Świetlówki",
+      "title_clean": "Świetlówki",
+      "page": 25,
+      "authors": [
+        "Kenneth Mast, Jr."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "technologia",
+        "nauka",
+        "oszczędność",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "lampy fluorescencyjne: budowa i działanie",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2012-12-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Poddać się, aby zwyciężyć",
+      "title_clean": "Poddać się, aby zwyciężyć",
+      "page": 27,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokój",
+        "pokora",
+        "bliźni",
+        "pycha"
+      ],
+      "notes": [
+        "anegdota o sporze o granicę działki; zasada unikania oporu",
+        "przedruk z Light of Life, tom 31 nr 2"
+      ]
+    },
+    {
+      "id": "2012-12-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Budowa naszego ciała",
+      "title_clean": "Budowa naszego ciała",
+      "page": 28,
+      "authors": [
+        "Michael Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "zdrowie",
+        "wdzięczność"
+      ],
+      "notes": [
+        "podtytuł: cud samoleczenia",
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2012-12-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "„Jest Pan bardzo uczciwym człowiekiem”",
+      "title_clean": "„Jest Pan bardzo uczciwym człowiekiem”",
+      "page": 29,
+      "authors": [
+        "Calvin Raimer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "świadectwo",
+        "młodość",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, październik 2010"
+      ]
+    },
+    {
+      "id": "2012-12-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Lekcja pokoju Pedra",
+      "title_clean": "Lekcja pokoju Pedra",
+      "page": 31,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pokój",
+        "bliźni",
+        "gniew",
+        "przebaczenie",
+        "zwierzęta"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2010"
+      ]
+    },
+    {
+      "id": "2012-12-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Rozlane mleko",
+      "title_clean": "Rozlane mleko",
+      "page": 33,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "narzekanie",
+        "odpowiedzialność",
+        "praca",
+        "ojcostwo",
+        "zniechęcenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2010"
+      ]
+    },
+    {
+      "id": "2012-12-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Czy nie słyszysz? (część 6)",
+      "title_clean": "Czy nie słyszysz?",
+      "page": 35,
+      "authors": [
+        "Joyce Good"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Czy nie słyszysz?",
+        "original_title": "Can’t You Hear?",
+        "kind": "book",
+        "part": 6,
+        "chapter": 9,
+        "part_label": "część 6"
+      },
+      "tags": [
+        "niepełnosprawność",
+        "akceptacja siebie",
+        "przyjaźń",
+        "rodzina",
+        "szkoła"
+      ],
+      "notes": [
+        "rozdział 9: To działa!; kolejny rozdział: Bóg jest dobry (w druku też oznaczony „Rozdział 9”)",
+        "bohaterka: Colleen, niedosłysząca",
+        "fragment książki Can’t You Hear?, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2012-12-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Czekali na Zbawiciela świata",
+      "title_clean": "Czekali na Zbawiciela świata",
+      "page": 43,
+      "authors": [
+        "Wincenty Bryćko"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "zbawienie"
+      ],
+      "notes": [
+        "z tomiku Wiersze. Moja wdzięczność Chrystusowi za Ewangelię"
+      ]
+    },
+    {
+      "id": "2012-12-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Łk 2,1–21",
+      "title_clean": "Łk 2,1–21",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "tekst Ewangelii Łukasza 2,1–21 (narodzenie Jezusa)"
+      ]
+    }
+  ],
+  "warnings": [
+    "2012-12-09: tytuł w spisie i nagłówku z przedrostkiem „Wielkie odkrycia archeologii biblijnej:”; przyjęto serię article_series bez numeru części (pierwszy taki odcinek w rejestrze) – sprawdzić łączenie w roku",
+    "2012-12-10: podpis „—Kenneth Mast, Jr.” zapisany z sufiksem Jr.",
+    "2012-12-11: brak podpisu autora",
+    "2012-12-14, 2012-12-15: oba opowiadania podpisane „—Elizabeth Wagler”",
+    "2012-12-16: odcinek zawiera dwa rozdziały, oba oznaczone w druku „Rozdział 9” (To działa!, Bóg jest dobry); drugi to zapewne rozdział 10; chapter = 9",
+    "Nowy tag: „Egipt” (2012-12-09)"
+  ]
+}

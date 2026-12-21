@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2012,
+    "month": 7,
+    "pages": 44,
+    "source_file": "2012_07.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1fBhUA6hGziX5tb_wK-_NNC5aVOe_pR-M/view"
+    ],
+    "cover_highlights": [
+      "„Wycisz się i poznaj, że Ja jestem Bogiem”",
+      "Co to jest Ewangelia?",
+      "Skuteczny marketing w biznesie",
+      "Nowa Babcia",
+      "Właściwe miejsce, właściwy czas"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2012-07-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Wycisz się i poznaj, że Ja jestem Bogiem”",
+      "title_clean": "„Wycisz się i poznaj, że Ja jestem Bogiem”",
+      "page": 3,
+      "authors": [
+        "Gicu Cotleţ"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "uwielbienie",
+        "modlitwa",
+        "Pismo Święte",
+        "czas",
+        "stworzenie"
+      ],
+      "notes": [
+        "na podstawie Ps 46,11"
+      ]
+    },
+    {
+      "id": "2012-07-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Jedno królestwo lub drugie",
+      "title_clean": "Jedno królestwo lub drugie",
+      "page": 5,
+      "authors": [
+        "David Bender"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szatan",
+        "wybór",
+        "pokusa",
+        "odłączenie od świata",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z Family Life, listopad 2010, Pathway Publishers"
+      ]
+    },
+    {
+      "id": "2012-07-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "„Baczcie, aby was kto nie zwiódł”",
+      "title_clean": "„Baczcie, aby was kto nie zwiódł”",
+      "page": 9,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "fałszywa nauka",
+        "odłączenie od świata",
+        "powtórne przyjście Chrystusa",
+        "świętość",
+        "uległość"
+      ],
+      "notes": [
+        "na podstawie Mt 24",
+        "przedruk z The Christian Contender, czerwiec 2010"
+      ]
+    },
+    {
+      "id": "2012-07-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Co to jest Ewangelia?",
+      "title_clean": "Co to jest Ewangelia?",
+      "page": 11,
+      "authors": [
+        "Ken Ham"
+      ],
+      "form": "book_excerpt",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "stworzenie",
+        "grzech",
+        "Jezus Chrystus",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "fragment książki Kena Hama Why Won’t They Listen?",
+        "przedruk z Answers, lipiec–wrzesień 2010, Answers in Genesis",
+        "całość w jednym numerze"
+      ]
+    },
+    {
+      "id": "2012-07-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Weź mnie za rękę",
+      "title_clean": "Weź mnie za rękę",
+      "page": 12,
+      "authors": [
+        "James E. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "ojcostwo",
+        "relacje",
+        "miłość",
+        "rodzina"
+      ],
+      "notes": [
+        "na podstawie Prz 22,6",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2012-07-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Tajemnice",
+      "title_clean": "Tajemnice",
+      "page": 14,
+      "authors": [
+        "J. O."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "wierność",
+        "pokusa",
+        "grzech",
+        "czystość"
+      ],
+      "notes": [
+        "o niewierności małżeńskiej i grzechu w ukryciu",
+        "przedruk z Light of Life, tom 30, nr 2, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2012-07-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Nowa Biblia",
+      "title_clean": "Nowa Biblia",
+      "page": 15,
+      "authors": [
+        "Sheila J. Petre"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "ubóstwo",
+        "małżeństwo",
+        "wdzięczność",
+        "rodzina"
+      ],
+      "notes": [
+        "bohaterka: Sara, która z mężem Jamesem kupuje nową Biblię mimo braku pieniędzy",
+        "przedruk z The Christian Contender, październik 2010"
+      ]
+    },
+    {
+      "id": "2012-07-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "„Słowo Boże jest proste” Anabaptystyczny pogląd na Pismo Święte",
+      "title_clean": "„Słowo Boże jest proste”",
+      "page": 17,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Słowo Boże jest proste",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "Część 1"
+      },
+      "tags": [
+        "Pismo Święte",
+        "anabaptyści",
+        "reformacja",
+        "historia Kościoła",
+        "Menno Simons"
+      ],
+      "notes": [
+        "podtytuł: Anabaptystyczny pogląd na Pismo Święte",
+        "z książki Cup & Cross (Kielich i krzyż)",
+        "z przypisami"
+      ]
+    },
+    {
+      "id": "2012-07-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Skuteczny marketing w biznesie",
+      "title_clean": "Skuteczny marketing w biznesie",
+      "page": 23,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Prowadzenie działalności gospodarczej",
+        "original_title": "S.A.L.T. Micro-Finance Solutions",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "biznes",
+        "praca",
+        "uprzejmość",
+        "uczciwość",
+        "świadectwo"
+      ],
+      "notes": [
+        "z książki S.A.L.T. Micro-Finance Solutions ©2008 TGS International"
+      ]
+    },
+    {
+      "id": "2012-07-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Praktykowanie właściwej higieny",
+      "title_clean": "Praktykowanie właściwej higieny",
+      "page": 24,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zdrowie",
+        "ciało człowieka",
+        "choroba",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "o bakteriach, myciu rąk i czystości w domu; cytuje Health Day News, 2009"
+      ]
+    },
+    {
+      "id": "2012-07-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Nowa Babcia",
+      "title_clean": "Nowa Babcia",
+      "page": 27,
+      "authors": [
+        "E. Janita Hollinger"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "rodzina",
+        "uprzedzenia",
+        "miłość",
+        "książki"
+      ],
+      "notes": [
+        "bohaterka: dwunastoletnia Sara Lee, która nie akceptuje nowej żony dziadka, Normy",
+        "przedruk z Partners, sierpień 2010, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2012-07-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Więcej niż książka",
+      "title_clean": "Więcej niż książka",
+      "page": 30,
+      "authors": [
+        "Melvin Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "modlitwa",
+        "Bóg",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "jak czytać Biblię jako spotkanie z Bogiem",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2012-07-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Las tropikalny",
+      "title_clean": "Las tropikalny",
+      "page": 31,
+      "authors": [
+        "Janis Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "stworzenie",
+        "zwierzęta",
+        "rośliny",
+        "misja"
+      ],
+      "notes": [
+        "akcja: Gwatemala; Tommy odwiedza ciocię Lenę i wujka Glena",
+        "przedruk z Story Mates, maj 2010, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2012-07-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Właściwe miejsce, właściwy czas",
+      "title_clean": "Właściwe miejsce, właściwy czas",
+      "page": 34,
+      "authors": [
+        "Clara Potts"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "bliźni",
+        "współczucie",
+        "Boża opatrzność",
+        "starość",
+        "służba"
+      ],
+      "notes": [
+        "babcia i wnuczka Estera pomagają chorej sąsiadce",
+        "przedruk z Story Mates, maj 2010, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2012-07-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Kłopoty przyjaźni",
+      "title_clean": "Kłopoty przyjaźni",
+      "page": 35,
+      "authors": [
+        "E. Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "egoizm",
+        "gniew",
+        "uprzejmość"
+      ],
+      "notes": [
+        "bohaterki: Maribeth i Anita",
+        "przedruk z Wee Lambs, lipiec 2010, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2012-07-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Czy nie słyszysz? (część 1)",
+      "title_clean": "Czy nie słyszysz?",
+      "page": 37,
+      "authors": [
+        "Joyce Good"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Czy nie słyszysz?",
+        "original_title": "Can’t You Hear?",
+        "kind": "book",
+        "part": 1,
+        "chapter": 1,
+        "part_label": "część 1"
+      },
+      "tags": [
+        "niepełnosprawność",
+        "akceptacja siebie",
+        "szkoła",
+        "rodzina",
+        "młodość"
+      ],
+      "notes": [
+        "rozdział 1: Dlaczego jestem tak odmienna?",
+        "bohaterka: niedosłysząca siódmoklasistka Colleen",
+        "ciąg dalszy nastąpi",
+        "Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2012-07-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Jeden dzień",
+      "title_clean": "Jeden dzień",
+      "page": 43,
+      "authors": [
+        "Hanna Kowalczyk"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "uwielbienie",
+        "wierność",
+        "nadzieja"
+      ],
+      "notes": [
+        "ze zbioru poezji Wzgórze hańby"
+      ]
+    },
+    {
+      "id": "2012-07-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Prawdy Biblijne z drugiej ręki",
+      "title_clean": "Prawdy Biblijne z drugiej ręki",
+      "page": 44,
+      "authors": [
+        "J. R. Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "wiara",
+        "prawda",
+        "cierpienie"
+      ],
+      "notes": [
+        "przedruk z The Prairie Overcomer"
+      ]
+    }
+  ],
+  "warnings": [
+    "2012-07-04: nagłówek „Fragment klasycznej książki Kena Hama – Why Won’t They Listen?”; autor Ken Ham z noty, brak podpisu; series = null, bo pojedynczy fragment (przedruk z Answers)",
+    "2012-07-08: seria „Słowo Boże jest proste” (część 1) z książki Cup & Cross; konwencja z 2011: seria Cup & Cross nazwana tytułem rozdziału, original_title = null; część 2 mogła być w brakującym 2012-08",
+    "2012-07-09: brak numeru lekcji; seria dopasowana po original_title S.A.L.T. Micro-Finance Solutions (2011-08)",
+    "2012-07-12: forma article mimo kategorii Dla młodzieży; w tekście wstawiony krótki wiersz „Nad kartami świętej Księgi”",
+    "2012-07-15: podpis „—E. Martin”, tylko inicjał imienia"
+  ]
+}
