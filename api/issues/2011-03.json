@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2011,
+    "month": 3,
+    "pages": 44,
+    "source_file": "2011_03.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/15WLgv3usnhA2hpr3qSvuZvzk99p1DGPI/view"
+    ],
+    "cover_highlights": [
+      "Dzięki łasce Pana, jestem tym kim jestem",
+      "Ludzie: celowo zaprojektowani",
+      "Duch Izebel",
+      "Człowiek, który za mnie umarł",
+      "Jak babcia śliniak nosiła"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2011-03-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Dzięki łasce Pana jestem tym, kim jestem",
+      "title_clean": "Dzięki łasce Pana jestem tym, kim jestem",
+      "title_variants": [
+        "Dzięki łasce Pana, jestem tym kim jestem"
+      ],
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "łaska",
+        "zbawienie",
+        "cierpienie",
+        "uczniostwo",
+        "świętość"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 10"
+      ]
+    },
+    {
+      "id": "2011-03-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Modlitwa",
+      "title_clean": "Modlitwa",
+      "page": 5,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "pokora",
+        "pycha",
+        "wytrwałość"
+      ],
+      "notes": [
+        "rozważanie Ew. Łukasza 18,1-14 (wdowa i sędzia, faryzeusz i celnik)",
+        "© 2008 TGS International"
+      ]
+    },
+    {
+      "id": "2011-03-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Ludzie: celowo zaprojektowani",
+      "title_clean": "Ludzie: celowo zaprojektowani",
+      "page": 6,
+      "authors": [
+        "Stuart Burgess"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "ewolucja",
+        "ciało człowieka",
+        "nauka"
+      ],
+      "notes": [
+        "z www.answersingenesis.org"
+      ]
+    },
+    {
+      "id": "2011-03-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Bolesność ukrzyżowania",
+      "title_clean": "Bolesność ukrzyżowania",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "Jezus Chrystus",
+        "cierpienie",
+        "zbawienie",
+        "pokuta"
+      ],
+      "notes": [
+        "Pilgrim Tract Society",
+        "cytat Dr. Doringtona o ranach ukrzyżowania"
+      ]
+    },
+    {
+      "id": "2011-03-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Zmartwiony John Wesley!",
+      "title_clean": "Zmartwiony John Wesley!",
+      "title_variants": [
+        "ZMARTWIONY John Wesley!"
+      ],
+      "page": 11,
+      "authors": [
+        "John Wesley"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "skromność",
+        "ubiór",
+        "odłączenie od świata",
+        "Pismo Święte",
+        "John Wesley"
+      ],
+      "notes": [
+        "z Kazań Wesleya, tom II, str. 439 (Dublin, 2 lipca 1789); Christian Light Publications",
+        "na str. 11 wstawka G. S. o Biblii"
+      ]
+    },
+    {
+      "id": "2011-03-06",
+      "order": 6,
+      "category": "Nauczanie",
+      "title": "Charles Finney wyznaje",
+      "title_clean": "Charles Finney wyznaje",
+      "title_variants": [
+        "Charles Finney wyznaje!"
+      ],
+      "page": 11,
+      "authors": [
+        "Charles G. Finney"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "skromność",
+        "ubiór",
+        "odłączenie od świata",
+        "Charles Finney"
+      ],
+      "notes": [
+        "z Wykładów dla praktykujących chrześcijan, str. 146",
+        "komentarz redakcji o ubiorze chrześcijańskim (Wesley i Finney)"
+      ]
+    },
+    {
+      "id": "2011-03-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Duch Izebel",
+      "title_clean": "Duch Izebel",
+      "page": 12,
+      "authors": [
+        "Genevieve M. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Córki Sary",
+        "kind": "book",
+        "original_title": "Daughters of Sarah",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola żony",
+        "bunt",
+        "małżeństwo",
+        "posłuszeństwo",
+        "Izebel"
+      ],
+      "notes": [
+        "©1991 Brentwood Christian Press"
+      ]
+    },
+    {
+      "id": "2011-03-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Męskość",
+      "title_clean": "Męskość",
+      "page": 15,
+      "authors": [
+        "Walter F. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Synowie Abrahama",
+        "kind": "book",
+        "original_title": "Sons of Abraham",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "męskość",
+        "rola męża",
+        "ojcostwo",
+        "małżeństwo",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "z książki Sons of Abraham (Synowie Abrahama), ©1998 Brentwood Christian Press"
+      ]
+    },
+    {
+      "id": "2011-03-09",
+      "order": 9,
+      "category": "Dla rodziców",
+      "title": "Uścisk dziecka",
+      "title_clean": "Uścisk dziecka",
+      "page": 17,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "miłość",
+        "uprzedzenia",
+        "bliźni",
+        "dzieciństwo",
+        "alkohol"
+      ],
+      "notes": [
+        "z The Midnight Cry, tom 16 nr 2",
+        "w spisie str. 18"
+      ]
+    },
+    {
+      "id": "2011-03-10",
+      "order": 10,
+      "category": "Dla rodziców",
+      "title": "Napominanie i wychowywanie dzieci",
+      "title_clean": "Napominanie i wychowywanie dzieci",
+      "page": 19,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "karcenie",
+        "ojcostwo",
+        "Pismo Święte",
+        "telewizja"
+      ],
+      "notes": [
+        "z S.A.L.T Micro-Finance Solutions, © 2008 TGS International",
+        "w spisie str. 20"
+      ]
+    },
+    {
+      "id": "2011-03-11",
+      "order": 11,
+      "category": "Część historyczna",
+      "title": "Listy z Syberii (Część 3)",
+      "title_clean": "Listy z Syberii",
+      "page": 20,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Listy z Syberii",
+        "original_title": null,
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "Część 3"
+      },
+      "tags": [
+        "prześladowanie",
+        "komunizm",
+        "rodzina",
+        "wiara",
+        "modlitwa"
+      ],
+      "notes": [
+        "z książki They Would Not Be Silent, ©2001 TGS International",
+        "listy więźnia Jurija do żony Marii; akcja: Syberia, 1952",
+        "zakończenie z epilogiem (powrót Jurija do domu)",
+        "w spisie str. 21"
+      ]
+    },
+    {
+      "id": "2011-03-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Biblijne zasady sprzedaży",
+      "title_clean": "Biblijne zasady sprzedaży",
+      "page": 23,
+      "authors": [
+        "Edwin Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "biznes",
+        "uczciwość",
+        "uprzejmość",
+        "bliźni",
+        "praca"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-03-13",
+      "order": 13,
+      "category": "Część praktyczna",
+      "title": "Łuk na obłokach",
+      "title_clean": "Łuk na obłokach",
+      "page": 25,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "potop",
+        "przyroda",
+        "stworzenie",
+        "Noe"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2011-03-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Człowiek, który za mnie umarł",
+      "title_clean": "Człowiek, który za mnie umarł",
+      "page": 27,
+      "authors": [
+        "V. Miller"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "modlitwa",
+        "ewangelizacja",
+        "krzyż",
+        "śmierć"
+      ],
+      "notes": [
+        "Pilgrim Tract Society",
+        "świadectwo misjonarki o nawróceniu umierającego górnika"
+      ]
+    },
+    {
+      "id": "2011-03-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Piekło według Biblii",
+      "title_clean": "Piekło według Biblii",
+      "page": 29,
+      "authors": [
+        "Ethel Meadows"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "piekło",
+        "sąd",
+        "zbawienie",
+        "wieczność",
+        "nawrócenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-03-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Elvin wiercipięta",
+      "title_clean": "Elvin wiercipięta",
+      "page": 32,
+      "authors": [
+        "Susie Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Kościół",
+        "samodyscyplina",
+        "posłuszeństwo",
+        "dzieciństwo",
+        "ojcostwo"
+      ],
+      "notes": [
+        "z Story Mates, Dec. 2008"
+      ]
+    },
+    {
+      "id": "2011-03-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Jak babcia śliniak nosiła",
+      "title_clean": "Jak babcia śliniak nosiła",
+      "page": 33,
+      "authors": [
+        "Jane Zook"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "starość",
+        "dziadkowie",
+        "szacunek"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications",
+        "na str. 34 wstawka: cytat Spurgeona o plotce"
+      ]
+    },
+    {
+      "id": "2011-03-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "W poszukiwaniu domu (część 12)",
+      "title_clean": "W poszukiwaniu domu",
+      "page": 35,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "W poszukiwaniu domu",
+        "original_title": "In Search of Home",
+        "kind": "book",
+        "part": 12,
+        "chapter": null,
+        "part_label": "część 12"
+      },
+      "tags": [
+        "uchodźcy",
+        "rodzina",
+        "modlitwa",
+        "Boża opatrzność",
+        "zaufanie"
+      ],
+      "notes": [
+        "fragment książki In Search of Home ©2008 TGS International",
+        "bohaterowie: Abdullah i Zumrat; akcja: Mołdawia, Belgia",
+        "brak noty o ciągu dalszym; rodzina połączona w Belgii"
+      ]
+    },
+    {
+      "id": "2011-03-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Pochodnia",
+      "title_clean": "Pochodnia",
+      "page": 43,
+      "authors": [
+        "Hanna Kowalczyk"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "miłość",
+        "służba",
+        "świadectwo"
+      ],
+      "notes": [
+        "motto: Ef 5,2",
+        "z tomu poezji Wzgórze hańby; datowany 24.07.1994"
+      ]
+    },
+    {
+      "id": "2011-03-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Codzienne skarby duchowe",
+      "title_clean": "Codzienne skarby duchowe",
+      "page": 44,
+      "authors": [
+        "Lester Troyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "milczenie",
+        "modlitwa",
+        "zmartwienie",
+        "zaufanie"
+      ],
+      "notes": [
+        "z Daily Devotional Treasures"
+      ]
+    }
+  ],
+  "warnings": [
+    "Strony w spisie niezgodne z drukiem; page = drukowana strona początku artykułu: 2011-03-09 (spis 18, faktycznie 17), 2011-03-10 (spis 20, faktycznie 19), 2011-03-11 (spis 21, faktycznie 20)",
+    "Autor nieustalony (brak podpisu): 2011-03-04, 2011-03-09",
+    "Niepewna forma (prawdziwe wydarzenie opisane narracyjnie z dialogami; story czy article): 2011-03-09, 2011-03-14",
+    "Seria 2011-03-11 „Listy z Syberii”: kind = book (z antologii They Would Not Be Silent), original_title = null, bo tytuł antologii mógłby łączyć różne historie; to prawdopodobnie ostatnia część (epilog)",
+    "Seria 2011-03-18 „W poszukiwaniu domu” (część 12): brak noty „ciąg dalszy nastąpi”, prawdopodobnie ostatnia część; części 10–11 prawdopodobnie w 2011-01 i 2011-02 (2010-12 ma część 9)"
+  ]
+}
