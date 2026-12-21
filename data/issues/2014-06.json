@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2014,
+    "month": 6,
+    "pages": 44,
+    "source_file": "2014_06.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1NbT3IvIlQXyko9RuKnsDZZEUt6CA3sIq/view"
+    ],
+    "cover_highlights": [
+      "Zmiana i wzrost",
+      "Nawet o północy",
+      "Goście na moim podwórku",
+      "Dokładnie tego wzrostu, co trzeba",
+      "Zaskakująca niespodzianka"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2014-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Zmiana i wzrost",
+      "title_clean": "Zmiana i wzrost",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dojrzałość duchowa",
+        "miłość",
+        "zbawienie",
+        "Boża opatrzność",
+        "wierność"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Rzetelne studium biblijne",
+      "title_clean": "Rzetelne studium biblijne",
+      "page": 5,
+      "authors": [
+        "Denver Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "rozmyślanie",
+        "posłuszeństwo",
+        "modlitwa"
+      ],
+      "notes": [
+        "siedem wskazówek, jak czytać Biblię",
+        "przedruk z The Christian Contender, lipiec 2012 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2014-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Zagrożenia dla Kościoła",
+      "title_clean": "Zagrożenia dla Kościoła",
+      "page": 7,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "Kościół",
+        "odstępstwo",
+        "prześladowanie",
+        "szatan",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium",
+        "przedruk z Instructions for Christian Living and Church Membership (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2014-06-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Najpierw to, co naturalne; potem to, co duchowe",
+      "title_clean": "Najpierw to, co naturalne; potem to, co duchowe",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Testament",
+        "Stary Testament",
+        "zmartwychwstanie",
+        "Izrael",
+        "nawrócenie"
+      ],
+      "notes": [
+        "1 Kor 15,46; Stare i Nowe Przymierze",
+        "przedruk z The Timely Truth, czerwiec 2012"
+      ]
+    },
+    {
+      "id": "2014-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Nawet o północy",
+      "title_clean": "Nawet o północy",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "radość",
+        "zniechęcenie",
+        "uwielbienie",
+        "wdzięczność"
+      ],
+      "notes": [
+        "podtytuł: (świadectwo)",
+        "przedruk z Family Life, maj 2012 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2014-06-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Czas reanimacji",
+      "title_clean": "Czas reanimacji",
+      "page": 13,
+      "authors": [
+        "M. Michaels"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "śmierć",
+        "żałoba",
+        "zgorzknienie",
+        "alkohol"
+      ],
+      "notes": [
+        "świadectwo matki, której syn zginął w wypadku spowodowanym przez pijanego kierowcę",
+        "przedruk z Companions, lipiec 2012 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2014-06-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Huteryci (część 6)",
+      "title_clean": "Huteryci",
+      "page": 20,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Huteryci",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 6,
+        "chapter": null,
+        "part_label": "część 6"
+      },
+      "tags": [
+        "huteryci",
+        "anabaptyści",
+        "historia Kościoła",
+        "emigracja"
+      ],
+      "notes": [
+        "huteryci w Rosji (od 1770), kolonie w Wisience i Radiczewie, emigracja do Ameryki",
+        "ciąg dalszy na str. 42",
+        "przedruk z Cup & Cross"
+      ]
+    },
+    {
+      "id": "2014-06-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "On wszystko pięknie uczynił",
+      "title_clean": "On wszystko pięknie uczynił",
+      "page": 24,
+      "authors": [
+        "D.L.R."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "przyroda",
+        "wychowanie dzieci",
+        "ogród",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przyroda w wakacyjnej nauce dzieci",
+        "przedruk z The Christian School Builder, maj 2011 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2014-06-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Goście na moim podwórku",
+      "title_clean": "Goście na moim podwórku",
+      "page": 25,
+      "authors": [
+        "Linda Larsen"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "zwierzęta",
+        "stworzenie"
+      ],
+      "notes": [
+        "para jastrzębi Swainsona gniazdująca na podwórku",
+        "przedruk z Nature Friend Magazine"
+      ]
+    },
+    {
+      "id": "2014-06-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Dokładnie tego wzrostu, co trzeba",
+      "title_clean": "Dokładnie tego wzrostu, co trzeba",
+      "page": 27,
+      "authors": [
+        "J. L. Zimmerman"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "ojcostwo",
+        "wdzięczność",
+        "akceptacja siebie"
+      ],
+      "notes": [
+        "Dzień Ojca",
+        "przedruk z Partners, czerwiec 2001 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2014-06-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Błogosławieństwo przebrania",
+      "title_clean": "Błogosławieństwo przebrania",
+      "page": 29,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "wdzięczność",
+        "praca",
+        "narzekanie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Blackboard Bulletin, październik 2011"
+      ]
+    },
+    {
+      "id": "2014-06-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Zaskakująca niespodzianka",
+      "title_clean": "Zaskakująca niespodzianka",
+      "page": 31,
+      "authors": [
+        "Sarah Brubacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "posłuszeństwo rodzicom",
+        "dziadkowie",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 28 nr 1 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2014-06-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Nowy braciszek",
+      "title_clean": "Nowy braciszek",
+      "page": 33,
+      "authors": [
+        "Mary Burkholder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "rodzeństwo",
+        "rodzina",
+        "cierpliwość"
+      ],
+      "notes": [
+        "przedruk z Story Mates, maj 2012"
+      ]
+    },
+    {
+      "id": "2014-06-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Kolorowanka",
+      "title_clean": "Kolorowanka",
+      "page": 35,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "ojcostwo",
+        "rodzina"
+      ],
+      "notes": [
+        "tata Bartka jest elektrykiem; 2 M 20,9"
+      ]
+    },
+    {
+      "id": "2014-06-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Rozkochani w prawdzie (część 8)",
+      "title_clean": "Rozkochani w prawdzie",
+      "page": 36,
+      "authors": [
+        "Naomi Rosenberry"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozkochani w prawdzie",
+        "original_title": "Lovers of the Truth",
+        "kind": "book",
+        "part": 8,
+        "chapter": 20,
+        "part_label": "część 8"
+      },
+      "tags": [
+        "anabaptyści",
+        "Kościół",
+        "jedność",
+        "społeczność",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "rozdziały 20 „Spotkanie z braćmi szwajcarskimi” i 21 „Wspólnota świętych”",
+        "akcja: Morawy, bracia greccy odwiedzają braci szwajcarskich w Pausram",
+        "Fragment książki Lovers of The Truth (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2014-06-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Szansa",
+      "title_clean": "Szansa",
+      "page": 43,
+      "authors": [
+        "Wacław Pomorski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "modlitwa",
+        "grzech",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "Hi 34,37; 35,13"
+      ]
+    },
+    {
+      "id": "2014-06-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Jeśli nam się uda",
+      "title_clean": "Jeśli nam się uda",
+      "page": 44,
+      "authors": [
+        "Francis De Sales"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwycięstwo",
+        "wytrwałość",
+        "dojrzałość duchowa"
+      ],
+      "notes": [
+        "z Golden Words for Daily Counsel (1888), domena publiczna"
+      ]
+    }
+  ],
+  "warnings": [
+    "Autor nieustalony: 2014-06-03 (przedruk z Instructions for Christian Living), 2014-06-04 (przedruk z The Timely Truth), 2014-06-05 (przedruk z Family Life), 2014-06-11 (przedruk z Blackboard Bulletin), 2014-06-14 (kolorowanka) – brak podpisu",
+    "Rozdział 2014-06-15: pole chapter = 20, odcinek obejmuje rozdziały 20–21"
+  ]
+}

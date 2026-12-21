@@ -1,0 +1,449 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2014,
+    "month": 2,
+    "pages": 44,
+    "source_file": "2014_02.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1EtZqXk4ZnDsM_ABSEk_3xDBlIqSJR4ki/view"
+    ],
+    "cover_highlights": [
+      "Rozwodniona Ewangelia",
+      "Komu uwierzymy?",
+      "Lekcje z ojcowskiej miłości",
+      "Radosne serce",
+      "Gra w dobro"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2014-02-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Rozwodniona Ewangelia",
+      "title_clean": "Rozwodniona Ewangelia",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "fałszywa nauka",
+        "odłączenie od świata",
+        "prawda",
+        "Kościół"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-02-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Ciało Chrystusa jako wspólnota wiernych",
+      "title_clean": "Ciało Chrystusa jako wspólnota wiernych",
+      "page": 5,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "Kościół",
+        "przywództwo",
+        "misja",
+        "społeczność",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium",
+        "zaczerpnięto z Instructions for Christian Living and Church Membership, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-02-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Biblia dla świata",
+      "title_clean": "Biblia dla świata",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "wpływ",
+        "świętość",
+        "miłość"
+      ],
+      "notes": [
+        "zaczerpnięto z Herald of His Coming"
+      ]
+    },
+    {
+      "id": "2014-02-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Potrzeba cierpliwości i jej rozwijania",
+      "title_clean": "Potrzeba cierpliwości i jej rozwijania",
+      "page": 10,
+      "authors": [
+        "Marvin Wise"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpliwość",
+        "cierpienie",
+        "wytrwałość",
+        "postać biblijna"
+      ],
+      "notes": [
+        "zaczerpnięto z The Timely Truth, czerwiec 2012",
+        "przykłady Hioba, Abrahama i Józefa"
+      ]
+    },
+    {
+      "id": "2014-02-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Komu uwierzymy?",
+      "title_clean": "Komu uwierzymy?",
+      "page": 12,
+      "authors": [
+        "Ray Wenger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "Pismo Święte",
+        "mądrość",
+        "psychologia",
+        "rodzina"
+      ],
+      "notes": [
+        "zaczerpnięto z Divine Design For The Family © 1990 Ray Wenger, Plumb Line Press"
+      ]
+    },
+    {
+      "id": "2014-02-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Lekcje z ojcowskiej miłości",
+      "title_clean": "Lekcje z ojcowskiej miłości",
+      "page": 15,
+      "authors": [
+        "Linda Stephens"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "Bóg",
+        "zaufanie",
+        "bezpieczeństwo"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons",
+        "obserwacja ojca i córki podczas spotkania"
+      ]
+    },
+    {
+      "id": "2014-02-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Huteryci (część 2)",
+      "title_clean": "Huteryci",
+      "page": 17,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Huteryci",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "huteryci",
+        "anabaptyści",
+        "historia Kościoła",
+        "Jacob Hutter",
+        "prześladowanie",
+        "wspólnota dóbr"
+      ],
+      "notes": [
+        "zaczerpnięto z Cup & Cross, Rod and Staff Publishers",
+        "Morawy, Austerlitz i Auspitz, ok. 1530"
+      ]
+    },
+    {
+      "id": "2014-02-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Odpowiedzialność moralna chrześcijańskiego kierowcy",
+      "title_clean": "Odpowiedzialność moralna chrześcijańskiego kierowcy",
+      "page": 22,
+      "authors": [
+        "Luke Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "samochód",
+        "odpowiedzialność",
+        "Kościół a państwo",
+        "bezpieczeństwo",
+        "sumienie"
+      ],
+      "notes": [
+        "zaczerpnięto z The Christian Contender, styczeń 2012"
+      ]
+    },
+    {
+      "id": "2014-02-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Figa — obraz konsekwencji",
+      "title_clean": "Figa — obraz konsekwencji",
+      "page": 25,
+      "authors": [
+        "Simeon V. Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "konsekwencja",
+        "rodzina",
+        "świadectwo",
+        "rośliny"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "zaczerpnięto z Home Horizons"
+      ]
+    },
+    {
+      "id": "2014-02-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Radosne serce",
+      "title_clean": "Radosne serce",
+      "page": 26,
+      "authors": [
+        "Glen R. Gehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "radość",
+        "młodość",
+        "trzeźwość",
+        "mowa"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, październik 2010"
+      ]
+    },
+    {
+      "id": "2014-02-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Wenus",
+      "title_clean": "Wenus",
+      "page": 27,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": [
+        "zaczerpnięto z Nature Friend Magazine"
+      ]
+    },
+    {
+      "id": "2014-02-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Jak mam się odnosić do rodziców?",
+      "title_clean": "Jak mam się odnosić do rodziców?",
+      "page": 28,
+      "authors": [
+        "Kevin Newswanger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "szacunek",
+        "młodość",
+        "rodzina",
+        "dom"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons",
+        "zawiera wiersz Henry'ego Ware'a"
+      ]
+    },
+    {
+      "id": "2014-02-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Kanapkowa opowieść",
+      "title_clean": "Kanapkowa opowieść",
+      "page": 30,
+      "authors": [
+        "M. F. Baker"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "kłamstwo",
+        "uczciwość",
+        "szkoła",
+        "pycha"
+      ],
+      "notes": [
+        "zaczerpnięto z Story Mates, luty 2012"
+      ]
+    },
+    {
+      "id": "2014-02-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Jak rośnie żywność",
+      "title_clean": "Jak rośnie żywność",
+      "page": 32,
+      "authors": [
+        "Martha Kauffman Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "wdzięczność",
+        "stworzenie"
+      ],
+      "notes": [
+        "zadanie do łączenia obrazków i rysowania"
+      ]
+    },
+    {
+      "id": "2014-02-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Gra w dobro",
+      "title_clean": "Gra w dobro",
+      "page": 33,
+      "authors": [
+        "Wendell Diefenbacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "bliźni",
+        "starość",
+        "służba"
+      ],
+      "notes": [
+        "zaczerpnięto z Story Mates, sierpień 2012"
+      ]
+    },
+    {
+      "id": "2014-02-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Rozkochani w prawdzie (część 4)",
+      "title_clean": "Rozkochani w prawdzie",
+      "page": 35,
+      "authors": [
+        "Naomi Rosenberry"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozkochani w prawdzie",
+        "original_title": "Lovers of the Truth",
+        "kind": "book",
+        "part": 4,
+        "chapter": 9,
+        "part_label": "część 4"
+      },
+      "tags": [
+        "Kościół",
+        "prześladowanie",
+        "Grecja",
+        "historia Kościoła",
+        "niewolnictwo"
+      ],
+      "notes": [
+        "rozdział 9: Gdzie jest Kościół Boży?",
+        "fragment książki Lovers of The Truth, Eastern Mennonite Publications",
+        "akcja: Tesalonika pod panowaniem tureckim"
+      ]
+    },
+    {
+      "id": "2014-02-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Moja modlitwa",
+      "title_clean": "Moja modlitwa",
+      "page": 43,
+      "authors": [
+        "Leonard Jaworski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "uwielbienie",
+        "wdzięczność",
+        "krzyż"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-02-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "On troszczy się o nas",
+      "title_clean": "On troszczy się o nas",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "Bóg",
+        "zmartwienie"
+      ],
+      "notes": [
+        "podpis: Heart Talks"
+      ]
+    }
+  ],
+  "warnings": [
+    "Huteryci (2014-02-07): seria zaczerpnięta z Cup & Cross (Rod and Staff); rodzaj serii (article_series) i brak original_title do sprawdzenia; część 1 prawdopodobnie w 2014-01",
+    "Brak podpisu autora: 2014-02-02, 2014-02-03 (źródło Herald of His Coming), 2014-02-18 (podpis „Heart Talks” to tytuł źródła, nie autor)",
+    "Rozkochani w prawdzie (2014-02-16): część 4, rozdział 9; część 3 prawdopodobnie w 2014-01",
+    "Nowy tag: „Grecja” (2014-02-16)"
+  ]
+}

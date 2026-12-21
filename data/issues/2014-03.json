@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2014,
+    "month": 3,
+    "pages": 44,
+    "source_file": "2014_03.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1i-S7xrg0WkifIq4KtCRdwCWw_K7K8znj/view"
+    ],
+    "cover_highlights": [
+      "Współczesny zwodziciel",
+      "Drwina - straszne zniszczenie",
+      "Kolor jest ważny",
+      "Miłosierny Samarytanin",
+      "Bóg zaopatruje"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2014-03-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Współczesny zwodziciel",
+      "title_clean": "Współczesny zwodziciel",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "telewizja",
+        "technologia",
+        "rodzina",
+        "czas",
+        "pokusa"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 11"
+      ]
+    },
+    {
+      "id": "2014-03-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Oddzielenie od świata",
+      "title_clean": "Oddzielenie od świata",
+      "page": 5,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "odłączenie od świata",
+        "świętość",
+        "ubiór",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Instructions for Christian Living and Church Membership, Eastern Mennonite Publications",
+        "fragmenty do przestudiowania i pytania do omówienia"
+      ]
+    },
+    {
+      "id": "2014-03-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Myśli o pokoju",
+      "title_clean": "Myśli o pokoju",
+      "page": 9,
+      "authors": [
+        "Jonathan Hershberger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokój",
+        "Pismo Święte",
+        "zaufanie",
+        "nadzieja"
+      ],
+      "notes": [
+        "rozważanie nad Jr 29,11"
+      ]
+    },
+    {
+      "id": "2014-03-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Nasza odpowiedzialność nigdy nie była większa",
+      "title_clean": "Nasza odpowiedzialność nigdy nie była większa",
+      "page": 11,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ewangelizacja",
+        "misja",
+        "odpowiedzialność",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Herald of His Coming, Gospel Revivals Inc."
+      ]
+    },
+    {
+      "id": "2014-03-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Stosunek do świąt narodowych",
+      "title_clean": "Stosunek do świąt narodowych",
+      "page": 12,
+      "authors": [
+        "Jason Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "patriotyzm",
+        "Kościół a państwo",
+        "bezbronność",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-03-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Drwina: Straszne zniszczenie",
+      "title_clean": "Drwina: straszne zniszczenie",
+      "title_variants": [
+        "Drwina - straszne zniszczenie"
+      ],
+      "page": 13,
+      "authors": [
+        "Duane R. Troyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dokuczanie",
+        "mowa",
+        "szacunek",
+        "akceptacja siebie",
+        "rodzina"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-03-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Podtrzymywanie jedności małżeńskiej",
+      "title_clean": "Podtrzymywanie jedności małżeńskiej",
+      "title_variants": [
+        "2 + 2 = 1"
+      ],
+      "page": 16,
+      "authors": [
+        "Jason Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "jedność",
+        "rola męża",
+        "rola żony",
+        "komunikacja"
+      ],
+      "notes": [
+        "nagłówek w treści: 2 + 2 = 1",
+        "przedruk z Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-03-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Huteryci (część 3)",
+      "title_clean": "Huteryci",
+      "page": 18,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Huteryci",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "anabaptyści",
+        "prześladowanie",
+        "historia Kościoła",
+        "Morawy"
+      ],
+      "notes": [
+        "podtytuł: Rozpoczynają się prześladowania huterytów",
+        "przedruk z An Introduction to Anabaptist History, Rod and Staff Publishers",
+        "akcja: Morawy, 1535"
+      ]
+    },
+    {
+      "id": "2014-03-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Kolor jest ważny",
+      "title_clean": "Kolor jest ważny",
+      "page": 22,
+      "authors": [
+        "John Eby",
+        "Rhoda Eby"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dom",
+        "gospodarstwo domowe",
+        "kolor"
+      ],
+      "notes": [
+        "w podpisie: John i Rhoda Eby",
+        "przedruk z Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-03-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Boża troska o młode zwierząt",
+      "title_clean": "Boża troska o młode zwierząt",
+      "title_variants": [
+        "Boża troska"
+      ],
+      "page": 23,
+      "authors": [
+        "Sonia A. Randall"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "Boża opatrzność",
+        "stworzenie",
+        "macierzyństwo"
+      ],
+      "notes": [
+        "nagłówek w treści: Boża troska"
+      ]
+    },
+    {
+      "id": "2014-03-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Miłosierny Samarytanin",
+      "title_clean": "Miłosierny Samarytanin",
+      "page": 25,
+      "authors": [
+        "Marvin Gehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bliźni",
+        "miłosierdzie",
+        "współczucie",
+        "uprzedzenia",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "rozważanie przypowieści o miłosiernym Samarytaninie (Łk 10)",
+        "przedruk z Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-03-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Co stało się z Jurkiem Błyskawicą?",
+      "title_clean": "Co stało się z Jurkiem Błyskawicą?",
+      "page": 26,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzeństwo",
+        "uprzejmość",
+        "egoizm",
+        "wdzięczność",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Partners, marzec 2012, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2014-03-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Latający akrobaci",
+      "title_clean": "Latający akrobaci",
+      "page": 29,
+      "authors": [
+        "Linda Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": [
+        "o muchach",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-03-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Klara i kurczaczki",
+      "title_clean": "Klara i kurczaczki",
+      "title_variants": [
+        "Klara i kurczaki"
+      ],
+      "page": 31,
+      "authors": [
+        "Allysum Horst"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "karcenie",
+        "zwierzęta",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, marzec 2012, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2014-03-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Bóg zaopatruje",
+      "title_clean": "Bóg zaopatruje",
+      "page": 33,
+      "authors": [
+        "Clara Potts"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "dziadkowie",
+        "służba",
+        "rodzina",
+        "choroba"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-03-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Cuda stworzenia — łuskowiec",
+      "title_clean": "Cuda stworzenia — łuskowiec",
+      "title_variants": [
+        "Łuskowiec"
+      ],
+      "page": 34,
+      "authors": [
+        "Joan Keener"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-03-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Rozkochani w prawdzie (część 5)",
+      "title_clean": "Rozkochani w prawdzie",
+      "page": 36,
+      "authors": [
+        "Naomi Rosenberry"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozkochani w prawdzie",
+        "original_title": "Lovers of the Truth",
+        "kind": "book",
+        "part": 5,
+        "chapter": 12,
+        "part_label": "część 5"
+      },
+      "tags": [
+        "misja",
+        "prawda",
+        "Kościół",
+        "wiara"
+      ],
+      "notes": [
+        "rozdział 12: Antona nie ma w domu",
+        "przedruk z Lovers of The Truth, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-03-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Credo",
+      "title_clean": "Credo",
+      "page": 43,
+      "authors": [
+        "Wacław Pomorski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "prawda",
+        "wiara",
+        "bałwochwalstwo"
+      ],
+      "notes": [
+        "J 14,6 i 5,44"
+      ]
+    },
+    {
+      "id": "2014-03-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Odstępowanie od krzyża",
+      "title_clean": "Odstępowanie od krzyża",
+      "page": 44,
+      "authors": [
+        "John Coblentz"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "uczniostwo",
+        "poświęcenie",
+        "pokora"
+      ],
+      "notes": [
+        "przedruk z The Upward Call, Christian Light Publications"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak linku z ziarnoprawdy.pl (numer sprzed 2018); urls zawiera tylko link Drive, brak thumbnail_url.",
+    "2014-03-08: seria „Huteryci” to fragmenty książki An Introduction to Anabaptist History (Michael S. Martin); zapisano jako article_series bez original_title – do uzgodnienia z częściami 1–2 (2014-01, 2014-02).",
+    "2014-03-17: części 3–4 serii „Rozkochani w prawdzie” powinny być w 2014-01 i 2014-02; nota w PDF pisze „Lovers of The Truth”, użyto pisowni z rejestru.",
+    "2014-03-04: brak podpisu autora (przedruk z Herald of His Coming).",
+    "2014-03-02: brak podpisu autora (fragment Instructions for Christian Living and Church Membership).",
+    "2014-03-06: nagłówek artykułu „DRWINA: straszne zniszczenie”, na okładce „Drwina - straszne zniszczenie”.",
+    "2014-03-01: ciąg dalszy artykułu wstępnego na str. 11, pod artykułem 2014-03-04."
+  ]
+}
