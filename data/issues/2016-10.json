@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 262,
+    "year": 2016,
+    "month": 10,
+    "pages": 44,
+    "source_file": "262October2016.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/14vHLy-6htgQQnrEHaKPNzBSmDIXEclPy/view"
+    ],
+    "cover_highlights": [
+      "„Przemawiali święci mężowie”",
+      "Potrzebujesz ofiary",
+      "Po co się martwić",
+      "Bezsensowna tajemnica",
+      "Chambo chce się uczyć"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2016-10-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Przemawiali święci mężowie”",
+      "title_clean": "„Przemawiali święci mężowie”",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "Stary Testament",
+        "Nowy Testament",
+        "prawda"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2016-10-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Potrzebujesz ofiary",
+      "title_clean": "Potrzebujesz ofiary",
+      "page": 5,
+      "authors": [
+        "Silas Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "zbawienie",
+        "grzech",
+        "przebaczenie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, czerwiec 2014"
+      ]
+    },
+    {
+      "id": "2016-10-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Lekcje z Ewangelii Mateusza 18,1-35",
+      "title_clean": "Lekcje z Ewangelii Mateusza 18,1-35",
+      "page": 6,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokora",
+        "przebaczenie",
+        "współczucie",
+        "pokusa",
+        "Kościół"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 21",
+        "przedruk z Bible Helps"
+      ]
+    },
+    {
+      "id": "2016-10-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Rodziny wspomagające nauczanie",
+      "title_clean": "Rodziny wspomagające nauczanie",
+      "page": 11,
+      "authors": [
+        "Edwin Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "edukacja",
+        "szkoła",
+        "rodzina",
+        "książki",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2014"
+      ]
+    },
+    {
+      "id": "2016-10-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Rozumieć rozwój dziecka",
+      "title_clean": "Rozumieć rozwój dziecka",
+      "page": 13,
+      "authors": [
+        "Jacob Lehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "dzieciństwo",
+        "dojrzałość duchowa",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2014"
+      ]
+    },
+    {
+      "id": "2016-10-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Zrozumieć wolę dziecka",
+      "title_clean": "Zrozumieć wolę dziecka",
+      "page": 15,
+      "authors": [
+        "Jacob Lehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "karcenie",
+        "posłuszeństwo rodzicom",
+        "samodyscyplina",
+        "egoizm"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, sierpień 2014"
+      ]
+    },
+    {
+      "id": "2016-10-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Nasze dziedzictwo",
+      "title_clean": "Nasze dziedzictwo",
+      "page": 18,
+      "authors": [
+        "Ellis Kropf"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dziedzictwo",
+        "Stary Testament",
+        "Królestwo Boże",
+        "rodzina",
+        "niebo"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, kwiecień 2014"
+      ]
+    },
+    {
+      "id": "2016-10-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Po co się martwić?",
+      "title_clean": "Po co się martwić?",
+      "title_variants": [
+        "Po co się martwić"
+      ],
+      "page": 22,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwienie",
+        "zaufanie",
+        "Boża opatrzność",
+        "pokój"
+      ],
+      "notes": [
+        "przedruk z Companions, październik 2013"
+      ]
+    },
+    {
+      "id": "2016-10-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Pamiętajmy o manierach",
+      "title_clean": "Pamiętajmy o manierach",
+      "page": 23,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Pamiętajmy o manierach",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "Część 1"
+      },
+      "tags": [
+        "dobre maniery",
+        "uprzejmość",
+        "rodzina",
+        "świadectwo"
+      ],
+      "notes": [
+        "podtytuł w nagłówku: Część 1",
+        "o zachowaniu przy stole",
+        "przedruk z Home Horizons, styczeń 2014"
+      ]
+    },
+    {
+      "id": "2016-10-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Użyteczne organy",
+      "title_clean": "Użyteczne organy",
+      "page": 24,
+      "authors": [
+        "Joan Keener"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "ewolucja",
+        "stworzenie",
+        "zdrowie"
+      ],
+      "notes": [
+        "o rzekomo szczątkowych narządach",
+        "przedruk z Companions, marzec 2014"
+      ]
+    },
+    {
+      "id": "2016-10-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Jak wielki jest Bóg?",
+      "title_clean": "Jak wielki jest Bóg?",
+      "page": 25,
+      "authors": [
+        "Marion Turnbull"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "stworzenie",
+        "astronomia",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Partners, wrzesień 2013"
+      ]
+    },
+    {
+      "id": "2016-10-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Bezsensowna tajemnica",
+      "title_clean": "Bezsensowna tajemnica",
+      "page": 27,
+      "authors": [
+        "L. C. E."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzeństwo",
+        "dokuczanie",
+        "uprzejmość",
+        "uczciwość"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, listopad 2013"
+      ]
+    },
+    {
+      "id": "2016-10-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Śpiew według porządku",
+      "title_clean": "Śpiew według porządku",
+      "page": 29,
+      "authors": [
+        "Mast Stoltzfus"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śpiew",
+        "porządek",
+        "uwielbienie",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2014"
+      ]
+    },
+    {
+      "id": "2016-10-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Prośba Stefanka",
+      "title_clean": "Prośba Stefanka",
+      "page": 30,
+      "authors": [
+        "Janis Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "wstawiennictwo",
+        "dziadkowie",
+        "uzdrowienie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, sierpień 2014"
+      ]
+    },
+    {
+      "id": "2016-10-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Znaczenia imion",
+      "title_clean": "Znaczenia imion",
+      "page": 31,
+      "authors": [
+        "S. G. Z"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "imię",
+        "postać biblijna",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "łamigłówka: dopasuj imiona biblijne do ich znaczeń",
+        "przedruk z The Christian Pathway, luty 2014"
+      ]
+    },
+    {
+      "id": "2016-10-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Chambo chce się uczyć",
+      "title_clean": "Chambo chce się uczyć",
+      "page": 32,
+      "authors": [
+        "Marion Turnbull"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szkoła",
+        "edukacja",
+        "ubóstwo",
+        "Afryka"
+      ],
+      "notes": [
+        "akcja: wioska w Afryce",
+        "przedruk z Partners, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2016-10-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Pionier (część 1)",
+      "title_clean": "Pionier",
+      "page": 35,
+      "authors": [
+        "Rachael Lofgren"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pionier",
+        "original_title": "Trailblazer",
+        "kind": "book",
+        "part": 1,
+        "chapter": 1,
+        "part_label": "część 1"
+      },
+      "tags": [
+        "misja",
+        "dzieciństwo",
+        "ewangelizacja",
+        "rodzina"
+      ],
+      "notes": [
+        "podtytuł: Ewangelista i jego rodzina przyjmują trudy i przygody związane z głoszeniem Ewangelii",
+        "akcja: Oklahoma, 1934",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2016-10-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Za mało słów",
+      "title_clean": "Za mało słów",
+      "page": 43,
+      "authors": [
+        "Agnieszka Szczepanik"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "modlitwa",
+        "wdzięczność",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "ze zbioru Sercem i piórem"
+      ]
+    },
+    {
+      "id": "2016-10-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Działaj z myślą o wieczności",
+      "title_clean": "Działaj z myślą o wieczności",
+      "page": 44,
+      "authors": [
+        "Joel Hawes"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wieczność",
+        "pokusa",
+        "pieniądze"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "Nowy tag: „Afryka” (2016-10-16)",
+    "2016-10-09: autor nieustalony (brak podpisu); „Część 1” tylko w nagłówku artykułu, nie w spisie – seria przyjęta jako cykl artykułów",
+    "2016-10-17: tytuł oryginału „Trailblazer” z noty „Fragment książki Trailblazer ©2014 TGS International”; nagłówek: „Pionier”, część pierwsza, rozdział pierwszy",
+    "2016-10-15: podpis wydrukowany jako „—S. G. Z” (bez kropki po Z)"
+  ]
+}

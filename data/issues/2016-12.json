@@ -1,0 +1,568 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 264,
+    "year": 2016,
+    "month": 12,
+    "pages": 44,
+    "source_file": "264december2016.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1LkybORu9cGSvwssvb74CQGLuh05uGVKq/view"
+    ],
+    "cover_highlights": [
+      "Jezus przyszedł dla mnie",
+      "Życie Światłości",
+      "Doskonały dar",
+      "Więzienny prezent na Boże Narodzenie",
+      "Zapomniane urodziny"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2016-12-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Jezus przyszedł dla mnie",
+      "title_clean": "Jezus przyszedł dla mnie",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "Boże Narodzenie",
+        "zbawienie",
+        "miłość",
+        "uwielbienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2016-12-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Uwielbienie Wywyższonego Syna",
+      "title_clean": "Uwielbienie Wywyższonego Syna",
+      "page": 5,
+      "authors": [
+        "David L. Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "uwielbienie",
+        "Nowy Testament",
+        "Pismo Święte",
+        "Boże Narodzenie"
+      ],
+      "notes": [
+        "rozważania do lekcji szkółki niedzielnej: List do Hebrajczyków 1,1-9",
+        "przedruk z Sword and Trumpet, grudzień 2014"
+      ]
+    },
+    {
+      "id": "2016-12-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Z nieba na ziemię",
+      "title_clean": "Z nieba na ziemię",
+      "page": 10,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "miłość",
+        "pokora",
+        "krzyż"
+      ],
+      "notes": [
+        "przedruk z Companions, grudzień 2014"
+      ]
+    },
+    {
+      "id": "2016-12-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Bóg z nami",
+      "title_clean": "Bóg z nami",
+      "page": 11,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "Duch Święty",
+        "samotność",
+        "imię"
+      ],
+      "notes": [
+        "o imieniu Immanuel",
+        "przedruk z Star of Hope, grudzień 2014"
+      ]
+    },
+    {
+      "id": "2016-12-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Życie Światłości",
+      "title_clean": "Życie Światłości",
+      "page": 12,
+      "authors": [
+        "Dennis H. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "światłość",
+        "Jezus Chrystus",
+        "grzech",
+        "zbawienie",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 34 nr 1"
+      ]
+    },
+    {
+      "id": "2016-12-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Cierpliwość",
+      "title_clean": "Cierpliwość",
+      "page": 14,
+      "authors": [
+        "Lehman Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpliwość",
+        "Bóg",
+        "Duch Święty",
+        "pokora"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, sierpień 2014"
+      ]
+    },
+    {
+      "id": "2016-12-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Przyprowadzanie naszych dzieci do Jezusa",
+      "title_clean": "Przyprowadzanie naszych dzieci do Jezusa",
+      "page": 17,
+      "authors": [
+        "Lester B. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "rodzina",
+        "ojcostwo",
+        "macierzyństwo",
+        "małżeństwo",
+        "uległość"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2016-12-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Doskonały dar",
+      "title_clean": "Doskonały dar",
+      "page": 18,
+      "authors": [
+        "S. Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "hojność",
+        "zbawienie"
+      ],
+      "notes": [
+        "przedruk z Companions, grudzień 2014"
+      ]
+    },
+    {
+      "id": "2016-12-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Algeriusz – młoda ofiara",
+      "title_clean": "Algeriusz – młoda ofiara",
+      "page": 20,
+      "authors": [
+        "Andrew Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "prześladowanie",
+        "historia Kościoła",
+        "młodość",
+        "Algeriusz"
+      ],
+      "notes": [
+        "na podstawie Zwierciadła męczenników, s. 570-573",
+        "akcja: Padwa i Rzym, XVI wiek",
+        "przedruk z Home Horizons, styczeń 2014"
+      ]
+    },
+    {
+      "id": "2016-12-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Męczennice Nunilo i Alodia",
+      "title_clean": "Męczennice Nunilo i Alodia",
+      "page": 21,
+      "authors": [
+        "Jesse S. Hursh"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "prześladowanie",
+        "islam",
+        "historia Kościoła",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "na podstawie Zwierciadła męczenników, str. 244-245",
+        "akcja: Hiszpania, IX wiek"
+      ]
+    },
+    {
+      "id": "2016-12-11",
+      "order": 11,
+      "category": "Część historyczna",
+      "title": "Piła poprzeczna",
+      "title_clean": "Piła poprzeczna",
+      "page": 22,
+      "authors": [
+        "Luke Shertzer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "jedność",
+        "praca",
+        "służba",
+        "pycha",
+        "historia"
+      ],
+      "notes": [
+        "o pracy zespołowej pionierów Ameryki Północnej",
+        "przedruk z Home Horizons, marzec 2014"
+      ]
+    },
+    {
+      "id": "2016-12-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Czarne dziury",
+      "title_clean": "Czarne dziury",
+      "page": 23,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "nauka",
+        "piekło",
+        "wybór",
+        "wieczność"
+      ],
+      "notes": [
+        "przedruk z Nature Friend Magazine, wrzesień 2013"
+      ]
+    },
+    {
+      "id": "2016-12-13",
+      "order": 13,
+      "category": "Część praktyczna",
+      "title": "Domowa uprawa warzyw w sezonie zimowym",
+      "title_clean": "Domowa uprawa warzyw w sezonie zimowym",
+      "page": 24,
+      "authors": [
+        "Ed Beachy",
+        "Brenda Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "zdrowie",
+        "gospodarstwo domowe",
+        "oszczędność"
+      ],
+      "notes": [
+        "przedruk z Keepers at Home, jesień 2013"
+      ]
+    },
+    {
+      "id": "2016-12-14",
+      "order": 14,
+      "category": "Część praktyczna",
+      "title": "Codzienne zadowolenie",
+      "title_clean": "Codzienne zadowolenie",
+      "page": 25,
+      "authors": [
+        "Joel Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "pieniądze",
+        "zazdrość",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2016-12-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Więzienny prezent na Boże Narodzenie",
+      "title_clean": "Więzienny prezent na Boże Narodzenie",
+      "page": 26,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "więzienie",
+        "Boże Narodzenie",
+        "nawrócenie",
+        "przebaczenie",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "opowiadanie w pierwszej osobie kaznodziei",
+        "akcja: więzienie stanowe w Michigan City",
+        "przedruk z traktatu Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2016-12-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Słowo dla Boga",
+      "title_clean": "Słowo dla Boga",
+      "page": 28,
+      "authors": [
+        "Betty Friesen"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "modlitwa",
+        "telewizja",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z Companions, grudzień 2014"
+      ]
+    },
+    {
+      "id": "2016-12-17",
+      "order": 17,
+      "category": "Dla młodzieży",
+      "title": "Dlaczego…?",
+      "title_clean": "Dlaczego?",
+      "page": 29,
+      "authors": [
+        "John Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "niepełnosprawność",
+        "zaufanie",
+        "Boża opatrzność",
+        "nieśmiałość"
+      ],
+      "notes": [
+        "o niewidomym od urodzenia (J 9) i Fanny Crosby",
+        "przedruk z Star of Hope, czerwiec 2012"
+      ]
+    },
+    {
+      "id": "2016-12-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Zapomniane urodziny",
+      "title_clean": "Zapomniane urodziny",
+      "page": 30,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "urodziny",
+        "rodzina",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk z Story Mates, grudzień 2013"
+      ]
+    },
+    {
+      "id": "2016-12-19",
+      "order": 19,
+      "category": "Kącik dla dzieci",
+      "title": "Ciastka dla smutnych tatusiów",
+      "title_clean": "Ciastka dla smutnych tatusiów",
+      "page": 32,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "współczucie",
+        "egoizm",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk z Story Mates, grudzień 2013"
+      ]
+    },
+    {
+      "id": "2016-12-20",
+      "order": 20,
+      "category": "Kącik dla dzieci",
+      "title": "Dziel się radością",
+      "title_clean": "Dziel się radością",
+      "page": 34,
+      "authors": [
+        "Jane Landreth"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "radość",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "rebus obrazkowy z historią narodzenia Jezusa (Łk 2)",
+        "przedruk z Story Mates, grudzień 2011"
+      ]
+    },
+    {
+      "id": "2016-12-21",
+      "order": 21,
+      "category": "Fragment książki",
+      "title": "Pionier (część 3)",
+      "title_clean": "Pionier",
+      "page": 35,
+      "authors": [
+        "Rachael Lofgren"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pionier",
+        "original_title": "Trailblazer",
+        "kind": "book",
+        "part": 3,
+        "chapter": 5,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "ewangelizacja",
+        "nawrócenie",
+        "pokój",
+        "młodość",
+        "rodzina"
+      ],
+      "notes": [
+        "podtytuł: Ewangelista i jego rodzina przyjmują trudy i przygody związane z głoszeniem Ewangelii",
+        "rozdziały 5 (Nowa pieśń) i 6",
+        "bohater: Sanford",
+        "Fragment książki Trailblazer ©2014 TGS International"
+      ]
+    },
+    {
+      "id": "2016-12-22",
+      "order": 22,
+      "category": "Poezja",
+      "title": "Miasteczko małe, Betlejem",
+      "title_clean": "Miasteczko małe, Betlejem",
+      "page": 43,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "śpiew"
+      ],
+      "notes": [
+        "pieśń nr 1994 z „Zbioru pieśni chrześcijańskich”",
+        "polski przekład kolędy O Little Town of Bethlehem"
+      ]
+    },
+    {
+      "id": "2016-12-23",
+      "order": 23,
+      "category": "Ostatnia strona",
+      "title": "O ponownym przyjściu Jezusa",
+      "title_clean": "O ponownym przyjściu Jezusa",
+      "title_variants": [
+        "O ponownym przyjściu Jezusa, zmartwychwstaniu i sądzie"
+      ],
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "powtórne przyjście Chrystusa",
+        "zmartwychwstanie",
+        "sąd",
+        "anabaptyści"
+      ],
+      "notes": [
+        "artykuł wyznania wiary: O ponownym przyjściu Jezusa, zmartwychwstaniu i sądzie",
+        "przedruk ze Zwierciadła męczenników (Martyrs' Mirror), str. 33"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak pliku na ziarnoprawdy.pl dla numerów sprzed 2018 r.: urls zawiera tylko link do Drive, brak thumbnail_url",
+    "2016-12-04: brak widocznego podpisu autora; w warstwie tekstowej strony 11 jest ukryty napis „—J. Scott Martin”, nie wiadomo, czy dotyczy tego artykułu",
+    "2016-12-15: brak podpisu autora (traktat Pilgrim Tract Society)",
+    "2016-12-22: autor przekładu pieśni nie podany",
+    "2016-12-21: seria „Pionier” (Trailblazer) – część 3 zawiera rozdziały 5 i 6; części 1–2 prawdopodobnie w numerach 2016-10 i 2016-11",
+    "2016-12-20: rebus obrazkowy, forma article niepewna"
+  ]
+}
