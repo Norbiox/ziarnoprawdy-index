@@ -1,0 +1,445 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 4,
+    "pages": 44,
+    "source_file": "2013_04.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1Oo7m7wbpHjQ1ByI4c6e5H_iFDffMUFFJ/view"
+    ],
+    "cover_highlights": [
+      "Unikanie słabych punktów",
+      "Tworzenie domowego ogniska",
+      "Przysadka mózgowa",
+      "Uciekinierzy, uwaga!",
+      "Wierny pracownik"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Unikanie słabych punktów",
+      "title_clean": "Unikanie słabych punktów",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hipokryzja",
+        "sumienie",
+        "niewolnictwo",
+        "historia"
+      ],
+      "notes": [
+        "nawiązanie do Konstytucji USA i zniesienia niewolnictwa"
+      ]
+    },
+    {
+      "id": "2013-04-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Pomoce w badaniu swego serca",
+      "title_clean": "Pomoce w badaniu swego serca",
+      "page": 5,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sumienie",
+        "grzech",
+        "Wieczerza Pańska",
+        "pokuta",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, wrzesień 2011"
+      ]
+    },
+    {
+      "id": "2013-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Karcenie",
+      "title_clean": "Karcenie",
+      "page": 10,
+      "authors": [
+        "Phillip Cohen"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "karcenie",
+        "cierpienie",
+        "pokora",
+        "Jonasz",
+        "Abraham"
+      ],
+      "notes": [
+        "Boże karcenie wierzących",
+        "przedruk z Light of Life, tom 31 nr 4"
+      ]
+    },
+    {
+      "id": "2013-04-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Żona",
+      "title_clean": "Żona",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Tajemnica małżeństwa",
+        "original_title": "The Mystery of Marriage",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola żony",
+        "małżeństwo",
+        "macierzyństwo",
+        "feminizm",
+        "rozwód"
+      ],
+      "notes": [
+        "nagłówek: Tajemnica małżeństwa",
+        "przedruk z The Mystery of Marriage, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2013-04-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Tworzenie domowego ogniska — zaszczytna rola",
+      "title_clean": "Tworzenie domowego ogniska — zaszczytna rola",
+      "page": 14,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "dom",
+        "rola żony",
+        "wychowanie dzieci",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 31 nr 4"
+      ]
+    },
+    {
+      "id": "2013-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Idąc drogą, kładąc się i wstając",
+      "title_clean": "Idąc drogą, kładąc się i wstając",
+      "page": 15,
+      "authors": [
+        "Scott Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "świadectwo",
+        "społeczność",
+        "Kościół",
+        "wpływ"
+      ],
+      "notes": [
+        "podtytuł: Ks. Powtórzonego Prawa 6,7",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-04-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Chata wuja Toma",
+      "title_clean": "Chata wuja Toma",
+      "page": 17,
+      "authors": [
+        "Harriet Beecher Stowe"
+      ],
+      "form": "book_excerpt",
+      "series": null,
+      "tags": [
+        "niewolnictwo",
+        "wierność",
+        "cierpienie",
+        "historia",
+        "rodzina"
+      ],
+      "notes": [
+        "fragment powieści Chata wuja Toma (1851)",
+        "fragment z A Time to Heal, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2013-04-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Przysmak na stół",
+      "title_clean": "Przysmak na stół",
+      "page": 21,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "ogród",
+        "historia",
+        "stworzenie"
+      ],
+      "notes": [
+        "o ziemniaku",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-04-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Przysadka mózgowa",
+      "title_clean": "Przysadka mózgowa",
+      "page": 23,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "zdrowie",
+        "nauka"
+      ],
+      "notes": [
+        "przedruk z Midwest Mennonite Focus"
+      ]
+    },
+    {
+      "id": "2013-04-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Kamerdyner",
+      "title_clean": "Kamerdyner",
+      "page": 24,
+      "authors": [
+        "Carey Snyder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "Nehemiasz",
+        "Jezus Chrystus",
+        "społeczność",
+        "zaufanie"
+      ],
+      "notes": [
+        "rubryka: Prawdy Biblijne",
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-04-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Kiedy przychodzą dziadkowie",
+      "title_clean": "Kiedy przychodzą dziadkowie",
+      "page": 25,
+      "authors": [
+        "Titus Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "starość",
+        "szacunek",
+        "rodzina",
+        "gościnność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-04-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Uciekinierzy, uwaga!",
+      "title_clean": "Uciekinierzy, uwaga!",
+      "page": 27,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bunt",
+        "młodość",
+        "śmierć",
+        "sąd",
+        "pokuta",
+        "nawrócenie"
+      ],
+      "notes": [
+        "ostrzeżenie przed ucieczką z domu",
+        "przedruk z Young Companion, listopad 2010, Pathway Publishers",
+        "na str. 28 wstawka: cytat Tomasza à Kempis o pokoju (Rz 12,18)"
+      ]
+    },
+    {
+      "id": "2013-04-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Jeśli Go miłujemy, kochamy i słuchamy rodziców",
+      "title_clean": "Jeśli Go miłujemy, kochamy i słuchamy rodziców",
+      "page": 29,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "miłość",
+        "szacunek",
+        "nawrócenie"
+      ],
+      "notes": [
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-04-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Wierny pracownik",
+      "title_clean": "Wierny pracownik",
+      "page": 30,
+      "authors": [
+        "E. Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "służba",
+        "samotność",
+        "rodzina",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, październik 2011"
+      ]
+    },
+    {
+      "id": "2013-04-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Zajęcia postaci biblijnych",
+      "title_clean": "Zajęcia postaci biblijnych",
+      "page": 33,
+      "authors": [
+        "Naomi R. Myers"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "postać biblijna",
+        "praca",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "łamigłówka: zawody postaci biblijnych",
+        "przedruk z The Christian Pathway, październik 2011"
+      ]
+    },
+    {
+      "id": "2013-04-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Męczennicy z katakumb (część 4)",
+      "title_clean": "Męczennicy z katakumb",
+      "page": 34,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Męczennicy z katakumb",
+        "original_title": "The Martyr of the Catacombs",
+        "kind": "book",
+        "part": 4,
+        "chapter": 6,
+        "part_label": "część 4"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "męczeństwo",
+        "prześladowanie",
+        "wiara",
+        "nadzieja"
+      ],
+      "notes": [
+        "rozdział VI: Widmo świadectwa",
+        "Fragment książki The Martyr of the Catacombs © 1993 Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-04-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Utraciłam",
+      "title_clean": "Utraciłam",
+      "page": 43,
+      "authors": [
+        "Beti Glazer"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "krzyż",
+        "grzech",
+        "pokój",
+        "zbawienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2013-04-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Sama Biblia",
+      "title_clean": "Sama Biblia",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "książki",
+        "pycha"
+      ],
+      "notes": [
+        "przedruk z Windows in Words, The Prairie Overcomer"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-04-04: baner nad artykułem to „Nauczanie”, w spisie pozycja stoi pod „Dla rodziców”; przyjęto kategorię ze spisu",
+    "2013-04-04: seria „Tajemnica małżeństwa” (The Mystery of Marriage) ustalona z nagłówka i noty „Zaczerpnięto z”; forma article, brak numeru części – do sprawdzenia",
+    "2013-04-07: forma book_excerpt (epizod powieści Chata wuja Toma, nota „Fragment z A Time to Heal”), bez serii",
+    "Nie ustalono autora: 2013-04-02, 2013-04-04, 2013-04-05, 2013-04-12, 2013-04-13, 2013-04-16, 2013-04-18",
+    "Brak linku z ziarnoprawdy.pl (archiwum online od 2018); urls zawiera tylko link Drive"
+  ]
+}
