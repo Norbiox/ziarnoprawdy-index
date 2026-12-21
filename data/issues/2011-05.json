@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2011,
+    "month": 5,
+    "pages": 44,
+    "source_file": "2011_05.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1qgwPf9VwWdLJD_q4xlhwyfZ5Gg-pCc7_/view"
+    ],
+    "cover_highlights": [
+      "Czego oczekujemy idąc na nabożeństwo?",
+      "Serce",
+      "Owad jak helikopter",
+      "Zapomniana książka lekarza",
+      "Zachęta dla kogo?"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2011-05-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Czego oczekujemy idąc na nabożeństwo?",
+      "title_clean": "Czego oczekujemy idąc na nabożeństwo?",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kościół",
+        "uwielbienie",
+        "społeczność",
+        "modlitwa"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-05-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Znaczenie Golgoty",
+      "title_clean": "Znaczenie Golgoty",
+      "page": 5,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "Jezus Chrystus",
+        "zbawienie",
+        "zmartwychwstanie",
+        "wiara"
+      ],
+      "notes": [
+        "podtytuł: Ewangelia Mateusza 27,24-54; rozważanie wybranych fragmentów",
+        "przedruk z Light of Life, tom 28 nr 1 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2011-05-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Miłość do brata",
+      "title_clean": "Miłość do brata",
+      "page": 7,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "bliźni",
+        "relacje",
+        "gniew"
+      ],
+      "notes": [
+        "z S.A.L.T. Micro-Finance Solutions ©2008 TGS International"
+      ]
+    },
+    {
+      "id": "2011-05-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Pamiętajmy, aby święcić dzień Pański",
+      "title_clean": "Pamiętajmy, aby święcić dzień Pański",
+      "title_variants": [
+        "Pamiętajmy, aby święcić Dzień Pański"
+      ],
+      "page": 8,
+      "authors": [
+        "James Hershberger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "niedziela",
+        "odpoczynek",
+        "posłuszeństwo",
+        "Stary Testament",
+        "uwielbienie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, czerwiec 2006"
+      ]
+    },
+    {
+      "id": "2011-05-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Serce",
+      "title_clean": "Serce",
+      "page": 11,
+      "authors": [
+        "Walter F. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Synowie Abrahama",
+        "original_title": "Sons of Abraham",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola męża",
+        "pokuta",
+        "posłuszeństwo",
+        "rodzina",
+        "świętość"
+      ],
+      "notes": [
+        "fragment książki Sons of Abraham, ©1998 Brentwood Christian Press"
+      ]
+    },
+    {
+      "id": "2011-05-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Uczenie odpowiedzialności",
+      "title_clean": "Uczenie odpowiedzialności",
+      "page": 14,
+      "authors": [
+        "Jerry Wadel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "wychowanie dzieci",
+        "praca",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-05-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Przewodnictwo",
+      "title_clean": "Przewodnictwo",
+      "page": 16,
+      "authors": [
+        "Walter F. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Synowie Abrahama",
+        "original_title": "Sons of Abraham",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola męża",
+        "ojcostwo",
+        "małżeństwo",
+        "prowadzenie Boże",
+        "rodzina"
+      ],
+      "notes": [
+        "fragment książki Sons of Abraham, ©1998 Brentwood Christian Press"
+      ]
+    },
+    {
+      "id": "2011-05-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Do zobaczenia w Niebie (część druga)",
+      "title_clean": "Do zobaczenia w Niebie",
+      "page": 20,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Do zobaczenia w Niebie",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "nawrócenie",
+        "komunizm",
+        "rodzina",
+        "przebaczenie",
+        "Kościół"
+      ],
+      "notes": [
+        "z książki They Would Not Be Silent ©2001 TGS International",
+        "bohater: Władimir, syn pastora",
+        "brak „ciąg dalszy nastąpi” – prawdopodobnie ostatni odcinek"
+      ]
+    },
+    {
+      "id": "2011-05-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Nawóz od dżdżownic",
+      "title_clean": "Nawóz od dżdżownic",
+      "page": 23,
+      "authors": [
+        "Ed Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "zwierzęta",
+        "przyroda",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "przedruk z Keepers at Home, jesień 2008"
+      ]
+    },
+    {
+      "id": "2011-05-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Owad jak helikopter",
+      "title_clean": "Owad jak helikopter",
+      "page": 24,
+      "authors": [
+        "Jo Ellen R. Branham"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": [
+        "o ważkach",
+        "przedruk z Nature Friend Magazine, grudzień 2006"
+      ]
+    },
+    {
+      "id": "2011-05-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Sól ziemi",
+      "title_clean": "Sól ziemi",
+      "page": 26,
+      "authors": [
+        "Eby Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "uczniostwo",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-05-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Zapomniana książka lekarza",
+      "title_clean": "Zapomniana książka lekarza",
+      "page": 27,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "nawrócenie",
+        "macierzyństwo",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "podtytuł: Niezwykły wypadek",
+        "bohater: dr W. P. Mackay",
+        "źródło: Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2011-05-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Zachęta dla kogo?",
+      "title_clean": "Zachęta dla kogo?",
+      "page": 29,
+      "authors": [
+        "Melody Weaver"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zachęta",
+        "choroba",
+        "starość",
+        "zadowolenie"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, styczeń 2008"
+      ]
+    },
+    {
+      "id": "2011-05-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Gdzie jest Chmurek?",
+      "title_clean": "Gdzie jest Chmurek?",
+      "page": 31,
+      "authors": [
+        "H. R. C."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "zwierzęta",
+        "zaufanie"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, lipiec 2006"
+      ]
+    },
+    {
+      "id": "2011-05-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Diana i jej ilustrowana Biblia",
+      "title_clean": "Diana i jej ilustrowana Biblia",
+      "page": 32,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "zazdrość",
+        "Pismo Święte",
+        "książki"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, czerwiec 2007"
+      ]
+    },
+    {
+      "id": "2011-05-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Cierpienie miłości (część druga)",
+      "title_clean": "Cierpienie miłości",
+      "page": 34,
+      "authors": [
+        "Edith Witmer"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Cierpienie miłości",
+        "original_title": "The Anguish of Love",
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "rodzina",
+        "rodzeństwo",
+        "wdzięczność",
+        "młodość"
+      ],
+      "notes": [
+        "fragment książki The Anguish of Love (Rod and Staff Publishers)",
+        "bohater: Michael Metzler",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2011-05-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Alleluja! Dzięki Ojcze!",
+      "title_clean": "Alleluja! Dzięki Ojcze!",
+      "page": 43,
+      "authors": [
+        "Irena Nowicka"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "uwielbienie",
+        "stworzenie",
+        "Bóg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-05-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Codzienne skarby duchowe",
+      "title_clean": "Codzienne skarby duchowe",
+      "page": 44,
+      "authors": [
+        "Lester Troyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ewangelizacja",
+        "Jezus Chrystus",
+        "wdzięczność",
+        "narzekanie"
+      ],
+      "notes": [
+        "z Daily Devotional Treasures"
+      ]
+    }
+  ],
+  "warnings": [
+    "Autor nieustalony (brak podpisu): 2011-05-02 (rozważanie z Light of Life), 2011-05-12 (Pilgrim Tract Society), 2011-05-15 (Wee Lambs)",
+    "Niepewna seria: 2011-05-05 i 2011-05-07 to fragmenty książki Sons of Abraham bez numeru części; przypisano do serii „Synowie Abrahama” jak w 2011-01-06",
+    "Seria „Do zobaczenia w Niebie” (część druga) z książki They Would Not Be Silent (jak „Listy z Syberii”); original_title pozostawiony null jak w 2011-04-06; odcinek nie kończy się „ciąg dalszy nastąpi”: 2011-05-08",
+    "Niepewna forma (prawdziwa historia z anegdotą; article czy story): 2011-05-12"
+  ]
+}
