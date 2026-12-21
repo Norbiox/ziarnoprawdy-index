@@ -1,0 +1,491 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 266,
+    "year": 2017,
+    "month": 2,
+    "pages": 36,
+    "source_file": "266February2017.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1Hz-hDLnOQoWmRwGF9qcrY1gMq9MihDEu/view"
+    ],
+    "cover_highlights": [
+      "Bądź skory do słuchania Boga",
+      "Proste życie w zamożnym społeczeństwie",
+      "Wybaczyć i zapomnieć",
+      "Kiedy dzieci skarżą",
+      "Bóg ratuje",
+      "Jeszcze tylko chwilka"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2017-02-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Bądź skory do słuchania Boga",
+      "title_clean": "Bądź skory do słuchania Boga",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "słuchanie",
+        "posłuszeństwo",
+        "Pismo Święte",
+        "miłość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-02-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Zbawienie świętych Starego Testamentu",
+      "title_clean": "Zbawienie świętych Starego Testamentu",
+      "page": 5,
+      "authors": [
+        "Daniel R. Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "Stary Testament",
+        "wiara",
+        "łaska"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2017-02-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Proste życie w zamożnym społeczeństwie",
+      "title_clean": "Proste życie w zamożnym społeczeństwie",
+      "page": 7,
+      "authors": [
+        "David Seibel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odłączenie od świata",
+        "zadowolenie",
+        "pieniądze",
+        "szafarstwo",
+        "hojność"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2017-02-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Wybaczyć i zapomnieć",
+      "title_clean": "Wybaczyć i zapomnieć",
+      "page": 8,
+      "authors": [
+        "J. G. McDonough"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "zgorzknienie",
+        "grzech",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, sierpień 2014"
+      ]
+    },
+    {
+      "id": "2017-02-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Stojąc przed Sędzią",
+      "title_clean": "Stojąc przed Sędzią",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sąd",
+        "grzech",
+        "Jezus Chrystus",
+        "zbawienie"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-02-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Rozumieć naturę dziecka",
+      "title_clean": "Rozumieć naturę dziecka",
+      "page": 12,
+      "authors": [
+        "Jacob Lehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "dzieciństwo",
+        "pokora",
+        "Królestwo Boże"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2014",
+        "zapowiedź kolejnego artykułu o uporze dziecka"
+      ]
+    },
+    {
+      "id": "2017-02-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Kiedy dzieci skarżą",
+      "title_clean": "Kiedy dzieci skarżą",
+      "page": 14,
+      "authors": [
+        "Thomas Baltozer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "skarżenie",
+        "wychowanie dzieci",
+        "rodzeństwo",
+        "pycha",
+        "karcenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2014"
+      ]
+    },
+    {
+      "id": "2017-02-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Wykorzystujmy okazje, póki są",
+      "title_clean": "Wykorzystujmy okazje, póki są",
+      "page": 15,
+      "authors": [
+        "Evan Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "czas",
+        "karcenie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 34 nr 3"
+      ]
+    },
+    {
+      "id": "2017-02-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Czoop (część 1)",
+      "title_clean": "Czoop",
+      "page": 17,
+      "authors": [
+        "Mike Atnip"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Czoop",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część 1"
+      },
+      "tags": [
+        "misjonarze",
+        "bracia morawscy",
+        "Indianie",
+        "nawrócenie",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "podtytuł: Pierwszy plon misji braci morawskich wśród Indian w Ameryce",
+        "bohaterowie: Christian Henry Rauch, Czoop; Nowy Jork, 1740",
+        "przedruk z The Heartbeat of the Remnant, listopad–grudzień 2012",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2017-02-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Drzewa owocowe",
+      "title_clean": "Drzewa owocowe",
+      "page": 20,
+      "authors": [
+        "Harold Schrock"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "cierpliwość"
+      ],
+      "notes": [
+        "przedruk z Nature Friend Magazine, grudzień 2014"
+      ]
+    },
+    {
+      "id": "2017-02-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Mogę sobie tylko wyobrazić",
+      "title_clean": "Mogę sobie tylko wyobrazić",
+      "page": 22,
+      "authors": [
+        "S. Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "niebo",
+        "ciało człowieka",
+        "Pismo Święte",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk z Companions, maj 2014"
+      ]
+    },
+    {
+      "id": "2017-02-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "„Chodzić będę na wolności”",
+      "title_clean": "„Chodzić będę na wolności”",
+      "page": 23,
+      "authors": [
+        "Matthew Cormier"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "posłuszeństwo rodzicom",
+        "uległość",
+        "ojcostwo",
+        "dom"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, sierpień 2014"
+      ]
+    },
+    {
+      "id": "2017-02-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Bóg ratuje",
+      "title_clean": "Bóg ratuje",
+      "page": 24,
+      "authors": [
+        "Cynthia Grabill"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "choroba",
+        "przyjaźń",
+        "zdrowie"
+      ],
+      "notes": [
+        "przedruk z Partners, wrzesień 2013"
+      ]
+    },
+    {
+      "id": "2017-02-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Przypowieść o ogniu",
+      "title_clean": "Przypowieść o ogniu",
+      "page": 26,
+      "authors": [
+        "Marvin Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czystość",
+        "małżeństwo",
+        "młodość",
+        "przypowieść"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, luty 2013"
+      ]
+    },
+    {
+      "id": "2017-02-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Dobrze jest być zadowolonym",
+      "title_clean": "Dobrze jest być zadowolonym",
+      "page": 27,
+      "authors": [
+        "S. D."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "wdzięczność",
+        "pogoda"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, luty 2014"
+      ]
+    },
+    {
+      "id": "2017-02-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Koc dla Jezusa",
+      "title_clean": "Koc dla Jezusa",
+      "page": 28,
+      "authors": [
+        "Angela Detwiler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "ubóstwo",
+        "szycie",
+        "miłosierdzie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-02-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Jeszcze tylko chwilka",
+      "title_clean": "Jeszcze tylko chwilka",
+      "page": 29,
+      "authors": [
+        "Angela Zehr"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "lenistwo",
+        "odpowiedzialność",
+        "rodzeństwo",
+        "praca"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-02-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Pionier (część 5)",
+      "title_clean": "Pionier",
+      "page": 31,
+      "authors": [
+        "Rachael Lofgren"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pionier",
+        "original_title": "Trailblazer",
+        "kind": "book",
+        "part": 5,
+        "chapter": 8,
+        "part_label": "część 5"
+      },
+      "tags": [
+        "ewangelizacja",
+        "praca",
+        "gniew",
+        "rodzina"
+      ],
+      "notes": [
+        "podtytuł: Podróż wizjonera",
+        "rozdział ósmy: Dotknąć duszy",
+        "bohaterowie: Sanford, Marta, Sadie",
+        "Fragment książki Trailblazer ©2014 TGS International",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2017-02-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Refleksje zza kółka",
+      "title_clean": "Refleksje zza kółka",
+      "page": 35,
+      "authors": [
+        "Agnieszka Szczepanik"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "sąd",
+        "samochód",
+        "wieczność"
+      ],
+      "notes": [
+        "z tomiku Sercem i piórem"
+      ]
+    },
+    {
+      "id": "2017-02-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Obfitość radości",
+      "title_clean": "Obfitość radości",
+      "page": 36,
+      "authors": [
+        "Charles Lowell"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "radość",
+        "niebo",
+        "wieczność"
+      ],
+      "notes": [
+        "rozważanie do Psalmu 16,11",
+        "wstawka bez tytułu: Odczuwanie radości i odczuwanie szczęścia nie jest tym samym"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak pliku na ziarnoprawdy.pl dla numerów sprzed 2018 r.: urls zawiera tylko link do Drive, brak thumbnail_url",
+    "2017-02-05: brak podpisu autora",
+    "2017-02-09: seria „Czoop” (Mike Atnip) jako article_series, część 1; ciąg dalszy w kolejnych numerach",
+    "2017-02-12: forma article niepewna – nauczanie dla młodzieży z fabularną ramą i dialogiem",
+    "2017-02-18: seria „Pionier” (Trailblazer) – część 5 to rozdział 8; część 4 prawdopodobnie w numerze 2017-01"
+  ]
+}
