@@ -9,7 +9,7 @@ Vocabulary (Issue, Article, Series, Episode, Tag…) is defined in `GLOSSARY.md`
 - `data/issues/YYYY-MM.json`: one file per issue, schema `ziarno-prawdy/issue/1.0` (`.claude/skills/extract-magazine/schema.json`). These files are the single source of truth.
 - `data/tags.md`: the tag vocabulary. New tags arrive as `warnings` in issue JSON; the agent that opens the PR adds them here (or replaces them with vocabulary tags), and a human reviews the diff.
 - Indexed fields: `title`, `title_clean`, `title_variants`, `tags`, `authors`, `series`, `notes`. Full article text is never indexed or vectorized.
-- `issue.urls`: ziarnoprawdy.pl links first, then the Google Drive link. PDF page anchor: `#page=N`.
+- `issue.urls`: ziarnoprawdy.pl links first, then the Google Drive link. The site links only to ziarnoprawdy.pl; the Drive link stays in the data but is never shown. PDF page anchor: `#page=N`.
 - `issue.thumbnail_url`: the cover thumbnail the skill copies from the issue's entry on ziarnoprawdy.pl; absent for issues only on Drive.
 - PDF sources: ziarnoprawdy.pl "Archiwum PDF" (2018+, gaps and wrong labels) and the canonical Google Drive folder named in the `extract-magazine` skill (2010–2025, private).
 
