@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 329,
+    "year": 2022,
+    "month": 5,
+    "pages": 36,
+    "source_file": "329May2022.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/05/329May2022.pdf",
+      "https://drive.google.com/file/d/1NEL4IJ3vkFKD02qSrI8vWc5vGtPlfwSu/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/05/329May2022-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Wolność i wyzwolenie",
+      "Podstawa dobrych relacji",
+      "Lew na ulicy",
+      "Rozwijanie moralnego kręgosłupa",
+      "Definicja technologii",
+      "Modlitwa pewnego nauczyciela"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2022-05-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Wolność i wyzwolenie",
+      "title_clean": "Wolność i wyzwolenie",
+      "page": 3,
+      "authors": [
+        "Duane Nisly"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wolność",
+        "bunt",
+        "posłuszeństwo",
+        "szatan",
+        "grzech"
+      ],
+      "notes": [
+        "nawiązanie do Nelsona Mandeli"
+      ]
+    },
+    {
+      "id": "2022-05-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Podstawa dobrych relacji",
+      "title_clean": "Podstawa dobrych relacji",
+      "page": 5,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "relacje",
+        "miłość",
+        "przebaczenie",
+        "Bóg",
+        "przyjaźń"
+      ],
+      "notes": [
+        "przedruk z Relationships that Bless, Rod and Staff Publishers",
+        "na str. 7–8 pieśń „Przyjacielem naszym Jezus” ze „Śpiewnika pielgrzyma”"
+      ]
+    },
+    {
+      "id": "2022-05-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Biblijne niesprzeciwianie się złu",
+      "title_clean": "Biblijne niesprzeciwianie się złu",
+      "page": 9,
+      "authors": [
+        "William L. Schueler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezbronność",
+        "Królestwo Boże",
+        "świadectwo",
+        "pokój",
+        "Duch Święty"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, kwiecień 2020"
+      ]
+    },
+    {
+      "id": "2022-05-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Zachowywanie naszego przymierza",
+      "title_clean": "Zachowywanie naszego przymierza",
+      "page": 11,
+      "authors": [
+        "Stephen E. Byler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przymierze",
+        "wierność",
+        "posłuszeństwo",
+        "Stary Testament",
+        "bałwochwalstwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "przedruk z The Christian Contender, maj 2020"
+      ]
+    },
+    {
+      "id": "2022-05-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Relacje w rodzinie (część A)",
+      "title_clean": "Relacje w rodzinie",
+      "page": 12,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Relacje w rodzinie",
+        "original_title": null,
+        "kind": "book",
+        "part": "A",
+        "chapter": null,
+        "part_label": "część A"
+      },
+      "tags": [
+        "rodzina",
+        "szacunek",
+        "starość",
+        "relacje",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "przedruk z Relationships that Bless, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2022-05-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Rozwijanie moralnego kręgosłupa",
+      "title_clean": "Rozwijanie moralnego kręgosłupa",
+      "page": 14,
+      "authors": [
+        "Jacob Neuenschwander"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "charakter",
+        "wybór",
+        "prawda",
+        "relatywizm"
+      ],
+      "notes": [
+        "nawiązanie do Wędrówki Pielgrzyma Johna Bunyana",
+        "przedruk z Home Horizons, sierpień 2020"
+      ]
+    },
+    {
+      "id": "2022-05-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Kościół nowotestamentowy (rozdział 2, część druga)",
+      "title_clean": "Kościół nowotestamentowy",
+      "page": 16,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 2,
+        "part_label": "rozdział 2, część druga"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Nowy Testament",
+        "apostołowie",
+        "Żydzi"
+      ],
+      "notes": [
+        "z książki Church History: Resurrection to Reformation, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2022-05-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Początkowe rozprzestrzenianie się Drogi Pańskiej (rozdział 3, część pierwsza)",
+      "title_clean": "Początkowe rozprzestrzenianie się Drogi Pańskiej",
+      "page": 18,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 3,
+        "part_label": "rozdział 3, część pierwsza"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "misja",
+        "męczeństwo",
+        "apostołowie",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 26",
+        "okres: lata 30–100",
+        "z książki Church History: Resurrection to Reformation, 2018"
+      ]
+    },
+    {
+      "id": "2022-05-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Definicja technologii (część trzecia)",
+      "title_clean": "Definicja technologii",
+      "page": 19,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "technologia",
+        "nauka",
+        "społeczeństwo",
+        "praca"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 23",
+        "Fragment książki Surviving the Tech Tsunami, ©2019 TGS International"
+      ]
+    },
+    {
+      "id": "2022-05-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Maleńki komar",
+      "title_clean": "Maleńki komar",
+      "page": 21,
+      "authors": [
+        "Naomi Cross"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Family Life, sierpień–wrzesień 2019"
+      ]
+    },
+    {
+      "id": "2022-05-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "„Uchwyć się życia wiecznego”",
+      "title_clean": "Uchwyć się życia wiecznego",
+      "page": 22,
+      "authors": [
+        "Dennis H. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wieczność",
+        "nawrócenie",
+        "uczniostwo",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 40 nr 2"
+      ]
+    },
+    {
+      "id": "2022-05-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Wyznania z głębi serca kobiet w Biblii",
+      "title_clean": "Wyznania z głębi serca kobiet w Biblii",
+      "page": 24,
+      "authors": [
+        "Nancy Z. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "postać biblijna",
+        "kobieta",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "quiz: przypisanie cytatów kobietom z Biblii",
+        "przedruk z Home Horizons, czerwiec 2020"
+      ]
+    },
+    {
+      "id": "2022-05-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Modlitwa pewnego nauczyciela",
+      "title_clean": "Modlitwa pewnego nauczyciela",
+      "page": 25,
+      "authors": [
+        "Rhoda Mast"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szkoła",
+        "modlitwa",
+        "plotka",
+        "szacunek",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 40 nr 2"
+      ]
+    },
+    {
+      "id": "2022-05-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Idź do mrówek",
+      "title_clean": "Idź do mrówek",
+      "page": 27,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "egoizm",
+        "hojność",
+        "zwierzęta",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, maj 2020"
+      ]
+    },
+    {
+      "id": "2022-05-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Lew na ulicy",
+      "title_clean": "Lew na ulicy",
+      "page": 28,
+      "authors": [
+        "D. K. R."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "lenistwo",
+        "posłuszeństwo rodzicom",
+        "praca",
+        "wymówka"
+      ],
+      "notes": [
+        "nawiązanie do Prz 22,13",
+        "przedruk z Wee Lambs, czerwiec 2020"
+      ]
+    },
+    {
+      "id": "2022-05-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Sristi (część czwarta)",
+      "title_clean": "Sristi",
+      "page": 30,
+      "authors": [
+        "Jyoti Nepal"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Sristi",
+        "original_title": "Sristi",
+        "kind": "book",
+        "part": 4,
+        "chapter": 10,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "ubóstwo",
+        "rodzina",
+        "Nepal",
+        "hinduizm"
+      ],
+      "notes": [
+        "rozdziały 10–12",
+        "Fragment książki Sristi, 2019, Christian Light Publications, Inc."
+      ]
+    },
+    {
+      "id": "2022-05-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Alleluja Chwalcie Boga",
+      "title_clean": "Alleluja, chwalcie Boga",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "stworzenie",
+        "Bóg",
+        "śpiew"
+      ],
+      "notes": [
+        "podpis: autor nieznany"
+      ]
+    },
+    {
+      "id": "2022-05-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Pokusy",
+      "title_clean": "Pokusy",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokusa",
+        "zwycięstwo",
+        "grzech",
+        "pokora",
+        "szatan"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "Autor 2022-05-07, 2022-05-08: podpis w druku „Keith Kreider”; wcześniejsze odcinki zapisano jako „Keith Crider” – do ujednolicenia",
+    "Seria 2022-05-07, 2022-05-08: series.title przyjęty z 2022-02 („Historia Kościoła: Od Zmartwychwstania do reformacji”); 2022-04-08 ma „Kościół nowotestamentowy” – do ujednolicenia; part = numer części w rozdziale",
+    "Seria 2022-05-09: series.title „Technologiczne tsunami” przyjęty z 2022-01 (w 2022-03 „Dokąd to zaprowadzi?”) – do ujednolicenia po original_title „Surviving the Tech Tsunami”",
+    "Seria 2022-05-05: polski tytuł książki Relationships that Bless nieznany, series.title = tytuł artykułu; 2022-05-02 pochodzi z tej samej książki, ale bez oznaczenia części, więc bez series",
+    "Forma 2022-05-09: nota „Fragment książki Surviving the Tech Tsunami” → book_excerpt, choć kategoria „Część praktyczna”",
+    "Autor 2022-05-17: podpis „autor nieznany” → authors []"
+  ]
+}

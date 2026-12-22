@@ -1,0 +1,496 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 253,
+    "year": 2016,
+    "month": 1,
+    "pages": 44,
+    "source_file": "253January2016.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1Qw0QsRJ-7pPn-RZl8C5ACAdu1BhlX066/view"
+    ],
+    "cover_highlights": [
+      "Początki",
+      "Nadzieja w beznadziei",
+      "Nasz cudowny filtr",
+      "Usidleni przez nieuczciwość",
+      "Śnieg i dzielenie się"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2016-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Początki",
+      "title_clean": "Początki",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Rok",
+        "nawrócenie",
+        "pokuta",
+        "posłuszeństwo",
+        "wytrwałość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2016-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Praktyczne niesprzeciwianie się złu",
+      "title_clean": "Praktyczne niesprzeciwianie się złu",
+      "page": 5,
+      "authors": [
+        "Ivan Hershberger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezbronność",
+        "przebaczenie",
+        "miłość",
+        "proces sądowy",
+        "pokora"
+      ],
+      "notes": [
+        "cytat z Konfesji dordrechckiej (1632), art. XIV",
+        "przedruk z The Christian Contender, luty 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2016-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wystarczalność Bożej łaski",
+      "title_clean": "Wystarczalność Bożej łaski",
+      "page": 8,
+      "authors": [
+        "Melvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "łaska",
+        "cierpienie",
+        "służba",
+        "zbawienie",
+        "dojrzałość duchowa"
+      ],
+      "notes": [
+        "2 Kor 12,9",
+        "przedruk z The Christian Contender, listopad 2012 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2016-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Nadzieja w beznadziei",
+      "title_clean": "Nadzieja w beznadziei",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "nadzieja",
+        "grzech",
+        "Jezus Chrystus",
+        "sąd"
+      ],
+      "notes": [
+        "skazaniec na sali sądowej jako obraz człowieka bez Chrystusa",
+        "przedruk ze Star of Hope, kwiecień 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2016-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Rodzinna modlitwa",
+      "title_clean": "Rodzinna modlitwa",
+      "page": 12,
+      "authors": [
+        "Kristopher Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "rodzina",
+        "ojcostwo",
+        "wychowanie dzieci",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2016-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Nauka odpowiedzialności",
+      "title_clean": "Nauka odpowiedzialności",
+      "page": 14,
+      "authors": [
+        "Earl Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "wychowanie dzieci",
+        "samodyscyplina",
+        "praca",
+        "pieniądze"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2016-01-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Trwałe bogactwa",
+      "title_clean": "Trwałe bogactwa",
+      "page": 15,
+      "authors": [
+        "J. D. M."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "wieczność",
+        "szafarstwo",
+        "niebo",
+        "Nowy Rok"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, styczeń 2014 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2016-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Jeśli chcesz być doskonały",
+      "title_clean": "Jeśli chcesz być doskonały",
+      "page": 18,
+      "authors": [
+        "Klemens Aleksandryjski"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "wczesny Kościół",
+        "szafarstwo",
+        "posłuszeństwo",
+        "Klemens Aleksandryjski"
+      ],
+      "notes": [
+        "bogaty młodzieniec, Mt 19,21",
+        "podpis: Klemens Aleksandryjski (ok. 150–215 n.e.)",
+        "zaczerpnięto z Intimacy with God ©1990, 2008 David W. Bercot, Scroll Publishing"
+      ]
+    },
+    {
+      "id": "2016-01-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Kołowrotek",
+      "title_clean": "Kołowrotek",
+      "page": 21,
+      "authors": [
+        "Luke Shertzer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "gospodarstwo domowe",
+        "historia",
+        "rola żony",
+        "macierzyństwo",
+        "praca"
+      ],
+      "notes": [
+        "przędzenie w kolonialnej Ameryce",
+        "ciąg dalszy na str. 17",
+        "przedruk z Home Horizons, grudzień 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2016-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Nasz cudowny filtr",
+      "title_clean": "Nasz cudowny filtr",
+      "page": 22,
+      "authors": [
+        "Jesse Wadel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "zdrowie",
+        "wdzięczność"
+      ],
+      "notes": [
+        "nerki",
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2016-01-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Czy Boga obchodzi to, jak się ubieram do kościoła?",
+      "title_clean": "Czy Boga obchodzi to, jak się ubieram do kościoła?",
+      "page": 23,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ubiór",
+        "uwielbienie",
+        "szacunek",
+        "Kościół",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "strój na nabożeństwie",
+        "przedruk z Keystone Mennonite Fellowship Messenger"
+      ]
+    },
+    {
+      "id": "2016-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Boaz czy Balaam?",
+      "title_clean": "Boaz czy Balaam?",
+      "page": 25,
+      "authors": [
+        "Jay Wadel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boaz",
+        "Balaam",
+        "hojność",
+        "egoizm",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, marzec 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2016-01-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Wiara i działanie",
+      "title_clean": "Wiara i działanie",
+      "page": 26,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "modlitwa",
+        "zwątpienie",
+        "strach",
+        "zaufanie"
+      ],
+      "notes": [
+        "przypowieść o człowieku przechodzącym przez salę",
+        "przedruk z Family Life, listopad 2012 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2016-01-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Usidleni przez nieuczciwość",
+      "title_clean": "Usidleni przez nieuczciwość",
+      "page": 28,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "kradzież",
+        "sumienie",
+        "przebaczenie",
+        "grzech"
+      ],
+      "notes": [
+        "Achab i winnica Nabota; Zacheusz",
+        "ciąg dalszy na str. 42",
+        "przedruk z Companions, listopad 2010 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2016-01-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Karolinka i rozbita lampa",
+      "title_clean": "Karolinka i rozbita lampa",
+      "page": 29,
+      "authors": [
+        "Capitola Caverly"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "kłamstwo",
+        "sumienie",
+        "dziadkowie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, listopad 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2016-01-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Jego oko spogląda na... kowalika",
+      "title_clean": "Jego oko spogląda na... kowalika",
+      "page": 30,
+      "authors": [
+        "Irie Browning"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "zwierzęta",
+        "przyroda",
+        "rodzina"
+      ],
+      "notes": [
+        "kowalik uwięziony w karmniku; Mt 10,29",
+        "przedruk z The Christian Pathway, marzec 2012 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2016-01-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Śnieg i dzielenie się",
+      "title_clean": "Śnieg i dzielenie się",
+      "page": 31,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "bliźni",
+        "przyjaźń",
+        "gościnność",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 34 nr 1 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2016-01-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Złość i jej gorzki owoc (Część 3)",
+      "title_clean": "Złość i jej gorzki owoc",
+      "page": 33,
+      "authors": [
+        "Gladstone"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Złość i jej gorzki owoc",
+        "original_title": "Helen; or Temper and Its Consequences",
+        "kind": "book",
+        "part": 3,
+        "chapter": 5,
+        "part_label": "Część 3"
+      },
+      "tags": [
+        "gniew",
+        "sumienie",
+        "przyjaźń",
+        "niepełnosprawność",
+        "współczucie"
+      ],
+      "notes": [
+        "rozdziały 5–7",
+        "Fragment książki Helen; or Temper and Its Consequences (1868)",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2016-01-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Jak orzeł",
+      "title_clean": "Jak orzeł",
+      "page": 43,
+      "authors": [
+        "Józef Trykowski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "łaska",
+        "świętość",
+        "uwielbienie",
+        "zwycięstwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2016-01-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Daj mi, Panie, poznać kres mój",
+      "title_clean": "Daj mi, Panie, poznać kres mój",
+      "page": 44,
+      "authors": [
+        "Anzelm"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "sąd",
+        "wieczność",
+        "rozmyślanie"
+      ],
+      "notes": [
+        "Ps 39,5",
+        "podpis: Święty Anzelm"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak podpisu autora: 2016-01-04, 2016-01-11, 2016-01-13, 2016-01-17",
+    "2016-01-18: podpis „Pani Gladstone” zapisany jako „Gladstone” (jak w 2015-11, 2015-12); w nagłówku „CZĘŚĆ TRZECIA”, rozdziały 5–7",
+    "2016-01-20: podpis „Święty Anzelm” zapisany jako „Anzelm” (zapewne Anzelm z Canterbury)",
+    "2016-01-08: tekst Klemensa Aleksandryjskiego w opracowaniu Davida W. Bercota (Intimacy with God); autor wpisany wg podpisu",
+    "2016-01-16: forma story niepewna (rodzinna relacja z dialogami)"
+  ]
+}

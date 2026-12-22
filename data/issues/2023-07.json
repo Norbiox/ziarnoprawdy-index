@@ -1,0 +1,442 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 343,
+    "year": 2023,
+    "month": 7,
+    "pages": 36,
+    "source_file": "343July2023.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/343July2023.pdf",
+      "https://drive.google.com/file/d/1BOWtT0IaL-7o9ljrHSK9_3PvgB_AKLQ9/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/343July2023-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Chwała Boża",
+      "Moralna beztroska",
+      "Zagrożenie hipokryzją",
+      "Na obraz Boga",
+      "Błyskawica",
+      "Jak traktować porażki?",
+      "„Muszą być szczęśliwi”"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2023-07-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Chwała Boża",
+      "title_clean": "Chwała Boża",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "wiara",
+        "Mojżesz",
+        "Daniel",
+        "modlitwa"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-07-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Moralna beztroska",
+      "title_clean": "Moralna beztroska",
+      "page": 5,
+      "authors": [
+        "J. B. S."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "grzech",
+        "wymówka",
+        "pokuta",
+        "społeczeństwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2020"
+      ]
+    },
+    {
+      "id": "2023-07-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Nawyk wart przejęcia",
+      "title_clean": "Nawyk wart przejęcia",
+      "page": 6,
+      "authors": [
+        "Maltbie D. Babcock"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "porządek",
+        "uprzejmość",
+        "dobre maniery",
+        "wieczność"
+      ],
+      "notes": [
+        "krótki tekst w ramce",
+        "zaczerpnięto z Quests and Conquests"
+      ]
+    },
+    {
+      "id": "2023-07-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Zagrożenie hipokryzją",
+      "title_clean": "Zagrożenie hipokryzją",
+      "page": 7,
+      "authors": [
+        "Richard Ulrich"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hipokryzja",
+        "pokora",
+        "dojrzałość duchowa",
+        "uczciwość",
+        "wolność"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-07-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Cechy dobrego pastora (część trzecia)",
+      "title_clean": "Cechy dobrego pastora",
+      "page": 9,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Dobry pastor",
+        "original_title": "A Good Minister",
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "diakon",
+        "przywództwo",
+        "Kościół",
+        "służba",
+        "pojednanie"
+      ],
+      "notes": [
+        "podtytuł: Kryteria dla kandydatów na diakona",
+        "zaczerpnięto z A Good Minister, Christian Light Publications, 2009"
+      ]
+    },
+    {
+      "id": "2023-07-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Pieśń rodziny",
+      "title_clean": "Pieśń rodziny",
+      "page": 11,
+      "authors": [
+        "Edwin Freed"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śpiew",
+        "rodzina",
+        "muzyka",
+        "uwielbienie",
+        "dziedzictwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2021"
+      ]
+    },
+    {
+      "id": "2023-07-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Na obraz Boga",
+      "title_clean": "Na obraz Boga",
+      "page": 12,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "obraz Boga",
+        "stworzenie",
+        "małżeństwo",
+        "dusza",
+        "Duch Święty"
+      ],
+      "notes": [
+        "studium o małżeństwie w punktach",
+        "zaczerpnięto z Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2023-07-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Od prześladowanego Kościoła do ulubieńca cesarza (rozdział 8, część 2)",
+      "title_clean": "Od prześladowanego Kościoła do ulubieńca cesarza",
+      "page": 16,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 8,
+        "part_label": "rozdział 8, część 2"
+      },
+      "tags": [
+        "historia Kościoła",
+        "wczesny Kościół",
+        "Kościół a państwo",
+        "odstępstwo",
+        "Konstantyn Wielki",
+        "donatyści"
+      ],
+      "notes": [
+        "zaczerpnięto z Church History: Resurrection to Reformation, Christian Light Publications, 2018"
+      ]
+    },
+    {
+      "id": "2023-07-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Błyskawica",
+      "title_clean": "Błyskawica",
+      "page": 20,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pogoda",
+        "przyroda",
+        "nauka",
+        "stworzenie"
+      ],
+      "notes": [
+        "zaczerpnięto z School Lightlines, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-07-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Uwaga na dobre maniery!",
+      "title_clean": "Uwaga na dobre maniery!",
+      "page": 22,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dobre maniery",
+        "uprzejmość",
+        "szacunek",
+        "nabożeństwo",
+        "starość"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 30",
+        "przedruk z Companions, maj 2021"
+      ]
+    },
+    {
+      "id": "2023-07-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Jak traktować porażki?",
+      "title_clean": "Jak traktować porażki?",
+      "page": 23,
+      "authors": [
+        "Linford Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "porażka",
+        "grzech",
+        "przebaczenie",
+        "pokuta",
+        "oczyszczenie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, wrzesień 2020"
+      ]
+    },
+    {
+      "id": "2023-07-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Niedokończona praca",
+      "title_clean": "Niedokończona praca",
+      "page": 24,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "starość",
+        "wstawiennictwo",
+        "modlitwa",
+        "choroba",
+        "dziadkowie",
+        "śmierć"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, luty 2021"
+      ]
+    },
+    {
+      "id": "2023-07-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "„Muszą być szczęśliwi”",
+      "title_clean": "„Muszą być szczęśliwi”",
+      "page": 27,
+      "authors": [
+        "D. J. S."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pokój",
+        "rodzina",
+        "materializm",
+        "Pismo Święte",
+        "świadectwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-07-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Nie wchodź na schody",
+      "title_clean": "Nie wchodź na schody",
+      "page": 29,
+      "authors": [
+        "Kaitlyn Thacker"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "pokusa",
+        "wybór",
+        "zwierzęta"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, maj 2021"
+      ]
+    },
+    {
+      "id": "2023-07-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Pamięci Michaela (część siódma)",
+      "title_clean": "Pamięci Michaela",
+      "page": 31,
+      "authors": [
+        "Wanda Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pamięci Michaela",
+        "original_title": "In Memory of Michael",
+        "kind": "book",
+        "part": 7,
+        "chapter": 7,
+        "part_label": "część siódma"
+      },
+      "tags": [
+        "żałoba",
+        "śmierć",
+        "rodzina",
+        "rodzeństwo",
+        "zwierzęta"
+      ],
+      "notes": [
+        "rozdział 7: Szczęście powraca",
+        "fragment książki In Memory of Michael, Christian Light Publications, 1998"
+      ]
+    },
+    {
+      "id": "2023-07-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Choćbym wszystko miał",
+      "title_clean": "Choćbym wszystko miał",
+      "page": 35,
+      "authors": [
+        "Anna Ölander"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "zadowolenie",
+        "materializm",
+        "nadzieja"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-07-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Potrzebni orędownicy",
+      "title_clean": "Potrzebni orędownicy",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wstawiennictwo",
+        "modlitwa",
+        "ewangelizacja",
+        "Mojżesz"
+      ],
+      "notes": [
+        "Ezechiel 22,30; Mojżesz i bitwa z Amalekitami"
+      ]
+    }
+  ],
+  "warnings": [
+    "2023-07-05: seria „Cechy dobrego pastora” (A Good Minister) nie występuje w rejestrze serii; kind=book przyjęty z noty „Zaczerpnięto z A Good Minister”; wcześniejsze części do połączenia przez koordynatora",
+    "2023-07-07: brak podpisu autora; fragment Biblical Family Living (TGS International) bez numeru rozdziału, przypisany do serii jak 2023-04-06; forma book_excerpt niepewna",
+    "2023-07-08: w nagłówku artykułu wydrukowano pozostałość redakcyjną „Rozdział 8, część 2 spr numeracje”",
+    "2023-07-09: brak podpisu autora",
+    "2023-07-12: brak podpisu autora",
+    "2023-07-14: podpis „Kaitlyn Thacker” bez myślnika"
+  ]
+}

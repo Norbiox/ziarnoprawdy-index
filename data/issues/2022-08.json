@@ -1,0 +1,498 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 332,
+    "year": 2022,
+    "month": 8,
+    "pages": 36,
+    "source_file": "332August2022.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/07/332August2022.pdf",
+      "https://drive.google.com/file/d/1EyWC0BdpwymjU5GpMyfsqVZthWzMKny9/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/07/332August2022-pdf-231x300.jpg",
+    "cover_highlights": [
+      "W bólu?",
+      "Bądź jak Jezus − doskonały Sługa",
+      "Czego dzieci powinny się nauczyć",
+      "Środki ostrożności w razie uderzenia pioruna",
+      "„Dni twojej młodości”",
+      "Wygląd zewnętrzny"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2022-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "W bólu?",
+      "title_clean": "W bólu?",
+      "page": 3,
+      "authors": [
+        "Titus Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "Jezus Chrystus",
+        "łaska",
+        "zgorzknienie",
+        "relacje"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Relacje w kościele (część C)",
+      "title_clean": "Relacje w kościele",
+      "page": 5,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Relacje w Kościele",
+        "original_title": null,
+        "kind": "book",
+        "part": "C",
+        "chapter": null,
+        "part_label": "część C"
+      },
+      "tags": [
+        "Kościół",
+        "przywództwo",
+        "uległość",
+        "relacje",
+        "szacunek"
+      ],
+      "notes": [
+        "podtytuł: Stosunek wiernych do przełożonych",
+        "przedruk z książki Relationships that Bless, Rod and Staff Publishers",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Bądź jak Jezus − doskonały Sługa",
+      "title_clean": "Bądź jak Jezus − doskonały Sługa",
+      "page": 8,
+      "authors": [
+        "Harold Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "służba",
+        "pokora",
+        "przywództwo",
+        "charakter"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-08-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Relacje w rodzinie (część C)",
+      "title_clean": "Relacje w rodzinie",
+      "page": 10,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Relacje w rodzinie",
+        "original_title": null,
+        "kind": "book",
+        "part": "C",
+        "chapter": null,
+        "part_label": "część C"
+      },
+      "tags": [
+        "rola żony",
+        "małżeństwo",
+        "uległość",
+        "rola męża",
+        "komunikacja"
+      ],
+      "notes": [
+        "podtytuł: Stosunek żony do męża",
+        "fragment książki Relationships that Bless, Rod and Staff Publishers",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Czego dzieci powinny się nauczyć",
+      "title_clean": "Czego dzieci powinny się nauczyć",
+      "page": 13,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "posłuszeństwo rodzicom",
+        "uczciwość",
+        "szacunek"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, listopad 2019",
+        "numerowana lista zasad dla rodziców"
+      ]
+    },
+    {
+      "id": "2022-08-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Dziękuję",
+      "title_clean": "Dziękuję",
+      "page": 14,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "rodzina",
+        "uprzejmość",
+        "dobre maniery",
+        "egoizm"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, 2020"
+      ]
+    },
+    {
+      "id": "2022-08-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Wyjście z cienia (rozdział 4, część druga)",
+      "title_clean": "Wyjście z cienia",
+      "page": 15,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 4,
+        "part_label": "rozdział 4, część druga"
+      },
+      "tags": [
+        "Ojcowie Apostolscy",
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "okres: 60–150 r. n.e.",
+        "Polikarp, Ignacy, Didache, Pasterz Hermasa",
+        "fragment książki Church History: Resurrection to Reformation, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2022-08-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Prześladowania ze strony Rzymu (rozdział 5, część pierwsza)",
+      "title_clean": "Prześladowania ze strony Rzymu",
+      "page": 17,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 5,
+        "part_label": "rozdział 5, część pierwsza"
+      },
+      "tags": [
+        "prześladowanie",
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Żydzi",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "okres: 67–312 r. n.e.",
+        "cytat z Listu do Diogneta",
+        "nagłówek w artykule: Rozdział 4, część pierwsza",
+        "fragment książki Church History: Resurrection to Reformation, Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-08-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Wojowniczość mrówek ogniowych",
+      "title_clean": "Wojowniczość mrówek ogniowych",
+      "page": 19,
+      "authors": [
+        "Lucinda J. Rollings"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Partners, wrzesień 2018"
+      ]
+    },
+    {
+      "id": "2022-08-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Środki ostrożności w razie uderzenia pioruna",
+      "title_clean": "Środki ostrożności w razie uderzenia pioruna",
+      "page": 20,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "pogoda",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk z Plain News",
+        "porady na czas burzy"
+      ]
+    },
+    {
+      "id": "2022-08-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Misjonarz?",
+      "title_clean": "Misjonarz?",
+      "page": 22,
+      "authors": [
+        "I. L. B."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "misja",
+        "narzekanie",
+        "praca",
+        "bliźni"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, lipiec 2020"
+      ]
+    },
+    {
+      "id": "2022-08-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Piękno wschodu słońca",
+      "title_clean": "Piękno wschodu słońca",
+      "page": 23,
+      "authors": [
+        "Rodney Hoover"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "grzech",
+        "nawrócenie",
+        "światłość",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, kwiecień 2019"
+      ]
+    },
+    {
+      "id": "2022-08-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "„Dni twojej młodości”",
+      "title_clean": "Dni twojej młodości",
+      "page": 24,
+      "authors": [
+        "Donald Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "cel życia",
+        "wybór",
+        "mądrość"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 29",
+        "przedruk z Home Horizons, marzec 2019"
+      ]
+    },
+    {
+      "id": "2022-08-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Mój ulubiony kolor",
+      "title_clean": "Mój ulubiony kolor",
+      "page": 25,
+      "authors": [
+        "Freda"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "kolor",
+        "stworzenie",
+        "piękno",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, sierpień 2019"
+      ]
+    },
+    {
+      "id": "2022-08-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Nowe buty",
+      "title_clean": "Nowe buty",
+      "page": 26,
+      "authors": [
+        "Emily Belle"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "skromność",
+        "pycha",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, lipiec 2020"
+      ]
+    },
+    {
+      "id": "2022-08-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Wygląd zewnętrzny",
+      "title_clean": "Wygląd zewnętrzny",
+      "page": 28,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szacunek",
+        "nabożeństwo",
+        "serce",
+        "ubiór"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, marzec 2020"
+      ]
+    },
+    {
+      "id": "2022-08-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Sristi (część siódma)",
+      "title_clean": "Sristi",
+      "page": 30,
+      "authors": [
+        "Jyoti Nepal"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Sristi",
+        "original_title": "Sristi",
+        "kind": "book",
+        "part": 7,
+        "chapter": 21,
+        "part_label": "część siódma"
+      },
+      "tags": [
+        "uchodźcy",
+        "rodzina",
+        "szkoła",
+        "przyjaźń",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "rozdziały 21–24",
+        "akcja: Dardżyling, obóz uchodźców w Nepalu",
+        "Christian Light Publications, 2019",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-08-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "List",
+      "title_clean": "List",
+      "page": 35,
+      "authors": [
+        "Ola Duszkiewicz"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Jezus Chrystus",
+        "samotność",
+        "przyjaźń"
+      ],
+      "notes": [
+        "z tomiku Westchnienia do Przyjaciela"
+      ]
+    },
+    {
+      "id": "2022-08-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "To, co najważniejsze",
+      "title_clean": "To, co najważniejsze",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "Duch Święty",
+        "wybór",
+        "piekło"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "2022-08-08: spis podaje „rozdział 5, część pierwsza”, nagłówek artykułu „Rozdział 4, część pierwsza”; przyjęto chapter 5 ze spisu (rozdział 4 to „Wyjście z cienia”, 2022-08-07)",
+    "2022-08-02, 2022-08-04: „Relacje w kościele” i „Relacje w rodzinie” pochodzą z tej samej książki Relationships that Bless (Isaac D. Martin), obie są częścią C; wspólny original_title połączy je w jedną serię – do decyzji koordynatora",
+    "2022-08-05: brak podpisu autora",
+    "2022-08-10: brak podpisu autora",
+    "2022-08-06: data przedruku z The Christian Contender nieczytelna w PDF („m 2020”)"
+  ]
+}

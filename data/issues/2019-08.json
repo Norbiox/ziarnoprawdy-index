@@ -1,0 +1,527 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 296,
+    "year": 2019,
+    "month": 8,
+    "pages": 36,
+    "source_file": "296August2019.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/296August2019.pdf",
+      "https://drive.google.com/file/d/1o846EK9P-GuvBlUjxTBcxDcp76BYLx7T/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/296August2019-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Kwestia światowości",
+      "W pogoni za wiedzą",
+      "Opieka i dyscyplina",
+      "Moc Słowa",
+      "Nie przechwalaj się!",
+      "Złodziej w sercu",
+      "Jak syrena strażacka"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2019-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Kwestia światowości",
+      "title_clean": "Kwestia światowości",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odłączenie od świata",
+        "świętość",
+        "rozeznanie",
+        "posłuszeństwo",
+        "Pismo Święte"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2019-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Błogosławieństwo pobożności",
+      "title_clean": "Błogosławieństwo pobożności",
+      "page": 5,
+      "authors": [
+        "Marvin Rohrer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świętość",
+        "pokusa",
+        "czystość",
+        "sumienie",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 37 nr 47, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2019-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "W pogoni za wiedzą",
+      "title_clean": "W pogoni za wiedzą",
+      "page": 7,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mądrość",
+        "edukacja",
+        "technologia",
+        "prawda",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, czerwiec 2017"
+      ]
+    },
+    {
+      "id": "2019-08-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Co to jest „służba Pańska”?",
+      "title_clean": "Co to jest „służba Pańska”?",
+      "page": 9,
+      "authors": [
+        "Virgil Schrock"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "Kościół",
+        "współczucie",
+        "praca",
+        "pokora"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, czerwiec 2017"
+      ]
+    },
+    {
+      "id": "2019-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Nauka wspólnego życia",
+      "title_clean": "Nauka wspólnego życia",
+      "page": 11,
+      "authors": [
+        "Merle Sensensig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "komunikacja",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2019-08-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Powściągliwość u dzieci",
+      "title_clean": "Powściągliwość u dzieci",
+      "page": 12,
+      "authors": [
+        "Steven Oberholtzer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "samodyscyplina",
+        "wychowanie dzieci",
+        "dobre maniery",
+        "mowa",
+        "egoizm"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, kwiecień 2017"
+      ]
+    },
+    {
+      "id": "2019-08-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Opieka i dyscyplina",
+      "title_clean": "Opieka i dyscyplina",
+      "page": 13,
+      "authors": [
+        "Joseph Ehst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "karcenie",
+        "młodość",
+        "odpowiedzialność",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2016",
+        "obraz klepsydry: opieka i dyscyplina w kolejnych etapach rozwoju dziecka"
+      ]
+    },
+    {
+      "id": "2019-08-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Didache (część druga)",
+      "title_clean": "Didache",
+      "page": 15,
+      "authors": [
+        "M. R. McGrath"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wprowadzenie do pism Ojców Apostolskich",
+        "original_title": "An Introduction to the Apostolic Fathers",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "Ojcowie Apostolscy",
+        "wczesny Kościół",
+        "historia Kościoła",
+        "fałszywa nauka",
+        "świętość"
+      ],
+      "notes": [
+        "Zaczerpnięto z An Introduction to the Apostolic Fathers © Abana Books",
+        "cytaty z Didache z komentarzem",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2019-08-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Moc Słowa",
+      "title_clean": "Moc Słowa",
+      "page": 16,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "nawrócenie",
+        "alkohol",
+        "przemoc",
+        "historia"
+      ],
+      "notes": [
+        "bunt na Bounty, wyspa Pitcairn, John Adams (Alexander Smith)",
+        "przedruk z Companions, listopad 2016"
+      ]
+    },
+    {
+      "id": "2019-08-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Joris Wippe",
+      "title_clean": "Joris Wippe",
+      "page": 17,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Joris Wippe",
+        "męczeństwo",
+        "anabaptyści",
+        "cierpienie",
+        "uczniostwo"
+      ],
+      "notes": [
+        "tekst: 1 Piotra 2,13-25",
+        "przedruk z Daily Truth for Godly Youth ©2006 Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2019-08-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Zapamiętywanie wersetów biblijnych",
+      "title_clean": "Zapamiętywanie wersetów biblijnych",
+      "page": 18,
+      "authors": [
+        "James Metzler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pamięć",
+        "Pismo Święte",
+        "rozmyślanie",
+        "uwielbienie"
+      ],
+      "notes": [
+        "przedruk z Keystone Mennonite Fellowship Messenger"
+      ]
+    },
+    {
+      "id": "2019-08-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Nie przechwalaj się!",
+      "title_clean": "Nie przechwalaj się!",
+      "page": 19,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pycha",
+        "pokora",
+        "mowa",
+        "sąd"
+      ],
+      "notes": [
+        "przykłady: Haman, Nebukadnesar",
+        "przedruk z Companions, luty 2017"
+      ]
+    },
+    {
+      "id": "2019-08-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Dzieci winny odwdzięczać się rodzicom",
+      "title_clean": "Dzieci winny odwdzięczać się rodzicom",
+      "page": 21,
+      "authors": [
+        "Marlin Eshbach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "szacunek",
+        "wdzięczność",
+        "rodzina",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "opieka nad starzejącymi się rodzicami",
+        "przedruk z Home Horizons, sierpień 2017"
+      ]
+    },
+    {
+      "id": "2019-08-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Złodziej w sercu",
+      "title_clean": "Złodziej w sercu",
+      "page": 23,
+      "authors": [
+        "Rhoda Mast"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zmartwienie",
+        "strach",
+        "zaufanie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Partners, lipiec 2017"
+      ]
+    },
+    {
+      "id": "2019-08-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Błagam, zastrzel mnie!",
+      "title_clean": "Błagam, zastrzel mnie!",
+      "page": 24,
+      "authors": [
+        "Judi Stauffer Butikofer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "samobójstwo",
+        "krzyż",
+        "choroba"
+      ],
+      "notes": [
+        "przedruk z Companions, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2019-08-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Nie biegajcie za nowinkami",
+      "title_clean": "Nie biegajcie za nowinkami",
+      "page": 25,
+      "authors": [
+        "K. Mullet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ubiór",
+        "odłączenie od świata",
+        "skromność",
+        "wpływ"
+      ],
+      "notes": [
+        "o modzie",
+        "przedruk z Companions, maj 2015"
+      ]
+    },
+    {
+      "id": "2019-08-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Ten, który nie śpi",
+      "title_clean": "Ten, który nie śpi",
+      "page": 26,
+      "authors": [
+        "Darlene Zimmerman"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "strach",
+        "bezpieczeństwo",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, kwiecień 2017"
+      ]
+    },
+    {
+      "id": "2019-08-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Jak syrena strażacka",
+      "title_clean": "Jak syrena strażacka",
+      "page": 28,
+      "authors": [
+        "E. H. M."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "śpiew",
+        "pokora",
+        "krytyka",
+        "pycha",
+        "zgorzknienie"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, październik 2016"
+      ]
+    },
+    {
+      "id": "2019-08-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Wiatr pośród palm (część ósma)",
+      "title_clean": "Wiatr pośród palm",
+      "page": 30,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wiatr pośród palm",
+        "original_title": "Wind in the Cohunes",
+        "kind": "book",
+        "part": 8,
+        "chapter": 15,
+        "part_label": "część ósma"
+      },
+      "tags": [
+        "małżeństwo",
+        "plotka",
+        "młodość",
+        "okultyzm",
+        "Belize"
+      ],
+      "notes": [
+        "rozdział 15: Wiktor",
+        "zaręczyny i ślub Rosity",
+        "Fragment książki Wind in the Cohunes © Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2019-08-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Opowiedz mi o Jezusie",
+      "title_clean": "Opowiedz mi o Jezusie",
+      "page": 35,
+      "authors": [
+        "William H. Parker"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "cud",
+        "dzieciństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2019-08-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Odwzajemnianie miłosierdzia",
+      "title_clean": "Odwzajemnianie miłosierdzia",
+      "page": 36,
+      "authors": [
+        "Daniel Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "miłosierdzie",
+        "łaska",
+        "krzyż"
+      ],
+      "notes": [
+        "ojciec z Korei przebacza zabójcy syna",
+        "Zaczerpnięto z When Others Make Your Life Difficult © 2014 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2019-08-08: seria „Didache” bez dopasowania w rejestrze (część pierwsza prawdopodobnie w 2019-07); original_title „An Introduction to the Apostolic Fathers” wzięty z noty „Zaczerpnięto z…”, forma book_excerpt niepewna",
+    "2019-08-21: tekst z książki When Others Make Your Life Difficult (seria „Gdy inni utrudniają nam życie” z 2018) potraktowany jako samodzielny artykuł bez serii; autor podpisany „Daniel E. Miller”, w 2018-02 „Daniel Miller”"
+  ]
+}

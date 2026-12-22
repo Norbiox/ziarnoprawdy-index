@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 352,
+    "year": 2024,
+    "month": 4,
+    "pages": 36,
+    "source_file": "352April2024pol.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2024/04/352April2024pol.pdf",
+      "https://drive.google.com/file/d/1GgggVppHoXgWHPtSlINzUlRmw_2Mboy6/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2024/04/352April2024pol-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Powody, by przebaczać",
+      "Pojednanie",
+      "Duchowa jedność",
+      "Uwiedzeni przez obraz i dźwięk",
+      "On wie, jak się czujesz",
+      "Zapalenie płuc i modlitwa"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Powody, by przebaczać",
+      "title_clean": "Powody, by przebaczać",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "zgorzknienie",
+        "gniew",
+        "relacje",
+        "zdrowie"
+      ],
+      "notes": [
+        "korzyści z przebaczenia i kroki do przebaczenia"
+      ]
+    },
+    {
+      "id": "2024-04-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Grzech buntu",
+      "title_clean": "Grzech buntu",
+      "page": 5,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bunt",
+        "posłuszeństwo",
+        "Saul",
+        "grzech"
+      ],
+      "notes": [
+        "tekst przewodni: 1 Księga Samuela 15"
+      ]
+    },
+    {
+      "id": "2024-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Pojednanie",
+      "title_clean": "Pojednanie",
+      "page": 6,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pojednanie",
+        "krzyż",
+        "zbawienie",
+        "relacje",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, wrzesień 2021"
+      ]
+    },
+    {
+      "id": "2024-04-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Twoja dusza żyć będzie",
+      "title_clean": "Twoja dusza żyć będzie",
+      "page": 8,
+      "authors": [
+        "Noah Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dusza",
+        "grzech",
+        "łaska",
+        "przemiana",
+        "choroba"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, maj 2022",
+        "o cielesnej naturze na podstawie Listu do Rzymian 7–8; autor choruje na chorobę Parkinsona"
+      ]
+    },
+    {
+      "id": "2024-04-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Duchowa jedność",
+      "title_clean": "Duchowa jedność",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "jedność",
+        "komunikacja",
+        "przebaczenie",
+        "uwielbienie"
+      ],
+      "notes": [
+        "przedruk z Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2024-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wy, ojcowie",
+      "title_clean": "Wy, ojcowie",
+      "page": 14,
+      "authors": [
+        "Nathan Otto"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "przywództwo",
+        "rodzina",
+        "przemoc",
+        "karcenie"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 29",
+        "przedruk z The Christian Contender, czerwiec 2022"
+      ]
+    },
+    {
+      "id": "2024-04-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Augustyn − nowe błędy zamiast starych herezji",
+      "title_clean": "Augustyn − nowe błędy zamiast starych herezji",
+      "page": 15,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Augustyn",
+        "historia Kościoła",
+        "fałszywa nauka",
+        "predestynacja",
+        "kalwinizm"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 27",
+        "Fragment książki Great Figures in History, © Lamp & Light Publishers",
+        "Państwo Boże, pięć punktów kalwinizmu"
+      ]
+    },
+    {
+      "id": "2024-04-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Uwiedzeni przez obraz i dźwięk (rozdział 14)",
+      "title_clean": "Uwiedzeni przez obraz i dźwięk",
+      "page": 17,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": null,
+        "chapter": 14,
+        "part_label": "rozdział 14"
+      },
+      "tags": [
+        "technologia",
+        "film",
+        "wpływ",
+        "emocje",
+        "kultura"
+      ],
+      "notes": [
+        "fragment książki Surviving the Tech Tsunami, TGS International, 2019",
+        "reklama i przemysł rozrywkowy; Neil Postman"
+      ]
+    },
+    {
+      "id": "2024-04-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Czas zająć się ogrodem",
+      "title_clean": "Czas zająć się ogrodem",
+      "page": 20,
+      "authors": [
+        "Arlene Reid"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk z Nature Friend Magazine, marzec 2019",
+        "temperatura gleby, inspekt, wczesne sadzenie"
+      ]
+    },
+    {
+      "id": "2024-04-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "On wie, jak się czujesz",
+      "title_clean": "On wie, jak się czujesz",
+      "page": 22,
+      "authors": [
+        "Anita Lee"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "żałoba",
+        "śmierć",
+        "zmartwychwstanie",
+        "pocieszenie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z Partners, kwiecień 2022",
+        "śmierć niemowlęcia w rodzinie brata"
+      ]
+    },
+    {
+      "id": "2024-04-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Lekcje z życia Mojżesza",
+      "title_clean": "Lekcje z życia Mojżesza",
+      "page": 24,
+      "authors": [
+        "Nathan Benner"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Mojżesz",
+        "Stary Testament",
+        "posłuszeństwo",
+        "gniew"
+      ],
+      "notes": [
+        "przedruk z Companions, wrzesień 2020",
+        "konspekt do studium biblijnego"
+      ]
+    },
+    {
+      "id": "2024-04-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Zapalenie płuc i modlitwa",
+      "title_clean": "Zapalenie płuc i modlitwa",
+      "page": 26,
+      "authors": [
+        "J. W."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "choroba",
+        "rodzeństwo",
+        "zaufanie"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, marzec 2022"
+      ]
+    },
+    {
+      "id": "2024-04-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Odpowiedzialny za ryż",
+      "title_clean": "Odpowiedzialny za ryż",
+      "page": 28,
+      "authors": [
+        "Lydia Faldin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "praca",
+        "niedbalstwo",
+        "ojcostwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, kwiecień 2021"
+      ]
+    },
+    {
+      "id": "2024-04-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Kropla miłosierdzia (część trzecia)",
+      "title_clean": "Kropla miłosierdzia",
+      "page": 30,
+      "authors": [
+        "Becky McGurrin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Kropla miłosierdzia",
+        "original_title": "A Drop of Mercy",
+        "kind": "book",
+        "part": 3,
+        "chapter": 4,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "wojna",
+        "hojność",
+        "bezbronność",
+        "miłość do wroga",
+        "rodzina"
+      ],
+      "notes": [
+        "Fragment książki A Drop of Mercy, Christian Light Publications, 2017",
+        "akcja: okolice Filadelfii, wojsko brytyjskie",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2024-04-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Zgodnie z Twoim łaskawym słowem",
+      "title_clean": "Zgodnie z Twoim łaskawym słowem",
+      "page": 35,
+      "authors": [
+        "James Montgomery"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Wieczerza Pańska",
+        "krzyż",
+        "Jezus Chrystus",
+        "pamięć"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2024-04-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "Próby są ważne",
+      "title_clean": "Próby są ważne",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "wiara",
+        "Hiob",
+        "szatan",
+        "zaufanie"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "2024-04-05: brak podpisu autora (przedruk z Biblical Family Living, TGS International, 2020)",
+    "2024-04-08: spis i nagłówek nie podają polskiego tytułu książki; seria przypisana do „Technologiczne tsunami” po nocie (Surviving the Tech Tsunami) i autorze, rozdział 14 (poprzedni znany odcinek: rozdział 11 w 2023-10)",
+    "2024-04-11: w warstwie tekstowej PDF str. 25 jest niewidoczny podpis „—Violet Miller”; na stronie widoczny tylko podpis Nathan Benner (str. 24)",
+    "2024-04-14: części 1–2 serii „Kropla miłosierdzia” (A Drop of Mercy) nie ma jeszcze w data/issues; do połączenia z wcześniejszymi numerami 2024"
+  ]
+}

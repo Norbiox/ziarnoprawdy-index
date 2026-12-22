@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 321,
+    "year": 2021,
+    "month": 9,
+    "pages": 36,
+    "source_file": "321September2021.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/321September2021.pdf",
+      "https://drive.google.com/file/d/1hGDMJKhQ7g5sw_WIie1HYIOXZsOdeVQT/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/321September2021-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Troska o słabych",
+      "Usługiwanie żałobnikom",
+      "Oddanie",
+      "Bądź szczery",
+      "Eliasz – mąż gorliwy w modlitwie",
+      "Wulkan na polu kukurydzy",
+      "Wiosłowanie w kałuży"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2021-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Troska o słabych",
+      "title_clean": "Troska o słabych",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "depresja",
+        "współczucie",
+        "Eliasz",
+        "samobójstwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2021-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Wytracanie świętych Najwyższego",
+      "title_clean": "Wytracanie świętych Najwyższego",
+      "page": 5,
+      "authors": [
+        "Marvin Rohrer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szatan",
+        "odstępstwo",
+        "odłączenie od świata",
+        "wytrwałość",
+        "Pismo Święte",
+        "relatywizm"
+      ],
+      "notes": [
+        "zaczerpnięto z The Christian Contender, sierpień 2019",
+        "na podstawie Księgi Daniela 7,25"
+      ]
+    },
+    {
+      "id": "2021-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Usługiwanie żałobnikom",
+      "title_clean": "Usługiwanie żałobnikom",
+      "page": 7,
+      "authors": [
+        "Enos Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "żałoba",
+        "śmierć",
+        "współczucie",
+        "służba",
+        "bliźni"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, sierpień 2019"
+      ]
+    },
+    {
+      "id": "2021-09-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Praktyczne wskazówki dotyczące nauczania dzieci",
+      "title_clean": "Praktyczne wskazówki dotyczące nauczania dzieci",
+      "page": 10,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Małżeństwo, rodzina i chrześcijański dom",
+        "original_title": "Marriage, Family and the Christian Home",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "Część pierwsza"
+      },
+      "tags": [
+        "wychowanie dzieci",
+        "posłuszeństwo",
+        "karcenie",
+        "praca",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "fragment książki Marriage, Family and the Christian Home (Brethren Revival Fellowship)",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2021-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Oddanie",
+      "title_clean": "Oddanie",
+      "page": 12,
+      "authors": [
+        "Russell Stephanson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "wierność",
+        "uczniostwo",
+        "relacje"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, marzec 2019"
+      ]
+    },
+    {
+      "id": "2021-09-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Śmierć to zysk",
+      "title_clean": "Śmierć to zysk",
+      "page": 14,
+      "authors": [
+        "Chester Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "misjonarze",
+        "islam",
+        "Merlin Grove",
+        "Somalia"
+      ],
+      "notes": [
+        "zaczerpnięto z Anabaptist Voice, lato 2018",
+        "na podstawie książki Omara Eby A Whisper in a Dry Land",
+        "Merlin R. Grove, misja menonicka w Somalii, Mogadiszu, 1962"
+      ]
+    },
+    {
+      "id": "2021-09-07",
+      "order": 7,
+      "category": "Część praktyczna",
+      "title": "Świat grzybów",
+      "title_clean": "Świat grzybów",
+      "page": 18,
+      "authors": [
+        "Dewey Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "stworzenie",
+        "bezpieczeństwo",
+        "żywność"
+      ],
+      "notes": [
+        "zaczerpnięto z The Christian School Builder, lipiec 2018"
+      ]
+    },
+    {
+      "id": "2021-09-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Bądź uczciwy",
+      "title_clean": "Bądź uczciwy",
+      "title_variants": [
+        "Bądź szczery"
+      ],
+      "page": 20,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "kradzież",
+        "pieniądze",
+        "oszustwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 28",
+        "zaczerpnięto z Companions, czerwiec 2019",
+        "nagłówek z literówką: „Bądź uczicwy”"
+      ]
+    },
+    {
+      "id": "2021-09-09",
+      "order": 9,
+      "category": "Dla młodzieży",
+      "title": "Eliasz – mąż gorliwy w modlitwie",
+      "title_clean": "Eliasz – mąż gorliwy w modlitwie",
+      "page": 21,
+      "authors": [
+        "Anthony Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Eliasz",
+        "wiara",
+        "gorliwość"
+      ],
+      "notes": [
+        "zaczerpnięto z Light of Life, tom 38 nr 2"
+      ]
+    },
+    {
+      "id": "2021-09-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Złodzieje kur",
+      "title_clean": "Złodzieje kur",
+      "page": 21,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "kradzież",
+        "przebaczenie",
+        "miłość do wroga",
+        "bliźni"
+      ],
+      "notes": [
+        "zaczerpnięto z Young Companion, wrzesień/październik 2019",
+        "historia opowiedziana przez Angusa Harrisa, rok 1930"
+      ]
+    },
+    {
+      "id": "2021-09-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Wulkan na polu kukurydzy",
+      "title_clean": "Wulkan na polu kukurydzy",
+      "page": 23,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "trzęsienie ziemi",
+        "geografia",
+        "emigracja",
+        "Paricutin"
+      ],
+      "notes": [
+        "zaczerpnięto z The Christian School Builder, styczeń 2019",
+        "wulkan Paricutin, Meksyk, 1943"
+      ]
+    },
+    {
+      "id": "2021-09-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Wiosłowanie w kałuży",
+      "title_clean": "Wiosłowanie w kałuży",
+      "page": 25,
+      "authors": [
+        "Elfreda R. Showalter"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zabawa",
+        "macierzyństwo",
+        "pogoda",
+        "radość"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, marzec 2019",
+        "akcja: Paragwaj"
+      ]
+    },
+    {
+      "id": "2021-09-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Wielkie oczy i złe oceny",
+      "title_clean": "Wielkie oczy i złe oceny",
+      "page": 27,
+      "authors": [
+        "Lydia Faldin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szkoła",
+        "humor",
+        "posłuszeństwo",
+        "szacunek"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, wrzesień 2019"
+      ]
+    },
+    {
+      "id": "2021-09-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część trzynasta)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 29,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 13,
+        "chapter": 22,
+        "part_label": "część trzynasta"
+      },
+      "tags": [
+        "misja",
+        "świadectwo",
+        "nawrócenie",
+        "miłosierdzie",
+        "przemoc"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "rozdział dwudziesty drugi",
+        "fragment książki Weeping for Abigail (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2021-09-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Kościół nie zbawi duszy twej",
+      "title_clean": "Kościół nie zbawi duszy twej",
+      "page": 35,
+      "authors": [
+        "Oswald J. Smith"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "łaska",
+        "krzyż",
+        "Jezus Chrystus",
+        "legalizm"
+      ],
+      "notes": [
+        "fragmenty traktatu Ewangelia, którą głosimy"
+      ]
+    },
+    {
+      "id": "2021-09-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "Poważny błąd",
+      "title_clean": "Poważny błąd",
+      "page": 36,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "fałszywa nauka",
+        "rozeznanie",
+        "Pismo Święte",
+        "prawda"
+      ],
+      "notes": [
+        "na podstawie Księgi Przysłów 16,17.25"
+      ]
+    }
+  ],
+  "warnings": [
+    "Forma 2021-09-04: nota „Fragment książki Marriage, Family and the Christian Home” i nagłówek „Część pierwsza” z „ciąg dalszy nastąpi” → book_excerpt z serią; wcześniejsze teksty Harolda S. Martina z tej książki (2020-11-12, 2021-04-05, 2021-05-04, 2021-06-06) mają form=article i series=null – ujednolicić; polski tytuł książki nieznany, seria nazwana tytułem rozdziału",
+    "Tytuł 2021-09-08: spis „Bądź uczciwy”, okładka „Bądź szczery”, nagłówek z literówką „Bądź uczicwy”",
+    "Brak autora (2021-09-10): opowiadanie bez podpisu, opowiedziane przez Angusa Harrisa",
+    "Link do ziarnoprawdy.pl dopasowany po nazwie pliku, w folderze uploads/2022/03"
+  ]
+}

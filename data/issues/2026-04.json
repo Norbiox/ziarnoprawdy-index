@@ -1,0 +1,530 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 376,
+    "year": 2026,
+    "month": 4,
+    "pages": 36,
+    "source_file": "376April2026.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/376April2026.pdf"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/376April2026-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Droga do Emaus",
+      "Pokój przez niesprzeciwianie się złu",
+      "Arka bezpieczeństwa",
+      "Odpowiedzialność dorosłych w pomaganiu młodzieży",
+      "Błogosławieństwo spóźnienia",
+      "Cenny dar"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2026-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Droga do Emaus",
+      "title_clean": "Droga do Emaus",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwychwstanie",
+        "Jezus Chrystus",
+        "Pismo Święte",
+        "zwątpienie",
+        "Wielkanoc"
+      ],
+      "notes": [
+        "Łk 24,13-35; Kleofas"
+      ]
+    },
+    {
+      "id": "2026-04-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Bogactwo wdowy",
+      "title_clean": "Bogactwo wdowy",
+      "page": 5,
+      "authors": [
+        "Dennis Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wdowa",
+        "Boża opatrzność",
+        "zaufanie",
+        "żałoba",
+        "służba"
+      ],
+      "notes": [
+        "Jr 49,11; Ps 68,6; wdowa z dwoma groszami, prorokini Anna",
+        "zaczerpnięto z Beside the Still Waters, styczeń/luty 2024"
+      ]
+    },
+    {
+      "id": "2026-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Pokój przez niesprzeciwianie się złu",
+      "title_clean": "Pokój przez niesprzeciwianie się złu",
+      "page": 6,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezbronność",
+        "pokój",
+        "miłość do wroga",
+        "przebaczenie",
+        "Kazanie na Górze",
+        "proces sądowy"
+      ],
+      "notes": [
+        "Mt 5; Rz 12,17; 1 Kor 13",
+        "zaczerpnięto z The Christian Contender, styczeń 2024 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-04-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Moc Jego zmartwychwstania",
+      "title_clean": "Moc Jego zmartwychwstania",
+      "page": 8,
+      "authors": [
+        "Josh McClung"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwychwstanie",
+        "przemiana",
+        "cierpienie",
+        "śmierć",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "Flp 3,10",
+        "zaczerpnięto z The Timely Truth, styczeń 2024"
+      ]
+    },
+    {
+      "id": "2026-04-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Joseph Jones i jego kwitnący biznes",
+      "title_clean": "Joseph Jones i jego kwitnący biznes",
+      "page": 10,
+      "authors": [
+        "F. J. Philips"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "biznes",
+        "pieniądze",
+        "szafarstwo",
+        "dziedzictwo",
+        "materializm"
+      ],
+      "notes": [
+        "małżeństwo prowadzące firmę rozdaje większość dochodów",
+        "zaczerpnięto z The Christian Example, grudzień 2023 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Arka bezpieczeństwa (część druga)",
+      "title_clean": "Arka bezpieczeństwa",
+      "page": 13,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Duchowa dynamika w rodzinie",
+        "original_title": "The Spiritual Dynamic of the Home",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "rodzina",
+        "odłączenie od świata",
+        "ojcostwo",
+        "wychowanie dzieci",
+        "potop",
+        "technologia"
+      ],
+      "notes": [
+        "śródtytuły: 3. Smoła, 4. W środku i na zewnątrz, 5. Boży projekt",
+        "Noe i arka jako obraz chrześcijańskiego domu",
+        "zaczerpnięto z The Spiritual Dynamic of the Home, Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2026-04-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Koniec cesarstwa rzymskiego w Europie (rozdział 13, część pierwsza)",
+      "title_clean": "Koniec cesarstwa rzymskiego w Europie",
+      "page": 16,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 13,
+        "part_label": "rozdział 13, część pierwsza"
+      },
+      "tags": [
+        "historia Kościoła",
+        "Cesarstwo Rzymskie",
+        "arianizm",
+        "Ulfilas",
+        "historia"
+      ],
+      "notes": [
+        "lata 100–476 n.e.; Hunowie, Goci, język gocki, Odoaker",
+        "ciąg dalszy na str. 20",
+        "zaczerpnięto z Church History: Resurrection to Reformation, Christian Light Publications, 2018"
+      ]
+    },
+    {
+      "id": "2026-04-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Słynne ostatnie słowa",
+      "title_clean": "Słynne ostatnie słowa",
+      "page": 19,
+      "authors": [
+        "Dave Schlabach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pycha",
+        "zmartwychwstanie",
+        "Piłat",
+        "mowa"
+      ],
+      "notes": [
+        "John Sedgwick; Mt 27,65",
+        "zaczerpnięto z Midwest Mennonite Focus, marzec–kwiecień 2022"
+      ]
+    },
+    {
+      "id": "2026-04-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Błogosławieństwo poprzez biznes",
+      "title_clean": "Błogosławieństwo poprzez biznes",
+      "page": 20,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "biznes",
+        "praca",
+        "społeczeństwo",
+        "Królestwo Boże"
+      ],
+      "notes": [
+        "William Addis i wynalezienie szczoteczki do zębów",
+        "zaczerpnięto z Following Jesus in Everyday Life, TGS International, 2014"
+      ]
+    },
+    {
+      "id": "2026-04-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Dzięki Ci, Ojcze Niebiański!",
+      "title_clean": "Dzięki Ci, Ojcze Niebiański!",
+      "page": 21,
+      "authors": [
+        "Robert Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Duch Święty",
+        "prowadzenie Boże",
+        "wdzięczność",
+        "praca",
+        "czujność"
+      ],
+      "notes": [
+        "świadectwo stolarza; ostrzeżenie przed zalaniem warsztatu",
+        "zaczerpnięto z Companions, grudzień 2023 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2026-04-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Poparzenia w wannie",
+      "title_clean": "Poparzenia w wannie",
+      "page": 22,
+      "authors": [
+        "Mike Atnip"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "wychowanie dzieci",
+        "pierwsza pomoc",
+        "dom",
+        "czujność"
+      ],
+      "notes": [
+        "temperatura ciepłej wody, opieka nad dzieckiem w wannie",
+        "zaczerpnięto z Better Safe Than Sorry, TGS International, 2022"
+      ]
+    },
+    {
+      "id": "2026-04-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Odpowiedzialność dorosłych w pomaganiu młodzieży",
+      "title_clean": "Odpowiedzialność dorosłych w pomaganiu młodzieży",
+      "page": 23,
+      "authors": [
+        "Jeremy Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "odpowiedzialność",
+        "wpływ",
+        "uczniostwo",
+        "Kościół",
+        "służba"
+      ],
+      "notes": [
+        "Rebeka, bogaty młodzieniec, Paweł i Tymoteusz",
+        "zaczerpnięto z Home Horizons, październik 2022 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2026-04-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Błogosławieństwo spóźnienia",
+      "title_clean": "Błogosławieństwo spóźnienia",
+      "page": 25,
+      "authors": [
+        "Carolyn Gingrich"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "starość",
+        "wdowa",
+        "gościnność",
+        "pocieszenie"
+      ],
+      "notes": [
+        "wdowa po upadku ze schodów odnaleziona przez lokatorki, które spóźniły się na autobus; Ps 139,8",
+        "zaczerpnięto z Companions, luty 2024 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2026-04-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Moje myśli",
+      "title_clean": "Moje myśli",
+      "page": 26,
+      "authors": [
+        "Daniel Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "myśli",
+        "technologia",
+        "rozmyślanie",
+        "strach",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "Ps 94,19",
+        "zaczerpnięto z Light of Life, tom 43 nr 3 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-04-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Zwierzaczek dla Jacka",
+      "title_clean": "Zwierzaczek dla Jacka",
+      "page": 27,
+      "authors": [
+        "Jennifer Lehman"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "chłopiec zabiera pisklę sowy z dziupli",
+        "zaczerpnięto z Wee Lambs, maj 2023"
+      ]
+    },
+    {
+      "id": "2026-04-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Cenny dar",
+      "title_clean": "Cenny dar",
+      "page": 29,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "adopcja",
+        "rodzina",
+        "miłość",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, luty 2024 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2026-04-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Co widział niewidomy (część szósta)",
+      "title_clean": "Co widział niewidomy",
+      "page": 31,
+      "authors": [
+        "Velina Showalter"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Co widział niewidomy?",
+        "original_title": "What the Blind Man Saw",
+        "kind": "book",
+        "part": 6,
+        "chapter": 6,
+        "part_label": "część szósta"
+      },
+      "tags": [
+        "niepełnosprawność",
+        "praca",
+        "biznes",
+        "wytrwałość",
+        "biografia"
+      ],
+      "notes": [
+        "podtytuł: Historia Johnniego Wengera",
+        "rozdział 6: Problemy ze snopowiązałką",
+        "ciąg dalszy nastąpi",
+        "Fragment książki What the Blind Man Saw, CAM Books, 2019"
+      ]
+    },
+    {
+      "id": "2026-04-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Ach! Czy mój Zbawiciel przelał krew?",
+      "title_clean": "Ach! Czy mój Zbawiciel przelał krew?",
+      "page": 35,
+      "authors": [
+        "Isaac Watts"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "łaska",
+        "miłosierdzie",
+        "wdzięczność",
+        "Wielkanoc"
+      ],
+      "notes": [
+        "hymn z Hymns and Spiritual Songs, 1707",
+        "domena publiczna"
+      ]
+    },
+    {
+      "id": "2026-04-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Ewangelia Jana 11,25",
+      "title_clean": "Ewangelia Jana 11,25",
+      "page": 35,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwychwstanie",
+        "Jezus Chrystus",
+        "wiara"
+      ],
+      "notes": [
+        "werset miesiąca: „Ja jestem zmartwychwstaniem i życiem”"
+      ],
+      "category_label": "Werset miesiąca"
+    },
+    {
+      "id": "2026-04-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Przejawy posłuszeństwa",
+      "title_clean": "Przejawy posłuszeństwa",
+      "page": 36,
+      "authors": [
+        "Daniel Kauffman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "pokusa",
+        "zwycięstwo",
+        "łaska",
+        "grzech"
+      ],
+      "notes": [
+        "zaparcie się siebie",
+        "zaczerpnięto z A Talk With Church Members"
+      ]
+    }
+  ],
+  "warnings": [
+    "Wpis na ziarnoprawdy.pl ma etykietę „Maj”, a nazwa pliku (376April2026.pdf) i okładka podają kwiecień 2026 – zapisano jako 2026-04",
+    "Brak linku do Google Drive: rok 2026 nie występuje w archiwum Drive",
+    "Spis treści ma pozycję w sekcji „Werset miesiąca” (Ewangelia Jana 11,25, str. 35), spoza listy kategorii – zapisano category „Poezja” z category_label „Werset miesiąca” (2026-04-19)",
+    "Brak podpisu autora (2026-04-06, 2026-04-19)",
+    "Seria 2026-04-06: przypisano do „Duchowa dynamika w rodzinie” / The Spiritual Dynamic of the Home jak w 2025-11-07; part 2 to numer części artykułu „Arka bezpieczeństwa”, nie książki – część pierwsza w 2026-03 (ta sama seria); kind i numeracja do uzgodnienia",
+    "Seria 2026-04-17: tytuł w spisie bez znaku zapytania, w nagłówku „Co widział Niewidomy”; tytuł serii jak w rejestrze („Co widział niewidomy?”)",
+    "Forma 2026-04-13 niepewna: prawdziwe wydarzenie opowiedziane jak beletrystyka z dialogami – zapisano story"
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 356,
+    "year": 2024,
+    "month": 8,
+    "pages": 36,
+    "source_file": "356August2024pol.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2024/07/356August2024pol.pdf",
+      "https://drive.google.com/file/d/1PkqI2lQm9GkKQgIaBlxBNbBvXWcGTKlg/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2024/07/356August2024pol-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Pomachaj w oknie",
+      "Jak pomóc naszym dzieciom w obliczu niesprawiedliwości",
+      "Mężowie, miłujcie swoje żony",
+      "Pająk z rodziny ukośnikowatych",
+      "Dar wody",
+      "Syn pastora"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Pomachaj w oknie",
+      "title_clean": "Pomachaj w oknie",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zachęta",
+        "rodzina",
+        "miłość",
+        "uprzejmość",
+        "ojcostwo"
+      ],
+      "notes": [
+        "epilog: artykuł pierwotnie opublikowany w Ziarnie Prawdy, maj 2007",
+        "pozdrowienia w listach apostoła Pawła"
+      ]
+    },
+    {
+      "id": "2024-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Wołanie Bożego serca",
+      "title_clean": "Wołanie Bożego serca",
+      "page": 5,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "pojednanie",
+        "grzech",
+        "nawrócenie",
+        "miłość"
+      ],
+      "notes": [
+        "„Adamie, gdzie jesteś?”",
+        "zaczerpnięto ze Star of Hope, sierpień 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wskazówki na czas odstępstwa",
+      "title_clean": "Wskazówki na czas odstępstwa",
+      "page": 6,
+      "authors": [
+        "Aaron Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odstępstwo",
+        "fałszywa nauka",
+        "Juda",
+        "wytrwałość",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "podtytuł: Studium Listu Judy",
+        "zaczerpnięto z Bible Helps"
+      ]
+    },
+    {
+      "id": "2024-08-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Jak pomóc naszym dzieciom w obliczu niesprawiedliwości",
+      "title_clean": "Jak pomóc naszym dzieciom w obliczu niesprawiedliwości",
+      "page": 11,
+      "authors": [
+        "Brian Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "niesprawiedliwość",
+        "przebaczenie",
+        "Józef",
+        "współczucie"
+      ],
+      "notes": [
+        "przykład Józefa",
+        "zaczerpnięto z Home Horizons, maj 2022, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2024-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Mężowie, miłujcie swoje żony",
+      "title_clean": "Mężowie, miłujcie swoje żony",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "Część druga"
+      },
+      "tags": [
+        "rola męża",
+        "małżeństwo",
+        "miłość",
+        "poświęcenie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "trzy rodzaje miłości: eros, fileo, agape",
+        "Ef 5,25-27",
+        "zaczerpnięto z Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2024-08-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Asystent reformatora (rozdział 2, część trzecia)",
+      "title_clean": "Asystent reformatora",
+      "page": 16,
+      "authors": [
+        "Andrew V. Ste. Marie",
+        "Mike Atnip"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Marsz naprzód ze Słowem!",
+        "original_title": "March Forward with the Word",
+        "kind": "book",
+        "part": null,
+        "chapter": 2,
+        "part_label": "rozdział 2, część trzecia"
+      },
+      "tags": [
+        "reformacja",
+        "Ulrich Zwingli",
+        "Kościół a państwo",
+        "bałwochwalstwo",
+        "Wieczerza Pańska",
+        "Konrad Grebel"
+      ],
+      "notes": [
+        "Zurych: rada miasta, dziesięcina, msza, ikonoklaści",
+        "ramka o Ludwigu Hätzerze",
+        "zaczerpnięto z książki March Forward with the Word: The Life of Conrad Grebel"
+      ]
+    },
+    {
+      "id": "2024-08-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Ta bakteria zabiła pół Europy!",
+      "title_clean": "Ta bakteria zabiła pół Europy!",
+      "page": 19,
+      "authors": [
+        "Andrew V. Ste. Marie",
+        "Mike Atnip"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Marsz naprzód ze Słowem!",
+        "original_title": "March Forward with the Word",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "pandemia",
+        "choroba",
+        "śmierć",
+        "średniowiecze",
+        "Konrad Grebel"
+      ],
+      "notes": [
+        "dżuma (Yersinia pestis): plaga Justyniana, czarna śmierć",
+        "ramka o kostiumie lekarza dżumowego",
+        "Fragment książki March Forward with the Word: The Life of Conrad Grebel, Sermon on the Mount Publishing, 2016"
+      ]
+    },
+    {
+      "id": "2024-08-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Lekcje od „słabego ludu”",
+      "title_clean": "Lekcje od „słabego ludu”",
+      "page": 21,
+      "authors": [
+        "Justin Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "praca",
+        "lenistwo",
+        "jedność",
+        "przyroda"
+      ],
+      "notes": [
+        "mrówki grzybiarki",
+        "Prz 6,6-8",
+        "zaczerpnięto z Mennonite Air Missions Newsletter, wrzesień-październik 2021"
+      ]
+    },
+    {
+      "id": "2024-08-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Pająk z rodziny ukośnikowatych",
+      "title_clean": "Pająk z rodziny ukośnikowatych",
+      "page": 23,
+      "authors": [
+        "Pablo Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda",
+        "wiara"
+      ],
+      "notes": [
+        "kamuflaż i instynkt",
+        "zaczerpnięto z The Work of His Hands (CLP newsletter), Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-08-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Dar wody",
+      "title_clean": "Dar wody",
+      "page": 24,
+      "authors": [
+        "Arthur"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "woda",
+        "rodzina",
+        "praca",
+        "historia",
+        "dom"
+      ],
+      "notes": [
+        "czyszczenie wyschniętej studni",
+        "zaczerpnięto z The Christian Pathway, kwiecień 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-08-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "„Synu mój, daj mi swoje serce”",
+      "title_clean": "„Synu mój, daj mi swoje serce”",
+      "page": 26,
+      "authors": [
+        "E. M."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "młodość",
+        "uległość",
+        "Kościół",
+        "Absalom"
+      ],
+      "notes": [
+        "Prz 23,26",
+        "ciąg dalszy na str. 34",
+        "zaczerpnięto z The Christian Example, maj 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-08-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Syn pastora",
+      "title_clean": "Syn pastora",
+      "page": 28,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pastor",
+        "nabożeństwo",
+        "Kościół",
+        "rodzina"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, wrzesień 2021, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-08-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Dar od Boga",
+      "title_clean": "Dar od Boga",
+      "page": 29,
+      "authors": [
+        "Rebecca"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pogoda",
+        "modlitwa",
+        "Boża opatrzność",
+        "ogród"
+      ],
+      "notes": [
+        "susza i deszcz",
+        "zaczerpnięto z Wee Lambs, lipiec 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-08-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Kropla miłosierdzia (część siódma)",
+      "title_clean": "Kropla miłosierdzia",
+      "page": 31,
+      "authors": [
+        "Becky McGurrin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Kropla miłosierdzia",
+        "original_title": "A Drop of Mercy",
+        "kind": "book",
+        "part": 7,
+        "chapter": 10,
+        "part_label": "część siódma"
+      },
+      "tags": [
+        "wojna",
+        "rodzina",
+        "więzienie",
+        "śpiew",
+        "pomysłowość"
+      ],
+      "notes": [
+        "rozdział 10",
+        "akcja: okolice Filadelfii, rekwizycje żandarmów",
+        "ciąg dalszy nastąpi",
+        "Fragment książki A Drop of Mercy, Christian Light Publications, 2017"
+      ]
+    },
+    {
+      "id": "2024-08-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Mój Pasterz zaspokoi moją potrzebę",
+      "title_clean": "Mój Pasterz zaspokoi moją potrzebę",
+      "page": 35,
+      "authors": [
+        "Isaac Watts"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "prowadzenie Boże",
+        "Boża opatrzność",
+        "zaufanie",
+        "niebo"
+      ],
+      "notes": [
+        "parafraza Psalmu 23",
+        "przekład: Szymon Matusiak"
+      ]
+    },
+    {
+      "id": "2024-08-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "Bój się Boga, a nie człowieka",
+      "title_clean": "Bój się Boga, a nie człowieka",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "strach",
+        "bojaźń Boża",
+        "zaufanie",
+        "Abraham",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "Prz 29,25"
+      ]
+    }
+  ],
+  "warnings": [
+    "2024-08-05: brak podpisu autora; tekst z książki Biblical Family Living (TGS International, 2020), nagłówek „Część druga”",
+    "2024-08-06, 2024-08-07: brak polskiego tytułu książki; series.title = tytuł oryginału „March Forward with the Word” (The Life of Conrad Grebel); 2024-08-07 to osobny fragment tej książki bez numeru części",
+    "2024-08-07: podpis „Andrew Ste. Marie” (bez inicjału V.), w 2024-08-06 „Andrew V. Ste. Marie” – ta sama osoba"
+  ]
+}

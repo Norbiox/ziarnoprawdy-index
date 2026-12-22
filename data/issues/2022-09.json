@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 333,
+    "year": 2022,
+    "month": 9,
+    "pages": 36,
+    "source_file": "333September2022.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/09/333September2022.pdf",
+      "https://drive.google.com/file/d/1qm3mBnb5WRW43nyBxnMKIZllnfCtmJlF/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/09/333September2022-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Bóg przemówił przez swego Syna",
+      "Czy próbujesz być optymistą?",
+      "Miłość w rodzinie",
+      "Spotkanie z Jezusem",
+      "Twoja Biblia i twoje przeznaczenie",
+      "Figle przedszkolaków"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2022-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Bóg przemówił przez swego Syna",
+      "title_clean": "Bóg przemówił przez swego Syna",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "Pismo Święte",
+        "prawo Boże",
+        "legalizm",
+        "oczyszczenie"
+      ],
+      "notes": [
+        "rozważanie Listu do Hebrajczyków"
+      ]
+    },
+    {
+      "id": "2022-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Relacje w kościele (część D)",
+      "title_clean": "Relacje w kościele",
+      "page": 5,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Relacje w Kościele",
+        "original_title": null,
+        "kind": "book",
+        "part": "D",
+        "chapter": null,
+        "part_label": "część D"
+      },
+      "tags": [
+        "Kościół",
+        "relacje",
+        "przebaczenie",
+        "jedność",
+        "miłość",
+        "szacunek"
+      ],
+      "notes": [
+        "podtytuł: Wzajemne stosunki między braćmi, część B",
+        "przedruk z książki Relationships that Bless, Rod and Staff Publishers",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Czy próbujesz być optymistą?",
+      "title_clean": "Czy próbujesz być optymistą?",
+      "page": 8,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "optymizm",
+        "cel życia",
+        "nawrócenie",
+        "radość",
+        "prawda"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, styczeń 2020"
+      ]
+    },
+    {
+      "id": "2022-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Miłość Boga",
+      "title_clean": "Miłość Boga",
+      "page": 9,
+      "authors": [
+        "Amos Petre"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "Bóg",
+        "przebaczenie",
+        "zbawienie",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Light of Life, t. 40 nr 4"
+      ]
+    },
+    {
+      "id": "2022-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Relacje w rodzinie (część C)",
+      "title_clean": "Relacje w rodzinie",
+      "page": 10,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Relacje w rodzinie",
+        "original_title": null,
+        "kind": "book",
+        "part": "C",
+        "chapter": null,
+        "part_label": "część C"
+      },
+      "tags": [
+        "rola żony",
+        "małżeństwo",
+        "uległość",
+        "rola męża",
+        "szacunek"
+      ],
+      "notes": [
+        "podtytuł: Stosunek żony do męża, Część C",
+        "fragment książki Relationships that Bless, Rod and Staff Publishers",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Dawanie przykładu w procesie wychowawczym",
+      "title_clean": "Dawanie przykładu w procesie wychowawczym",
+      "page": 12,
+      "authors": [
+        "Mark Hershberger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "wpływ",
+        "karcenie",
+        "posłuszeństwo rodzicom",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, listopad 2019"
+      ]
+    },
+    {
+      "id": "2022-09-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Miłość w rodzinie",
+      "title_clean": "Miłość w rodzinie",
+      "page": 13,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "miłość",
+        "małżeństwo",
+        "komunikacja",
+        "pojednanie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, maj 2020"
+      ]
+    },
+    {
+      "id": "2022-09-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Wyjście z cienia (rozdział 5, część druga)",
+      "title_clean": "Wyjście z cienia",
+      "title_variants": [
+        "Prześladowania ze strony Rzymu"
+      ],
+      "page": 15,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 5,
+        "part_label": "rozdział 5, część druga"
+      },
+      "tags": [
+        "prześladowanie",
+        "wczesny Kościół",
+        "historia Kościoła",
+        "męczeństwo",
+        "przesąd"
+      ],
+      "notes": [
+        "okres: 67–312 r. n.e.",
+        "prześladowania za Nerona, Marka Aureliusza, Decjusza",
+        "ciąg dalszy na str. 29",
+        "fragment książki Church History: Resurrection to Reformation, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2022-09-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Przemiany technologiczne: różne perspektywy (rozdział 5)",
+      "title_clean": "Przemiany technologiczne: różne perspektywy",
+      "page": 18,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": null,
+        "chapter": 5,
+        "part_label": "rozdział 5"
+      },
+      "tags": [
+        "technologia",
+        "społeczeństwo",
+        "zdrowie",
+        "rozeznanie",
+        "kultura"
+      ],
+      "notes": [
+        "determinizm i instrumentalizm technologiczny, Ted Kaczynski, Marshall McLuhan",
+        "fragment książki Surviving the Tech Tsunami, TGS International, 2019"
+      ]
+    },
+    {
+      "id": "2022-09-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Spotkanie z Jezusem",
+      "title_clean": "Spotkanie z Jezusem",
+      "page": 21,
+      "authors": [
+        "Mary Burkholder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "narkotyki",
+        "ubóstwo",
+        "rodzina",
+        "uczciwość"
+      ],
+      "notes": [
+        "przedruk z Companions, czerwiec 2020",
+        "akcja: Missisipi"
+      ]
+    },
+    {
+      "id": "2022-09-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Twoja Biblia i twoje przeznaczenie",
+      "title_clean": "Twoja Biblia i twoje przeznaczenie",
+      "page": 24,
+      "authors": [
+        "Rodney Hoover"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "sąd",
+        "posłuszeństwo",
+        "wieczność"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, styczeń 2020"
+      ]
+    },
+    {
+      "id": "2022-09-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Odkupienie",
+      "title_clean": "Odkupienie",
+      "page": 25,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "usprawiedliwienie",
+        "łaska",
+        "grzech",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, grudzień 2019"
+      ]
+    },
+    {
+      "id": "2022-09-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Figle przedszkolaków",
+      "title_clean": "Figle przedszkolaków",
+      "page": 26,
+      "authors": [
+        "Benni Kay"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szacunek",
+        "posłuszeństwo",
+        "karcenie",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "podtytuł: Historia oparta na faktach",
+        "przedruk ze Story Mates, czerwiec 2020"
+      ]
+    },
+    {
+      "id": "2022-09-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Paweł Pędziwiatr",
+      "title_clean": "Paweł Pędziwiatr",
+      "page": 27,
+      "authors": [
+        "Dorcas Nolt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "niedbalstwo",
+        "praca",
+        "szkoła",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2019"
+      ]
+    },
+    {
+      "id": "2022-09-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Ból brzucha i modlitwa",
+      "title_clean": "Ból brzucha i modlitwa",
+      "page": 28,
+      "authors": [
+        "Ida May Byler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "uzdrowienie",
+        "choroba",
+        "dziadkowie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, styczeń 2020"
+      ]
+    },
+    {
+      "id": "2022-09-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Sristi (część ósma)",
+      "title_clean": "Sristi",
+      "page": 30,
+      "authors": [
+        "Jyoti Nepal"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Sristi",
+        "original_title": "Sristi",
+        "kind": "book",
+        "part": 8,
+        "chapter": 25,
+        "part_label": "część ósma"
+      },
+      "tags": [
+        "szkoła",
+        "przesąd",
+        "uchodźcy",
+        "przyjaźń",
+        "kradzież"
+      ],
+      "notes": [
+        "rozdziały 25–28",
+        "akcja: obóz uchodźców w Nepalu",
+        "Christian Light Publications, 2019",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-09-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Gdzie znajdę Pana?",
+      "title_clean": "Gdzie znajdę Pana?",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "pokój",
+        "modlitwa",
+        "łaska",
+        "Bóg"
+      ],
+      "notes": [
+        "Śpiewnik Pielgrzyma, pieśń nr 180"
+      ]
+    },
+    {
+      "id": "2022-09-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Czy odczuwasz lęk?",
+      "title_clean": "Czy odczuwasz lęk?",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "wiara"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "2022-09-08: spis i nagłówek podają tytuł „Wyjście z cienia” (tytuł rozdziału 4), ale tekst to rozdział 5, część druga (prześladowania 67–312 n.e.), kontynuacja „Prześladowania ze strony Rzymu” z 2022-08-08; dodano title_variants – do decyzji koordynatora",
+    "2022-09-08: podpis „Keith Kreider” (w 2022-08 „Keith Crider”); zapisano jak w druku",
+    "2022-09-05: spis i nagłówek podają „część C”, tak samo jak w 2022-08-04 (Relacje w rodzinie, część C); tekst jest inny (kontynuacja), możliwy błąd numeracji części w druku",
+    "2022-09-02: spis podaje „część D”, podtytuł w artykule „Wzajemne stosunki między braćmi, część B”",
+    "2022-09-02, 2022-09-05: „Relacje w kościele” i „Relacje w rodzinie” z tej samej książki Relationships that Bless (Isaac D. Martin); wspólny original_title połączy je w jedną serię – do decyzji koordynatora",
+    "2022-09-09: tytuł serii przyjęto „Technologiczne tsunami” wg poprzednich odcinków Surviving the Tech Tsunami; numer części nie podany (tylko rozdział 5)",
+    "2022-09-12: brak podpisu autora",
+    "2022-09-17: brak autora; tekst pieśni ze Śpiewnika Pielgrzyma, nr 180"
+  ]
+}

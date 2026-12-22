@@ -1,0 +1,449 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 342,
+    "year": 2023,
+    "month": 6,
+    "pages": 36,
+    "source_file": "342June2023.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/342June2023.pdf",
+      "https://drive.google.com/file/d/14SN7_1SYWervCLiOSE_8IQjOQ_kleliy/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/342June2023-pdf-231x300.jpg",
+    "cover_highlights": [
+      "A Ty co mówisz?",
+      "Kwalifikacje dobrego pastora",
+      "Małżeństwo jako zamysł Boży",
+      "Połączeni i samotni",
+      "Niebo: Jakie ono będzie?",
+      "Potępienie czy zachęta?",
+      "Mów ciszej"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2023-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "A Ty co mówisz?",
+      "title_clean": "A Ty co mówisz?",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "osądzanie",
+        "cudzołóstwo",
+        "miłosierdzie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "kobieta przyłapana na cudzołóstwie (J 8,1-11)"
+      ]
+    },
+    {
+      "id": "2023-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Kwalifikacje dobrego pastora (część druga)",
+      "title_clean": "Kwalifikacje dobrego pastora",
+      "page": 5,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Dobry pastor",
+        "original_title": "A Good Minister",
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "pastor",
+        "przywództwo",
+        "małżeństwo",
+        "łagodność",
+        "samodyscyplina",
+        "miłość"
+      ],
+      "notes": [
+        "kwalifikacje domowe (relacje rodzinne) i osobiste: czujny, nieskłonny do gniewu, łagodny, miłujący braci",
+        "ciąg dalszy nastąpi",
+        "zaczerpnięto z A Good Minister, Christian Light Publications, 2009"
+      ]
+    },
+    {
+      "id": "2023-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wzajemne relacje w lokalnej społeczności (część B)",
+      "title_clean": "Wzajemne relacje w lokalnej społeczności",
+      "page": 8,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wzajemne relacje w społeczności",
+        "original_title": null,
+        "kind": "book",
+        "part": "B",
+        "chapter": null,
+        "part_label": "część B"
+      },
+      "tags": [
+        "bliźni",
+        "relacje",
+        "ubóstwo",
+        "pokora",
+        "świadectwo"
+      ],
+      "notes": [
+        "podtytuł: Relacje od strony praktycznej",
+        "zaczerpnięto z Relationships that Bless, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-06-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Małżeństwo jako zamysł Boży",
+      "title_clean": "Małżeństwo jako zamysł Boży",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "stworzenie",
+        "rozwód",
+        "rola męża",
+        "rola żony"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium; Rdz 2",
+        "zaczerpnięto z Biblical Family Living, ©2020 TGS International"
+      ]
+    },
+    {
+      "id": "2023-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Rodzice kierujący rozwojem społecznym nastolatków",
+      "title_clean": "Rodzice kierujący rozwojem społecznym nastolatków",
+      "page": 14,
+      "authors": [
+        "Peter Kraybill"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "młodość",
+        "przyjaźń",
+        "wpływ",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2020, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2023-06-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Od prześladowanego Kościoła do ulubieńca cesarza (rozdział 8, część 1)",
+      "title_clean": "Od prześladowanego Kościoła do ulubieńca cesarza",
+      "page": 17,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 8,
+        "part_label": "rozdział 8, część 1"
+      },
+      "tags": [
+        "Kościół a państwo",
+        "historia Kościoła",
+        "wczesny Kościół",
+        "Konstantyn Wielki",
+        "prześladowanie"
+      ],
+      "notes": [
+        "lata 70–313: Konstantyn, edykt mediolański, sobór w Nicei",
+        "ciąg dalszy na str. 31",
+        "fragment książki Church History: Resurrection to Reformation, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-06-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Dionizy Areopagita",
+      "title_clean": "Dionizy Areopagita",
+      "page": 19,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Dionizy Areopagita",
+        "męczeństwo",
+        "wczesny Kościół",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "Dz 17,34; śmierć ok. 112 r.",
+        "zaczerpnięto ze Zwierciadła Męczenników, zebrał Thieleman J. van Braght, 1660"
+      ]
+    },
+    {
+      "id": "2023-06-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Połączeni i samotni (rozdział 9)",
+      "title_clean": "Połączeni i samotni",
+      "page": 20,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": null,
+        "chapter": 9,
+        "part_label": "rozdział 9"
+      },
+      "tags": [
+        "relacje",
+        "technologia",
+        "samotność",
+        "społeczność",
+        "zazdrość"
+      ],
+      "notes": [
+        "media społecznościowe, Facebook",
+        "ciąg dalszy na str. 27",
+        "fragment książki Surviving the Tech Tsunami, ©2019 TGS International"
+      ]
+    },
+    {
+      "id": "2023-06-09",
+      "order": 9,
+      "category": "Dla młodzieży",
+      "title": "W jaki sposób oczyści młodzieniec swoją ścieżkę?",
+      "title_clean": "W jaki sposób oczyści młodzieniec swoją ścieżkę?",
+      "page": 23,
+      "authors": [
+        "M. G. D."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "świętość",
+        "Pismo Święte",
+        "odłączenie od świata",
+        "oczyszczenie"
+      ],
+      "notes": [
+        "Ps 119,9",
+        "przedruk z The Christian Contender, luty 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-06-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Niebo: Jakie ono będzie?",
+      "title_clean": "Niebo: Jakie ono będzie?",
+      "page": 26,
+      "authors": [
+        "Wendall Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "niebo",
+        "wieczność",
+        "uwielbienie",
+        "wierność"
+      ],
+      "notes": [
+        "przedruk z Light of Life, t. 40 nr 2, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-06-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Potępienie czy zachęta?",
+      "title_clean": "Potępienie czy zachęta?",
+      "page": 27,
+      "authors": [
+        "Brian Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zachęta",
+        "krytyka",
+        "pokora",
+        "mądrość",
+        "Elihu"
+      ],
+      "notes": [
+        "Elihu i przyjaciele Hioba (Hi 32,3)",
+        "przedruk z Light of Life, t. 41 nr 3, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-06-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Siedem jajek",
+      "title_clean": "Siedem jajek",
+      "page": 28,
+      "authors": [
+        "A. C. M."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "karcenie",
+        "ciekawość",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, maj 2020, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-06-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Mów ciszej",
+      "title_clean": "Mów ciszej",
+      "page": 30,
+      "authors": [
+        "L. D. Nolt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "mowa",
+        "łagodność",
+        "dziadkowie",
+        "przebaczenie"
+      ],
+      "notes": [
+        "Prz 15,1",
+        "przedruk ze Story Mates, kwiecień 2021, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-06-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Pamięci Michaela (część szósta)",
+      "title_clean": "Pamięci Michaela",
+      "page": 32,
+      "authors": [
+        "Wanda Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pamięci Michaela",
+        "original_title": "In Memory of Michael",
+        "kind": "book",
+        "part": 6,
+        "chapter": 6,
+        "part_label": "część szósta"
+      },
+      "tags": [
+        "żałoba",
+        "śmierć",
+        "rodzina",
+        "hojność",
+        "szkoła"
+      ],
+      "notes": [
+        "rozdział 6: Życie toczy się dalej",
+        "fragment książki In Memory of Michael, Christian Light Publications, 1998",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2023-06-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Chrystus Pan Światłością świata",
+      "title_clean": "Chrystus Pan Światłością świata",
+      "page": 35,
+      "authors": [
+        "Wincenty Bryćko"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "światłość",
+        "wdzięczność",
+        "krzyż"
+      ],
+      "notes": [
+        "z tomiku Wiersze – moja wdzięczność Chrystusowi za ewangelię"
+      ]
+    },
+    {
+      "id": "2023-06-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "Nieunikniona konfrontacja",
+      "title_clean": "Nieunikniona konfrontacja",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "sąd",
+        "miłosierdzie",
+        "pokuta",
+        "Adam"
+      ],
+      "notes": [
+        "Rdz 3,9"
+      ]
+    }
+  ],
+  "warnings": [
+    "2023-06-04: brak podpisu autora (Biblical Family Living, TGS International); numer rozdziału niepodany, chapter null",
+    "2023-06-07: brak podpisu autora (Zwierciadło Męczenników, zebrał T. J. van Braght – kompilator)",
+    "2023-06-02: seria „Kwalifikacje dobrego pastora” (A Good Minister, Howard Bean) – część pierwsza nie występuje w rejestrze serii (prawdopodobnie 2023-05); 2023-04-04 „Jak stać się dobrym sługą” też pochodzi z A Good Minister",
+    "2023-06-03: original_title null jak w poprzednich odcinkach serii Isaaca D. Martina, choć nota wskazuje Relationships that Bless (jedna książka, kilka cykli); część A prawdopodobnie w 2023-05",
+    "2023-06-06: seria „Historia Kościoła” – part 1 z oznaczenia „rozdział 8, część 1” (w 2023-04 part null przy „rozdział 7, część druga”)"
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 328,
+    "year": 2022,
+    "month": 4,
+    "pages": 36,
+    "source_file": "328April2022.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/04/328April2022.pdf",
+      "https://drive.google.com/file/d/1hkNXSoDoTKcAGuZ7N4cSyJmCL2JoR9d7/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/04/328April2022-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Plan zbawienia",
+      "Korzyści płynące z nagany",
+      "Boża miłość w człowieku",
+      "Boży projekt widoczny w ziarnie",
+      "Jeśli dotąd byłeś nieuczciwy",
+      "Co mogę dać?"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2022-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Plan zbawienia",
+      "title_clean": "Plan zbawienia",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "uwielbienie",
+        "stworzenie",
+        "wierność",
+        "Stary Testament"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-04-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Nietypowe zgony",
+      "title_clean": "Nietypowe zgony",
+      "page": 5,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "sąd",
+        "wieczność",
+        "bunt"
+      ],
+      "notes": [
+        "przedruk z Companions, marzec 2020"
+      ]
+    },
+    {
+      "id": "2022-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Korzyści płynące z nagany",
+      "title_clean": "Korzyści płynące z nagany",
+      "page": 6,
+      "authors": [
+        "Wallace Sommers, Jr."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krytyka",
+        "pokora",
+        "pycha",
+        "Kościół",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, kwiecień 2020"
+      ]
+    },
+    {
+      "id": "2022-04-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Boża miłość w człowieku",
+      "title_clean": "Boża miłość w człowieku",
+      "page": 7,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "Bóg",
+        "posłuszeństwo",
+        "bliźni",
+        "grzech"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 13",
+        "przedruk z The Christian Contender, kwiecień 2020"
+      ]
+    },
+    {
+      "id": "2022-04-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Budowanie domu",
+      "title_clean": "Budowanie domu",
+      "page": 9,
+      "authors": [
+        "Dwayne Lehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dom",
+        "dziedzictwo",
+        "rodzina",
+        "wierność",
+        "błogosławieństwo"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 40, nr 2"
+      ]
+    },
+    {
+      "id": "2022-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "„Zapomniałem”",
+      "title_clean": "Zapomniałem",
+      "page": 10,
+      "authors": [
+        "Stanley Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "pamięć",
+        "odpowiedzialność",
+        "posłuszeństwo rodzicom",
+        "karcenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, maj 2020"
+      ]
+    },
+    {
+      "id": "2022-04-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "„Ojcowie, nie pobudzajcie do gniewu waszych dzieci”",
+      "title_clean": "Ojcowie, nie pobudzajcie do gniewu waszych dzieci",
+      "page": 12,
+      "authors": [
+        "Darrel Landis"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "wychowanie dzieci",
+        "gniew",
+        "karcenie",
+        "konsekwencja"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, kwiecień 2020"
+      ]
+    },
+    {
+      "id": "2022-04-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Kościół nowotestamentowy (rozdział 2, część pierwsza)",
+      "title_clean": "Kościół nowotestamentowy",
+      "page": 14,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 2,
+        "part_label": "rozdział 2, część pierwsza"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Jezus Chrystus",
+        "Królestwo Boże",
+        "Żydzi"
+      ],
+      "notes": [
+        "z książki Church History: Resurrection to Reformation, Christian Light Publications",
+        "okres: 30–70 r. n.e."
+      ]
+    },
+    {
+      "id": "2022-04-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Boży projekt widoczny w ziarnie",
+      "title_clean": "Boży projekt widoczny w ziarnie",
+      "page": 18,
+      "authors": [
+        "Clair D. Landis"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "stworzenie",
+        "przyroda",
+        "nauka",
+        "ateizm"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "cytaty z pism J.-H. Bernardina de Saint-Pierre'a, Williama Bartrama i H. D. Thoreau",
+        "przedruk z The Christian Contender, kwiecień 2020"
+      ]
+    },
+    {
+      "id": "2022-04-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Wieczny Bóg",
+      "title_clean": "Wieczny Bóg",
+      "page": 21,
+      "authors": [
+        "Anthony Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "wieczność",
+        "czas",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "przedruk z Light of Life, t. 40 nr 2"
+      ]
+    },
+    {
+      "id": "2022-04-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Kintsugi",
+      "title_clean": "Kintsugi",
+      "page": 22,
+      "authors": [
+        "Abigail Good"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "łaska",
+        "akceptacja siebie",
+        "cierpienie",
+        "piękno",
+        "perfekcjonizm"
+      ],
+      "notes": [
+        "przedruk z Companions, marzec 2020"
+      ]
+    },
+    {
+      "id": "2022-04-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Jeśli dotąd byłeś nieuczciwy",
+      "title_clean": "Jeśli dotąd byłeś nieuczciwy",
+      "page": 22,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "sumienie",
+        "dług",
+        "oszustwo",
+        "pojednanie"
+      ],
+      "notes": [
+        "przedruk z Companions, wrzesień 2019"
+      ]
+    },
+    {
+      "id": "2022-04-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Bukiet z nieba?",
+      "title_clean": "Bukiet z nieba?",
+      "page": 23,
+      "authors": [
+        "Elijah Nolt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "żałoba",
+        "śmierć",
+        "przyjaźń",
+        "Boża opatrzność",
+        "zachęta"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, marzec 2020"
+      ]
+    },
+    {
+      "id": "2022-04-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Długouchy ssak",
+      "title_clean": "Długouchy ssak",
+      "page": 26,
+      "authors": [
+        "Rebecca Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "o długouchym nietoperzu; zagadka przyrodnicza",
+        "przedruk z Nature Friend Magazine, maj 2019"
+      ]
+    },
+    {
+      "id": "2022-04-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Co mogę dać?",
+      "title_clean": "Co mogę dać?",
+      "page": 27,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Dzień Matki",
+        "macierzyństwo",
+        "dziadkowie",
+        "służba",
+        "hojność"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, maj 2019"
+      ]
+    },
+    {
+      "id": "2022-04-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Bóg ma plan",
+      "title_clean": "Bóg ma plan",
+      "page": 28,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "bezpieczeństwo",
+        "dzieciństwo",
+        "samochód",
+        "rodzina"
+      ],
+      "notes": [
+        "prawdziwe wydarzenie z dzieciństwa matki, lata 30. XX w.",
+        "przedruk ze Story Mates, maj 2020"
+      ]
+    },
+    {
+      "id": "2022-04-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Sristi (część trzecia)",
+      "title_clean": "Sristi (część trzecia)",
+      "page": 30,
+      "authors": [
+        "Jyoti Nepal"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Sristi",
+        "original_title": "Sristi",
+        "kind": "book",
+        "part": 3,
+        "chapter": 7,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "uchodźcy",
+        "ubóstwo",
+        "rodzina",
+        "handel",
+        "Nepal"
+      ],
+      "notes": [
+        "rozdziały 7–9",
+        "akcja: obóz dla uchodźców w Nepalu",
+        "Christian Light Publications, Inc., 2019"
+      ]
+    },
+    {
+      "id": "2022-04-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Jeśli Cię Panie dziś nie znajdę",
+      "title_clean": "Jeśli Cię Panie dziś nie znajdę",
+      "page": 35,
+      "authors": [
+        "Aneta Hotloś"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "łaska",
+        "krzyż",
+        "grzech",
+        "modlitwa"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-04-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Badanie samego siebie",
+      "title_clean": "Badanie samego siebie",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sumienie",
+        "wiara",
+        "Wieczerza Pańska",
+        "Jezus Chrystus",
+        "osądzanie"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "Seria 2022-04-08: polski tytuł całej książki nieznany; series.title = tytuł rozdziału „Kościół nowotestamentowy”, original_title z noty „Church History: Resurrection to Reformation” – do ujednolicenia z innymi odcinkami",
+    "Seria 2022-04-17: original_title „Sristi” z noty „Fragment książki Sristi” (nota podaje polski tytuł, oryginał prawdopodobnie ten sam); chapter = pierwszy rozdział odcinka (rozdziały 7–9)"
+  ]
+}

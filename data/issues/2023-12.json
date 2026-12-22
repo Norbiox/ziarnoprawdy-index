@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 348,
+    "year": 2023,
+    "month": 12,
+    "pages": 36,
+    "source_file": "348December2023.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/348December2023.pdf",
+      "https://drive.google.com/file/d/17-FZHyOkp7nOEJcypKkOhHR5RYl8svnT/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/348December2023-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Jezus przyszedł do Ciebie",
+      "Zachowani od złego",
+      "Refleksje na koniec roku",
+      "Osobista modlitwa",
+      "Obżarstwo",
+      "Ostatnia zapałka",
+      "Pokój, cudowny pokój",
+      "W imieniu Jezusa"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2023-12-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Jezus przyszedł do Ciebie",
+      "title_clean": "Jezus przyszedł do Ciebie",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "zbawienie",
+        "łaska",
+        "nawrócenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-12-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Wątpiący Tomasz",
+      "title_clean": "Wątpiący Tomasz",
+      "page": 5,
+      "authors": [
+        "Dale Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Tomasz",
+        "zwątpienie",
+        "wiara",
+        "apostołowie",
+        "męczeństwo"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, styczeń 2022"
+      ]
+    },
+    {
+      "id": "2023-12-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Zachowani od złego",
+      "title_clean": "Zachowani od złego",
+      "page": 6,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokusa",
+        "grzech",
+        "odłączenie od świata",
+        "Duch Święty",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "J 17,15",
+        "zaczerpnięto z The Christian Contender, grudzień 2021"
+      ]
+    },
+    {
+      "id": "2023-12-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Nowe narodzenie",
+      "title_clean": "Nowe narodzenie",
+      "page": 9,
+      "authors": [
+        "Bennet Charlton"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "dojrzałość duchowa",
+        "Duch Święty",
+        "krzyż"
+      ],
+      "notes": [
+        "J 3,3-7",
+        "zaczerpnięto z The Christian Contender, sierpień 2021"
+      ]
+    },
+    {
+      "id": "2023-12-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Rozwód i powtórne małżeństwo",
+      "title_clean": "Rozwód i powtórne małżeństwo",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rozwód",
+        "małżeństwo",
+        "cudzołóstwo",
+        "prawo Boże",
+        "Kazanie na Górze",
+        "pastor"
+      ],
+      "notes": [
+        "lekcja z pytaniami do dyskusji",
+        "zaczerpnięto z Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2023-12-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Najlepsze podarunki dla mamy",
+      "title_clean": "Najlepsze podarunki dla mamy",
+      "page": 13,
+      "authors": [
+        "Patsey Pritchett Winfrey"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "szacunek",
+        "rodzina",
+        "Boże Narodzenie",
+        "czas"
+      ],
+      "notes": [
+        "lista dziesięciu rzeczy, których pragnie starsza matka",
+        "zaczerpnięto z Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2023-12-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Refleksje na koniec roku",
+      "title_clean": "Refleksje na koniec roku",
+      "page": 14,
+      "authors": [
+        "Melvin G. Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Rok",
+        "czas",
+        "sumienie",
+        "wychowanie dzieci",
+        "rodzina"
+      ],
+      "notes": [
+        "zaczerpnięto z Light of Life, t. 41, nr 4"
+      ]
+    },
+    {
+      "id": "2023-12-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Osobista modlitwa",
+      "title_clean": "Osobista modlitwa",
+      "title_variants": [
+        "Modlitwa osobista"
+      ],
+      "page": 15,
+      "authors": [
+        "James L. Boll"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "ojcostwo",
+        "Daniel",
+        "Pismo Święte",
+        "rodzina"
+      ],
+      "notes": [
+        "tekst przewodni: Dn 6,5.10-13",
+        "zaczerpnięto z Light of Life, t. 41, nr 3"
+      ]
+    },
+    {
+      "id": "2023-12-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Kościół prześladuje Kościół (rozdział 10, część druga)",
+      "title_clean": "Kościół prześladuje Kościół",
+      "page": 16,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 10,
+        "part_label": "rozdział 10, część druga"
+      },
+      "tags": [
+        "prześladowanie",
+        "historia Kościoła",
+        "Kościół a państwo",
+        "Pryscylian",
+        "średniowiecze"
+      ],
+      "notes": [
+        "fragment książki Church History: Resurrection to Reformation, © Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-12-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Piotr Waldo",
+      "title_clean": "Piotr Waldo",
+      "page": 18,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Piotr Waldo",
+        "waldensi",
+        "historia Kościoła",
+        "przekład Biblii",
+        "prześladowanie",
+        "średniowiecze"
+      ],
+      "notes": [
+        "podtytuł: Waldensi",
+        "zaczerpnięto z Great Figures in History, © Lamp & Light Publishers"
+      ]
+    },
+    {
+      "id": "2023-12-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Pożar w lesie",
+      "title_clean": "Pożar w lesie",
+      "page": 20,
+      "authors": [
+        "Colin Priest"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pożar",
+        "przyroda",
+        "pogoda",
+        "bezpieczeństwo"
+      ],
+      "notes": [
+        "pożary lasów w Kolumbii Brytyjskiej, lipiec 2018",
+        "zaczerpnięto z Home Horizons, sierpień 2021"
+      ]
+    },
+    {
+      "id": "2023-12-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Obżarstwo",
+      "title_clean": "Obżarstwo",
+      "page": 22,
+      "authors": [
+        "Ellis Kropf"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "obżarstwo",
+        "samodyscyplina",
+        "żywność",
+        "zdrowie",
+        "ciało człowieka",
+        "grzech"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "zaczerpnięto z The Christian Contender, kwiecień 2021"
+      ]
+    },
+    {
+      "id": "2023-12-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Ostatnia zapałka",
+      "title_clean": "Ostatnia zapałka",
+      "page": 23,
+      "authors": [
+        "Pentecost"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "krzyż",
+        "nawrócenie",
+        "wieczność",
+        "piekło"
+      ],
+      "notes": [
+        "ilustracja kazania: zagubiony w śnieżycy poszukiwacz złota w Kansas",
+        "zaczerpnięto z Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2023-12-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Pokój, cudowny pokój",
+      "title_clean": "Pokój, cudowny pokój",
+      "page": 24,
+      "authors": [
+        "Andrew Carpenter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokój",
+        "krzyż",
+        "zmartwienie",
+        "śmierć",
+        "odpoczynek"
+      ],
+      "notes": [
+        "omówienie pieśni Edwarda H. Bickerstetha, której tekst jest przytoczony",
+        "zaczerpnięto z Home Horizons, kwiecień 2020"
+      ]
+    },
+    {
+      "id": "2023-12-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Powściągliwość w bezpośrednich kontaktach",
+      "title_clean": "Powściągliwość w bezpośrednich kontaktach",
+      "page": 25,
+      "authors": [
+        "Michael Seibel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czystość",
+        "relacje",
+        "samodyscyplina",
+        "wychowanie dzieci",
+        "mowa"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, wrzesień 2021"
+      ]
+    },
+    {
+      "id": "2023-12-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Kiedy mama została w domu",
+      "title_clean": "Kiedy mama została w domu",
+      "page": 27,
+      "authors": [
+        "Norma Plank"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "choroba",
+        "macierzyństwo",
+        "śpiew",
+        "starość"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, marzec 2021"
+      ]
+    },
+    {
+      "id": "2023-12-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Niezadowolenie Trevora",
+      "title_clean": "Niezadowolenie Trevora",
+      "page": 28,
+      "authors": [
+        "T. M. W."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "narzekanie",
+        "dziadkowie",
+        "praca"
+      ],
+      "notes": [
+        "zaczerpnięto z Wee Lambs, grudzień 2021"
+      ]
+    },
+    {
+      "id": "2023-12-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "W imieniu Jezusa",
+      "title_clean": "W imieniu Jezusa",
+      "page": 29,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "choroba",
+        "rodzina",
+        "rodzeństwo",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "zaczerpnięto z Wee Lambs, styczeń 2022"
+      ]
+    },
+    {
+      "id": "2023-12-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Pamięci Michaela (część dwunasta)",
+      "title_clean": "Pamięci Michaela",
+      "page": 30,
+      "authors": [
+        "Wanda Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pamięci Michaela",
+        "original_title": "In Memory of Michael",
+        "kind": "book",
+        "part": 12,
+        "chapter": 12,
+        "part_label": "część dwunasta"
+      },
+      "tags": [
+        "żałoba",
+        "adopcja",
+        "rodzina",
+        "rodzeństwo",
+        "niepełnosprawność"
+      ],
+      "notes": [
+        "ciąg dalszy nastąpi",
+        "fragment książki In Memory of Michael, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-12-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Usłyszcie radosny dźwięk!",
+      "title_clean": "Usłyszcie radosny dźwięk!",
+      "page": 35,
+      "authors": [
+        "Philip Doddridge"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "uwielbienie",
+        "wolność",
+        "radość"
+      ],
+      "notes": [
+        "przekład: Szymon Matusiak"
+      ]
+    },
+    {
+      "id": "2023-12-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "O nie, Panie!",
+      "title_clean": "O nie, Panie!",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczniostwo",
+        "posłuszeństwo",
+        "Piotr",
+        "poświęcenie",
+        "misja"
+      ],
+      "notes": [
+        "Łk 5,11; Dz 10"
+      ]
+    }
+  ],
+  "warnings": [
+    "2023-12-05: brak podpisu autora (fragment książki Biblical Family Living, TGS International); seria jak w 2023-04-06…2023-08-04, numer rozdziału nie podany",
+    "2023-12-18: brak podpisu autora",
+    "2023-12-13: podpis „Dr Pentecost” – tylko nazwisko, imię nieznane",
+    "2023-12-17: autor podpisany tylko inicjałami",
+    "2023-12-08: nagłówek artykułu brzmi „Modlitwa osobista”, spis i okładka „Osobista modlitwa”",
+    "2023-12-09: nota podaje „Fragment książki Church History: Resurrection to Reformation”; seria jak w poprzednich odcinkach (rozdział 9 w 2023-08)"
+  ]
+}

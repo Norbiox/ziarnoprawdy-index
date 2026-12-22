@@ -1,0 +1,523 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 250,
+    "year": 2015,
+    "month": 10,
+    "pages": 44,
+    "source_file": "250October2015.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1mHle9dsjJCSe6dohN0pi12FQTAG4jjlD/view"
+    ],
+    "cover_highlights": [
+      "Imię Jezus",
+      "Pieśni pochwalne w nocy niedoli",
+      "Migdałowiec - kwiat obietnicy",
+      "Więcej niż kurczaki",
+      "Nowa przyjaciółka Sary"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2015-10-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Imię Jezus",
+      "title_clean": "Imię Jezus",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "imię",
+        "nawrócenie",
+        "uwielbienie",
+        "miłość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2015-10-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Najpierw wiara, miłość i uczynki",
+      "title_clean": "Najpierw wiara, miłość i uczynki",
+      "page": 5,
+      "authors": [
+        "Dennis H. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "miłość",
+        "posłuszeństwo",
+        "odstępstwo",
+        "nawrócenie"
+      ],
+      "notes": [
+        "na podstawie Obj 2,4–5",
+        "przedruk z Light of Life, tom 32 nr 3 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-10-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Autentyczne wyznanie Chrystusa",
+      "title_clean": "Autentyczne wyznanie Chrystusa",
+      "page": 7,
+      "authors": [
+        "John Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "ewangelizacja",
+        "krzyż",
+        "posłuszeństwo",
+        "jedność",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "na podstawie Mt 10,32",
+        "przedruk z Light of Life, tom 34 nr 1 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-10-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Pieśni pochwalne w nocy niedoli",
+      "title_clean": "Pieśni pochwalne w nocy niedoli",
+      "page": 9,
+      "authors": [
+        "Michael L. Overholt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "uwielbienie",
+        "śpiew",
+        "wiara",
+        "męczeństwo"
+      ],
+      "notes": [
+        "na podstawie Hi 35,10",
+        "przykłady: Izraelici nad Morzem Czerwonym, męczennik Joost Joosten, pastor Jose z Gwatemali",
+        "przedruk z Calvary Messenger"
+      ]
+    },
+    {
+      "id": "2015-10-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Szacunek i uprzejmość",
+      "title_clean": "Szacunek i uprzejmość",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "szacunek",
+        "uprzejmość",
+        "hipokryzja",
+        "dom"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 33 nr 1 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-10-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Kształtowanie woli",
+      "title_clean": "Kształtowanie woli",
+      "page": 12,
+      "authors": [
+        "Paul M. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "posłuszeństwo rodzicom",
+        "karcenie",
+        "samodyscyplina",
+        "konsekwencja",
+        "wybór"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, październik 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-10-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Migdałowiec – kwiat obietnicy",
+      "title_clean": "Migdałowiec – kwiat obietnicy",
+      "page": 15,
+      "authors": [
+        "Simeon V. Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "dziadkowie",
+        "wychowanie dzieci",
+        "wierność",
+        "rośliny"
+      ],
+      "notes": [
+        "migdałowiec jako obraz błogosławieństw rodziny w zborze",
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-10-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Sztafeta wiary",
+      "title_clean": "Sztafeta wiary",
+      "page": 16,
+      "authors": [
+        "Daryl L. Huber"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "wiara",
+        "rodzina",
+        "czas",
+        "Królestwo Boże"
+      ],
+      "notes": [
+        "życie chrześcijanina jako bieg sztafetowy (1 Kor 9,24–27; Hbr 12,1)",
+        "przedruk z Home Horizons, sierpień 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-10-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Co z podziałami w Ciele Chrystusa?",
+      "title_clean": "Co z podziałami w Ciele Chrystusa?",
+      "page": 17,
+      "authors": [
+        "Klemens Aleksandryjski"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "fałszywa nauka",
+        "prawda",
+        "jedność",
+        "wczesny Kościół",
+        "rozeznanie"
+      ],
+      "notes": [
+        "Klemens Aleksandryjski (ok. 150–215 r.) o herezjach",
+        "zaczerpnięto z Intimacy with God ©1990, 2008 David W. Bercot (Scroll Publishing)"
+      ]
+    },
+    {
+      "id": "2015-10-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Biblia: Podstawa prawdy",
+      "title_clean": "Biblia: Podstawa prawdy",
+      "page": 19,
+      "authors": [
+        "Klemens Aleksandryjski"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "prawda",
+        "fałszywa nauka",
+        "pycha",
+        "wczesny Kościół"
+      ],
+      "notes": [
+        "Klemens Aleksandryjski (ok. 150–215 r.)",
+        "zaczerpnięto z Intimacy with God ©1990, 2008 David W. Bercot (Scroll Publishing)"
+      ]
+    },
+    {
+      "id": "2015-10-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Relacje z osobami nieprzystosowanymi społecznie",
+      "title_clean": "Relacje z osobami nieprzystosowanymi społecznie",
+      "page": 22,
+      "authors": [
+        "Curvin S. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "relacje",
+        "uprzejmość",
+        "szacunek",
+        "pokora",
+        "przyjaźń",
+        "współczucie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-10-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Prawo ciążenia, czyli grawitacja",
+      "title_clean": "Prawo ciążenia, czyli grawitacja",
+      "page": 24,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nauka",
+        "astronomia",
+        "stworzenie",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk z Nature Friend Magazine, maj 2014"
+      ]
+    },
+    {
+      "id": "2015-10-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Więcej niż kurczaki",
+      "title_clean": "Więcej niż kurczaki",
+      "page": 26,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "bliźni",
+        "zwierzęta",
+        "hojność",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z Partners, marzec 2012 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-10-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Pycha i pokora",
+      "title_clean": "Pycha i pokora",
+      "page": 29,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pycha",
+        "pokora",
+        "krytyka",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Family Life, listopad 2012 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2015-10-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Najważniejsze miejsca w geografii świata - Sahara",
+      "title_clean": "Najważniejsze miejsca w geografii świata – Sahara",
+      "page": 30,
+      "authors": [
+        "Stanley Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "geografia",
+        "Sahara",
+        "Afryka",
+        "przyroda"
+      ],
+      "notes": [
+        "tekst z lukami do uzupełnienia, odpowiedzi na str. 31",
+        "przedruk z Home Horizons, listopad 2012"
+      ]
+    },
+    {
+      "id": "2015-10-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Marysia szydzi",
+      "title_clean": "Marysia szydzi",
+      "page": 32,
+      "authors": [
+        "Angeline Zehr"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dokuczanie",
+        "śpiew",
+        "karcenie",
+        "przebaczenie",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, grudzień 2012 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-10-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Praca tatusia",
+      "title_clean": "Praca tatusia",
+      "page": 33,
+      "authors": [
+        "Mary Burkholder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "praca",
+        "ojcostwo",
+        "posłuszeństwo rodzicom",
+        "karcenie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2012 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-10-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Nowa przyjaciółka Sary",
+      "title_clean": "Nowa przyjaciółka Sary",
+      "page": 35,
+      "authors": [
+        "Hope Rotelle"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "nieśmiałość",
+        "szkoła",
+        "samotność"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2012 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-10-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Dobra odmiana (część 16)",
+      "title_clean": "Dobra odmiana",
+      "page": 36,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Zmiana na lepsze",
+        "original_title": "A Good Different",
+        "kind": "book",
+        "part": 16,
+        "chapter": 32,
+        "part_label": "część 16"
+      },
+      "tags": [
+        "Kościół a państwo",
+        "modlitwa",
+        "strach",
+        "uchodźcy",
+        "Kenia"
+      ],
+      "notes": [
+        "rozdziały 32–33",
+        "akcja: Kenia, zamieszki po wyborach 2007",
+        "fragment A Good Different ©2011 TGS International"
+      ]
+    },
+    {
+      "id": "2015-10-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Jutro",
+      "title_clean": "Jutro",
+      "page": 43,
+      "authors": [
+        "Zofia Zdzieszyńska"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "czas",
+        "śmierć",
+        "pokuta",
+        "zbawienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2015-10-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Pierwszy List Jana - Rozdział 1",
+      "title_clean": "Pierwszy List Jana – Rozdział 1",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "światłość",
+        "grzech",
+        "przebaczenie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "tekst 1 J 1 w przekładzie Biblii Warszawsko-Praskiej"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak linku z ziarnoprawdy.pl: archiwum online zaczyna się od 2018 r.; urls zawiera tylko link do Drive.",
+    "2015-10-05: brak podpisu autora; nota podaje tylko źródło Light of Life, tom 33 nr 1",
+    "2015-10-09, 2015-10-10: teksty Klemensa Aleksandryjskiego z antologii Intimacy with God (David W. Bercot); nie oznaczone jako seria",
+    "2015-10-15: forma „article” – quiz geograficzny z lukami; możliwy cykl „Najważniejsze miejsca w geografii świata” (brak oznaczenia części)",
+    "2015-10-19: seria „Zmiana na lepsze” (A Good Different); w tym numerze tytuł w spisie i nagłówku „Dobra odmiana”; chapter = 32 (odcinek obejmuje rozdziały 32–33)",
+    "2015-10-21: brak autora; tekst biblijny (1 J 1, Biblia Warszawsko-Praska)"
+  ]
+}

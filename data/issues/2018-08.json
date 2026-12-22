@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 284,
+    "year": 2018,
+    "month": 8,
+    "pages": 36,
+    "source_file": "284August2018.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1iGAHldgCEzMAEjBu6L47IiDV4fTxx0DI/view"
+    ],
+    "cover_highlights": [
+      "Czysta i nieskalana pobożność",
+      "Czym jest miłość",
+      "Miejsce dla jeszcze jednej osoby",
+      "Nikt mnie nie rozumie",
+      "Za dużo dzieci",
+      "Ciepłe słowa babci"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2018-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Czysta i nieskalana pobożność",
+      "title_clean": "Czysta i nieskalana pobożność",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świętość",
+        "odłączenie od świata",
+        "służba",
+        "miłosierdzie",
+        "posłuszeństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2018-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Droga nowa i żywa",
+      "title_clean": "Droga nowa i żywa",
+      "page": 5,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prawo Boże",
+        "Stary Testament",
+        "Nowy Testament",
+        "łaska",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2018-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Dwa zwodnicze argumenty, które powodują odstępstwa",
+      "title_clean": "Dwa zwodnicze argumenty, które powodują odstępstwa",
+      "page": 8,
+      "authors": [
+        "Nolan Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odstępstwo",
+        "posłuszeństwo",
+        "fałszywa nauka",
+        "legalizm",
+        "nakrycie głowy",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Keystone Mennonite Fellowship Messenger"
+      ]
+    },
+    {
+      "id": "2018-08-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Czym jest miłość?",
+      "title_clean": "Czym jest miłość?",
+      "page": 9,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "Bóg",
+        "poświęcenie",
+        "ewangelizacja",
+        "odstępstwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2018-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Miejsce dla jeszcze jednej osoby",
+      "title_clean": "Miejsce dla jeszcze jednej osoby",
+      "page": 11,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "rodzina",
+        "dom",
+        "macierzyństwo",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk z Family Life, kwiecień 2016"
+      ]
+    },
+    {
+      "id": "2018-08-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "„Błogosławieni cisi”",
+      "title_clean": "Błogosławieni cisi",
+      "page": 16,
+      "authors": [
+        "Mitchell Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "łagodność",
+        "pokora",
+        "wychowanie dzieci",
+        "Kazanie na Górze",
+        "Mojżesz"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2016"
+      ]
+    },
+    {
+      "id": "2018-08-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Wprowadzenie do pism Ojców Apostolskich (część pierwsza)",
+      "title_clean": "Wprowadzenie do pism Ojców Apostolskich",
+      "page": 17,
+      "authors": [
+        "M. R. McGrath"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wprowadzenie do pism Ojców Apostolskich",
+        "original_title": "An Introduction to the Apostolic Fathers",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Ojcowie Apostolscy",
+        "prześladowanie",
+        "fałszywa nauka"
+      ],
+      "notes": [
+        "podtytuł: Pisarze wczesnochrześcijańscy: 60-150 r. n.e.",
+        "przedruk z An Introduction to the Apostolic Fathers, Abana Books",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2018-08-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Bezpieczeństwo w domu i w sklepie",
+      "title_clean": "Bezpieczeństwo w domu i w sklepie",
+      "title_variants": [
+        "Bezpieczeństwo w domu i w warsztacie"
+      ],
+      "page": 19,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "praca",
+        "zdrowie"
+      ],
+      "notes": [
+        "przedruk z Plain News"
+      ]
+    },
+    {
+      "id": "2018-08-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Suszenie owoców",
+      "title_clean": "Suszenie owoców",
+      "page": 21,
+      "authors": [
+        "Clinton Zimmerman",
+        "Valerie Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przetwory",
+        "gospodarstwo domowe",
+        "zdrowie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2015",
+        "podpis: Clinton and Valerie Zimmerman"
+      ]
+    },
+    {
+      "id": "2018-08-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Nikt mnie nie rozumie",
+      "title_clean": "Nikt mnie nie rozumie",
+      "page": 22,
+      "authors": [
+        "Anna Burkholder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "bunt",
+        "samotność",
+        "przemoc",
+        "nawrócenie",
+        "przebaczenie",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z Companions, sierpień 2015",
+        "ciąg dalszy na str. 34"
+      ]
+    },
+    {
+      "id": "2018-08-11",
+      "order": 11,
+      "category": "Kącik dla dzieci",
+      "title": "Za dużo dzieci",
+      "title_clean": "Za dużo dzieci",
+      "page": 27,
+      "authors": [
+        "Ruth"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "rodzeństwo",
+        "miłość",
+        "macierzyństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, styczeń 2017"
+      ]
+    },
+    {
+      "id": "2018-08-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Ciepłe słowa babci",
+      "title_clean": "Ciepłe słowa babci",
+      "page": 29,
+      "authors": [
+        "Kianna Williams"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "zachęta",
+        "mowa",
+        "praca",
+        "przetwory"
+      ],
+      "notes": [
+        "przedruk z Partners, czerwiec 2016"
+      ]
+    },
+    {
+      "id": "2018-08-13",
+      "order": 13,
+      "category": "Fragment książki",
+      "title": "Schronienie dla Betteken (część trzecia)",
+      "title_clean": "Schronienie dla Betteken",
+      "page": 30,
+      "authors": [
+        "Diane Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Schronienie dla Betteken",
+        "original_title": "Betteken's Refuge",
+        "kind": "book",
+        "part": 3,
+        "chapter": 5,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "anabaptyści",
+        "prześladowanie",
+        "wiara",
+        "rodzina",
+        "historia Kościoła",
+        "Mayeken Wens"
+      ],
+      "notes": [
+        "podtytuł: Historia Mayeken Wens widziana oczami jej córki",
+        "Seria: pierwsi anabaptyści",
+        "rozdział 5: Johannes drukarz",
+        "Fragment książki Betteken’s Refuge ©2015 TGS International",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2018-08-14",
+      "order": 14,
+      "category": "Poezja",
+      "title": "On moim Panem",
+      "title_clean": "On moim Panem",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "Bóg",
+        "zaufanie",
+        "mądrość"
+      ],
+      "notes": [
+        "stara irlandzka pieśń",
+        "tekst polski: Bogumił Jarmulak"
+      ]
+    },
+    {
+      "id": "2018-08-15",
+      "order": 15,
+      "category": "Ostatnia strona",
+      "title": "Miłość i prawdomówność",
+      "title_clean": "Miłość i prawdomówność",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "prawda",
+        "uczciwość",
+        "kłamstwo",
+        "sumienie"
+      ],
+      "notes": [
+        "przedruk z The Little Gleaner, 1888"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak numeru na ziarnoprawdy.pl (Archiwum PDF nie ma 284August2018 w 2018) – urls zawiera tylko link do Drive, brak thumbnail_url",
+    "Brak podpisu autora (2018-08-05)",
+    "Brak podpisu autora (2018-08-08)",
+    "2018-08-07: niepewna forma – tekst z książki An Introduction to the Apostolic Fathers bez noty „Fragment książki”; form=article, series.kind=book",
+    "2018-08-08: nagłówek w PDF „Bezpieczeństwo w domu i w warsztacie”, w spisie „w sklepie”",
+    "2018-08-09: podpis „Clinton and Valerie Zimmerman” rozdzielony na dwóch autorów",
+    "2018-08-14: autor nieznany (stara irlandzka pieśń), authors=[]",
+    "2018-08-15: brak autora, przedruk z The Little Gleaner, 1888"
+  ]
+}

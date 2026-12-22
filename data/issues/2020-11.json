@@ -1,0 +1,464 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 311,
+    "year": 2020,
+    "month": 11,
+    "pages": 36,
+    "source_file": "311November2020.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/311November2020.pdf",
+      "https://drive.google.com/file/d/1C0kxykXcpvXrkOvJmJFjihFWjVZIYfJV/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/311November2020-pdf-231x300.jpg",
+    "cover_highlights": [
+      "„Będę radował się śpiewem”",
+      "Szacunek dla starszych",
+      "Wychowuj swe dzieci dla Pana",
+      "Cierpienia w obozie",
+      "Kochaj, błogosław i czyń dobrze",
+      "Mężczyzna w domu"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2020-11-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "„Będę radował się śpiewem”",
+      "title_clean": "Będę radował się śpiewem",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śpiew",
+        "uwielbienie",
+        "radość",
+        "męczeństwo",
+        "Felix Manz"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-11-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Jak radzić sobie z wpadkami i zapominaniem (część jedenasta)",
+      "title_clean": "Jak radzić sobie z wpadkami i zapominaniem",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 11,
+        "chapter": null,
+        "part_label": "część jedenasta"
+      },
+      "tags": [
+        "kazanie",
+        "komunikacja",
+        "mowa",
+        "porażka"
+      ],
+      "notes": [
+        "fragment książki Plain Speaking, © 2007 David W. Bercot"
+      ]
+    },
+    {
+      "id": "2020-11-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Babilon",
+      "title_clean": "Babilon",
+      "page": 8,
+      "authors": [
+        "J. D. M."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odłączenie od świata",
+        "materializm",
+        "biznes",
+        "pieniądze",
+        "handel"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, styczeń 2019"
+      ]
+    },
+    {
+      "id": "2020-11-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Szacunek dla starszych",
+      "title_clean": "Szacunek dla starszych",
+      "page": 10,
+      "authors": [
+        "Lyndon Hursh"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "szacunek",
+        "wdzięczność",
+        "modlitwa",
+        "dziadkowie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2018"
+      ]
+    },
+    {
+      "id": "2020-11-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Głowa rodziny (część druga)",
+      "title_clean": "Głowa rodziny",
+      "page": 12,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "rola męża",
+        "rodzina",
+        "dom",
+        "przywództwo",
+        "pokora"
+      ],
+      "notes": [
+        "rozdział książki Potrójny sznur (A Threefold Cord, Gospel Publishers 1996)"
+      ]
+    },
+    {
+      "id": "2020-11-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wychowuj swe dzieci dla Pana",
+      "title_clean": "Wychowuj swe dzieci dla Pana",
+      "page": 15,
+      "authors": [
+        "J. C. Ryle"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "grzech",
+        "serce",
+        "rodzina"
+      ],
+      "notes": [
+        "zaczerpnięto z The Duties of Parents"
+      ]
+    },
+    {
+      "id": "2020-11-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Współczucie",
+      "title_clean": "Współczucie",
+      "page": 15,
+      "authors": [
+        "Mark Shertzer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "współczucie",
+        "małżeństwo",
+        "przebaczenie",
+        "rola męża",
+        "rola żony"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, styczeń 2019"
+      ]
+    },
+    {
+      "id": "2020-11-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Cierpienia w obozie",
+      "title_clean": "Cierpienia w obozie",
+      "page": 17,
+      "authors": [
+        "Janis Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "bezbronność",
+        "wojna",
+        "prześladowanie",
+        "sumienie",
+        "wierność"
+      ],
+      "notes": [
+        "akcja: obóz armii USA, pierwsza wojna światowa, 1918",
+        "przedruk z Companions, sierpień 2018"
+      ]
+    },
+    {
+      "id": "2020-11-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Historia Jakoba Dircksa i jego dwóch synów",
+      "title_clean": "Historia Jakoba Dircksa i jego dwóch synów",
+      "title_variants": [
+        "Historia Jakoba Dircksa i jego dwóch synów, Andriesa Jacobsa i Jana Jacobsa z roku 1568"
+      ],
+      "page": 19,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "anabaptyści",
+        "prześladowanie",
+        "historia Kościoła",
+        "Jacob Dircks"
+      ],
+      "notes": [
+        "akcja: Utrecht i Antwerpia, 1568",
+        "zaczerpnięto ze Zwierciadła męczenników, str. 724-725"
+      ]
+    },
+    {
+      "id": "2020-11-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Peter Miller",
+      "title_clean": "Peter Miller",
+      "page": 20,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość do wroga",
+        "przebaczenie",
+        "bezbronność",
+        "wstawiennictwo",
+        "Peter Miller"
+      ],
+      "notes": [
+        "zaczerpnięto z Daily Truth for Godly Youth"
+      ]
+    },
+    {
+      "id": "2020-11-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Migracja – jak nawigują ptaki",
+      "title_clean": "Migracja – jak nawigują ptaki",
+      "page": 21,
+      "authors": [
+        "Timothy Wall"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "zwierzęta",
+        "przyroda"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 30",
+        "przedruk z The Christian School Builder, październik 2011"
+      ]
+    },
+    {
+      "id": "2020-11-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Dzieci – współpraca i podporządkowanie",
+      "title_clean": "Dzieci – współpraca i podporządkowanie",
+      "page": 24,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "wdzięczność",
+        "szacunek",
+        "rodzina",
+        "uległość"
+      ],
+      "notes": [
+        "zaczerpnięto z Marriage, Family, and the Christian Home"
+      ]
+    },
+    {
+      "id": "2020-11-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Kochaj, błogosław i czyń dobrze",
+      "title_clean": "Kochaj, błogosław i czyń dobrze",
+      "page": 26,
+      "authors": [
+        "B. Klassen"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "miłość do wroga",
+        "dokuczanie",
+        "szkoła",
+        "przebaczenie",
+        "uprzejmość"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "przedruk z Partners, czerwiec 2018"
+      ]
+    },
+    {
+      "id": "2020-11-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Pomysł Krzysia",
+      "title_clean": "Pomysł Krzysia",
+      "page": 28,
+      "authors": [
+        "Janet Sensenig"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "starość",
+        "choroba",
+        "uzdrowienie"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, listopad 2018"
+      ]
+    },
+    {
+      "id": "2020-11-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Mężczyzna w domu",
+      "title_clean": "Mężczyzna w domu",
+      "page": 29,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "męskość",
+        "dom",
+        "służba"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2018"
+      ]
+    },
+    {
+      "id": "2020-11-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część trzecia)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 31,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 3,
+        "chapter": 4,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "bunt",
+        "hipokryzja",
+        "młodość",
+        "szkoła",
+        "gniew"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "rozdział czwarty"
+      ]
+    },
+    {
+      "id": "2020-11-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "O poranku jesteś ze mną",
+      "title_clean": "O poranku jesteś ze mną",
+      "page": 35,
+      "authors": [
+        "Joseph Luxum"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Boża opatrzność",
+        "uwielbienie",
+        "radość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-11-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "List z więzienia",
+      "title_clean": "List z więzienia",
+      "page": 36,
+      "authors": [
+        "Hans Marijns"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "więzienie",
+        "prześladowanie",
+        "męczeństwo",
+        "wdzięczność",
+        "Hans Marijns"
+      ],
+      "notes": [
+        "list Hansa Marijnsa z więzienia",
+        "zaczerpnięto z Martyrs Mirror, str. 758"
+      ]
+    }
+  ],
+  "warnings": [
+    "2020-11-03: podpis tylko inicjałami „J.D.M.”",
+    "Autor nieustalony: 2020-11-09 (tekst ze Zwierciadła męczenników)",
+    "2020-11-18: autor wpisany z noty – list Hansa Marijnsa z więzienia, bez podpisu",
+    "2020-11-08: forma story – prawdziwe wydarzenie (rekrut odmawiający służby, 1918) opowiedziane z dialogami",
+    "2020-11-05: seria Potrójny sznur; numer części dotyczy rozdziału „Głowa rodziny” (część pierwsza w 2020-10)",
+    "2020-11-16: original_title „Weeping for Abigail” z noty; w 2020-10 (część druga) original_title = null"
+  ]
+}

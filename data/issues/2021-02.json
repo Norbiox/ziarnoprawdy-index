@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 314,
+    "year": 2021,
+    "month": 2,
+    "pages": 36,
+    "source_file": "314February2021.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/314February2021.pdf",
+      "https://drive.google.com/file/d/14Fjf-c5ucgE0Lh5r-z0qpmW8J6xiYcQg/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/314February2021-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Bądźcie dla siebie nawzajem życzliwi",
+      "Gdzie jest Bóg?",
+      "Perełki dla mężów i żon",
+      "Robić wrażenie czy nauczać?",
+      "Szczęście jest kwestią wyboru",
+      "Wystarczy niewielka pomoc"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2021-02-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Bądźcie dla siebie nawzajem życzliwi",
+      "title_clean": "Bądźcie dla siebie nawzajem życzliwi",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "bliźni",
+        "miłosierdzie",
+        "owoc Ducha",
+        "rodzina"
+      ],
+      "notes": [
+        "przypowieść o miłosiernym Samarytaninie; osobiste świadectwo autora"
+      ]
+    },
+    {
+      "id": "2021-02-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Przygotowanie kazania ekspozycyjnego (część czternasta)",
+      "title_clean": "Przygotowanie kazania ekspozycyjnego",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 14,
+        "chapter": null,
+        "part_label": "część czternasta"
+      },
+      "tags": [
+        "kazanie",
+        "Pismo Święte",
+        "modlitwa",
+        "Duch Święty",
+        "przywództwo"
+      ],
+      "notes": [
+        "nagłówek: Jak efektywnie przemawiać",
+        "przedruk z Plain Speaking © 2007 David W. Bercot, Scroll Publishing"
+      ]
+    },
+    {
+      "id": "2021-02-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "„Z nich zaś największa jest miłość”",
+      "title_clean": "„Z nich zaś największa jest miłość”",
+      "page": 9,
+      "authors": [
+        "D.R.H."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "Kościół",
+        "dary duchowe",
+        "jedność"
+      ],
+      "notes": [
+        "1 Kor 12–13",
+        "przedruk z The Timely Truth, styczeń 2019"
+      ]
+    },
+    {
+      "id": "2021-02-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Gdzie jest Bóg?",
+      "title_clean": "Gdzie jest Bóg?",
+      "page": 10,
+      "authors": [
+        "Nathan Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "Duch Święty",
+        "niebo",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "wszechobecność Boga",
+        "przedruk z The Timely Truth, styczeń 2019"
+      ]
+    },
+    {
+      "id": "2021-02-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Uprzejmość",
+      "title_clean": "Uprzejmość",
+      "page": 11,
+      "authors": [
+        "Loren Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "małżeństwo",
+        "szacunek",
+        "słuchanie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, luty 2019, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2021-02-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Perełki dla mężów i żon",
+      "title_clean": "Perełki dla mężów i żon",
+      "page": 12,
+      "authors": [
+        "Steve Rockhill"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "miłość",
+        "rola męża",
+        "rola żony"
+      ],
+      "notes": [
+        "podtytuł: z 13 rozdziału Pierwszego Listu do Koryntian",
+        "przedruk z Calvary Messenger"
+      ]
+    },
+    {
+      "id": "2021-02-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Jej dzieci zwą ją błogosławioną",
+      "title_clean": "Jej dzieci zwą ją błogosławioną",
+      "page": 13,
+      "authors": [
+        "Raymond Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "rola żony",
+        "wychowanie dzieci",
+        "szacunek",
+        "dom"
+      ],
+      "notes": [
+        "Prz 31",
+        "przedruk z Eastern Mennonite Testimony, maj 1980"
+      ]
+    },
+    {
+      "id": "2021-02-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Pobór (część trzecia)",
+      "title_clean": "Pobór",
+      "page": 15,
+      "authors": [
+        "Janis Good"
+      ],
+      "form": "story",
+      "series": {
+        "title": "Pobór",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "bezbronność",
+        "wojna",
+        "sumienie",
+        "historia",
+        "anabaptyści"
+      ],
+      "notes": [
+        "akcja: Camp Lee, Virginia, 1918–1919; bohater Aldine",
+        "przedruk z Companions, wrzesień 2018, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2021-02-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Zasady przeciwpożarowe w domu",
+      "title_clean": "Zasady przeciwpożarowe w domu",
+      "page": 18,
+      "authors": [
+        "Darvin Gehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pożar",
+        "bezpieczeństwo",
+        "dom",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "plan ewakuacyjny, czujniki dymu"
+      ]
+    },
+    {
+      "id": "2021-02-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Robić wrażenie czy nauczać?",
+      "title_clean": "Robić wrażenie czy nauczać?",
+      "page": 21,
+      "authors": [
+        "Robert Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "edukacja",
+        "szkoła",
+        "pycha",
+        "świadectwo"
+      ],
+      "notes": [
+        "przedruk z Companions, luty 2019, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2021-02-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Pragnienia młodości",
+      "title_clean": "Pragnienia młodości",
+      "page": 22,
+      "authors": [
+        "David G. Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "pragnienia",
+        "prowadzenie Boże",
+        "relacje",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, styczeń 2019, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2021-02-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Szczęście jest kwestią wyboru",
+      "title_clean": "Szczęście jest kwestią wyboru",
+      "page": 24,
+      "authors": [
+        "J. Derstine"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "radość",
+        "wybór",
+        "wdzięczność",
+        "cierpienie",
+        "zadowolenie"
+      ],
+      "notes": [
+        "przedruk z Companions, styczeń 2019, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2021-02-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Problem okularów",
+      "title_clean": "Problem okularów",
+      "page": 26,
+      "authors": [
+        "E. A. S."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dokuczanie",
+        "uprzejmość",
+        "akceptacja",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, listopad 2018, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2021-02-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Wystarczy niewielka pomoc",
+      "title_clean": "Wystarczy niewielka pomoc",
+      "page": 27,
+      "authors": [
+        "K. Sensenig"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzeństwo",
+        "służba",
+        "zabawa",
+        "zima"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, styczeń 2019, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2021-02-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część szósta)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 29,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 6,
+        "chapter": 9,
+        "part_label": "część szósta"
+      },
+      "tags": [
+        "bunt",
+        "młodość",
+        "rodzina",
+        "sumienie",
+        "wstawiennictwo"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "rozdziały dziewiąty i dziesiąty",
+        "fragment książki Weeping for Abigail, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2021-02-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Tylko w Chrystusie",
+      "title_clean": "Tylko w Chrystusie",
+      "page": 35,
+      "authors": [
+        "Keith Getty",
+        "Stuart Townend"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "krzyż",
+        "zbawienie",
+        "zmartwychwstanie",
+        "nadzieja"
+      ],
+      "notes": [
+        "polski tekst pieśni In Christ Alone"
+      ]
+    },
+    {
+      "id": "2021-02-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Niebezpieczeństwo długu",
+      "title_clean": "Niebezpieczeństwo długu",
+      "page": 36,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dług",
+        "pieniądze",
+        "zadowolenie",
+        "Królestwo Boże",
+        "pożyczanie"
+      ],
+      "notes": [
+        "przedruk z What Happened to our Money © 2014 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2021-02-15: nota redakcyjna podaje oryginał „Weeping for Abigail”; original_title zostawiono null, jak we wcześniejszych odcinkach serii (2020-09…2020-12), by nie rozdzielić serii; do ujednolicenia przez koordynatora",
+    "2021-02-15: odcinek obejmuje rozdziały 9 i 10; chapter = 9",
+    "2021-02-17: tekst zaczerpnięty z książki What Happened to our Money, bez oznaczenia „Fragment książki”; forma article do potwierdzenia"
+  ]
+}
