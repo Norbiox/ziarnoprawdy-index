@@ -133,12 +133,10 @@ def test_title_links_to_the_article_page_and_the_drive_copy_is_not_shown(site):
     ]
 
 
-def test_drive_link_as_the_only_source_is_the_title_link_without_page_anchor(site):
+def test_issue_only_on_drive_shows_articles_without_links(site):
     doc = page(site, "numery/2014-07")
 
-    assert links(entry(doc, "Doskonały Ojciec")) == [
-        ("Doskonały Ojciec", "https://drive.google.com/file/d/1B0Bhx5HCJewrLvJemcrwjv4wvxOhRr24/view"),
-    ]
+    assert links(entry(doc, "Doskonały Ojciec")) == []
 
 
 @pytest.fixture

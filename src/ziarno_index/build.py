@@ -127,8 +127,11 @@ def _is_pdf(url: str) -> bool:
 
 
 def _primary_url(urls: list[str]) -> str | None:
-    """The first URL is the issue's PDF link; the Drive copy after it is not shown."""
-    return urls[0] if urls else None
+    """The issue's public PDF link on ziarnoprawdy.pl.
+
+    The Google Drive copy is private: it stays in the issue JSON but is never shown.
+    """
+    return next((u for u in urls if urlparse(u).hostname in ("ziarnoprawdy.pl", "www.ziarnoprawdy.pl")), None)
 
 
 def _primary_href(url: str, page: int) -> str:

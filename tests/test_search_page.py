@@ -230,14 +230,11 @@ def test_title_links_to_the_article_page_of_the_first_url_and_issue_links_to_its
     ]
 
 
-def test_drive_link_as_the_only_source_is_the_title_link_without_page_anchor(page, site_url):
+def test_result_of_an_issue_only_on_drive_links_only_to_the_issue_page(page, site_url):
     results = search(page, site_url, "Wybór Justina")
 
     expect(results).to_have_count(1)
-    assert links(results.first) == [
-        ("Wybór Justina", "https://drive.google.com/file/d/1B0Bhx5HCJewrLvJemcrwjv4wvxOhRr24/view"),
-        ("Lipiec 2014", "numery/2014-07/"),
-    ]
+    assert links(results.first) == [("Lipiec 2014", "numery/2014-07/")]
 
 
 def test_result_of_an_issue_without_urls_links_only_to_the_issue_page(page, edited_site_url):
