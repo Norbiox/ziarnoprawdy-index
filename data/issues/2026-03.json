@@ -1,0 +1,564 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 375,
+    "year": 2026,
+    "month": 3,
+    "pages": 36,
+    "source_file": "375March2026.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/375March2026.pdf"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/375March2026-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Wybrani Boży",
+      "Pomaganie ludziom z problemami emocjonalnymi",
+      "Czas dla naszych dzieci",
+      "Nie spalicie naszych dusz",
+      "Zaprzęgnij pokorę do pracy dla siebie",
+      "Góra bałaganu",
+      "Dwóch ciekawskich chłopców"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2026-03-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Wybrani Boży",
+      "title_clean": "Wybrani Boży",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wybranie",
+        "świętość",
+        "nawrócenie",
+        "Królestwo Boże",
+        "wczesny Kościół"
+      ],
+      "notes": [
+        "rozważanie nad 1 P 1,1-2: wezwani i wybrani"
+      ]
+    },
+    {
+      "id": "2026-03-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Zachłanność",
+      "title_clean": "Zachłanność",
+      "page": 5,
+      "authors": [
+        "M. G. D."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "chciwość",
+        "materializm",
+        "pieniądze",
+        "pokuta",
+        "serce"
+      ],
+      "notes": [
+        "Achan i bogaty młodzieniec jako przykłady",
+        "zaczerpnięto z The Christian Contender, styczeń 2024 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-03-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Uspokojenie",
+      "title_clean": "Uspokojenie",
+      "page": 6,
+      "authors": [
+        "Simon Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rozmyślanie",
+        "milczenie",
+        "odpoczynek",
+        "modlitwa",
+        "Bóg"
+      ],
+      "notes": [
+        "rozważanie nad Ps 46,10",
+        "zaczerpnięto z Beside the Still Waters, styczeń/luty 2024"
+      ]
+    },
+    {
+      "id": "2026-03-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Pomaganie ludziom z problemami emocjonalnymi",
+      "title_clean": "Pomaganie ludziom z problemami emocjonalnymi",
+      "page": 7,
+      "authors": [
+        "David Schrock"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "emocje",
+        "depresja",
+        "pocieszenie",
+        "modlitwa",
+        "psychologia"
+      ],
+      "notes": [
+        "identyfikacja, przyczyny i pomoc: depresja, choroba dwubiegunowa, schizofrenia",
+        "zaczerpnięto z The Christian Contender, czerwiec 2024 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-03-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "„Mój” Ojcze, który jesteś w niebie",
+      "title_clean": "„Mój” Ojcze, który jesteś w niebie",
+      "page": 9,
+      "authors": [
+        "Jon Kropf"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "egoizm",
+        "wstawiennictwo",
+        "Kościół",
+        "społeczność"
+      ],
+      "notes": [
+        "Modlitwa Pańska w liczbie mnogiej",
+        "zaczerpnięto z Companions, maj 2024 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2026-03-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Arka bezpieczeństwa",
+      "title_clean": "Arka bezpieczeństwa",
+      "page": 10,
+      "authors": [
+        "Josh Kooistra"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Duchowa dynamika w rodzinie",
+        "original_title": "The Spiritual Dynamic of the Home",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "Część pierwsza"
+      },
+      "tags": [
+        "rodzina",
+        "wychowanie dzieci",
+        "Noe",
+        "zbawienie",
+        "porządek"
+      ],
+      "notes": [
+        "nagłówek: Część pierwsza",
+        "arka Noego jako wzór dla rodziny",
+        "zaczerpnięto z The Spiritual Dynamic of the Home, Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2026-03-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Właściwa modlitwa rodzinna",
+      "title_clean": "Właściwa modlitwa rodzinna",
+      "page": 12,
+      "authors": [
+        "Michael R. Wine"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "rodzina",
+        "Pismo Święte",
+        "śpiew",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, styczeń 2024 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2026-03-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Czas dla naszych dzieci",
+      "title_clean": "Czas dla naszych dzieci",
+      "page": 14,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "czas",
+        "rodzina",
+        "odpowiedzialność",
+        "misja"
+      ],
+      "notes": [
+        "dzieci jako pierwsze pole misyjne rodziców",
+        "zaczerpnięto z Light of Life, t. 44, nr 1 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-03-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Nie spalicie naszych dusz",
+      "title_clean": "Nie spalicie naszych dusz",
+      "page": 15,
+      "authors": [
+        "Marian Hostetler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "prześladowanie",
+        "Uganda",
+        "historia Kościoła",
+        "odwaga"
+      ],
+      "notes": [
+        "męczennicy ugandyjscy za króla Mwangi, 1886",
+        "zaczerpnięto z They Loved Their Enemies, True Stories of African Christians"
+      ]
+    },
+    {
+      "id": "2026-03-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Kasjan",
+      "title_clean": "Kasjan",
+      "page": 16,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "prześladowanie",
+        "Kasjan",
+        "wczesny Kościół",
+        "szkoła"
+      ],
+      "notes": [
+        "fragment książki Zwierciadło męczenników, s. 176",
+        "biskup z Brescii zamęczony przez pogańskich uczniów"
+      ]
+    },
+    {
+      "id": "2026-03-11",
+      "order": 11,
+      "category": "Część historyczna",
+      "title": "Betel",
+      "title_clean": "Betel",
+      "page": 17,
+      "authors": [
+        "Paul Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "geografia",
+        "Izrael",
+        "Stary Testament",
+        "Betel",
+        "bałwochwalstwo"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, styczeń 2023 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2026-03-12",
+      "order": 12,
+      "category": "Część historyczna",
+      "title": "Hebron",
+      "title_clean": "Hebron",
+      "page": 18,
+      "authors": [
+        "Paul Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "geografia",
+        "Izrael",
+        "Stary Testament",
+        "Hebron",
+        "Abraham"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, maj 2023 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2026-03-13",
+      "order": 13,
+      "category": "Część praktyczna",
+      "title": "Zaprzęgnij pokorę do pracy dla siebie",
+      "title_clean": "Zaprzęgnij pokorę do pracy dla siebie",
+      "page": 19,
+      "authors": [
+        "Caleb E. Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Getting Along at Work",
+        "original_title": "Getting Along at Work",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "pokora",
+        "praca",
+        "pycha",
+        "krytyka",
+        "relacje"
+      ],
+      "notes": [
+        "ciąg dalszy na s. 25",
+        "fragment książki Getting Along at Work (Carlisle Press, 2016)"
+      ]
+    },
+    {
+      "id": "2026-03-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Życiowa nieustępliwość",
+      "title_clean": "Życiowa nieustępliwość",
+      "page": 22,
+      "authors": [
+        "M. Eberly"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wytrwałość",
+        "zniechęcenie",
+        "nadzieja",
+        "przyroda"
+      ],
+      "notes": [
+        "przypowieść o jodle wyrastającej na skale",
+        "zaczerpnięto z Companions, październik 2023"
+      ]
+    },
+    {
+      "id": "2026-03-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Góra bałaganu",
+      "title_clean": "Góra bałaganu",
+      "page": 23,
+      "authors": [
+        "Melissa K. Wanner"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "porządek",
+        "odpowiedzialność",
+        "pożyczanie",
+        "przyjaźń",
+        "książki"
+      ],
+      "notes": [
+        "dziewczyna niszczy w bałaganie pożyczoną książkę",
+        "zaczerpnięto z Partners, styczeń 2024 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2026-03-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Co Biblia mówi o wyznawaniu grzechów?",
+      "title_clean": "Co Biblia mówi o wyznawaniu grzechów?",
+      "page": 26,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "pokuta",
+        "przebaczenie",
+        "uczciwość",
+        "pycha"
+      ],
+      "notes": [
+        "zaczerpnięto ze Star of Hope, t. 57 nr 9 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-03-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Dwóch ciekawskich chłopców",
+      "title_clean": "Dwóch ciekawskich chłopców",
+      "page": 27,
+      "authors": [
+        "Jennifer Lehman"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "sumienie",
+        "kradzież",
+        "ciekawość",
+        "pokusa",
+        "szkoła"
+      ],
+      "notes": [
+        "zaczerpnięto z Wee Lambs, styczeń 2023 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-03-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Jaś uczy się z przypowieści Jezusa",
+      "title_clean": "Jaś uczy się z przypowieści Jezusa",
+      "page": 29,
+      "authors": [
+        "D. K. R."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "przypowieść",
+        "gniew",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przypowieść o niemiłosiernym słudze",
+        "ciąg dalszy na s. 34",
+        "zaczerpnięto z Wee Lambs, grudzień 2022 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-03-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Co widział niewidomy (część piąta)",
+      "title_clean": "Co widział niewidomy",
+      "page": 30,
+      "authors": [
+        "Velina Showalter"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Co widział niewidomy?",
+        "original_title": "What the Blind Man Saw",
+        "kind": "book",
+        "part": 5,
+        "chapter": 5,
+        "part_label": "część piąta"
+      },
+      "tags": [
+        "niepełnosprawność",
+        "rolnictwo",
+        "biznes",
+        "technologia",
+        "biografia"
+      ],
+      "notes": [
+        "podtytuł: Historia Johnniego Wengera",
+        "rozdział 5: Sprzedaż snopowiązałek",
+        "fragment książki What the Blind Man Saw, CAM Books, 2019",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2026-03-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Hosanna Chrystusowi",
+      "title_clean": "Hosanna Chrystusowi",
+      "page": 35,
+      "authors": [
+        "Isaac Watts"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "Jezus Chrystus",
+        "wieczność"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2026-03-21",
+      "order": 21,
+      "category": "Poezja",
+      "category_label": "Werset miesiąca",
+      "title": "Ewangelia Mateusza 6,33",
+      "title_clean": "Ewangelia Mateusza 6,33",
+      "page": 35,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Królestwo Boże",
+        "Pismo Święte",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "werset miesiąca: „Ale szukajcie najpierw królestwa Bożego…”"
+      ]
+    },
+    {
+      "id": "2026-03-22",
+      "order": 22,
+      "category": "Ostatnia strona",
+      "title": "Strzeż się złego towarzystwa",
+      "title_clean": "Strzeż się złego towarzystwa",
+      "page": 36,
+      "authors": [
+        "Daniel Kauffman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odłączenie od świata",
+        "przyjaźń",
+        "wpływ",
+        "zabawa",
+        "charakter"
+      ],
+      "notes": [
+        "zaczerpnięto z A Talk With Church Members, 1907"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak pliku w Drive: rok 2026 nie jest w archiwum Drive, więc urls nie ma linku do Drive; PDF pobrany z ziarnoprawdy.pl",
+    "Spis treści ma sekcję „Werset miesiąca”, której nie ma na liście kategorii; zapisano category „Poezja” z category_label „Werset miesiąca” (2026-03-21)",
+    "Seria 2026-03-06: „Arka bezpieczeństwa” ma w nagłówku „Część pierwsza”, ale spis nie podaje części; nota: The Spiritual Dynamic of the Home, Biblical Family Living (TGS International, 2020). Rejestr ma tę książkę w dwóch pisowniach: „Biblical Family Living” (2025-08 do 2025-10) i „Duchowa dynamika w rodzinie” / The Spiritual Dynamic of the Home (2025-11); przyjęto drugą. part liczone w obrębie rozdziału, jak w 2025-11",
+    "Seria 2026-03-13: rozdział książki Getting Along at Work bez numeru rozdziału w druku; forma book_excerpt jak w 2025-02 i 2025-06 (w 2025-10 ten sam cykl zapisano jako article bez serii)",
+    "Seria 2026-03-19: spis i nagłówek piszą „Co widział niewidomy” bez znaku zapytania; series.title zgodny z rejestrem („Co widział niewidomy?”)",
+    "Betel i Hebron (2026-03-11, 2026-03-12): Paul Burkholder, Home Horizons, jak „Geography of Bible Lands” w 2025-11, ale druk nie podaje nazwy cyklu; series = null",
+    "Brak podpisu autora (2026-03-08, 2026-03-10, 2026-03-16)",
+    "Forma 2026-03-14 niepewna: przypowieść o drzewie z bohaterem i mową drzewa, zapisano story"
+  ]
+}

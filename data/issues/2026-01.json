@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 373,
+    "year": 2026,
+    "month": 1,
+    "pages": 36,
+    "source_file": "373January2026.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/373January2026.pdf"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/373January2026-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Nie oglądaj się wstecz",
+      "Służba zachęcania",
+      "Badajcie Pisma",
+      "Rola matki",
+      "Pełnia radości",
+      "Uwaga! Gorąca woda!",
+      "Dom dla Lorenzo",
+      "Krzewy i błogosławieństwo",
+      "Rozczarowanie Olka"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2026-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Nie oglądaj się wstecz",
+      "title_clean": "Nie oglądaj się wstecz",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wytrwałość",
+        "Nowy Rok",
+        "odstępstwo",
+        "uczniostwo",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "Łk 9,61-62; Flp 3,14"
+      ]
+    },
+    {
+      "id": "2026-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Służba zachęcania",
+      "title_clean": "Służba zachęcania",
+      "page": 5,
+      "authors": [
+        "Melvin Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zachęta",
+        "zniechęcenie",
+        "służba",
+        "społeczność",
+        "przebaczenie"
+      ],
+      "notes": [
+        "przyczyny zniechęcenia i biblijne wskazówki",
+        "przy podpisie autora znak (†)",
+        "zaczerpnięto z The Christian Contender, październik 2023, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2026-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Badajcie Pisma",
+      "title_clean": "Badajcie Pisma",
+      "page": 7,
+      "authors": [
+        "Doyle Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "rozmyślanie",
+        "fałszywa nauka",
+        "pokora",
+        "rozeznanie"
+      ],
+      "notes": [
+        "Berejczycy (Dz 17,11)",
+        "zaczerpnięto z The Christian Contender, sierpień 2023, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2026-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Posłańcy",
+      "title_clean": "Posłańcy",
+      "page": 9,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "stworzenie",
+        "przyroda",
+        "nauka"
+      ],
+      "notes": [
+        "o Słońcu, burzach słonecznych i koronalnym wyrzucie masy",
+        "ciąg dalszy na str. 16",
+        "zaczerpnięto z The Celestial Message, CAM Books, 2013"
+      ]
+    },
+    {
+      "id": "2026-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Rola matki (część pierwsza)",
+      "title_clean": "Rola matki",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "macierzyństwo",
+        "rodzina",
+        "wychowanie dzieci",
+        "miłość",
+        "dom"
+      ],
+      "notes": [
+        "lekcja: A. Rola matki – miłość, opieka, nauka pobożności, porządek",
+        "ciąg dalszy nastąpi",
+        "zaczerpnięto z „The Godly Home”, Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2026-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Ojcowie w wierze",
+      "title_clean": "Ojcowie w wierze",
+      "page": 14,
+      "authors": [
+        "Wilmer S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "młodość",
+        "wpływ",
+        "Kościół",
+        "zaufanie",
+        "pokora"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, wrzesień 2020, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2026-01-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Pełnia radości",
+      "title_clean": "Pełnia radości",
+      "page": 15,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "radość",
+        "pokój",
+        "Pismo Święte",
+        "cierpienie",
+        "wieczność"
+      ],
+      "notes": [
+        "zestawienie wersetów biblijnych z dodatkowymi refleksjami",
+        "zaczerpnięto ze Star of Hope, lipiec 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2026-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Łacińscy Ojcowie Kościoła (część pierwsza)",
+      "title_clean": "Łacińscy Ojcowie Kościoła",
+      "page": 17,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 12,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "historia Kościoła",
+        "Ambroży",
+        "Hieronim",
+        "Augustyn",
+        "przekład Biblii",
+        "Kościół a państwo"
+      ],
+      "notes": [
+        "nagłówek: Rozdział 12, część pierwsza",
+        "okres: 339–430 n.e.; relikwie, Wulgata",
+        "ciąg dalszy na str. 27",
+        "fragment książki Church History: Resurrection to Reformation, Christian Light Publications, 2018"
+      ]
+    },
+    {
+      "id": "2026-01-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Odpłacanie",
+      "title_clean": "Odpłacanie",
+      "page": 21,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "dobre uczynki",
+        "ubóstwo",
+        "służba",
+        "wdzięczność"
+      ],
+      "notes": [
+        "anegdota: „Zapłacone w całości szklanką mleka”",
+        "zaczerpnięto z Following Jesus in Everyday Life, TGS International, 2014"
+      ]
+    },
+    {
+      "id": "2026-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Uwaga! Gorąca woda!",
+      "title_clean": "Uwaga! Gorąca woda!",
+      "page": 22,
+      "authors": [
+        "Mike Atnip"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "pierwsza pomoc",
+        "dzieciństwo",
+        "zdrowie"
+      ],
+      "notes": [
+        "prawdziwa historia poparzenia dziecka i porady o oparzeniach",
+        "zaczerpnięto z Better Safe Than Sorry, TGS International, 2022"
+      ]
+    },
+    {
+      "id": "2026-01-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Krzewy i błogosławieństwo",
+      "title_clean": "Krzewy i błogosławieństwo",
+      "page": 24,
+      "authors": [
+        "Sara J. Nolt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "błogosławieństwo",
+        "prowadzenie Boże",
+        "uprzejmość"
+      ],
+      "notes": [
+        "oparte na faktach",
+        "projekt pomocowy dla ofiar huraganu w Missisipi",
+        "zaczerpnięto z Companions, październik 2023, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2026-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Dom dla Lorenzo",
+      "title_clean": "Dom dla Lorenzo",
+      "page": 25,
+      "authors": [
+        "Jean Yoder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "adopcja",
+        "misja",
+        "dom",
+        "przemoc",
+        "alkohol"
+      ],
+      "notes": [
+        "oparte na faktach",
+        "akcja: Paragwaj, chłopiec mówiący po guarani, szkoła menonicka",
+        "ciąg dalszy na str. 27",
+        "zaczerpnięto z Partners, luty 2023, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2026-01-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Wyjątkowy chłopiec",
+      "title_clean": "Wyjątkowy chłopiec",
+      "page": 28,
+      "authors": [
+        "Kathleen Nolt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "niepełnosprawność",
+        "dokuczanie",
+        "miłość do wroga",
+        "przebaczenie",
+        "przyjaźń"
+      ],
+      "notes": [
+        "zaczerpnięto z Wee Lambs, kwiecień 2023, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2026-01-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Rozczarowanie Olka",
+      "title_clean": "Rozczarowanie Olka",
+      "page": 29,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rozczarowanie",
+        "wdzięczność",
+        "zwierzęta",
+        "odpowiedzialność",
+        "rolnictwo"
+      ],
+      "notes": [
+        "hodowla kurczaków zabitych przez norkę",
+        "zaczerpnięto z Wee Lambs, kwiecień 2023, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2026-01-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Co widział niewidomy (część trzecia)",
+      "title_clean": "Co widział niewidomy",
+      "title_variants": [
+        "Co widział niewidomy?"
+      ],
+      "page": 31,
+      "authors": [
+        "Velina Showalter"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Co widział niewidomy?",
+        "original_title": "What the Blind Man Saw",
+        "kind": "book",
+        "part": 3,
+        "chapter": 3,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "niepełnosprawność",
+        "praca",
+        "biznes",
+        "technologia",
+        "rodzina"
+      ],
+      "notes": [
+        "podtytuł: Historia Johnniego Wengera",
+        "rozdział 3: Nowy warsztat i sklep",
+        "ciąg dalszy nastąpi",
+        "fragment książki What the Blind Man Saw, TGS International, 2019"
+      ]
+    },
+    {
+      "id": "2026-01-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Oto chwała Baranka",
+      "title_clean": "Oto chwała Baranka",
+      "page": 35,
+      "authors": [
+        "Isaac Watts"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "Jezus Chrystus",
+        "śpiew",
+        "niebo"
+      ],
+      "notes": [
+        "hymn „Behold the Glories of the Lamb”, 1696, z notą o jego powstaniu",
+        "Obj 5"
+      ]
+    },
+    {
+      "id": "2026-01-17",
+      "order": 17,
+      "category": "Poezja",
+      "category_label": "Werset miesiąca",
+      "title": "Izajasza 43,19",
+      "title_clean": "Izajasza 43,19",
+      "page": 35,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "obietnica",
+        "Boża opatrzność",
+        "Nowy Rok"
+      ],
+      "notes": [
+        "werset miesiąca: Iz 43,19"
+      ]
+    },
+    {
+      "id": "2026-01-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Pocieszyciel",
+      "title_clean": "Pocieszyciel",
+      "page": 36,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pocieszenie",
+        "modlitwa",
+        "sprawiedliwość własna",
+        "pokora",
+        "napomnienie"
+      ],
+      "notes": [
+        "teksty biblijne: Ps 69, 70 i 71",
+        "na końcu strony krótki akapit bez tytułu: „Nie myśl o sobie lepiej i więcej niż powinieneś”"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak linku Google Drive: rok 2026 nie występuje w archiwum Drive; PDF pobrany z ziarnoprawdy.pl (folder uploads/2026/04)",
+    "Pozycja 2026-01-17 „Werset miesiąca” (Izajasza 43,19) to nowy dział spoza listy kategorii; zapisano category „Poezja” z category_label „Werset miesiąca”, forma article niepewna",
+    "Brak podpisu autora (2026-01-05, 2026-01-07, 2026-01-17)",
+    "Seria 2026-01-08: nagłówek „Rozdział 12, część pierwsza”; spis podaje tylko „część pierwsza”",
+    "Seria 2026-01-15: spis i nagłówek bez znaku zapytania („Co widział niewidomy”); seria zapisana jak w poprzednich odcinkach „Co widział niewidomy?”; brak data/issues/2025-12.json z częścią drugą",
+    "2026-01-09: kolejny tekst Gary’ego Millera z Following Jesus in Everyday Life; series = null jak w poprzednich numerach"
+  ]
+}
