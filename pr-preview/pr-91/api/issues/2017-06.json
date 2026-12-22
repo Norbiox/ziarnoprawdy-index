@@ -1,0 +1,515 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 270,
+    "year": 2017,
+    "month": 6,
+    "pages": 36,
+    "source_file": "270June2017.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1Qvih0FGu1NDk39zXrT2uPmeIJfREf00i/view"
+    ],
+    "cover_highlights": [
+      "Boża miłość objawiona w karceniu",
+      "Jezus jest naszym sędzią",
+      "Pragnienie posłuszeństwa",
+      "Gdy moc psuje człowieka",
+      "Rozkwitnąć jak palma"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2017-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Boża miłość objawiona w karceniu",
+      "title_clean": "Boża miłość objawiona w karceniu",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "karcenie",
+        "sąd",
+        "świętość",
+        "Bóg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Właściwe odprawianie uroczystości",
+      "title_clean": "Właściwe odprawianie uroczystości",
+      "page": 5,
+      "authors": [
+        "Lehman Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "obrzęd",
+        "Wieczerza Pańska",
+        "chrzest",
+        "nakrycie głowy",
+        "serce",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, październik 2015"
+      ]
+    },
+    {
+      "id": "2017-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Kazania, które karmią duszę",
+      "title_clean": "Kazania, które karmią duszę",
+      "page": 8,
+      "authors": [
+        "David G. Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kazanie",
+        "Pismo Święte",
+        "słuchanie",
+        "dojrzałość duchowa"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, listopad 2014"
+      ]
+    },
+    {
+      "id": "2017-06-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Jezus jest naszym sędzią",
+      "title_clean": "Jezus jest naszym sędzią",
+      "page": 11,
+      "authors": [
+        "Silas Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sąd",
+        "zbawienie",
+        "pokuta",
+        "przebaczenie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, wrzesień 2013"
+      ]
+    },
+    {
+      "id": "2017-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Pragnienie posłuszeństwa",
+      "title_clean": "Pragnienie posłuszeństwa",
+      "page": 12,
+      "authors": [
+        "Ben Good"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "szkoła",
+        "wychowanie dzieci",
+        "samodyscyplina",
+        "konsekwencja",
+        "miłosierdzie"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, październik 2014",
+        "adresat: nauczyciele"
+      ]
+    },
+    {
+      "id": "2017-06-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Właściwe słowa",
+      "title_clean": "Właściwe słowa",
+      "page": 14,
+      "authors": [
+        "Lynn A. Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mowa",
+        "komunikacja",
+        "rodzina",
+        "uprzejmość",
+        "szacunek"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-06-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Aby nasze domy były zbudowane na Bogu",
+      "title_clean": "Aby nasze domy były zbudowane na Bogu",
+      "page": 14,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dom",
+        "rodzina",
+        "rola męża",
+        "małżeństwo",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, listopad 2015"
+      ]
+    },
+    {
+      "id": "2017-06-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Od Chrystusa do krucjat (część 2)",
+      "title_clean": "Od Chrystusa do krucjat",
+      "page": 17,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Od Chrystusa do krucjat",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "historia Kościoła",
+        "średniowiecze",
+        "prawosławie",
+        "islam",
+        "historia"
+      ],
+      "notes": [
+        "z podręcznika Understanding the Past Five Centuries, Rod and Staff Publishers",
+        "śródtytuły: Ciemne wieki w Europie, imperium bizantyjskie, Konstantynopol"
+      ]
+    },
+    {
+      "id": "2017-06-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Lekcje dla owiec",
+      "title_clean": "Lekcje dla owiec",
+      "page": 20,
+      "authors": [
+        "Mary L. Collins"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "Pismo Święte",
+        "służba",
+        "cierpliwość"
+      ],
+      "notes": [
+        "owce, hodowca owiec; ilustracja duszpasterstwa"
+      ]
+    },
+    {
+      "id": "2017-06-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Gdy moc psuje człowieka",
+      "title_clean": "Gdy moc psuje człowieka",
+      "page": 21,
+      "authors": [
+        "John Krahn"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "władza",
+        "pycha",
+        "przywództwo",
+        "egoizm"
+      ],
+      "notes": [
+        "przedruk z Ontario Informer, lipiec 2014"
+      ]
+    },
+    {
+      "id": "2017-06-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Sekretarz",
+      "title_clean": "Sekretarz",
+      "page": 21,
+      "authors": [
+        "Al Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "sekretarz (ptak), Afryka",
+        "przedruk z Companions, luty 2014"
+      ]
+    },
+    {
+      "id": "2017-06-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Promieniowanie słoneczne",
+      "title_clean": "Promieniowanie słoneczne",
+      "page": 23,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "nauka",
+        "stworzenie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "wiatr słoneczny, zorza polarna",
+        "przedruk z Nature Friend Magazine, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-06-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Rozkwitnąć jak palma",
+      "title_clean": "Rozkwitnąć jak palma",
+      "page": 24,
+      "authors": [
+        "Elvin Ebersole"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "Pismo Święte",
+        "wytrwałość",
+        "dojrzałość duchowa"
+      ],
+      "notes": [
+        "palma daktylowa; Ps 92,13",
+        "przedruk z Home Horizons, styczeń 2014"
+      ]
+    },
+    {
+      "id": "2017-06-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Ze względu na pokój",
+      "title_clean": "Ze względu na pokój",
+      "page": 25,
+      "authors": [
+        "Crystal Steinhauer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pokój",
+        "bliźni",
+        "pieniądze",
+        "samochód"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, lipiec 2014"
+      ]
+    },
+    {
+      "id": "2017-06-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Pluskający ptak",
+      "title_clean": "Pluskający ptak",
+      "page": 27,
+      "authors": [
+        "Joanne Wilson"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie",
+        "dziadkowie"
+      ],
+      "notes": [
+        "pluszcz amerykański",
+        "przedruk ze Story Mates, maj 2014"
+      ]
+    },
+    {
+      "id": "2017-06-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Umrzeć, aby żyć",
+      "title_clean": "Umrzeć, aby żyć",
+      "page": 28,
+      "authors": [
+        "Evan Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "przypowieść",
+        "pokuta",
+        "rośliny"
+      ],
+      "notes": [
+        "ziarno pszeniczne (J 12,24)",
+        "przedruk ze Star of Hope, lipiec 2014"
+      ]
+    },
+    {
+      "id": "2017-06-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Znam owce moje",
+      "title_clean": "Znam owce moje",
+      "page": 29,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "Jezus Chrystus",
+        "zaufanie",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "bohaterka: Esterka; Dobry Pasterz",
+        "zaczerpnięto z Esther Starts From Home"
+      ]
+    },
+    {
+      "id": "2017-06-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Basia się chowa",
+      "title_clean": "Basia się chowa",
+      "page": 30,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "karcenie",
+        "sumienie"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, kwiecień 2014"
+      ]
+    },
+    {
+      "id": "2017-06-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Pionier (część dziewiąta)",
+      "title_clean": "Pionier",
+      "page": 31,
+      "authors": [
+        "Rachael Lofgren"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pionier",
+        "original_title": "Trailblazer",
+        "kind": "book",
+        "part": 9,
+        "chapter": 13,
+        "part_label": "część dziewiąta"
+      },
+      "tags": [
+        "Izrael",
+        "prowadzenie Boże",
+        "historia Kościoła",
+        "anabaptyści",
+        "męczeństwo"
+      ],
+      "notes": [
+        "podtytuł: Podróż wizjonera",
+        "rozdział 13 (Pragnienie serca)",
+        "akcja: wycieczka do Ziemi Świętej przez Rzym i Egipt, grudzień 1966",
+        "bohater: Sanford",
+        "Fragment książki Trailblazer ©2014 TGS International"
+      ]
+    },
+    {
+      "id": "2017-06-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "On naszym życiem",
+      "title_clean": "On naszym życiem",
+      "page": 35,
+      "authors": [
+        "Leonard Jaworski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "zmartwychwstanie",
+        "wiara",
+        "czas"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-06-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Pokuta",
+      "title_clean": "Pokuta",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "serce",
+        "nawrócenie"
+      ],
+      "notes": [
+        "Dawid, Psalm 51"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak pliku na ziarnoprawdy.pl dla numerów sprzed 2018 r.: urls zawiera tylko link do Drive, brak thumbnail_url",
+    "2017-06-08: brak podpisu autora (podręcznik Understanding the Past Five Centuries, Rod and Staff); forma book_excerpt przyjęta, bo nagłówek wskazuje podręcznik; część 1 prawdopodobnie w 2017-05",
+    "2017-06-18: brak podpisu autora",
+    "2017-06-21: brak podpisu autora",
+    "2017-06-19: seria „Pionier” (Trailblazer) – część 9 (rozdział 13); część 8 prawdopodobnie w 2017-05"
+  ]
+}

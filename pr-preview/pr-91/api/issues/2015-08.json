@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 248,
+    "year": 2015,
+    "month": 8,
+    "pages": 44,
+    "source_file": "248August2015.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1L7NelmlWBmg26NkJMTWFH6W7T0hXDZlb/view"
+    ],
+    "cover_highlights": [
+      "Ofiary niesłusznej krytyki",
+      "Jałowiec — klęska w rozpaczy",
+      "Jeśli się porusza – to jest mięsień",
+      "Czy młodzież jest bezpieczna?",
+      "Sekret Beaty"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2015-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Ofiary niesłusznej krytyki",
+      "title_clean": "Ofiary niesłusznej krytyki",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krytyka",
+        "cierpienie",
+        "przebaczenie",
+        "cierpliwość",
+        "Jezus Chrystus"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2015-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Czy robimy właściwy użytek z naszej mowy?",
+      "title_clean": "Czy robimy właściwy użytek z naszej mowy?",
+      "page": 5,
+      "authors": [
+        "Marvin Wise"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mowa",
+        "zachęta",
+        "plotka",
+        "uprzejmość",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, luty 2013"
+      ]
+    },
+    {
+      "id": "2015-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Bóg jest suwerenny",
+      "title_clean": "Bóg jest suwerenny",
+      "page": 8,
+      "authors": [
+        "Robert Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "odstępstwo",
+        "wybór",
+        "łaska",
+        "zbawienie"
+      ],
+      "notes": [
+        "polemika z nauką, że zbawiony nie może odpaść od łaski",
+        "przedruk z Light of Life, tom 32 nr 3 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-08-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Pierwsze przykazanie",
+      "title_clean": "Pierwsze przykazanie",
+      "page": 9,
+      "authors": [
+        "Earl Eshbach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "Bóg",
+        "prawo Boże",
+        "dusza",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "na podstawie 5 M 6,4–5 i Mk 12,30",
+        "przedruk z Family Life, lipiec 2012 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2015-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Kiedy uległość nie ma sensu",
+      "title_clean": "Kiedy uległość nie ma sensu",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uległość",
+        "rola żony",
+        "małżeństwo",
+        "modlitwa",
+        "pieniądze"
+      ],
+      "notes": [
+        "świadectwo żony",
+        "przedruk z Keepers at Home, wiosna 2013"
+      ]
+    },
+    {
+      "id": "2015-08-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Jałowiec — klęska w rozpaczy",
+      "title_clean": "Jałowiec — klęska w rozpaczy",
+      "page": 15,
+      "authors": [
+        "Simeon V. Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "rodzina",
+        "Eliasz",
+        "nadzieja",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "Eliasz pod krzakiem jałowca (1 Krl 19)",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2015-08-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Dlaczego powinniśmy pracować?",
+      "title_clean": "Dlaczego powinniśmy pracować?",
+      "page": 17,
+      "authors": [
+        "Marvin Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "szafarstwo",
+        "wychowanie dzieci",
+        "pieniądze",
+        "wieczność"
+      ],
+      "notes": [
+        "John D. Rockefeller",
+        "skarby w niebie (Mt 6,20–21)",
+        "przedruk ze Star of Hope, wrzesień 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-08-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "To, co nieczyste",
+      "title_clean": "To, co nieczyste",
+      "page": 18,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wybór Konrada",
+        "original_title": "Konrad's Choice",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "huteryci",
+        "prześladowanie",
+        "odłączenie od świata",
+        "posłuszeństwo",
+        "emigracja"
+      ],
+      "notes": [
+        "akcja: Wostitz na Morawach, 1583; Helena i Maria służą na zamku księcia",
+        "zaczerpnięto z Konrad's Choice, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2015-08-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Pożyteczne chwasty",
+      "title_clean": "Pożyteczne chwasty",
+      "page": 22,
+      "authors": [
+        "Nathan Zook"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "Boża opatrzność",
+        "sąd",
+        "ogród",
+        "nadzieja"
+      ],
+      "notes": [
+        "Bóg posługuje się nawet złymi narodami",
+        "przedruk z Companions, czerwiec 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-08-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Jeśli się porusza – to jest mięsień",
+      "title_clean": "Jeśli się porusza – to jest mięsień",
+      "page": 24,
+      "authors": [
+        "Ronald Wiebe"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "nauka",
+        "zdrowie"
+      ],
+      "notes": [
+        "mięśnie",
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-08-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Jerozolima – Góra Oliwna i grobowiec w ogrodzie",
+      "title_clean": "Jerozolima – Góra Oliwna i grobowiec w ogrodzie",
+      "page": 26,
+      "authors": [
+        "Daniel Allgyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Izrael",
+        "Jezus Chrystus",
+        "Wniebowstąpienie",
+        "zmartwychwstanie",
+        "archeologia"
+      ],
+      "notes": [
+        "Getsemane, Betania, Grób w Ogrodzie",
+        "motto: wiersz Jamesa Montgomery'ego, 1820",
+        "przedruk z Home Horizons, sierpień 2013"
+      ]
+    },
+    {
+      "id": "2015-08-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Czy młodzież jest bezpieczna?",
+      "title_clean": "Czy młodzież jest bezpieczna?",
+      "page": 27,
+      "authors": [
+        "Linford Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "pokusa",
+        "posłuszeństwo rodzicom",
+        "dojrzałość duchowa",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "przykład Absaloma",
+        "przedruk z The Christian Contender, wrzesień 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-08-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Przypowieść o ogniu",
+      "title_clean": "Przypowieść o ogniu",
+      "page": 30,
+      "authors": [
+        "Marvin Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czystość",
+        "małżeństwo",
+        "młodość",
+        "pokusa",
+        "grzech"
+      ],
+      "notes": [
+        "ogień w palenisku jako obraz pragnień w Bożych granicach",
+        "przedruk ze Star of Hope, luty 2013 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2015-08-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "W ciemności",
+      "title_clean": "W ciemności",
+      "page": 31,
+      "authors": [
+        "Catherine Campbell"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "dziadkowie",
+        "Bóg",
+        "światłość",
+        "imię"
+      ],
+      "notes": [
+        "Uriasz z dziadkiem nocą, Ps 139,12",
+        "przedruk ze Story Mates, sierpień 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-08-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Sekret Beaty",
+      "title_clean": "Sekret Beaty",
+      "page": 32,
+      "authors": [
+        "The Bemberly Bunch"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pycha",
+        "śpiew",
+        "pokora",
+        "posłuszeństwo rodzicom",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, sierpień 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-08-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Dobra odmiana (część 14)",
+      "title_clean": "Dobra odmiana",
+      "page": 34,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Zmiana na lepsze",
+        "original_title": "A Good Different",
+        "kind": "book",
+        "part": 14,
+        "chapter": 28,
+        "part_label": "część 14"
+      },
+      "tags": [
+        "małżeństwo",
+        "rodzina",
+        "chrzest",
+        "Kościół",
+        "Kenia"
+      ],
+      "notes": [
+        "Fragment książki A Good Different ©2011 TGS International",
+        "rozdziały 28–29",
+        "akcja: Kenia, Joyce i Musikali proszą rodziców o zgodę na ślub"
+      ]
+    },
+    {
+      "id": "2015-08-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Niema problemów",
+      "title_clean": "Nie ma problemów",
+      "page": 43,
+      "authors": [
+        "Scott Wesley Brown"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "zaufanie",
+        "zmartwienie",
+        "odpoczynek"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2015-08-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Sens życia i dawania",
+      "title_clean": "Sens życia i dawania",
+      "page": 44,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "pieniądze",
+        "szafarstwo",
+        "oszczędność",
+        "radość"
+      ],
+      "notes": [
+        "zaczerpnięto z The Other Side of the Wall ©2001 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2015-08-05: brak podpisu autora; nota podaje tylko źródło Keepers at Home, wiosna 2013",
+    "2015-08-08: fragment Konrad's Choice bez numeru części w spisie i nagłówku; przypisano do serii „Wybór Konrada” jak 2015-03-09",
+    "2015-08-11: możliwy cykl Daniela Allgyera o Jerozolimie (brak oznaczenia części); sprawdź sąsiednie numery 2015",
+    "2015-08-15: autor podpisany jako „The Bemberly Bunch” (pseudonim zbiorowy)",
+    "2015-08-16: część 14 po części 10 (2015-04); części 11–13 w numerach 2015-05–2015-07, jeszcze niewyekstrahowanych"
+  ]
+}

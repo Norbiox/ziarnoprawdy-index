@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 308,
+    "year": 2020,
+    "month": 8,
+    "pages": 36,
+    "source_file": "308August2020pl.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/308August2020pl.pdf",
+      "https://drive.google.com/file/d/1DsNNQ9toewbvin2Qb4X-ktMRv6Llkyuo/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/308August2020pl-pdf-231x300.jpg",
+    "cover_highlights": [
+      "W ręce naszych dzieci",
+      "Gdy pierwsze dziecko idzie do szkoły",
+      "„Nie zabijajcie nikogo”",
+      "Podążając za tłumem",
+      "Między młotem a kowadłem"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2020-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "W ręce naszych dzieci",
+      "title_clean": "W ręce naszych dzieci",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "rodzina",
+        "technologia",
+        "Pismo Święte",
+        "czas"
+      ],
+      "notes": [
+        "nawiązanie do chłopca z chlebami i rybami (J 6,1–15)"
+      ]
+    },
+    {
+      "id": "2020-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Twoje notatki (część ósma)",
+      "title_clean": "Twoje notatki",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 8,
+        "chapter": null,
+        "part_label": "część ósma"
+      },
+      "tags": [
+        "kazanie",
+        "komunikacja",
+        "mowa",
+        "przywództwo"
+      ],
+      "notes": [
+        "nagłówek cyklu: Jak efektywnie przemawiać",
+        "zawiera pytania dla uczestników kursu",
+        "przedruk z Plain Speaking © 2007 David W. Bercot, Scroll Publishing"
+      ]
+    },
+    {
+      "id": "2020-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wielkie cierpienie Jezusa",
+      "title_clean": "Wielkie cierpienie Jezusa",
+      "page": 8,
+      "authors": [
+        "Galen Eberly"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "Jezus Chrystus",
+        "krzyż",
+        "pokora",
+        "uczniostwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, kwiecień 2018, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2020-08-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "„Ach, mój panie! To było pożyczone”",
+      "title_clean": "„Ach, mój panie! To było pożyczone”",
+      "page": 9,
+      "authors": [
+        "Ernest Wine"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pożyczanie",
+        "odpowiedzialność",
+        "uczciwość",
+        "bliźni",
+        "Elizeusz"
+      ],
+      "notes": [
+        "biblijne zasady pożyczania; nawiązanie do pożyczonej siekiery (2 Krl 6)",
+        "adaptacja dłuższego tekstu; przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2020-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "„Żony, bądźcie poddane” (część pierwsza)",
+      "title_clean": "„Żony, bądźcie poddane”",
+      "page": 10,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "rola żony",
+        "uległość",
+        "małżeństwo",
+        "feminizm",
+        "akceptacja"
+      ],
+      "notes": [
+        "nagłówek: Fragment książki Potrójny sznur",
+        "przedruk z A Threefold Cord © 1996 Gospel Publishers, Moundridge, Kansas"
+      ]
+    },
+    {
+      "id": "2020-08-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Gdy pierwsze dziecko idzie do szkoły",
+      "title_clean": "Gdy pierwsze dziecko idzie do szkoły",
+      "page": 13,
+      "authors": [
+        "Joshua Neuenschwander"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szkoła",
+        "wychowanie dzieci",
+        "edukacja",
+        "rodzina",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "pierwotnie napisany dla magazynu o szkolnictwie chrześcijańskim",
+        "przedruk z Home Horizons, maj 2018, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2020-08-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Spójność",
+      "title_clean": "Spójność",
+      "page": 15,
+      "authors": [
+        "Nelson Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "jedność",
+        "komunikacja",
+        "szacunek",
+        "miłość"
+      ],
+      "notes": [
+        "podtytuł: Klucze do silnego małżeństwa",
+        "przedruk z Home Horizons, listopad 2018, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2020-08-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "„Nie zabijajcie nikogo”",
+      "title_clean": "„Nie zabijajcie nikogo”",
+      "page": 16,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wybór Konrada",
+        "original_title": "Konrad's Choice",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "bezbronność",
+        "wojna",
+        "anabaptyści",
+        "wierność",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "akcja: Dale Enterprise koło Harrisonburga w Wirginii, 1861, wojna secesyjna; menonita Christian Good wcielony do armii Konfederacji",
+        "ciąg dalszy na str. 29",
+        "zaczerpnięto z Konrad's Choice, Eastern Mennonite Publications, Ephrata, PA"
+      ]
+    },
+    {
+      "id": "2020-08-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Uprzejmość i zachęta",
+      "title_clean": "Uprzejmość i zachęta",
+      "page": 19,
+      "authors": [
+        "Caleb E. Crider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "zachęta",
+        "praca",
+        "optymizm",
+        "mowa"
+      ],
+      "notes": [
+        "zawiera pytania do przemyślenia",
+        "przedruk z Getting Along at Work ©2016 Carlisle Press",
+        "na str. 21 krótka wstawka o optymizmie w miejscu pracy (światło w tunelu)"
+      ]
+    },
+    {
+      "id": "2020-08-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Zagadkowe zwierzę",
+      "title_clean": "Zagadkowe zwierzę",
+      "page": 22,
+      "authors": [
+        "Rebecca Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "zagadka o adaksie, antylopie z Sahary",
+        "przedruk z Nature Friend Magazine, sierpień 2018, Dogwood Ridge Outdoors"
+      ]
+    },
+    {
+      "id": "2020-08-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Podążając za tłumem",
+      "title_clean": "Podążając za tłumem",
+      "page": 23,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wpływ",
+        "pokusa",
+        "odłączenie od świata",
+        "materializm",
+        "czystość"
+      ],
+      "notes": [
+        "przedruk z Companions, lipiec 2018, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2020-08-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Wstępując do Jeruzalemu",
+      "title_clean": "Wstępując do Jeruzalemu",
+      "page": 25,
+      "authors": [
+        "Daniel Allgyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Izrael",
+        "geografia",
+        "Jerozolima",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "ukształtowanie terenu Izraela i droga do Jerozolimy",
+        "przedruk z Home Horizons, maj 2018, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2020-08-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Co jest w naszym pokoju?",
+      "title_clean": "Co jest w naszym pokoju?",
+      "page": 26,
+      "authors": [
+        "Angela"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "Daniel",
+        "zwierzęta"
+      ],
+      "notes": [
+        "nietoperz w sypialni dziewczynek",
+        "przedruk z Wee Lambs, maj 2018, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2020-08-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Między młotem a kowadłem",
+      "title_clean": "Między młotem a kowadłem",
+      "page": 28,
+      "authors": [
+        "Darlene Zimmerman"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "odwaga",
+        "dokuczanie",
+        "akceptacja",
+        "Jozue"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2017, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2020-08-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Z Panem na zawsze (część ósma)",
+      "title_clean": "Z Panem na zawsze",
+      "page": 30,
+      "authors": [
+        "Angela Zehr"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Z Panem na zawsze",
+        "original_title": "Forever with the Lord",
+        "kind": "book",
+        "part": 8,
+        "chapter": 15,
+        "part_label": "część ósma"
+      },
+      "tags": [
+        "męczeństwo",
+        "anabaptyści",
+        "prześladowanie",
+        "historia Kościoła",
+        "Michael Sattler"
+      ],
+      "notes": [
+        "podtytuł: Historia Michaela Sattlera, który zmarł śmiercią męczeńską w 1527 roku",
+        "rozdziały 15 (Spotkanie w Schleitheim) i 16; ostatni odcinek („Koniec”)",
+        "akcja: wyznanie z Schleitheim 1527, list Sattlera z więzienia, męczeństwo Margarethy",
+        "przedruk z Forever with the Lord © 2015 TGS International"
+      ]
+    },
+    {
+      "id": "2020-08-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Poezja",
+      "title_clean": "Poezja",
+      "page": 35,
+      "authors": [
+        "Aneta Hotloś"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "zaufanie",
+        "Bóg",
+        "modlitwa",
+        "strach"
+      ],
+      "notes": [
+        "wiersz bez tytułu; pierwszy wers: Choć wokół szaleje wzburzone morze"
+      ]
+    },
+    {
+      "id": "2020-08-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Czy Jezus mógłby być skutecznym biznesmenem?",
+      "title_clean": "Czy Jezus mógłby być skutecznym biznesmenem?",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "biznes",
+        "pieniądze",
+        "Jezus Chrystus",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z It's Not Your Business ©2015 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "Nowy tag: „Jerozolima” (2020-08-12)",
+    "2020-08-16: wiersz bez tytułu, w spisie tylko „Poezja”; title = nazwa kategorii",
+    "Autor nieustalony: 2020-08-17",
+    "2020-08-13: podpis tylko imieniem „Angela”",
+    "2020-08-08: tekst z Konrad's Choice zapisany jako fragment książki (seria Wybór Konrada), jak w 2016-08 i 2017-04; historia prawdziwa (Christian Good) pisana z dialogami",
+    "2020-08-05: numer części dotyczy rozdziału „Żony, bądźcie poddane”, nie całej książki Potrójny sznur",
+    "2020-08-15: odcinek oznaczony „Koniec” – ostatnia część książki Z Panem na zawsze; w 2020-04 tytuł serii brzmiał „Na zawsze z Panem”"
+  ]
+}

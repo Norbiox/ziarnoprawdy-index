@@ -1,0 +1,437 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 271,
+    "year": 2017,
+    "month": 7,
+    "pages": 36,
+    "source_file": "271july2017.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1-A8vp398WY7r3TW-cxAQ-0SqwZb0gQ5T/view"
+    ],
+    "cover_highlights": [
+      "Nauczanie i pojętność ucznia",
+      "Kogo winić?",
+      "Uprawiaj zieleninę",
+      "Truskawkowe lato",
+      "Cud natury - ryjówka wodna"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2017-07-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Nauczanie i pojętność ucznia",
+      "title_clean": "Nauczanie i pojętność ucznia",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczniostwo",
+        "pokora",
+        "służba",
+        "wczesny Kościół",
+        "Apollos"
+      ],
+      "notes": [
+        "Akwila i Pryscylla, Apollos i Paweł (Dz 18)"
+      ]
+    },
+    {
+      "id": "2017-07-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Izrael wzięty do niewoli",
+      "title_clean": "Izrael wzięty do niewoli",
+      "page": 5,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Izrael",
+        "odstępstwo",
+        "bałwochwalstwo",
+        "sąd",
+        "Stary Testament"
+      ],
+      "notes": [
+        "omówienie 2 Krl 17"
+      ]
+    },
+    {
+      "id": "2017-07-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Kogo winić?",
+      "title_clean": "Kogo winić?",
+      "page": 9,
+      "authors": [
+        "David Schrock"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "wybór",
+        "grzech",
+        "zwycięstwo",
+        "Duch Święty"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-07-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Budowanie silnych rodzin",
+      "title_clean": "Budowanie silnych rodzin",
+      "page": 11,
+      "authors": [
+        "Nathan Ehst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "wychowanie dzieci",
+        "dom",
+        "praca",
+        "szacunek"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-07-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Zrozumieć potrzebę akceptacji u dziecka",
+      "title_clean": "Zrozumieć potrzebę akceptacji u dziecka",
+      "page": 12,
+      "authors": [
+        "Keith Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "akceptacja",
+        "wychowanie dzieci",
+        "miłość",
+        "karcenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-07-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Jak czytać dzieciom",
+      "title_clean": "Jak czytać dzieciom",
+      "page": 15,
+      "authors": [
+        "Ellis Kropf"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "książki",
+        "wychowanie dzieci",
+        "rodzina",
+        "wpływ"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-07-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Od Chrystusa do krucjat (część 3)",
+      "title_clean": "Od Chrystusa do krucjat",
+      "page": 16,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Od Chrystusa do krucjat",
+        "original_title": null,
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "historia Kościoła",
+        "islam",
+        "wyprawy krzyżowe",
+        "historia",
+        "Karol Wielki"
+      ],
+      "notes": [
+        "przedruk z podręcznika Understanding the Past Five Centuries, A Christian Perspective (Rod and Staff Publishers)",
+        "islam, Karol Wielki, Święte Cesarstwo Rzymskie, schizma 1054, wyprawy krzyżowe"
+      ]
+    },
+    {
+      "id": "2017-07-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Prosty reduktor stresu",
+      "title_clean": "Prosty reduktor stresu",
+      "page": 19,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwienie",
+        "pokój",
+        "zaufanie",
+        "krytyka"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-07-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Uprawiaj zieleninę",
+      "title_clean": "Uprawiaj zieleninę",
+      "page": 20,
+      "authors": [
+        "Harold Schrock"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "gospodarstwo domowe",
+        "pogoda"
+      ],
+      "notes": [
+        "przedruk z Nature Friend Magazine, czerwiec 2015",
+        "uprawa zieleniny zimą w szklarni i inspekcie"
+      ]
+    },
+    {
+      "id": "2017-07-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Uczcie się od swoich dziadków",
+      "title_clean": "Uczcie się od swoich dziadków",
+      "page": 22,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "mądrość",
+        "dziedzictwo",
+        "starość",
+        "trzęsienie ziemi"
+      ],
+      "notes": [
+        "przedruk z Companions, wrzesień 2014",
+        "tsunami 2004"
+      ]
+    },
+    {
+      "id": "2017-07-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Truskawkowe lato",
+      "title_clean": "Truskawkowe lato",
+      "page": 23,
+      "authors": [
+        "J. Horning"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "cierpliwość",
+        "praca",
+        "świadectwo"
+      ],
+      "notes": [
+        "przedruk z Partners, czerwiec 2015"
+      ]
+    },
+    {
+      "id": "2017-07-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Cud natury - ryjówka wodna",
+      "title_clean": "Cud natury - ryjówka wodna",
+      "title_variants": [
+        "Cud natury — ryjówka wodna"
+      ],
+      "page": 25,
+      "authors": [
+        "Rachel Lancashire"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "© Dogwood Ridge Outdoors"
+      ]
+    },
+    {
+      "id": "2017-07-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Dzień nad Morzem Tasmańskim",
+      "title_clean": "Dzień nad Morzem Tasmańskim",
+      "page": 27,
+      "authors": [
+        "K. W. B."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "zwierzęta",
+        "stworzenie",
+        "rodzina"
+      ],
+      "notes": [
+        "podtytuł: Historia z Australii",
+        "wieloryby, kolczatka"
+      ]
+    },
+    {
+      "id": "2017-07-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Nowa książka Laury",
+      "title_clean": "Nowa książka Laury",
+      "page": 29,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "uprzejmość",
+        "gniew",
+        "urodziny"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 34 nr 3"
+      ]
+    },
+    {
+      "id": "2017-07-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Lepsze od gier",
+      "title_clean": "Lepsze od gier",
+      "page": 30,
+      "authors": [
+        "S. Brubacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "wdzięczność",
+        "zadowolenie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, maj 2014"
+      ]
+    },
+    {
+      "id": "2017-07-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Pionier (część dziesiąta)",
+      "title_clean": "Pionier",
+      "page": 31,
+      "authors": [
+        "Rachael Lofgren"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pionier",
+        "original_title": "Trailblazer",
+        "kind": "book",
+        "part": 10,
+        "chapter": 14,
+        "part_label": "część dziesiąta"
+      },
+      "tags": [
+        "gościnność",
+        "misja",
+        "Boża opatrzność",
+        "rodzina",
+        "wiara"
+      ],
+      "notes": [
+        "rozdział czternasty: Otwarte drzwi",
+        "©2014 TGS International"
+      ]
+    },
+    {
+      "id": "2017-07-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Dziękuję Ci Jezu",
+      "title_clean": "Dziękuję Ci Jezu",
+      "page": 35,
+      "authors": [
+        "Beti Glazer"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "zbawienie",
+        "Jezus Chrystus",
+        "uwielbienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-07-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Okazje do rozmyślań",
+      "title_clean": "Okazje do rozmyślań",
+      "page": 36,
+      "authors": [
+        "Bradford"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wieczność",
+        "śmierć",
+        "sumienie",
+        "egoizm",
+        "rozmyślanie"
+      ],
+      "notes": [
+        "pierwszy fragment podpisany: Bradford – Modlitwy (prawdopodobnie John Bradford); drugi fragment bez podpisu"
+      ]
+    }
+  ],
+  "warnings": [
+    "2017-07-07: brak podpisu autora; tekst z podręcznika Understanding the Past Five Centuries (Rod and Staff), series.original_title = tytuł podręcznika; połączyć z częściami 1–2 z wcześniejszych numerów",
+    "2017-07-14: brak podpisu autora",
+    "2017-07-18: podpis „Bradford – Modlitwy” tylko przy pierwszym fragmencie; autor zapisany jak w druku"
+  ]
+}

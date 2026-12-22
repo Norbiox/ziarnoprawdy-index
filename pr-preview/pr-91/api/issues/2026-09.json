@@ -1,0 +1,464 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 381,
+    "year": 2026,
+    "month": 9,
+    "pages": 36,
+    "source_file": "381September2026.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2026/10/381September2026.pdf"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2026/10/381September2026-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Nie ma potępienia",
+      "Recepta dla przygnębionych serc",
+      "Podtrzymywanie przyjaźni w małżeństwie",
+      "Przygotowanie dzieci do wieku dojrzewania",
+      "Wytrwałość w obliczu trudności",
+      "Naprawienie szkód",
+      "Darek i jego nawyk"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2026-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Nie ma potępienia",
+      "title_clean": "Nie ma potępienia",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "pokój",
+        "nawrócenie",
+        "pokuta",
+        "świętość",
+        "Duch Święty"
+      ],
+      "notes": [
+        "J 8,1-11; Rz 7–8"
+      ]
+    },
+    {
+      "id": "2026-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Recepta dla przygnębionych serc",
+      "title_clean": "Recepta dla przygnębionych serc",
+      "page": 5,
+      "authors": [
+        "D.R.H."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "pocieszenie",
+        "pokój",
+        "modlitwa",
+        "społeczność",
+        "wiara"
+      ],
+      "notes": [
+        "zaczerpnięto z The Timely Truth, listopad 2023"
+      ]
+    },
+    {
+      "id": "2026-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Duchowa moc",
+      "title_clean": "Duchowa moc",
+      "page": 6,
+      "authors": [
+        "Wendall Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Duch Święty",
+        "zwycięstwo",
+        "pokusa",
+        "szatan",
+        "uległość"
+      ],
+      "notes": [
+        "Dz 1,8; Rz 8,11; Ef 3,20-21",
+        "zaczerpnięto z Light of Life, t. 43, nr 4 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Boża władza w naszym życiu",
+      "title_clean": "Boża władza w naszym życiu",
+      "page": 7,
+      "authors": [
+        "Edwin Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "władza",
+        "uległość",
+        "posłuszeństwo",
+        "prawo Boże",
+        "Kościół",
+        "rodzina"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 17",
+        "zaczerpnięto z The Christian Contender, marzec 2025 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Podtrzymywanie przyjaźni w małżeństwie",
+      "title_clean": "Podtrzymywanie przyjaźni w małżeństwie",
+      "page": 10,
+      "authors": [
+        "Denver Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "przyjaźń",
+        "komunikacja",
+        "wierność",
+        "cudzołóstwo"
+      ],
+      "notes": [
+        "Ef 5,22-33",
+        "zaczerpnięto z Calvary Messenger"
+      ]
+    },
+    {
+      "id": "2026-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Przygotowanie dzieci do wieku dojrzewania",
+      "title_clean": "Przygotowanie dzieci do wieku dojrzewania",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "wychowanie dzieci",
+        "młodość",
+        "akceptacja siebie",
+        "wpływ",
+        "bunt",
+        "granice"
+      ],
+      "notes": [
+        "śródtytuły: Wstęp; A. Tożsamość – 1. Samoakceptacja, 2. Presja otoczenia, 3. Bunt nastolatków",
+        "zaczerpnięto z „Child Training—Adolescence and Youth”, Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2026-09-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Pan na klasztorze (rozdział 2, część trzecia)",
+      "title_clean": "Pan na klasztorze",
+      "page": 16,
+      "authors": [
+        "Andrew V. Ste. Marie"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Odwołuję się do Biblii",
+        "original_title": "I Appeal to Scripture",
+        "kind": "book",
+        "part": null,
+        "chapter": 2,
+        "part_label": "rozdział 2, część trzecia"
+      },
+      "tags": [
+        "Michael Sattler",
+        "anabaptyści",
+        "klasztor",
+        "historia Kościoła",
+        "reformacja",
+        "wojna"
+      ],
+      "notes": [
+        "Michael Sattler po opuszczeniu klasztoru, beginki, Margaretha; Zurych ok. 1525",
+        "ramka „Anabaptystyczni buntownicy chłopscy?” o Balthasarze Hubmaierze (s. 17)",
+        "zaczerpnięto z I Appeal to Scripture, Sermon on the Mount Publishing, 2018"
+      ]
+    },
+    {
+      "id": "2026-09-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Dowody na wiarygodność Nowego Testamentu",
+      "title_clean": "Dowody na wiarygodność Nowego Testamentu",
+      "page": 18,
+      "authors": [
+        "Nathan L. Meyers"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Testament",
+        "apologetyka",
+        "Pismo Święte",
+        "apostołowie",
+        "zmartwychwstanie",
+        "prawda"
+      ],
+      "notes": [
+        "rękopisy Nowego Testamentu, naoczni świadkowie",
+        "zaczerpnięto z Bible Help"
+      ]
+    },
+    {
+      "id": "2026-09-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Wytrwałość w obliczu trudności",
+      "title_clean": "Wytrwałość w obliczu trudności",
+      "page": 22,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wytrwałość",
+        "zniechęcenie",
+        "praca",
+        "wierność"
+      ],
+      "notes": [
+        "John i Waszyngton Roeblingowie, budowa Mostu Brooklyńskiego; Ga 6,9",
+        "zaczerpnięto z Following Jesus in Everyday Life, TGS International, 2014"
+      ]
+    },
+    {
+      "id": "2026-09-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Spojrzenie wewnątrz",
+      "title_clean": "Spojrzenie wewnątrz",
+      "page": 23,
+      "authors": [
+        "H. M."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hipokryzja",
+        "sprawiedliwość własna",
+        "pycha",
+        "napomnienie",
+        "pokuta"
+      ],
+      "notes": [
+        "młodzieniec nazwany faryzeuszem przez kolegę",
+        "zaczerpnięto z The Christian Example, grudzień 2023 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-09-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Naprawienie szkód",
+      "title_clean": "Naprawienie szkód",
+      "page": 25,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pojednanie",
+        "pokuta",
+        "uczciwość",
+        "pokora",
+        "praca"
+      ],
+      "notes": [
+        "podpis: autor anonimowy",
+        "Kpł 5,14–6,7",
+        "zaczerpnięto z The Christian Example, sierpień 2024"
+      ]
+    },
+    {
+      "id": "2026-09-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Darek i jego nawyk",
+      "title_clean": "Darek i jego nawyk",
+      "page": 27,
+      "authors": [
+        "Uczeń"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "niedbalstwo",
+        "odpowiedzialność",
+        "zwierzęta",
+        "rolnictwo"
+      ],
+      "notes": [
+        "chłopiec zostawia otwartą furtkę zagrody; Prz 22,29",
+        "zaczerpnięto z Wee Lambs, styczeń 2025 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2026-09-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Ruszający się ząb",
+      "title_clean": "Ruszający się ząb",
+      "page": 28,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "dzieciństwo",
+        "strach",
+        "stworzenie"
+      ],
+      "notes": [
+        "mleczny ząb",
+        "zaczerpnięto ze Story Mates, listopad 2024 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2026-09-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Gdy lato znów nadchodzi (część pierwsza)",
+      "title_clean": "Gdy lato znów nadchodzi",
+      "page": 30,
+      "authors": [
+        "Judy King"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Gdy lato znów nadchodzi",
+        "original_title": "When Summer Comes Again",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "sumienie",
+        "strach",
+        "pewność zbawienia",
+        "grzech",
+        "młodość",
+        "zwierzęta"
+      ],
+      "notes": [
+        "słowo od autora „Do moich nadwrażliwych przyjaciół” i notka historyczna (pamiętnik Julii Hands, pionierzy)",
+        "rozdziały 1–3",
+        "ciąg dalszy nastąpi",
+        "Fragment książki When Summer Comes Again, CAM Books, 2024"
+      ]
+    },
+    {
+      "id": "2026-09-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Panie, Ty mnie zbadałeś",
+      "title_clean": "Panie, Ty mnie zbadałeś",
+      "page": 35,
+      "authors": [
+        "Isaac Watts"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "myśli",
+        "serce",
+        "pokora",
+        "grzech"
+      ],
+      "notes": [
+        "hymn „The All-Seeing God”; Ps 139",
+        "domena publiczna",
+        "komentarz pod wierszem"
+      ]
+    },
+    {
+      "id": "2026-09-16",
+      "order": 16,
+      "category": "Poezja",
+      "category_label": "Werset miesiąca",
+      "title": "Księga Izajasza 57,15",
+      "title_clean": "Księga Izajasza 57,15",
+      "page": 35,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokora",
+        "świętość",
+        "Bóg"
+      ],
+      "notes": [
+        "werset miesiąca: „mieszkam i z tym, który jest skruszony i uniżony w duchu”"
+      ]
+    },
+    {
+      "id": "2026-09-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Serce do pracy",
+      "title_clean": "Serce do pracy",
+      "page": 36,
+      "authors": [
+        "Pete Lewis"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "jedność",
+        "praca",
+        "służba",
+        "Kościół",
+        "Nehemiasz"
+      ],
+      "notes": [
+        "pakowanie paczek dla Ukraińców; Ne 4,6",
+        "zaczerpnięto z Beside the Still Waters, styczeń/luty 2024"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak linku do Google Drive: rok 2026 nie występuje w archiwum Drive; PDF pobrany z ziarnoprawdy.pl (folder uploads/2026/10)",
+    "Spis treści ma pozycję w sekcji „Werset miesiąca” (Księga Izajasza 57,15, str. 35), spoza listy kategorii – zapisano category „Poezja” z category_label „Werset miesiąca” (2026-09-16)",
+    "Brak podpisu autora: 2026-09-06 (zaczerpnięto z Biblical Family Living), 2026-09-11 (podpis „Autor anonimowy”), 2026-09-16",
+    "2026-09-12: podpis „—Uczeń” to pseudonim; wpisany do authors jak w druku",
+    "Seria 2026-09-07: rejestr nie zna wcześniejszych części „Pan na klasztorze”; series.title = tytuł ze spisu (prawdopodobnie tytuł rozdziału 2), original_title z noty „I Appeal to Scripture” (książka o Michaelu Sattlerze); do połączenia przez koordynatora",
+    "2026-09-07: ramka „Anabaptystyczni buntownicy chłopscy?” (s. 17) spoza spisu potraktowana jako część artykułu, nie osobna pozycja",
+    "Seria 2026-09-06: przypisano do „Biblical Family Living” (rozdział „Child Training—Adolescence and Youth”) jak w 2024–2026-01; forma article, part = null; tekst zaczyna się od „Wstęp”, możliwa kontynuacja w kolejnych numerach",
+    "2026-09-09: kolejny tekst Gary’ego Millera z Following Jesus in Everyday Life; series = null jak w poprzednich numerach",
+    "Seria 2026-09-14: część pierwsza obejmuje rozdziały 1–3; chapter = null"
+  ]
+}

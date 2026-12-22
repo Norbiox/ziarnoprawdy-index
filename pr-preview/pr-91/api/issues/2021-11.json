@@ -1,0 +1,567 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 323,
+    "year": 2021,
+    "month": 11,
+    "pages": 36,
+    "source_file": "323November2021.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/323November2021.pdf",
+      "https://drive.google.com/file/d/15txL214rS6_R2rG1AbPA8OP3V0civdfO/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/323November2021-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Exodus",
+      "Boże reduktory stresu",
+      "Przywilej etyki pracy",
+      "„Ziemia jest płaska”",
+      "Żelazo ostrzy się żelazem",
+      "Wolny od skorupy",
+      "Kameleon czy bohater",
+      "Jabłka i postawy"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2021-11-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Exodus",
+      "title_clean": "Exodus",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "Izrael",
+        "Stary Testament",
+        "grzech",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "rozważanie o Księdze Wyjścia"
+      ]
+    },
+    {
+      "id": "2021-11-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Konferencja Jerozolimska",
+      "title_clean": "Konferencja Jerozolimska",
+      "page": 5,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "jedność",
+        "wczesny Kościół",
+        "Kościół",
+        "prawo Boże",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "przedruk z Family Life, listopad 2019 (Pathway Publishers)",
+        "sobór jerozolimski, Dz 15"
+      ]
+    },
+    {
+      "id": "2021-11-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Boże reduktory stresu",
+      "title_clean": "Boże reduktory stresu",
+      "page": 6,
+      "authors": [
+        "Wilfred Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwienie",
+        "zaufanie",
+        "pokój",
+        "wiara",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2021-11-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Obfita łaska",
+      "title_clean": "Obfita łaska",
+      "page": 7,
+      "authors": [
+        "Herbert Torkelson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "łaska",
+        "zbawienie",
+        "świętość",
+        "posłuszeństwo",
+        "powtórne przyjście Chrystusa"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, marzec 2020",
+        "cytaty z pieśni „Cudowna łaska” Johna Newtona"
+      ]
+    },
+    {
+      "id": "2021-11-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Kiedy mocarze upadają",
+      "title_clean": "Kiedy mocarze upadają",
+      "page": 9,
+      "authors": [
+        "Marvin Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pycha",
+        "przywództwo",
+        "odstępstwo",
+        "Saul",
+        "czujność"
+      ],
+      "notes": [
+        "Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2021-11-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "„Jak chcecie, aby ludzie wam czynili, tak i wy im czyńcie”",
+      "title_clean": "„Jak chcecie, aby ludzie wam czynili, tak i wy im czyńcie”",
+      "page": 11,
+      "authors": [
+        "Demetrio Mendez"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "wychowanie dzieci",
+        "egoizm",
+        "służba",
+        "rodzina"
+      ],
+      "notes": [
+        "złota reguła, Mt 7,12"
+      ]
+    },
+    {
+      "id": "2021-11-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Dawid",
+      "title_clean": "Dawid",
+      "page": 11,
+      "authors": [
+        "Nathan Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Dawid",
+        "odpowiedzialność",
+        "wytrwałość",
+        "młodość",
+        "praca"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2021-11-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Przywilej etyki pracy",
+      "title_clean": "Przywilej etyki pracy",
+      "page": 12,
+      "authors": [
+        "Melvin Detweiler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "wychowanie dzieci",
+        "lenistwo",
+        "odpowiedzialność",
+        "czas"
+      ],
+      "notes": [
+        "Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2021-11-09",
+      "order": 9,
+      "category": "Dla rodziców",
+      "title": "Nauczanie dzieci cnót charakteru",
+      "title_clean": "Nauczanie dzieci cnót charakteru",
+      "page": 14,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Małżeństwo, rodzina i chrześcijański dom",
+        "original_title": "Marriage, Family and the Christian Home",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "Część pierwsza"
+      },
+      "tags": [
+        "wychowanie dzieci",
+        "charakter",
+        "posłuszeństwo",
+        "karcenie",
+        "modlitwa"
+      ],
+      "notes": [
+        "Brethren Revival Fellowship"
+      ]
+    },
+    {
+      "id": "2021-11-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Osłabienie papiestwa i wzrost poziomu edukacji (część trzecia)",
+      "title_clean": "Osłabienie papiestwa i wzrost poziomu edukacji",
+      "page": 16,
+      "authors": [
+        "Matthew Crawford"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Początki reformacji protestanckiej",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "reformacja",
+        "papiestwo",
+        "renesans",
+        "humanizm",
+        "edukacja",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "część trzecia cyklu „Początki reformacji protestanckiej”",
+        "przedruk z The Christian School Builder, styczeń 2019 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2021-11-11",
+      "order": 11,
+      "category": "Część historyczna",
+      "title": "Dzieci męczennika",
+      "title_clean": "Dzieci męczennika",
+      "page": 17,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "anabaptyści",
+        "wychowanie dzieci",
+        "prześladowanie",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 21",
+        "zaczerpnięto z książki Great Figures in History (Lamp and Light Publishers)",
+        "listy męczenników do dzieci"
+      ]
+    },
+    {
+      "id": "2021-11-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "„Ziemia jest płaska”",
+      "title_clean": "„Ziemia jest płaska”",
+      "page": 18,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "teoria płaskiej Ziemi",
+        "astronomia",
+        "nauka",
+        "stworzenie",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Nature Friend Magazine, lipiec 2018"
+      ]
+    },
+    {
+      "id": "2021-11-13",
+      "order": 13,
+      "category": "Część praktyczna",
+      "title": "Uważaj na cukier! (część pierwsza)",
+      "title_clean": "Uważaj na cukier!",
+      "page": 20,
+      "authors": [
+        "Lester H. Weaver"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Uważaj na cukier!",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "zdrowie",
+        "żywność",
+        "ciało człowieka",
+        "choroba"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, sierpień 2019"
+      ]
+    },
+    {
+      "id": "2021-11-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Żelazo ostrzy się żelazem",
+      "title_clean": "Żelazo ostrzy się żelazem",
+      "page": 22,
+      "authors": [
+        "Eldon Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyjaźń",
+        "wpływ",
+        "relacje",
+        "społeczność",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2019",
+        "Prz 27,17"
+      ]
+    },
+    {
+      "id": "2021-11-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Wolny od skorupy",
+      "title_clean": "Wolny od skorupy",
+      "page": 23,
+      "authors": [
+        "H. M."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "zgorzknienie",
+        "przyjaźń",
+        "wolność"
+      ],
+      "notes": [
+        "przedruk z Young Companion, wrzesień/październik 2019 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2021-11-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Kameleon czy bohater",
+      "title_clean": "Kameleon czy bohater",
+      "page": 24,
+      "authors": [
+        "Daniel Wine"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odwaga",
+        "wpływ",
+        "wierność",
+        "świadectwo",
+        "postać biblijna"
+      ],
+      "notes": [
+        "studium biblijne z pytaniami",
+        "przedruk z The Christian School Builder, styczeń 2019"
+      ]
+    },
+    {
+      "id": "2021-11-17",
+      "order": 17,
+      "category": "Dla młodzieży",
+      "title": "Wielobarwny płaszcz",
+      "title_clean": "Wielobarwny płaszcz",
+      "page": 25,
+      "authors": [
+        "Theresa Alexander"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie",
+        "kolor"
+      ],
+      "notes": [
+        "o kameleonie; autorka 9 lat, Zomba, Malawi",
+        "przedruk z Nature Friend Magazine, maj 2019"
+      ]
+    },
+    {
+      "id": "2021-11-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Marcin i kury",
+      "title_clean": "Marcin i kury",
+      "page": 26,
+      "authors": [
+        "Ida Marie Horst"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "praca",
+        "zwierzęta",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2019"
+      ]
+    },
+    {
+      "id": "2021-11-19",
+      "order": 19,
+      "category": "Kącik dla dzieci",
+      "title": "Jabłka i postawy",
+      "title_clean": "Jabłka i postawy",
+      "page": 28,
+      "authors": [
+        "Katrina Weaver"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "narzekanie",
+        "wybór",
+        "dziadkowie",
+        "pogoda"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, październik 2019"
+      ]
+    },
+    {
+      "id": "2021-11-20",
+      "order": 20,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część piętnasta)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 30,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 15,
+        "chapter": 28,
+        "part_label": "część piętnasta"
+      },
+      "tags": [
+        "przebaczenie",
+        "nawrócenie",
+        "gniew",
+        "ojcostwo",
+        "kradzież"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "rozdział dwudziesty ósmy",
+        "Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2021-11-21",
+      "order": 21,
+      "category": "Poezja",
+      "title": "O, lata! Gdzie tak mkniecie?",
+      "title_clean": "O, lata! Gdzie tak mkniecie?",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "czas",
+        "wieczność",
+        "mądrość",
+        "Pismo Święte"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2021-11-22",
+      "order": 22,
+      "category": "Ostatnia strona",
+      "title": "Tuż za drzwiami",
+      "title_clean": "Tuż za drzwiami",
+      "page": 36,
+      "authors": [
+        "G. Baumgartel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "Jezus Chrystus",
+        "odpoczynek",
+        "zima"
+      ],
+      "notes": [
+        "zaczerpnięto z Dew from Heaven",
+        "akcja: Fort Babine i Hazelton, Kanada; J 10,9"
+      ]
+    }
+  ],
+  "warnings": [
+    "2021-11-02: brak podpisu autora",
+    "2021-11-21: brak podpisu autora wiersza",
+    "2021-11-09: spis nie podaje części; nagłówek artykułu „Część pierwsza” – zapisano jako cykl artykułów, część 1",
+    "2021-11-10: tytuł serii „Początki reformacji protestanckiej” wzięty z nagłówka („Część trzecia cyklu…”); wcześniejsze części poza dostępnymi plikami – połączyć w koordynacji",
+    "2021-11-17: relacja dziecka o prawdziwym zdarzeniu z dialogami; forma article – sprawdzić, czy nie story",
+    "ziarnoprawdy.pl: link do 323November2021.pdf ma atrybut title „313January2021”, niezgodny z nazwą pliku"
+  ]
+}

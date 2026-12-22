@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 287,
+    "year": 2018,
+    "month": 11,
+    "pages": 36,
+    "source_file": "287November2018.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1297MioOBdPA6zuUmRcckOCMd7zvs0mc_/view"
+    ],
+    "cover_highlights": [
+      "Poprzestawajmy na tym, co mamy",
+      "Wezwanie do wdzięczności",
+      "Szyderstwo u dzieci",
+      "Grzech kontroli",
+      "Służba oliwienia",
+      "Powoli czy szybko?"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2018-11-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Poprzestawajmy na tym, co mamy",
+      "title_clean": "Poprzestawajmy na tym, co mamy",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "wdzięczność",
+        "narzekanie",
+        "bunt"
+      ],
+      "notes": [
+        "nawiązanie do Święta Dziękczynienia i przypowieści o synu marnotrawnym"
+      ]
+    },
+    {
+      "id": "2018-11-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Wezwanie do wdzięczności",
+      "title_clean": "Wezwanie do wdzięczności",
+      "page": 5,
+      "authors": [
+        "Marvin Wise"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "zadowolenie",
+        "narzekanie",
+        "uwielbienie"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, sierpień 2016"
+      ]
+    },
+    {
+      "id": "2018-11-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "„Nie w mojej to mocy”",
+      "title_clean": "Nie w mojej to mocy",
+      "page": 7,
+      "authors": [
+        "Galen Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokora",
+        "zwycięstwo",
+        "samodyscyplina",
+        "cierpliwość",
+        "szafarstwo",
+        "Józef"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, sierpień 2016",
+        "dziewięć dziedzin życia chrześcijańskiego"
+      ]
+    },
+    {
+      "id": "2018-11-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Wielki dług: odpuszczono nam – i co dalej?",
+      "title_clean": "Wielki dług: odpuszczono nam – i co dalej?",
+      "page": 10,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "dług",
+        "przypowieść",
+        "miłosierdzie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, styczeń 2017",
+        "przypowieść o niemiłosiernym słudze (Mt 18)"
+      ]
+    },
+    {
+      "id": "2018-11-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Budowanie życia",
+      "title_clean": "Budowanie życia",
+      "page": 12,
+      "authors": [
+        "Stopford A. Brooke"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dom",
+        "rodzina",
+        "zachęta",
+        "myśli"
+      ],
+      "notes": [
+        "krótki tekst",
+        "przedruk z Quests and Conquests"
+      ]
+    },
+    {
+      "id": "2018-11-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Dom: kształtowanie właściwych nawyków pracy",
+      "title_clean": "Dom: kształtowanie właściwych nawyków pracy",
+      "title_variants": [
+        "Dom... kształtowanie właściwych nawyków pracy"
+      ],
+      "page": 13,
+      "authors": [
+        "Jacob Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "wychowanie dzieci",
+        "odpowiedzialność",
+        "Dawid",
+        "porządek"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 36 nr 4"
+      ]
+    },
+    {
+      "id": "2018-11-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Kto dowodzi?",
+      "title_clean": "Kto dowodzi?",
+      "page": 15,
+      "authors": [
+        "Lynn A. Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "wychowanie dzieci",
+        "przywództwo",
+        "ojcostwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, maj 2016"
+      ]
+    },
+    {
+      "id": "2018-11-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Szyderstwo u dzieci",
+      "title_clean": "Szyderstwo u dzieci",
+      "page": 16,
+      "authors": [
+        "Donald Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dokuczanie",
+        "wychowanie dzieci",
+        "szacunek",
+        "karcenie",
+        "Elizeusz"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, kwiecień 2016"
+      ]
+    },
+    {
+      "id": "2018-11-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wprowadzenie do pism Ojców Apostolskich (część czwarta)",
+      "title_clean": "Wprowadzenie do pism Ojców Apostolskich",
+      "page": 17,
+      "authors": [
+        "M. R. McGrath"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wprowadzenie do pism Ojców Apostolskich",
+        "original_title": "An Introduction to the Apostolic Fathers",
+        "kind": "book",
+        "part": 4,
+        "chapter": null,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "Ignacy z Antiochii",
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Ojcowie Apostolscy",
+        "męczeństwo",
+        "fałszywa nauka",
+        "jedność"
+      ],
+      "notes": [
+        "podtytuł: Pisarze wczesnochrześcijańscy: 60-150 r. n.e.",
+        "o Ignacym z Antiochii i jego listach; doketyzm",
+        "z książki An Introduction to the Apostolic Fathers, © Abana Books"
+      ]
+    },
+    {
+      "id": "2018-11-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Grzech kontroli",
+      "title_clean": "Grzech kontroli",
+      "page": 20,
+      "authors": [
+        "Luke Bennetch"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "władza",
+        "uległość",
+        "pokora",
+        "pycha",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z The Pilgrim Witness"
+      ]
+    },
+    {
+      "id": "2018-11-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Służba oliwienia",
+      "title_clean": "Służba oliwienia",
+      "page": 23,
+      "authors": [
+        "Julie Zook"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "macierzyństwo",
+        "szkoła",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, maj 2016"
+      ]
+    },
+    {
+      "id": "2018-11-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Powoli czy szybko?",
+      "title_clean": "Powoli czy szybko?",
+      "page": 24,
+      "authors": [
+        "Rose Messaros"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "cierpliwość",
+        "osądzanie",
+        "praca",
+        "krytyka"
+      ],
+      "notes": [
+        "przedruk z Partners, październik 2016"
+      ]
+    },
+    {
+      "id": "2018-11-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Rada dla Edka",
+      "title_clean": "Rada dla Edka",
+      "page": 26,
+      "authors": [
+        "Dorcas"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "mądrość",
+        "słuchanie",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, listopad 2015"
+      ]
+    },
+    {
+      "id": "2018-11-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Jak torba na zakupy",
+      "title_clean": "Jak torba na zakupy",
+      "page": 28,
+      "authors": [
+        "S. D."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "zmartwienie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, lipiec 2016"
+      ]
+    },
+    {
+      "id": "2018-11-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Schronienie dla Betteken (część szósta)",
+      "title_clean": "Schronienie dla Betteken",
+      "page": 30,
+      "authors": [
+        "Diane Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Schronienie dla Betteken",
+        "original_title": "Betteken's Refuge",
+        "kind": "book",
+        "part": 6,
+        "chapter": 13,
+        "part_label": "część szósta"
+      },
+      "tags": [
+        "anabaptyści",
+        "prześladowanie",
+        "Mayeken Wens",
+        "więzienie",
+        "męczeństwo",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "rozdział 13: Dziecko Janneken",
+        "Seria: pierwsi anabaptyści; Historia Mayeken Wens widziana oczami jej córki",
+        "ciąg dalszy nastąpi",
+        "Fragment książki Betteken's Refuge ©2015 TGS International"
+      ]
+    },
+    {
+      "id": "2018-11-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Z głębokości wołałem do Ciebie, Panie",
+      "title_clean": "Z głębokości wołałem do Ciebie, Panie",
+      "page": 35,
+      "authors": [
+        "Mikołaj Sęp Szarzyński"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "miłosierdzie",
+        "grzech",
+        "modlitwa"
+      ],
+      "notes": [
+        "parafraza Psalmu 130"
+      ]
+    },
+    {
+      "id": "2018-11-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Cuda Jezusa",
+      "title_clean": "Cuda Jezusa",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "cud",
+        "zmartwychwstanie",
+        "prawda"
+      ],
+      "notes": [
+        "przedruk z A Commentary on the Whole Bible"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak numeru na ziarnoprawdy.pl (Archiwum PDF nie ma 287November2018 w 2018) – urls zawiera tylko link do Drive, brak thumbnail_url",
+    "2018-11-17: brak podpisu autora (przedruk z A Commentary on the Whole Bible), authors=[]",
+    "2018-11-05: autor z podpisu na końcu tekstu (Stopford A. Brooke); krótki tekst bez podpisu przy tytule",
+    "2018-11-09: niepewna forma – tekst z książki An Introduction to the Apostolic Fathers bez noty „Fragment książki”; form=article, series.kind=book (jak w 2018-08-07)",
+    "2018-11-09: części druga i trzecia nie występują jeszcze w data/issues/",
+    "2018-11-15: części czwarta i piąta nie występują jeszcze w data/issues/; w druku original_title „Betteken’s Refuge” (apostrof typograficzny), zapisano „Betteken's Refuge” jak w 2018-06-18"
+  ]
+}

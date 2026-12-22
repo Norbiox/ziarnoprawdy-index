@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 291,
+    "year": 2019,
+    "month": 3,
+    "pages": 36,
+    "source_file": "291March2019.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/291March2019.pdf",
+      "https://drive.google.com/file/d/1gkXGteAJoKgtoPsbu6yTFJd8ClUi_Tf2/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/291March2019-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Wybór właściwej drogi",
+      "Komentarz do Księgi Jonasza",
+      "Chrześcijańskie piękno dawania",
+      "Czy życie jest sprawiedliwe?",
+      "Pan mieczonos"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2019-03-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Wybór właściwej drogi",
+      "title_clean": "Wybór właściwej drogi",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wybór",
+        "zbawienie",
+        "Jezus Chrystus",
+        "uczniostwo",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "o ciasnej bramie i wąskiej drodze (Mt 7,13-14)"
+      ]
+    },
+    {
+      "id": "2019-03-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Komentarz do Księgi Jonasza",
+      "title_clean": "Komentarz do Księgi Jonasza",
+      "page": 5,
+      "authors": [
+        "David L. Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jonasz",
+        "posłuszeństwo",
+        "miłosierdzie",
+        "prorok",
+        "Stary Testament"
+      ],
+      "notes": [
+        "cztery lekcje (części 1–4) w jednym tekście, z pytaniami do dyskusji",
+        "przedruk z Sword and Trumpet, maj 2017"
+      ]
+    },
+    {
+      "id": "2019-03-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Analiza kalwinizmu",
+      "title_clean": "Analiza kalwinizmu",
+      "page": 9,
+      "authors": [
+        "Paul Shirk"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kalwinizm",
+        "zbawienie",
+        "łaska",
+        "fałszywa nauka",
+        "odstępstwo"
+      ],
+      "notes": [
+        "omawia pięć punktów kalwinizmu (TULIP)",
+        "przedruk z Bible Helps"
+      ]
+    },
+    {
+      "id": "2019-03-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Co mogą wiedzieć dwulatki?",
+      "title_clean": "Co mogą wiedzieć dwulatki?",
+      "page": 13,
+      "authors": [
+        "Stanley Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "dzieciństwo",
+        "posłuszeństwo rodzicom",
+        "karcenie",
+        "uwielbienie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2010"
+      ]
+    },
+    {
+      "id": "2019-03-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Żona Noego – wpływowa wierność",
+      "title_clean": "Żona Noego – wpływowa wierność",
+      "page": 14,
+      "authors": [
+        "Ezra Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rola żony",
+        "małżeństwo",
+        "uległość",
+        "wpływ",
+        "wierność"
+      ],
+      "notes": [
+        "o żonie Noego (Rdz 6–8)",
+        "przedruk z Home Horizons, maj 2017"
+      ]
+    },
+    {
+      "id": "2019-03-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Kapłaństwo ojców",
+      "title_clean": "Kapłaństwo ojców",
+      "page": 15,
+      "authors": [
+        "Donald Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "wychowanie dzieci",
+        "świętość",
+        "modlitwa",
+        "przywództwo"
+      ],
+      "notes": [
+        "z kazania Donalda Yodera",
+        "przedruk z The Timely Truth, kwiecień 2017"
+      ]
+    },
+    {
+      "id": "2019-03-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "List Barnaby (część pierwsza)",
+      "title_clean": "List Barnaby",
+      "page": 17,
+      "authors": [
+        "M. R. McGrath"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wprowadzenie do pism Ojców Apostolskich",
+        "original_title": "An Introduction to the Apostolic Fathers",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "Ojcowie Apostolscy",
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Barnaba"
+      ],
+      "notes": [
+        "o autorstwie i dacie Listu Barnaby",
+        "z książki An Introduction to the Apostolic Fathers, © Abana Books",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2019-03-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Gdy woda zamarza",
+      "title_clean": "Gdy woda zamarza",
+      "page": 19,
+      "authors": [
+        "Lester E. Showalter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nauka",
+        "przyroda",
+        "stworzenie",
+        "pogoda"
+      ],
+      "notes": [
+        "doświadczenie z pomiarem rozszerzalności lodu",
+        "przedruk z Nature Friend Magazine, luty 2016"
+      ]
+    },
+    {
+      "id": "2019-03-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Uprawa truskawek może być prosta",
+      "title_clean": "Uprawa truskawek może być prosta",
+      "page": 20,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, kwiecień 2016"
+      ]
+    },
+    {
+      "id": "2019-03-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Chrześcijańskie piękno dawania",
+      "title_clean": "Chrześcijańskie piękno dawania",
+      "page": 21,
+      "authors": [
+        "John H. Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "szafarstwo",
+        "pieniądze",
+        "wiara",
+        "radość"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2019-03-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Duchowa percepcja",
+      "title_clean": "Duchowa percepcja",
+      "page": 22,
+      "authors": [
+        "Lester E. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prowadzenie Boże",
+        "rozeznanie",
+        "młodość",
+        "Boża opatrzność",
+        "mądrość"
+      ],
+      "notes": [
+        "o szukaniu woli Bożej; runo Gedeona",
+        "przedruk z Home Horizons, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2019-03-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Czy życie jest sprawiedliwe?",
+      "title_clean": "Czy życie jest sprawiedliwe?",
+      "page": 23,
+      "authors": [
+        "Danaye Gingrich"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "posłuszeństwo rodzicom",
+        "narzekanie",
+        "adopcja",
+        "przemoc"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 28",
+        "przedruk z Partners, marzec 2017"
+      ]
+    },
+    {
+      "id": "2019-03-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Pan Mieczonos",
+      "title_clean": "Pan Mieczonos",
+      "page": 25,
+      "authors": [
+        "Al Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda",
+        "uwielbienie"
+      ],
+      "notes": [
+        "o marlinach, miecznikach i żaglicach",
+        "przedruk ze Story Mates, październik 2017"
+      ]
+    },
+    {
+      "id": "2019-03-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Nie tylko czasem",
+      "title_clean": "Nie tylko czasem",
+      "page": 26,
+      "authors": [
+        "S. D."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "wdzięczność",
+        "narzekanie",
+        "choroba",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2019-03-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Listy",
+      "title_clean": "Listy",
+      "page": 27,
+      "authors": [
+        "Karen de la Rosa"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Boża opatrzność",
+        "choroba",
+        "rodzina",
+        "wiara"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, luty 2017"
+      ]
+    },
+    {
+      "id": "2019-03-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Wiatr wśród palm (część trzecia)",
+      "title_clean": "Wiatr wśród palm",
+      "page": 29,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wiatr pośród palm",
+        "original_title": "Wind in the Cohunes",
+        "kind": "book",
+        "part": 3,
+        "chapter": 5,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "rodzina",
+        "szkoła",
+        "przeprowadzka",
+        "samotność",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "rozdziały 5–6; rozdział 5: Życie w wielkim mieście",
+        "z książki Wind in the Cohunes, © Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2019-03-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Przychodzą ze wszystkich stron",
+      "title_clean": "Przychodzą ze wszystkich stron",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "niebo",
+        "zbawienie",
+        "wieczność",
+        "radość",
+        "wolność"
+      ],
+      "notes": [
+        "podpis: Dobro publiczne"
+      ]
+    },
+    {
+      "id": "2019-03-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Szczęście w domu",
+      "title_clean": "Szczęście w domu",
+      "page": 36,
+      "authors": [
+        "John Lubbock",
+        "Sydney Smith",
+        "Hannah More"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dom",
+        "pokój",
+        "gniew",
+        "relacje",
+        "rodzina"
+      ],
+      "notes": [
+        "kilka krótkich tekstów różnych autorów, w tym wiersz Hannah More"
+      ]
+    }
+  ],
+  "warnings": [
+    "Spis treści ma literówkę w nazwie kategorii: „Artukuł wstępny” (2019-03-01) – zmapowano na „Słowo od redakcji” z category_label „Artykuł wstępny”",
+    "2019-03-02: tekst zawiera cztery lekcje (Część 1–4) w jednym artykule – series = null",
+    "2019-03-07: original_title „An Introduction to the Apostolic Fathers” to ta sama książka co seria „Wprowadzenie do pism Ojców Apostolskich” (2018-08…2018-12, części 1–5), ale numeracja zaczyna się od nowa pod tytułem „List Barnaby” (część pierwsza) – part 1 koliduje z 2018-08; do uzgodnienia przez koordynatora",
+    "2019-03-07: autor wydrukowany jako „M.R. McGrath”, w numerach z 2018 zapisany jako „M. R. McGrath”",
+    "2019-03-09: brak podpisu autora",
+    "2019-03-13: na okładce „Pan mieczonos” (małą literą), w spisie i nagłówku „Pan Mieczonos”",
+    "2019-03-16: poprzednie części serii „Wiatr wśród palm” (Wind in the Cohunes) prawdopodobnie w 2019-01 i 2019-02 – do połączenia przez koordynatora",
+    "2019-03-17: podpis „Dobro publiczne” (domena publiczna) – autor nieustalony, authors = []",
+    "2019-03-18: authors = autorzy cytatów (Sir John Lubbock, Sydney Smith, Hannah More)"
+  ]
+}

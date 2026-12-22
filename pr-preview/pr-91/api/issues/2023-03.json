@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 339,
+    "year": 2023,
+    "month": 3,
+    "pages": 36,
+    "source_file": "339March2023.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2023/01/339March2023.pdf",
+      "https://drive.google.com/file/d/1FDxxoQ1UDA24VKhQIZaB2ahwxk2jsvuu/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2023/01/339March2023-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Pusty grób",
+      "W cieniu Boga",
+      "Skuteczna łaska",
+      "Bóg i Google",
+      "Co mówi Biblia o skarbach serca?",
+      "Modlitwa o śrubkę"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2023-03-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Pusty grób",
+      "title_clean": "Pusty grób",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwychwstanie",
+        "Wielkanoc",
+        "Jezus Chrystus",
+        "zwycięstwo",
+        "śmierć"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-03-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "W cieniu Boga",
+      "title_clean": "W cieniu Boga",
+      "page": 5,
+      "authors": [
+        "Arvin Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Besalel",
+        "posłuszeństwo",
+        "talenty",
+        "służba",
+        "jedność"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, wrzesień 2020",
+        "budowa przybytku, Besalel i Oholiab"
+      ]
+    },
+    {
+      "id": "2023-03-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wzajemne relacje w szkole (część B)",
+      "title_clean": "Wzajemne relacje w szkole",
+      "page": 7,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wzajemne relacje w szkole",
+        "original_title": null,
+        "kind": "book",
+        "part": "B",
+        "chapter": null,
+        "part_label": "część B"
+      },
+      "tags": [
+        "szkoła",
+        "relacje",
+        "wychowanie dzieci",
+        "plotka",
+        "lojalność",
+        "edukacja"
+      ],
+      "notes": [
+        "podtytuł: Wzajemne relacje rodziców i nauczycieli",
+        "fragment książki Relationships that Bless, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-03-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Skuteczna łaska",
+      "title_clean": "Skuteczna łaska",
+      "page": 9,
+      "authors": [
+        "James Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "łaska",
+        "posłuszeństwo",
+        "relatywizm",
+        "świętość",
+        "sąd"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 22",
+        "przedruk z The Timely Truth, wrzesień 2020"
+      ]
+    },
+    {
+      "id": "2023-03-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Powołanie do zawodu",
+      "title_clean": "Powołanie do zawodu",
+      "page": 11,
+      "authors": [
+        "Peter Kraybill"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "młodość",
+        "wychowanie dzieci",
+        "odpowiedzialność",
+        "wybór"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, luty 2021"
+      ]
+    },
+    {
+      "id": "2023-03-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Walka z letargiem w życiu chrześcijanina",
+      "title_clean": "Walka z letargiem w życiu chrześcijanina",
+      "page": 13,
+      "authors": [
+        "Leonard Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czujność",
+        "dojrzałość duchowa",
+        "materializm",
+        "wdzięczność",
+        "trzeźwość"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, październik 2020",
+        "duchowy letarg"
+      ]
+    },
+    {
+      "id": "2023-03-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Skutki fałszywych nauk w Kościele (Rozdział 7, część pierwsza)",
+      "title_clean": "Skutki fałszywych nauk w Kościele",
+      "page": 16,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 7,
+        "part_label": "Rozdział 7, część pierwsza"
+      },
+      "tags": [
+        "fałszywa nauka",
+        "wczesny Kościół",
+        "historia Kościoła",
+        "legalizm",
+        "gnostycyzm"
+      ],
+      "notes": [
+        "antynomizm, gnostycyzm, doketyzm",
+        "fragment książki Church History: Resurrection to Reformation, Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2023-03-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Bóg i Google (Rozdział 8)",
+      "title_clean": "Bóg i Google",
+      "page": 19,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": null,
+        "chapter": 8,
+        "part_label": "Rozdział 8"
+      },
+      "tags": [
+        "technologia",
+        "bałwochwalstwo",
+        "Bóg",
+        "samodyscyplina"
+      ],
+      "notes": [
+        "fragment książki Surviving the Tech Tsunami, ©2019 TGS International"
+      ]
+    },
+    {
+      "id": "2023-03-09",
+      "order": 9,
+      "category": "Dla młodzieży",
+      "title": "Jarzmo Joanny",
+      "title_clean": "Jarzmo Joanny",
+      "page": 23,
+      "authors": [
+        "D. K. R."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "praca",
+        "narzekanie",
+        "służba",
+        "zadowolenie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, luty 2021"
+      ]
+    },
+    {
+      "id": "2023-03-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Strach",
+      "title_clean": "Strach",
+      "page": 25,
+      "authors": [
+        "Ellis Kropf"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "wiara",
+        "Boża opatrzność",
+        "prześladowanie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, maj 2021"
+      ]
+    },
+    {
+      "id": "2023-03-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Co mówi Biblia o skarbach serca?",
+      "title_clean": "Co mówi Biblia o skarbach serca?",
+      "page": 27,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "serce",
+        "materializm",
+        "chciwość",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "zestawienie wersetów biblijnych",
+        "przedruk ze Star of Hope, maj 2020"
+      ]
+    },
+    {
+      "id": "2023-03-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Głupia fryzura",
+      "title_clean": "Głupia fryzura",
+      "page": 28,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "ciekawość",
+        "konsekwencja",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, czerwiec 2021"
+      ]
+    },
+    {
+      "id": "2023-03-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Szczekuś i kocięta",
+      "title_clean": "Szczekuś i kocięta",
+      "page": 29,
+      "authors": [
+        "L. Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "współczucie",
+        "posłuszeństwo",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk z Family Life, kwiecień 2021"
+      ]
+    },
+    {
+      "id": "2023-03-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Modlitwa o śrubkę",
+      "title_clean": "Modlitwa o śrubkę",
+      "page": 30,
+      "authors": [
+        "Jewell Zook"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "zaufanie",
+        "Boża opatrzność",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, kwiecień 2020"
+      ]
+    },
+    {
+      "id": "2023-03-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Pamięci Michaela (część trzecia)",
+      "title_clean": "Pamięci Michaela",
+      "page": 31,
+      "authors": [
+        "Wanda Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pamięci Michaela",
+        "original_title": "In Memory of Michael",
+        "kind": "book",
+        "part": 3,
+        "chapter": 3,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "śmierć",
+        "żałoba",
+        "rodzeństwo",
+        "rodzina",
+        "choroba"
+      ],
+      "notes": [
+        "fragment książki In Memory of Michael",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2023-03-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Obecność",
+      "title_clean": "Obecność",
+      "page": 35,
+      "authors": [
+        "Jones Very"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "radość",
+        "miłość",
+        "pokój"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-03-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Obfitość idzie za pługiem",
+      "title_clean": "Obfitość idzie za pługiem",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "serce",
+        "przebudzenie",
+        "rolnictwo"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "2023-03-11: brak podpisu autora",
+    "2023-03-12: brak podpisu autora",
+    "2023-03-03: tytuł serii „Wzajemne relacje w szkole” z banera; ta sama książka (Relationships that Bless, Isaac D. Martin) co serie „Relacje w Kościele” i „Relacje w rodzinie”, original_title pozostawiono null jak w tamtych seriach"
+  ]
+}

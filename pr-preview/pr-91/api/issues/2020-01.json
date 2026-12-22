@@ -1,0 +1,420 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 301,
+    "year": 2020,
+    "month": 1,
+    "pages": 36,
+    "source_file": "301January2020.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/301January2020.pdf",
+      "https://drive.google.com/file/d/1veiOmpvMXCPIigCStBEzNwPmzxLN00Y0/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/301January2020-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Biegnąc wytrwale do mety",
+      "Jeden Bóg",
+      "Ołtarz ofiarny",
+      "Wierność braterska",
+      "Daj to, co najlepsze"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2020-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Biegnąc wytrwale do mety",
+      "title_clean": "Biegnąc wytrwale do mety",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wytrwałość",
+        "Nowy Rok",
+        "wiara",
+        "Jezus Chrystus",
+        "samodyscyplina"
+      ],
+      "notes": [
+        "na podstawie Hbr 12,1-2; chmura świadków: Henoch, Noe"
+      ]
+    },
+    {
+      "id": "2020-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Nie trzeba kończyć szkoły biblijnej, żeby dobrze przemawiać",
+      "title_clean": "Nie trzeba kończyć szkoły biblijnej, żeby dobrze przemawiać",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "kazanie",
+        "Kościół",
+        "Duch Święty",
+        "edukacja",
+        "nabożeństwo"
+      ],
+      "notes": [
+        "zaczerpnięto z Plain Speaking © 2007 David W. Bercot (Scroll Publishing)",
+        "o przemawianiu publicznym bez wykształcenia teologicznego; pytania do dyskusji"
+      ]
+    },
+    {
+      "id": "2020-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Hiob – konsekwencja w uwielbieniu",
+      "title_clean": "Hiob – konsekwencja w uwielbieniu",
+      "page": 9,
+      "authors": [
+        "Anthony Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "Hiob",
+        "konsekwencja",
+        "cierpienie",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 37, nr 4 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2020-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Jeden Bóg",
+      "title_clean": "Jeden Bóg",
+      "page": 9,
+      "authors": [
+        "Robert McDowell"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Trójca",
+        "Bóg",
+        "jedność",
+        "Jezus Chrystus",
+        "Duch Święty"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 38, nr 2 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2020-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Ołtarz ofiarny",
+      "title_clean": "Ołtarz ofiarny",
+      "page": 11,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "poświęcenie",
+        "egoizm",
+        "rola męża",
+        "rola żony"
+      ],
+      "notes": [
+        "fragment książki „Potrójny sznur” (A Threefold Cord © 1996 Gospel Publishers)"
+      ]
+    },
+    {
+      "id": "2020-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Pielęgnowanie zaufania dzieci",
+      "title_clean": "Pielęgnowanie zaufania dzieci",
+      "page": 14,
+      "authors": [
+        "L. D. K."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zaufanie",
+        "wychowanie dzieci",
+        "ojcostwo",
+        "rodzina",
+        "wiara"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 22",
+        "Abraham i Izaak na górze Moria jako przykład zaufania"
+      ]
+    },
+    {
+      "id": "2020-01-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Wierność braterska (część piąta)",
+      "title_clean": "Wierność braterska",
+      "page": 15,
+      "authors": [
+        "Jakob Hutter"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wierność braterska",
+        "original_title": "Brotherly Faithfulness",
+        "kind": "book",
+        "part": 5,
+        "chapter": null,
+        "part_label": "część piąta"
+      },
+      "tags": [
+        "prześladowanie",
+        "huteryci",
+        "anabaptyści",
+        "wierność",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "podtytuł: Listy z czasów prześladowań",
+        "list VI z Tyrolu na Morawy, 1535",
+        "z książki Brotherly Faithfulness © 1979 Plough Publishing House"
+      ]
+    },
+    {
+      "id": "2020-01-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Odkryj swoją inspirację",
+      "title_clean": "Odkryj swoją inspirację",
+      "page": 19,
+      "authors": [
+        "Caleb E. Crider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "relacje",
+        "komunikacja",
+        "służba",
+        "wytrwałość"
+      ],
+      "notes": [
+        "relacje ze współpracownikami",
+        "zaczerpnięto z Getting Along at Work ©2016 Carlisle Press"
+      ]
+    },
+    {
+      "id": "2020-01-09",
+      "order": 9,
+      "category": "Dla młodzieży",
+      "title": "Przygotowania",
+      "title_clean": "Przygotowania",
+      "page": 23,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "młodość",
+        "egoizm",
+        "służba",
+        "rola żony"
+      ],
+      "notes": [
+        "przygotowanie do małżeństwa",
+        "fragment książki „Potrójny sznur” (A Threefold Cord © 1996 Gospel Publishers)"
+      ]
+    },
+    {
+      "id": "2020-01-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Czas jako dar",
+      "title_clean": "Czas jako dar",
+      "page": 26,
+      "authors": [
+        "Martha Kauffman Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "Nowy Rok",
+        "wieczność",
+        "cel życia"
+      ],
+      "notes": [
+        "przedruk z Partners, styczeń 2017"
+      ]
+    },
+    {
+      "id": "2020-01-11",
+      "order": 11,
+      "category": "Kącik dla dzieci",
+      "title": "Lekcja zadowolenia",
+      "title_clean": "Lekcja zadowolenia",
+      "page": 27,
+      "authors": [
+        "Laurie Ann Auker"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "szafarstwo",
+        "posłuszeństwo rodzicom",
+        "karcenie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2017"
+      ]
+    },
+    {
+      "id": "2020-01-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Daj to, co najlepsze",
+      "title_clean": "Daj to, co najlepsze",
+      "page": 28,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "misja",
+        "egoizm",
+        "poświęcenie"
+      ],
+      "notes": [
+        "paczka dla dzieci misjonarzy",
+        "ciąg dalszy na str. 34",
+        "przedruk ze Story Mates, luty 2018"
+      ]
+    },
+    {
+      "id": "2020-01-13",
+      "order": 13,
+      "category": "Fragment książki",
+      "title": "Z Panem na zawsze (część pierwsza)",
+      "title_clean": "Z Panem na zawsze",
+      "page": 29,
+      "authors": [
+        "Angela Zehr"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Z Panem na zawsze",
+        "original_title": "Forever with the Lord",
+        "kind": "book",
+        "part": 1,
+        "chapter": 1,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "anabaptyści",
+        "Michael Sattler",
+        "prześladowanie",
+        "reformacja",
+        "rodzina"
+      ],
+      "notes": [
+        "podtytuł: Historia Michaela Sattlera, który zmarł śmiercią męczeńską w 1527 roku",
+        "wstęp autorki; rozdziały 1–2 (Wizyta Margarethy)",
+        "fragment książki Forever with the Lord © 2015 TGS International"
+      ]
+    },
+    {
+      "id": "2020-01-14",
+      "order": 14,
+      "category": "Poezja",
+      "title": "Minął rok stary",
+      "title_clean": "Minął rok stary",
+      "page": 35,
+      "authors": [
+        "Wincenty Bryćko"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Nowy Rok",
+        "czas",
+        "Pismo Święte",
+        "wieczność",
+        "nadzieja"
+      ],
+      "notes": [
+        "datowany: styczeń 1980",
+        "ze zbioru Wiersze - moja wdzięczność Chrystusowi za Ewangelię"
+      ]
+    },
+    {
+      "id": "2020-01-15",
+      "order": 15,
+      "category": "Ostatnia strona",
+      "title": "Słuchaj",
+      "title_clean": "Słuchaj",
+      "page": 36,
+      "authors": [
+        "Henry Van Dyke"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "słuchanie",
+        "cierpienie",
+        "zaufanie",
+        "cierpliwość",
+        "Bóg"
+      ],
+      "notes": [
+        "na podstawie Ps 46,10-11",
+        "zaczerpnięto z God’s Grace in the Valley ©2016 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2020-01-02: seria niepewna – nota „Zaczerpnięto z Plain Speaking”, brak numeru części; prawdopodobnie pierwszy odcinek cyklu Davida Bercota o kazaniach (por. 2020-10 „Punktualne lądowanie (część dziesiąta)”), polski tytuł serii nieznany – przyjęto „Plain Speaking”",
+    "2020-01-05, 2020-01-09: seria „Potrójny sznur” – original_title „A Threefold Cord” z noty; w 2019-10 original_title = null, ujednolicić",
+    "2020-01-07: forma niepewna (list z książki Brotherly Faithfulness, bez noty „Fragment książki”); przyjęto article jak w 2019-12",
+    "2020-01-08: podpis „Caleb Crider”, w 2019-11 ten sam autor jako „Caleb E. Crider”",
+    "2020-01-15: podpis Henry Van Dyke, a nota źródła wskazuje książkę God’s Grace in the Valley (TGS International 2016); sprawdzić autorstwo"
+  ]
+}

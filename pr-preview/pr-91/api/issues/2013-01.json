@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 1,
+    "pages": 44,
+    "source_file": "2013_01.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1WRvrz_TZ3DUqmyes2U2MONPtplrQJ9Uc/view"
+    ],
+    "cover_highlights": [
+      "Szczęście, nieuchwytna cnota",
+      "Prawdziwa troska w potrzebie",
+      "Jak duża jest moja stodoła?",
+      "Gdy Bóg nie odpowiada",
+      "Bóg się zatroszczył"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Szczęście, nieuchwytna cnota",
+      "title_clean": "Szczęście, nieuchwytna cnota",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "radość",
+        "zadowolenie",
+        "wybór",
+        "Bóg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2013-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Natchnienie i autorytet Pisma Świętego",
+      "title_clean": "Natchnienie i autorytet Pisma Świętego",
+      "page": 5,
+      "authors": [
+        "Paul M. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "Duch Święty",
+        "prawda",
+        "fałszywa nauka"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, listopad 2010"
+      ]
+    },
+    {
+      "id": "2013-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Cierpliwe wytrwanie zamiast mentalności „instant”",
+      "title_clean": "Cierpliwe wytrwanie zamiast mentalności „instant”",
+      "page": 8,
+      "authors": [
+        "Paul S. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpliwość",
+        "wytrwałość",
+        "samodyscyplina",
+        "czas"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, maj 2011"
+      ]
+    },
+    {
+      "id": "2013-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Boże zaopatrzenie dla chrześcijańskiego zwycięstwa",
+      "title_clean": "Boże zaopatrzenie dla chrześcijańskiego zwycięstwa",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwycięstwo",
+        "pokusa",
+        "szatan",
+        "Pismo Święte",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 30, nr 2",
+        "zbroja Boża (Ef 6)"
+      ]
+    },
+    {
+      "id": "2013-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Miodowe lata",
+      "title_clean": "Miodowe lata",
+      "page": 13,
+      "authors": [
+        "Amy Engbretson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rola żony",
+        "małżeństwo",
+        "zaufanie",
+        "uległość"
+      ],
+      "notes": [
+        "przedruk z Keepers at Home, zima 2009"
+      ]
+    },
+    {
+      "id": "2013-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Prawdziwa troska w potrzebie",
+      "title_clean": "Prawdziwa troska w potrzebie",
+      "page": 14,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "współczucie",
+        "choroba",
+        "służba",
+        "społeczność",
+        "macierzyństwo"
+      ],
+      "notes": [
+        "przedruk z Family Life, listopad 2010"
+      ]
+    },
+    {
+      "id": "2013-01-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "„A mały chłopiec je poprowadzi”",
+      "title_clean": "„A mały chłopiec je poprowadzi”",
+      "page": 17,
+      "authors": [
+        "Anthony D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dzieciństwo",
+        "zaufanie",
+        "wiara",
+        "pokora",
+        "przebaczenie"
+      ],
+      "notes": [
+        "Iz 11,6",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Noszenie krzyża Chrystusowego",
+      "title_clean": "Noszenie krzyża Chrystusowego",
+      "page": 19,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Noszenie krzyża Chrystusowego",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "anabaptyści",
+        "uczniostwo",
+        "krzyż",
+        "męczeństwo",
+        "historia Kościoła",
+        "Menno Simons"
+      ],
+      "notes": [
+        "podtytuł: Anabaptystyczny pogląd na uczniostwo",
+        "przedruk z książki Cup & Cross (Kielich i krzyż)"
+      ]
+    },
+    {
+      "id": "2013-01-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Uprawa roślin w domu",
+      "title_clean": "Uprawa roślin w domu",
+      "page": 24,
+      "authors": [
+        "Omar Wenger",
+        "Barbara Wenger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "ogród",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Jak duża jest moja stodoła?",
+      "title_clean": "Jak duża jest moja stodoła?",
+      "page": 25,
+      "authors": [
+        "Marvin E. Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "szafarstwo",
+        "hojność",
+        "pycha",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-01-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Organizacja w naszym domu",
+      "title_clean": "Organizacja w naszym domu",
+      "page": 26,
+      "authors": [
+        "David Guatemala",
+        "Benita Guatemala"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "porządek",
+        "gospodarstwo domowe",
+        "dom",
+        "czas",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Gdy Bóg nie odpowiada",
+      "title_clean": "Gdy Bóg nie odpowiada",
+      "page": 28,
+      "authors": [
+        "Melvin Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "posłuszeństwo",
+        "egoizm",
+        "zaufanie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-01-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Wart, by Go miłować",
+      "title_clean": "Wart, by Go miłować",
+      "page": 29,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "miłość",
+        "miłosierdzie",
+        "uzdrowienie"
+      ],
+      "notes": [
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-01-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Wielbłąd – stworzenie Boże",
+      "title_clean": "Wielbłąd – stworzenie Boże",
+      "page": 30,
+      "authors": [
+        "Frank Sherwin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "ewolucja",
+        "przyroda"
+      ],
+      "notes": [
+        "Institute for Creation Research"
+      ]
+    },
+    {
+      "id": "2013-01-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Kłopot z owieczką",
+      "title_clean": "Kłopot z owieczką",
+      "page": 32,
+      "authors": [
+        "Janis Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "Stary Testament",
+        "zbawienie",
+        "bliźni"
+      ],
+      "notes": [
+        "przedruk z Story Mates, marzec 2011",
+        "baranek paschalny"
+      ]
+    },
+    {
+      "id": "2013-01-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Bóg się zatroszczył",
+      "title_clean": "Bóg się zatroszczył",
+      "page": 35,
+      "authors": [
+        "Marilyn Senterfitt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "Izrael",
+        "narzekanie",
+        "Stary Testament"
+      ],
+      "notes": [
+        "łamigłówka literowa",
+        "przedruk z Story Mates, kwiecień 2011"
+      ]
+    },
+    {
+      "id": "2013-01-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Męczennicy z katakumb – Historia ze starożytnego Rzymu",
+      "title_clean": "Męczennicy z katakumb",
+      "title_variants": [
+        "Męczennicy z katakumb: Historia ze starożytnego Rzymu"
+      ],
+      "page": 36,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Męczennicy z katakumb",
+        "original_title": "The Martyr of the Catacombs",
+        "kind": "book",
+        "part": 1,
+        "chapter": 1,
+        "part_label": null
+      },
+      "tags": [
+        "prześladowanie",
+        "męczeństwo",
+        "wczesny Kościół",
+        "wiara",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "przedsłowie i rozdział I: Koloseum",
+        "anonimowa powieść; przedsłowie podpisane Richard L. Roberts",
+        "ciąg dalszy nastąpi",
+        "© 1993 Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-01-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Pasterzu mój",
+      "title_clean": "Pasterzu mój",
+      "page": 43,
+      "authors": [
+        "Beti Glazer"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "uwielbienie",
+        "wdzięczność",
+        "zbawienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2013-01-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Nowy rok",
+      "title_clean": "Nowy rok",
+      "page": 44,
+      "authors": [
+        "J. H. Bliss"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Rok",
+        "czas",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "Pwt 33,25"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-01-04, 2013-01-06, 2013-01-13: brak podpisu autora",
+    "2013-01-11: podpis „—David i Benita Guatemala” – nazwisko „Guatemala” zapisano jak w druku, sprawdzić",
+    "2013-01-17: nagłówek „Przedsłowie” podpisany „—Joyce Good” (zapewne pozostałość po serii „Czy nie słyszysz?”), a przedsłowie jest podpisane „Richard L. Roberts” i mówi o anonimowej powieści; authors = []",
+    "2013-01-17: pierwszy odcinek serii „Męczennicy z katakumb” (przedsłowie + rozdział I), bez oznaczenia części w spisie i nagłówku; part = 1",
+    "2013-01-08: przedruk z książki Cup & Cross w kategorii „Część historyczna” bez oznaczenia części; seria „Noszenie krzyża Chrystusowego” (część 1), bo 2013-02-08 to część 2; konwencja z 2011: seria Cup & Cross nazwana tytułem rozdziału, original_title = null"
+  ]
+}

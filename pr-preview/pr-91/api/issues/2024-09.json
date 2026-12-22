@@ -1,0 +1,434 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 357,
+    "year": 2024,
+    "month": 9,
+    "pages": 36,
+    "source_file": "357September2024.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2024/09/357September2024.pdf",
+      "https://drive.google.com/file/d/1IMahbfAVP-sd7UdCjOwCpWtBLA128k00/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2024/09/357September2024-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Nie martw się",
+      "Absolutne wartości w relacjach",
+      "Potęga uległości",
+      "Opieka nad starzejącymi się rodzicami",
+      "Szansa Andrzeja",
+      "Pieniądze i skarbonka"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Nie martw się",
+      "title_clean": "Nie martw się",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zmartwienie",
+        "wiara",
+        "zaufanie",
+        "modlitwa",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "na s. 4 wyróżniony cytat Vivian Ahrendt o walce ze zmartwieniami"
+      ]
+    },
+    {
+      "id": "2024-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Utykający święci",
+      "title_clean": "Utykający święci",
+      "page": 5,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "łaska",
+        "pokora",
+        "zadowolenie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "Jakub i apostoł Paweł jako przykłady słabości używanych przez Boga",
+        "zaczerpnięto z The Christian Contender, czerwiec 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Absolutne wartości w relacjach",
+      "title_clean": "Absolutne wartości w relacjach",
+      "page": 6,
+      "authors": [
+        "Richard Ulrich"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "relacje",
+        "relatywizm",
+        "miłość",
+        "prawda",
+        "jedność"
+      ],
+      "notes": [
+        "konflikt i chowanie urazy",
+        "zaczerpnięto z The Christian Contender, kwiecień 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Porozumienie serc",
+      "title_clean": "Porozumienie serc",
+      "page": 8,
+      "authors": [
+        "Daniel Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "komunikacja",
+        "serce",
+        "rodzina",
+        "relacje",
+        "małżeństwo"
+      ],
+      "notes": [
+        "ciąg dalszy na s. 34",
+        "zaczerpnięto z The Christian Contender, styczeń 2023, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Opieka nad starzejącymi się rodzicami",
+      "title_clean": "Opieka nad starzejącymi się rodzicami",
+      "page": 10,
+      "authors": [
+        "Brent Slabaugh"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "rodzina",
+        "dziadkowie",
+        "służba",
+        "szacunek"
+      ],
+      "notes": [
+        "świadectwo opieki nad teściem w domu",
+        "zaczerpnięto z Midwest Mennonite Focus, styczeń 2022"
+      ]
+    },
+    {
+      "id": "2024-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Potęga uległości",
+      "title_clean": "Potęga uległości",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "uległość",
+        "małżeństwo",
+        "rola żony",
+        "rola męża",
+        "nakrycie głowy"
+      ],
+      "notes": [
+        "ciąg dalszy na s. 28",
+        "zaczerpnięto z Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2024-09-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Spór i rozczarowanie (rozdział 3, część pierwsza)",
+      "title_clean": "Spór i rozczarowanie",
+      "page": 15,
+      "authors": [
+        "Andrew V. Ste. Marie",
+        "Mike Atnip"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Marsz naprzód ze Słowem!",
+        "original_title": "March Forward with the Word",
+        "kind": "book",
+        "part": null,
+        "chapter": 3,
+        "part_label": "rozdział 3, część pierwsza"
+      },
+      "tags": [
+        "reformacja",
+        "anabaptyści",
+        "historia Kościoła",
+        "Konrad Grebel",
+        "Wieczerza Pańska"
+      ],
+      "notes": [
+        "druga dysputa zuryska, październik 1523",
+        "fragment książki March Forward with the Word: The Life of Conrad Grebel, Sermon on the Mount Publishing, 2016"
+      ]
+    },
+    {
+      "id": "2024-09-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Rozrywka − zmiana naszych poglądów i wartości (rozdział 15)",
+      "title_clean": "Rozrywka − zmiana naszych poglądów i wartości",
+      "page": 18,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": null,
+        "chapter": 15,
+        "part_label": "rozdział 15"
+      },
+      "tags": [
+        "film",
+        "technologia",
+        "telewizja",
+        "wpływ",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "propaganda filmowa w III Rzeszy",
+        "fragment książki Surviving the Tech Tsunami, TGS International, 2019"
+      ]
+    },
+    {
+      "id": "2024-09-09",
+      "order": 9,
+      "category": "Dla młodzieży",
+      "title": "Skracając dystans",
+      "title_clean": "Skracając dystans",
+      "page": 21,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pewność zbawienia",
+        "wiara",
+        "zwątpienie",
+        "łaska",
+        "przypowieść"
+      ],
+      "notes": [
+        "świadectwo w pierwszej osobie; przypowieść o synu marnotrawnym",
+        "zaczerpnięto z The Christian Example, sierpień 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-09-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Szansa Andrzeja",
+      "title_clean": "Szansa Andrzeja",
+      "page": 22,
+      "authors": [
+        "Annette H. Stallings"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "praca",
+        "posłuszeństwo rodzicom",
+        "samodyscyplina",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "zaczerpnięto z Partners, wrzesień 2021, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-09-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Jak według Biblii można uwolnić się do grzechu?",
+      "title_clean": "Jak według Biblii można uwolnić się od grzechu?",
+      "page": 24,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "pokuta",
+        "nawrócenie",
+        "wolność",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "zestawienie wersetów biblijnych z dodatkowymi refleksjami",
+        "zaczerpnięto ze Star of Hope, styczeń 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-09-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Opowieść Pauli",
+      "title_clean": "Opowieść Pauli",
+      "page": 25,
+      "authors": [
+        "Christi Orendorf"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzina zastępcza",
+        "samotność",
+        "emocje",
+        "akceptacja",
+        "miłość"
+      ],
+      "notes": [
+        "narracja sześcioletniej dziewczynki; Zacheusz",
+        "zaczerpnięto ze Story Mates, wrzesień 2022, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-09-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Pieniądze i skarbonka",
+      "title_clean": "Pieniądze i skarbonka",
+      "page": 27,
+      "authors": [
+        "Sarah Brubacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "zadowolenie",
+        "wybór",
+        "posłuszeństwo rodzicom",
+        "oszczędność"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, grudzień 2022, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-09-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Kropla miłosierdzia (część ósma)",
+      "title_clean": "Kropla miłosierdzia",
+      "page": 29,
+      "authors": [
+        "Becky McGurrin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Kropla miłosierdzia",
+        "original_title": "A Drop of Mercy",
+        "kind": "book",
+        "part": 8,
+        "chapter": 11,
+        "part_label": "część ósma"
+      },
+      "tags": [
+        "przebaczenie",
+        "bezbronność",
+        "wojna",
+        "przysięga",
+        "prześladowanie"
+      ],
+      "notes": [
+        "akcja: Pensylwania, wojna o niepodległość USA; od s. 31 część trzecia książki: Germantown — lato 1778",
+        "fragment książki A Drop of Mercy, Christian Light Publications, 2017"
+      ]
+    },
+    {
+      "id": "2024-09-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Olej wdowy",
+      "title_clean": "Olej wdowy",
+      "page": 35,
+      "authors": [
+        "Richard Chenevix Trench"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "hojność",
+        "miłość",
+        "błogosławieństwo",
+        "służba"
+      ],
+      "notes": [
+        "2 Królewska 4,1-7",
+        "domena publiczna"
+      ]
+    },
+    {
+      "id": "2024-09-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "Kłamstwo",
+      "title_clean": "Kłamstwo",
+      "page": 36,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kłamstwo",
+        "uczciwość",
+        "prawda",
+        "grzech",
+        "konsekwencja"
+      ],
+      "notes": [
+        "tekst przewodni: Księga Przysłów 26,21-28"
+      ]
+    }
+  ],
+  "warnings": [
+    "2024-09-06: brak podpisu autora; przedruk z książki Biblical Family Living (TGS International, 2020); part = null, bo ani spis, ani nagłówek nie podają numeru części",
+    "2024-09-07: seria ma w rejestrze dwie pisownie tytułu („Marsz naprzód ze Słowem!” w 2024-06, „March Forward with the Word” w 2024-07/08); użyto „March Forward with the Word”",
+    "2024-09-09: brak podpisu autora (świadectwo w pierwszej osobie)",
+    "2024-09-11: brak podpisu autora; literówka w spisie i nagłówku „uwolnić się do grzechu” poprawiona w title_clean",
+    "2024-09-14: nagłówek „Rozdział 11” występuje dwa razy (s. 29 i s. 31, na s. 31 po „Część trzecia: Germantown — lato 1778”); chapter = 11"
+  ]
+}

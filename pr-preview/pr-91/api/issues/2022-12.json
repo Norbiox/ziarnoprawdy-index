@@ -1,0 +1,545 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 336,
+    "year": 2022,
+    "month": 12,
+    "pages": 36,
+    "source_file": "336December2022.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/11/336December2022.pdf",
+      "https://drive.google.com/file/d/1GFng4G8IW2ilXhzgCAH0yd0A7Al84HLG/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/11/336December2022-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Świętowanie narodzin Jezusa",
+      "Przesłanie na to Boże Narodzenie",
+      "Boża Opatrzność",
+      "Dbanie o książki",
+      "Granice wolności",
+      "Brakujące pieniądze"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2022-12-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Świętowanie narodzin Jezusa",
+      "title_clean": "Świętowanie narodzin Jezusa",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "pokuta",
+        "poświęcenie",
+        "zbawienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-12-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Relacje w Kościele (część F i G)",
+      "title_clean": "Relacje w Kościele",
+      "page": 5,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Relacje w Kościele",
+        "original_title": null,
+        "kind": "book",
+        "part": "F",
+        "chapter": null,
+        "part_label": "część F i G"
+      },
+      "tags": [
+        "relacje",
+        "czystość",
+        "szacunek",
+        "starość",
+        "pokusa",
+        "Kościół"
+      ],
+      "notes": [
+        "części F (Stosunek braci do sióstr) i G (Wzajemne relacje młodszych i starszych)",
+        "fragment książki Relationships that Bless, Rod and Staff Publishers",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-12-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Zbawiciel",
+      "title_clean": "Zbawiciel",
+      "page": 8,
+      "authors": [
+        "Stephen E. Byler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "Boże Narodzenie",
+        "zmartwychwstanie",
+        "powtórne przyjście Chrystusa",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "zestawienie wersetów biblijnych o Jezusie",
+        "przedruk z Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2022-12-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Przesłanie na to Boże Narodzenie",
+      "title_clean": "Przesłanie na to Boże Narodzenie",
+      "page": 9,
+      "authors": [
+        "Edwin Raymond Anderson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "zbawienie",
+        "nawrócenie",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 28",
+        "przedruk z Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2022-12-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Relacje w rodzinie (część F)",
+      "title_clean": "Relacje w rodzinie",
+      "page": 10,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Relacje w rodzinie",
+        "original_title": null,
+        "kind": "book",
+        "part": "F",
+        "chapter": null,
+        "part_label": "część F"
+      },
+      "tags": [
+        "dziadkowie",
+        "rodzina",
+        "starość",
+        "pokora",
+        "dziedzictwo"
+      ],
+      "notes": [
+        "podtytuł: Stosunek dziadków do dzieci i wnuków",
+        "fragment książki Relationships that Bless, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2022-12-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Niedźwiedzica i jej młode",
+      "title_clean": "Niedźwiedzica i jej młode",
+      "page": 12,
+      "authors": [
+        "Andrew Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "karcenie",
+        "zwierzęta",
+        "macierzyństwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, luty 2021"
+      ]
+    },
+    {
+      "id": "2022-12-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Rodzice motywowani bojaźnią",
+      "title_clean": "Rodzice motywowani bojaźnią",
+      "page": 13,
+      "authors": [
+        "Laurence Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bojaźń Boża",
+        "wychowanie dzieci",
+        "strach",
+        "rodzina",
+        "wiara"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2020"
+      ]
+    },
+    {
+      "id": "2022-12-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Boża Opatrzność",
+      "title_clean": "Boża Opatrzność",
+      "page": 14,
+      "authors": [
+        "Rosalie W."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "modlitwa",
+        "zaufanie",
+        "pieniądze",
+        "małżeństwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 20",
+        "przedruk z The Christian Example, maj 2020"
+      ]
+    },
+    {
+      "id": "2022-12-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Męczennicy, apologeci i Ojcowie (rozdział 6, część pierwsza)",
+      "title_clean": "Męczennicy, apologeci i Ojcowie",
+      "page": 15,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 6,
+        "part_label": "rozdział 6, część pierwsza"
+      },
+      "tags": [
+        "męczeństwo",
+        "wczesny Kościół",
+        "prześladowanie",
+        "Ojcowie Apostolscy",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "lata 100–250: Ignacy, Polikarp, Blandyna, apologeci (Tertulian, Orygenes)",
+        "fragment książki Church History: Resurrection to Reformation, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2022-12-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Żarłoczne wilki",
+      "title_clean": "Żarłoczne wilki",
+      "page": 18,
+      "authors": [
+        "Andrew Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "fałszywa nauka",
+        "przywództwo",
+        "zwierzęta",
+        "czujność",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2020"
+      ]
+    },
+    {
+      "id": "2022-12-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Dbanie o książki",
+      "title_clean": "Dbanie o książki",
+      "page": 19,
+      "authors": [
+        "Mark Rosenberry",
+        "Naomi Rosenberry"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "książki",
+        "gospodarstwo domowe",
+        "szafarstwo",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2020"
+      ]
+    },
+    {
+      "id": "2022-12-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Wierność w najmniejszych rzeczach",
+      "title_clean": "Wierność w najmniejszych rzeczach",
+      "page": 21,
+      "authors": [
+        "Nathan Rudolph"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wierność",
+        "narzekanie",
+        "szacunek",
+        "niedbalstwo",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, luty 2021"
+      ]
+    },
+    {
+      "id": "2022-12-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Przebaczenie",
+      "title_clean": "Przebaczenie",
+      "page": 23,
+      "authors": [
+        "Jonathan Whitmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "pojednanie",
+        "miłość do wroga",
+        "radość",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "pomoc do studium biblijnego",
+        "przedruk z Companions, maj 2020"
+      ]
+    },
+    {
+      "id": "2022-12-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Granice wolności",
+      "title_clean": "Granice wolności",
+      "page": 24,
+      "authors": [
+        "N. C. H."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wolność",
+        "służba",
+        "jedność",
+        "odłączenie od świata",
+        "pycha"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony, luty 2021"
+      ]
+    },
+    {
+      "id": "2022-12-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Pomyślała, że wie",
+      "title_clean": "Pomyślała, że wie",
+      "page": 25,
+      "authors": [
+        "Robert Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "telewizja",
+        "pokój",
+        "misja",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "ewakuacja misjonarzy z Haiti",
+        "przedruk z Companions, listopad 2020"
+      ]
+    },
+    {
+      "id": "2022-12-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Brakujące pieniądze",
+      "title_clean": "Brakujące pieniądze",
+      "page": 26,
+      "authors": [
+        "Lorraine Yoder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "pieniądze",
+        "posłuszeństwo rodzicom",
+        "zima"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, styczeń 2021"
+      ]
+    },
+    {
+      "id": "2022-12-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Bóg strzeże Krzysia",
+      "title_clean": "Bóg strzeże Krzysia",
+      "page": 27,
+      "authors": [
+        "Jennifer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "bezpieczeństwo",
+        "wdzięczność",
+        "czujność"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, marzec 2021"
+      ]
+    },
+    {
+      "id": "2022-12-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Oczyszczanie dachu",
+      "title_clean": "Oczyszczanie dachu",
+      "page": 29,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "lenistwo",
+        "praca",
+        "odpowiedzialność",
+        "zima"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, styczeń 2021"
+      ]
+    },
+    {
+      "id": "2022-12-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Sristi (część jedenasta)",
+      "title_clean": "Sristi",
+      "page": 30,
+      "authors": [
+        "Jyoti Nepal"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Sristi",
+        "original_title": "Sristi",
+        "kind": "book",
+        "part": 11,
+        "chapter": 35,
+        "part_label": "część jedenasta"
+      },
+      "tags": [
+        "chrzest",
+        "miłość do wroga",
+        "nauka",
+        "uchodźcy",
+        "wiara"
+      ],
+      "notes": [
+        "rozdziały 35–37: Nauki przyrodnicze i bazylia, Wroga sąsiadka, Chrzest",
+        "akcja: Nepal, obóz uchodźców Beldangi",
+        "fragment książki Sristi, Christian Light Publications, 2019"
+      ]
+    },
+    {
+      "id": "2022-12-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Emmanuel",
+      "title_clean": "Emmanuel",
+      "page": 35,
+      "authors": [
+        "Wacław Pomorski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "krzyż",
+        "zmartwychwstanie",
+        "uwielbienie"
+      ],
+      "notes": [
+        "podtytuł: wiersz wigilijny",
+        "z tomu W stronę światła"
+      ]
+    },
+    {
+      "id": "2022-12-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Niezliczone obietnice",
+      "title_clean": "Niezliczone obietnice",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "obietnica",
+        "Pismo Święte",
+        "łaska",
+        "wiara",
+        "wdzięczność"
+      ],
+      "notes": [
+        "tekst wiodący: 2 P 1,4"
+      ]
+    }
+  ],
+  "warnings": [
+    "2022-12-02: jeden odcinek obejmuje części F i G („część F i G”); w `part` zapisano „F”",
+    "2022-12-18: brak podpisu autora"
+  ]
+}

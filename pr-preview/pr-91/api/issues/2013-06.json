@@ -1,0 +1,522 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 6,
+    "pages": 44,
+    "source_file": "2013_06.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1tkCeQ8ElZjBIqeZTNFle9Mfb0SU1yoUI/view"
+    ],
+    "cover_highlights": [
+      "„Nie będziesz kradł”",
+      "Otrząśnij się z laodycejskiego letargu",
+      "Drób z naszego podwórka",
+      "Dorkas i jej siostra bliźniaczka",
+      "Wspólne działanie"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Nie będziesz kradł”",
+      "title_clean": "Nie będziesz kradł",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kradzież",
+        "uczciwość",
+        "hipokryzja",
+        "praca",
+        "Stary Testament"
+      ],
+      "notes": [
+        "o zadośćuczynieniu w Prawie Mojżeszowym i mniej oczywistych formach kradzieży"
+      ]
+    },
+    {
+      "id": "2013-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Początki życia chrześcijańskiego",
+      "title_clean": "Początki życia chrześcijańskiego",
+      "page": 5,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "Lekcja 1"
+      },
+      "tags": [
+        "zbawienie",
+        "nawrócenie",
+        "wiara",
+        "uczniostwo",
+        "Kościół"
+      ],
+      "notes": [
+        "nad tytułem: Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "lekcja 1, z pytaniami do studium",
+        "Fragment książki Instructions for Christian Living and Church Membership, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Zadowoleni i szczęśliwi",
+      "title_clean": "Zadowoleni i szczęśliwi",
+      "page": 9,
+      "authors": [
+        "J. O."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "radość",
+        "pieniądze",
+        "hojność",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 31 nr 2, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2013-06-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Otrząśnij się z laodycejskiego letargu",
+      "title_clean": "Otrząśnij się z laodycejskiego letargu",
+      "page": 9,
+      "authors": [
+        "A. A. Ronshausen"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebudzenie",
+        "Kościół",
+        "wiara",
+        "modlitwa",
+        "poświęcenie"
+      ],
+      "notes": [
+        "letniość Kościoła w Laodycei (Obj 3,14-15)"
+      ]
+    },
+    {
+      "id": "2013-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Jak sobie radzić z presją rówieśników",
+      "title_clean": "Jak sobie radzić z presją rówieśników",
+      "page": 11,
+      "authors": [
+        "Timothy Zook"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wpływ",
+        "wychowanie dzieci",
+        "przyjaźń",
+        "pokusa",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-06-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Tajemnica małżeństwa",
+      "title_clean": "Tajemnica małżeństwa",
+      "page": 13,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Tajemnica małżeństwa",
+        "original_title": "The Mystery of Marriage",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "miłość",
+        "rola męża",
+        "rola żony",
+        "jedność"
+      ],
+      "notes": [
+        "przedruk z The Mystery of Marriage, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2013-06-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Zachowanie niemowląt",
+      "title_clean": "Zachowanie niemowląt",
+      "page": 18,
+      "authors": [
+        "Lynn A. Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dojrzałość duchowa",
+        "egoizm",
+        "odpowiedzialność",
+        "mądrość"
+      ],
+      "notes": [
+        "zachowanie niemowląt jako obraz niedojrzałych chrześcijan",
+        "ciąg dalszy na str. 25",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-06-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "„Dajcie mi wolność wyznawania mojej wiary” (część 2)",
+      "title_clean": "Dajcie mi wolność wyznawania mojej wiary",
+      "page": 19,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Dajcie mi wolność wyznawania mojej wiary",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "Kościół a państwo",
+        "anabaptyści",
+        "reformacja",
+        "historia Kościoła",
+        "prześladowanie"
+      ],
+      "notes": [
+        "wolność religijna i rozdział Kościoła od państwa; reformatorzy, Pierwsza Poprawka (1791)",
+        "z książki Cup & Cross (Kielich i krzyż), Rod and Staff Publishers",
+        "z przypisami",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2013-06-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Pracowity zastęp",
+      "title_clean": "Pracowity zastęp",
+      "page": 22,
+      "authors": [
+        "Simeon V. Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "ogród",
+        "stworzenie",
+        "praca"
+      ],
+      "notes": [
+        "owady zapylające, pszczoły i trzmiele",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-06-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Miód",
+      "title_clean": "Miód",
+      "page": 23,
+      "authors": [
+        "Ronald C. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "zwierzęta",
+        "zdrowie",
+        "Pismo Święte",
+        "praca"
+      ],
+      "notes": [
+        "pszczoły i miód jako obraz życia duchowego",
+        "przedruk z The Christian Contender, marzec 2011, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2013-06-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Drób z naszego podwórka",
+      "title_clean": "Drób z naszego podwórka",
+      "page": 24,
+      "authors": [
+        "Stanley Champ"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "gospodarstwo domowe",
+        "praca",
+        "wychowanie dzieci",
+        "rodzina"
+      ],
+      "notes": [
+        "przydomowa hodowla kur",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-06-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Dorkas i jej siostra bliźniaczka",
+      "title_clean": "Dorkas i jej siostra bliźniaczka",
+      "page": 26,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "myśli",
+        "rodzeństwo",
+        "sumienie",
+        "pokusa",
+        "młodość"
+      ],
+      "notes": [
+        "dziewczyna wyobraża sobie rozmowy ze zmarłą siostrą bliźniaczką",
+        "przedruk z Young Companion, listopad 2010, Pathway Publishers"
+      ]
+    },
+    {
+      "id": "2013-06-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Nasz system słoneczny",
+      "title_clean": "Nasz system słoneczny",
+      "page": 30,
+      "authors": [
+        "Gene Lehmann"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "stworzenie",
+        "nauka",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "przedruk z Companions, listopad 2010"
+      ]
+    },
+    {
+      "id": "2013-06-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Przyzwoitość w miejscach publicznych",
+      "title_clean": "Przyzwoitość w miejscach publicznych",
+      "page": 31,
+      "authors": [
+        "D. Laverne Kraemer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czystość",
+        "pokusa",
+        "odłączenie od świata",
+        "odpowiedzialność",
+        "telewizja"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 36",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-06-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Wspólne działanie",
+      "title_clean": "Wspólne działanie",
+      "page": 33,
+      "authors": [
+        "Naomi Wiederkehr"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "jedność",
+        "rodzeństwo",
+        "służba",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": [
+        "przedruk z Story Mates, wrzesień 2011"
+      ]
+    },
+    {
+      "id": "2013-06-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Budowa naszych ciał—oko",
+      "title_clean": "Budowa naszych ciał—oko",
+      "page": 34,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "wdzięczność",
+        "pokusa"
+      ],
+      "notes": [
+        "kończy się piosenką „Oczy, uważajcie, co oglądacie”",
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-06-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Niespodzianka Emmy",
+      "title_clean": "Niespodzianka Emmy",
+      "page": 34,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "starość",
+        "uprzejmość",
+        "zazdrość",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Story Mates, czerwiec 2011, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2013-06-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Męczennicy z katakumb (część 6)",
+      "title_clean": "Męczennicy z katakumb",
+      "page": 37,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Męczennicy z katakumb",
+        "original_title": "The Martyr of the Catacombs",
+        "kind": "book",
+        "part": 6,
+        "chapter": 8,
+        "part_label": "część 6"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "prześladowanie",
+        "męczeństwo",
+        "nadzieja",
+        "wiara"
+      ],
+      "notes": [
+        "rozdział VIII: Życie w katakumbach",
+        "Fragment książki The Martyr of the Catacombs © 1993 Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2013-06-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Owoc żywota",
+      "title_clean": "Owoc żywota",
+      "page": 43,
+      "authors": [
+        "Wacław Pomorski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "nadzieja",
+        "radość",
+        "niebo",
+        "błogosławieństwo"
+      ],
+      "notes": [
+        "podtytuł: (Zachariasza 8)",
+        "z tomu W stronę światła"
+      ]
+    },
+    {
+      "id": "2013-06-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Naśladowcy dobra",
+      "title_clean": "Naśladowcy dobra",
+      "page": 44,
+      "authors": [
+        "Tomasz a Kempis",
+        "Marek Aureliusz"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sumienie",
+        "osądzanie",
+        "zaufanie"
+      ],
+      "notes": [
+        "kilka krótkich cytatów różnych autorów; motto 1 P 3,13"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-06-05: w spisie w kategorii „Dla rodziców”, ale baner kategorii na str. 11 brzmi „Nauczanie”; zachowano kategorię ze spisu",
+    "2013-06-02: nowa seria „Instrukcje życia chrześcijańskiego i członkostwa w kościele” (Instructions for Christian Living and Church Membership); „Lekcja 1” zapisano jako part 1; brak podpisu autora",
+    "2013-06-06: odcinek serii „Tajemnica małżeństwa” (The Mystery of Marriage), jak 2013-04-04; forma article zgodnie z 2013-04-04, choć tekst pochodzi z książki",
+    "2013-06-08: seria „Dajcie mi wolność wyznawania mojej wiary” (część 2); część 1 w 2013-05-11",
+    "2013-06-12: brak podpisu autora",
+    "2013-06-16: brak podpisu autora; możliwy cykl „Budowa naszych ciał” (por. 2012-12-12, 2013-03-17), nie oznaczony jako seria",
+    "2013-06-18: brak podpisu autora"
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 252,
+    "year": 2015,
+    "month": 12,
+    "pages": 44,
+    "source_file": "252December2015.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1M8vmQMX1MVZnzGSyZceClHXzxPJIIy98/view"
+    ],
+    "cover_highlights": [
+      "Dobra Nowina",
+      "Kochać znaczy dawać",
+      "Dzielenie się babcią",
+      "Bezcenny dar Boga",
+      "Rękawiczki ukryte w śniegu"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2015-12-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Dobra Nowina",
+      "title_clean": "Dobra Nowina",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "pojednanie",
+        "łaska"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2015-12-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "„Pokutujcie”",
+      "title_clean": "„Pokutujcie”",
+      "page": 5,
+      "authors": [
+        "Evan Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "zbawienie",
+        "nawrócenie",
+        "grzech",
+        "fałszywa nauka"
+      ],
+      "notes": [
+        "Mt 3,2–11; Zacheusz",
+        "przedruk ze Star of Hope, grudzień 2012"
+      ]
+    },
+    {
+      "id": "2015-12-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Staraj się przyjść przed zimą",
+      "title_clean": "Staraj się przyjść przed zimą",
+      "page": 6,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "wieczność",
+        "śmierć",
+        "zbawienie"
+      ],
+      "notes": [
+        "2 Tm 4,21; przemijanie życia",
+        "przedruk z Bible Helps, Hanover, PA"
+      ]
+    },
+    {
+      "id": "2015-12-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Kochać znaczy dawać",
+      "title_clean": "Kochać znaczy dawać",
+      "page": 11,
+      "authors": [
+        "M. Kauffman"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "gościnność",
+        "miłość",
+        "hojność",
+        "służba",
+        "bliźni"
+      ],
+      "notes": [
+        "pastor pomaga rodzinie z zepsutym samochodem",
+        "przedruk z Companions, grudzień 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Wesołych Świąt? Naprawdę?",
+      "title_clean": "Wesołych Świąt? Naprawdę?",
+      "page": 13,
+      "authors": [
+        "Laraine Good"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "radość",
+        "nadzieja",
+        "macierzyństwo",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z Companions, grudzień 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Dar słuchania",
+      "title_clean": "Dar słuchania",
+      "page": 14,
+      "authors": [
+        "S. Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "słuchanie",
+        "błogosławieństwo",
+        "czas",
+        "hojność",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk z Companions, grudzień 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Dzielenie się babcią",
+      "title_clean": "Dzielenie się babcią",
+      "page": 15,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "egoizm",
+        "zgorzknienie",
+        "rodzina",
+        "małżeństwo"
+      ],
+      "notes": [
+        "owdowiała matka wychodzi ponownie za mąż",
+        "przedruk z Family Life, wrzesień 2013 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2015-12-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Lekarstwo dla duszy",
+      "title_clean": "Lekarstwo dla duszy",
+      "page": 19,
+      "authors": [
+        "Klemens Aleksandryjski"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wczesny Kościół",
+        "fałszywa nauka",
+        "Pismo Święte",
+        "dojrzałość duchowa",
+        "Klemens Aleksandryjski"
+      ],
+      "notes": [
+        "podpis: Klemens Aleksandryjski (ok. 150–215 n.e.)",
+        "zaczerpnięto z Intimacy with God ©1990, 2008 David W. Bercot, Scroll Publishing"
+      ]
+    },
+    {
+      "id": "2015-12-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Maselnica",
+      "title_clean": "Maselnica",
+      "page": 22,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "wytrwałość",
+        "wychowanie dzieci",
+        "gospodarstwo domowe",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "wyrabianie masła jako lekcja dla dzieci",
+        "przedruk z Home Horizons, wrzesień 2013 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Ukryte życie",
+      "title_clean": "Ukryte życie",
+      "page": 23,
+      "authors": [
+        "Al Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "stworzenie",
+        "nauka",
+        "pogoda"
+      ],
+      "notes": [
+        "zamarzanie stawu, gęstość wody i lodu",
+        "przedruk z Companions, marzec 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Niesamowite serce",
+      "title_clean": "Niesamowite serce",
+      "page": 24,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "grzech",
+        "czystość",
+        "zdrowie"
+      ],
+      "notes": [
+        "serce fizyczne i duchowe",
+        "przedruk z Companions, październik 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Bezcenny dar Boga",
+      "title_clean": "Bezcenny dar Boga",
+      "page": 26,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "zbawienie",
+        "Jezus Chrystus",
+        "nawrócenie",
+        "łaska"
+      ],
+      "notes": [
+        "dary mędrców, Mt 2,11",
+        "traktat Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2015-12-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Babcia i ja",
+      "title_clean": "Babcia i ja",
+      "page": 27,
+      "authors": [
+        "Evelyn Horan"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "śmierć",
+        "Boże Narodzenie",
+        "choroba",
+        "niebo"
+      ],
+      "notes": [
+        "przedruk z Partners, grudzień 2012 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Rękawiczki ukryte w śniegu",
+      "title_clean": "Rękawiczki ukryte w śniegu",
+      "page": 30,
+      "authors": [
+        "A. L. Smith"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "porządek",
+        "modlitwa",
+        "wdzięczność",
+        "dziadkowie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, styczeń 2013 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Lepsze niż słodycze",
+      "title_clean": "Lepsze niż słodycze",
+      "page": 32,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "hojność",
+        "zdrowie",
+        "samodyscyplina",
+        "radość"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2012 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Czym jest Boże Narodzenie",
+      "title_clean": "Czym jest Boże Narodzenie",
+      "page": 34,
+      "authors": [
+        "S. K. Horst"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "dziadkowie",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2012 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2015-12-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Złość i jej gorzki owoc (Część 2)",
+      "title_clean": "Złość i jej gorzki owoc",
+      "page": 36,
+      "authors": [
+        "Gladstone"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Złość i jej gorzki owoc",
+        "original_title": "Helen; or Temper and Its Consequences",
+        "kind": "book",
+        "part": 2,
+        "chapter": 3,
+        "part_label": "Część 2"
+      },
+      "tags": [
+        "gniew",
+        "przyjaźń",
+        "niepełnosprawność",
+        "współczucie",
+        "szkoła"
+      ],
+      "notes": [
+        "rozdziały 3–4: Luiza idzie do szkółki niedzielnej",
+        "Fragment książki Helen; or Temper and Its Consequences (1868)",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2015-12-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Nowo narodzony betlejemski Chrystus",
+      "title_clean": "Nowo narodzony betlejemski Chrystus",
+      "page": 43,
+      "authors": [
+        "Wacław Pomorski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "uwielbienie",
+        "świętość"
+      ],
+      "notes": [
+        "Dz 4,12; 17,24"
+      ]
+    },
+    {
+      "id": "2015-12-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Jezus Chrystus—Odkupiciel, Zbawca i Pośrednik",
+      "title_clean": "Jezus Chrystus – Odkupiciel, Zbawca i Pośrednik",
+      "page": 44,
+      "authors": [
+        "Dietrich Philip"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "zbawienie",
+        "Boże Narodzenie",
+        "anabaptyści"
+      ],
+      "notes": [
+        "podpis: Dietrich Philip 1504–1568"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak podpisu autora: 2015-12-07, 2015-12-09, 2015-12-12, 2015-12-15",
+    "2015-12-17: podpis „Pani Gladstone” zapisany jako „Gladstone”; część 1 serii nie ma jeszcze w rejestrze (zapewne 2015-11)",
+    "2015-12-08: tekst Klemensa Aleksandryjskiego w opracowaniu Davida W. Bercota (Intimacy with God); autor wpisany wg podpisu",
+    "2015-12-04, 2015-12-07: forma story niepewna (relacja z dialogami w kategorii Nauczanie / Dla rodziców)"
+  ]
+}

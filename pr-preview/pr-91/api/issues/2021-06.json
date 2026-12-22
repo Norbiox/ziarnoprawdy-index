@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 318,
+    "year": 2021,
+    "month": 6,
+    "pages": 36,
+    "source_file": "318June2021.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/318June2021.pdf",
+      "https://drive.google.com/file/d/137YNMiTQ6qu2cGzsjZj3KsSM2R_wUEcD/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/318June2021-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Dlaczego potok wysechł?",
+      "Mówienie prawdy w miłości",
+      "Ręka Wszechmocnego Boga",
+      "Rola męża",
+      "Wolna?",
+      "Szacunek dla siwej głowy",
+      "Drzazga Aliny"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2021-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Dlaczego potok wysechł?",
+      "title_clean": "Dlaczego potok wysechł?",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "Boża opatrzność",
+        "zaufanie",
+        "Eliasz",
+        "prowadzenie Boże"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2021-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Mówienie prawdy w miłości",
+      "title_clean": "Mówienie prawdy w miłości",
+      "page": 5,
+      "authors": [
+        "David Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prawda",
+        "miłość",
+        "mowa",
+        "krytyka",
+        "Kościół",
+        "jedność"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2018 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2021-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Rola opiekuna",
+      "title_clean": "Rola opiekuna",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "choroba",
+        "niepełnosprawność",
+        "służba",
+        "emocje",
+        "zniechęcenie"
+      ],
+      "notes": [
+        "przedruk z Family Life, sierpień–wrzesień 2019 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2021-06-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "„A Piotr (…) powiedział: Spójrz na nas”",
+      "title_clean": "„A Piotr (…) powiedział: Spójrz na nas”",
+      "page": 9,
+      "authors": [
+        "Richard Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Piotr",
+        "wczesny Kościół",
+        "uczniostwo",
+        "Duch Święty",
+        "świadectwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, maj 2019 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2021-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Ręka Wszechmocnego Boga",
+      "title_clean": "Ręka Wszechmocnego Boga",
+      "page": 10,
+      "authors": [
+        "Mary Ellen Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "starość",
+        "dziadkowie",
+        "bezpieczeństwo",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, marzec 2019 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2021-06-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Rola męża",
+      "title_clean": "Rola męża",
+      "page": 11,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rola męża",
+        "małżeństwo",
+        "rodzina",
+        "przywództwo",
+        "ojcostwo"
+      ],
+      "notes": [
+        "przedruk z Marriage, Family and the Christian Home (Brethren Revival Fellowship)"
+      ]
+    },
+    {
+      "id": "2021-06-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Przygotowanie greckiego Nowego Testamentu",
+      "title_clean": "Przygotowanie greckiego Nowego Testamentu",
+      "page": 13,
+      "authors": [
+        "Daryl L. Huber"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "Erazm z Rotterdamu",
+        "Nowy Testament",
+        "reformacja",
+        "humanizm"
+      ],
+      "notes": [
+        "o Erazmie z Rotterdamu i Textus Receptus",
+        "przedruk z Home Horizons, styczeń 2019 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2021-06-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Wielki wynalazek (część druga)",
+      "title_clean": "Wielki wynalazek",
+      "page": 14,
+      "authors": [
+        "Edwin Freed"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Największy wynalazek",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "Jan Gutenberg",
+        "druk",
+        "Pismo Święte",
+        "technologia",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "o Gutenbergu i prasie drukarskiej",
+        "przedruk z Home Horizons, styczeń 2019 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2021-06-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Natychmiast albo jeszcze szybciej",
+      "title_clean": "Natychmiast albo jeszcze szybciej",
+      "page": 17,
+      "authors": [
+        "Luke Bennetch"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "technologia",
+        "komunikacja",
+        "czas",
+        "odłączenie od świata",
+        "materializm"
+      ],
+      "notes": [
+        "przedruk z The Pilgrim and Technology (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2021-06-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Wolna?",
+      "title_clean": "Wolna?",
+      "page": 20,
+      "authors": [
+        "M. Miller"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "wolność",
+        "przyjaźń",
+        "modlitwa",
+        "młodość",
+        "przebaczenie"
+      ],
+      "notes": [
+        "na podstawie prawdziwych wydarzeń",
+        "przedruk z Companions, czerwiec 2019"
+      ]
+    },
+    {
+      "id": "2021-06-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Szacunek dla siwej głowy",
+      "title_clean": "Szacunek dla siwej głowy",
+      "page": 23,
+      "authors": [
+        "N. R. S."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "szacunek",
+        "dziadkowie",
+        "pokora",
+        "cierpliwość"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, luty 2019 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2021-06-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Pielęgniarka królicząt",
+      "title_clean": "Pielęgniarka królicząt",
+      "page": 24,
+      "authors": [
+        "Elizabeth Mullet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie",
+        "współczucie"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "przedruk z Nature Friend Magazine, kwiecień 2019"
+      ]
+    },
+    {
+      "id": "2021-06-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Drzazga Aliny",
+      "title_clean": "Drzazga Aliny",
+      "page": 25,
+      "authors": [
+        "Freda"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "macierzyństwo",
+        "Bóg"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, sierpień 2018 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2021-06-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Czarne stopy",
+      "title_clean": "Czarne stopy",
+      "page": 26,
+      "authors": [
+        "Naomi Williams"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szkoła",
+        "zdrowie",
+        "służba",
+        "ubóstwo",
+        "misja"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, listopad 2018 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2021-06-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Tornado!",
+      "title_clean": "Tornado!",
+      "page": 28,
+      "authors": [
+        "E. A. S."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "Boża opatrzność",
+        "pogoda",
+        "bezpieczeństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, lipiec 2019 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2021-06-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część dziesiąta)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 29,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 10,
+        "chapter": 19,
+        "part_label": "część dziesiąta"
+      },
+      "tags": [
+        "nawrócenie",
+        "wstawiennictwo",
+        "rodzina",
+        "uzależnienie",
+        "przebaczenie"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "rozdział dziewiętnasty",
+        "w tekście pieśń (słowa: Stuart K. Hine) i wiersz"
+      ]
+    },
+    {
+      "id": "2021-06-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Boża dobroć",
+      "title_clean": "Boża dobroć",
+      "page": 35,
+      "authors": [
+        "Wincenty Bryćko"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "przyroda",
+        "wdzięczność",
+        "rolnictwo",
+        "wieczność"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2021-06-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Niebezpieczeństwo bogactwa",
+      "title_clean": "Niebezpieczeństwo bogactwa",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "materializm",
+        "zadowolenie",
+        "szafarstwo",
+        "uczniostwo"
+      ],
+      "notes": [
+        "przedruk z Young Companion, sierpień 2018 (Pathway Publishers)"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak podpisu autora (2021-06-03); nota źródłowa: Family Life, Pathway Publishers",
+    "Brak podpisu autora (2021-06-18); nota źródłowa: Young Companion, Pathway Publishers",
+    "Seria „Wielki wynalazek” (2021-06-08): część druga; pierwszej części brak w rejestrze (prawdopodobnie 2021-05), kind = article_series niepewny",
+    "Autor podpisany tylko inicjałami (2021-06-11: NRS, 2021-06-15: E. A. S.) lub imieniem (2021-06-13: Freda)",
+    "Forma niepewna (2021-06-12): prawdziwe wydarzenie opowiedziane w pierwszej osobie, oznaczone jako article"
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 349,
+    "year": 2024,
+    "month": 1,
+    "pages": 36,
+    "source_file": "349January2024-1.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2024/01/349January2024-1.pdf",
+      "https://drive.google.com/file/d/1POOnVtFL2oRdVS0O8vY38hyE_OG2adwy/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2024/01/349January2024-1-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Wartość czasu",
+      "Zmęczony walką?",
+      "Nadchodzi sąd",
+      "Rozważania o historii",
+      "Współczucie, które ma moc przemiany",
+      "W gromadzie raźniej"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Wartość czasu",
+      "title_clean": "Wartość czasu",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "wieczność",
+        "starość",
+        "Nowy Rok",
+        "szafarstwo"
+      ],
+      "notes": [
+        "Jk 4,13-14"
+      ]
+    },
+    {
+      "id": "2024-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Na autopilocie?",
+      "title_clean": "Na autopilocie?",
+      "page": 5,
+      "authors": [
+        "Dave Schlabach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dojrzałość duchowa",
+        "czujność",
+        "gorliwość",
+        "pokuta",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "katastrofa lotu Helios Airways 522 (2005) jako ilustracja letniości (Obj 3,16)",
+        "zaczerpnięto z Midwest Mennonite Focus, wrzesień-październik 2021"
+      ]
+    },
+    {
+      "id": "2024-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Zmęczony walką?",
+      "title_clean": "Zmęczony walką?",
+      "page": 6,
+      "authors": [
+        "Dwight Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "wytrwałość",
+        "zwycięstwo",
+        "Duch Święty",
+        "zaufanie"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, luty 2021, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2024-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Nadchodzi sąd",
+      "title_clean": "Nadchodzi sąd",
+      "page": 7,
+      "authors": [
+        "Robert S. Lehigh"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sąd",
+        "wieczność",
+        "odpowiedzialność",
+        "powtórne przyjście Chrystusa",
+        "talenty"
+      ],
+      "notes": [
+        "zaczerpnięto z Bible Helps"
+      ]
+    },
+    {
+      "id": "2024-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Chrystus i Kościół",
+      "title_clean": "Chrystus i Kościół",
+      "page": 11,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "przymierze",
+        "Kościół",
+        "małżeństwo",
+        "Jezus Chrystus",
+        "rola męża"
+      ],
+      "notes": [
+        "lekcja z pytaniami do dyskusji",
+        "zaczerpnięto z Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2024-01-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Onezyfor",
+      "title_clean": "Onezyfor",
+      "page": 16,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Onezyfor",
+        "męczeństwo",
+        "wczesny Kościół",
+        "prześladowanie",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "Onezyfor i Porfiriusz, rozerwani przez dzikie konie w Hellesponcie ok. 70 r.",
+        "zaczerpnięto ze Zwierciadła Męczenników, Thieleman J. van Braght, 1660"
+      ]
+    },
+    {
+      "id": "2024-01-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "John Wycliffe",
+      "title_clean": "John Wycliffe",
+      "page": 16,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jan Wiklif",
+        "przekład Biblii",
+        "reformacja",
+        "średniowiecze",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "podtytuł: Jutrzenka reformacji",
+        "lollardowie; 1328?-1384",
+        "fragment książki Great Figures in History, © Lamp & Light Publishers"
+      ]
+    },
+    {
+      "id": "2024-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Rozważania o historii",
+      "title_clean": "Rozważania o historii",
+      "page": 18,
+      "authors": [
+        "Marcus A. Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "historia",
+        "pycha",
+        "Boża opatrzność",
+        "Bóg"
+      ],
+      "notes": [
+        "zaczerpnięto z Castles, Caves, Cathedrals, The Origins of the Anabaptist Faith, JVP Press, 2017",
+        "ramka z cytatem Koh 1,9"
+      ]
+    },
+    {
+      "id": "2024-01-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Zmiany w mózgu (rozdział 12)",
+      "title_clean": "Zmiany w mózgu",
+      "page": 19,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": null,
+        "chapter": 12,
+        "part_label": "rozdział 12"
+      },
+      "tags": [
+        "technologia",
+        "ciało człowieka",
+        "pamięć",
+        "myśli",
+        "nauka"
+      ],
+      "notes": [
+        "neuroplastyczność",
+        "ciąg dalszy na str. 26",
+        "fragment książki Surviving the Tech Tsunami, TGS International, 2019"
+      ]
+    },
+    {
+      "id": "2024-01-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Współczucie, które ma moc przemiany",
+      "title_clean": "Współczucie, które ma moc przemiany",
+      "page": 22,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "współczucie",
+        "bliźni",
+        "starość",
+        "modlitwa",
+        "samotność"
+      ],
+      "notes": [
+        "zaczerpnięto z The Christian Example, październik 2021"
+      ]
+    },
+    {
+      "id": "2024-01-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "„Ale zapytaj zwierząt”",
+      "title_clean": "Ale zapytaj zwierząt",
+      "page": 23,
+      "authors": [
+        "Daniel R. Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "strach",
+        "zwierzęta",
+        "przyroda",
+        "zaufanie"
+      ],
+      "notes": [
+        "Hi 12,7",
+        "zaczerpnięto z The Timely Truth, wrzesień 2021"
+      ]
+    },
+    {
+      "id": "2024-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Na szczycie schodów",
+      "title_clean": "Na szczycie schodów",
+      "page": 24,
+      "authors": [
+        "Heidi Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "plotka",
+        "osądzanie",
+        "prywatność",
+        "rodzina",
+        "Kościół"
+      ],
+      "notes": [
+        "zaczerpnięto z Partners, styczeń 2022, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-01-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Nowi sąsiedzi",
+      "title_clean": "Nowi sąsiedzi",
+      "page": 27,
+      "authors": [
+        "Abigail Metzler Parks"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "bliźni",
+        "uprzedzenia",
+        "miłość",
+        "modlitwa",
+        "uprzejmość"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, listopad 2021, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-01-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "W gromadzie raźniej",
+      "title_clean": "W gromadzie raźniej",
+      "page": 29,
+      "authors": [
+        "Angela Freed"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "społeczność",
+        "przyjaźń"
+      ],
+      "notes": [
+        "o szczuroskoczkach na pustyni",
+        "ciąg dalszy na str. 34",
+        "zaczerpnięto ze Story Mates, maj 2021"
+      ]
+    },
+    {
+      "id": "2024-01-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Pamięci Michaela (część trzynasta)",
+      "title_clean": "Pamięci Michaela",
+      "page": 30,
+      "authors": [
+        "Wanda Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pamięci Michaela",
+        "original_title": "In Memory of Michael",
+        "kind": "book",
+        "part": 13,
+        "chapter": 13,
+        "part_label": "część trzynasta"
+      },
+      "tags": [
+        "żałoba",
+        "rodzina",
+        "rośliny",
+        "Boża opatrzność",
+        "adopcja"
+      ],
+      "notes": [
+        "rozdział 13: Pamięci Michaela",
+        "ostatni odcinek („Koniec”)",
+        "fragment książki In Memory of Michael, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-01-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Prawdziwy cel",
+      "title_clean": "Prawdziwy cel",
+      "page": 35,
+      "authors": [
+        "Robert M. Offord"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "cel życia",
+        "służba",
+        "poświęcenie",
+        "modlitwa"
+      ],
+      "notes": [
+        "własność publiczna"
+      ]
+    },
+    {
+      "id": "2024-01-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Mądrze dysponuj swoją energią",
+      "title_clean": "Mądrze dysponuj swoją energią",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpoczynek",
+        "sport",
+        "zabawa",
+        "ewangelizacja",
+        "szafarstwo"
+      ],
+      "notes": [
+        "1 Tm 4,8; rada matki Johna Wesleya"
+      ]
+    }
+  ],
+  "warnings": [
+    "2024-01-05: brak podpisu autora (fragment książki Biblical Family Living, TGS International); seria jak w 2023-10-06…2023-12-05, numer rozdziału nie podany",
+    "2024-01-06: brak podpisu autora (tekst ze Zwierciadła Męczenników)",
+    "2024-01-10: brak podpisu autora; forma article (rozważanie z ilustracją narracyjną) – do potwierdzenia"
+  ]
+}

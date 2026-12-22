@@ -1,0 +1,475 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2012,
+    "month": 2,
+    "pages": 44,
+    "source_file": "2012_02.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1F39V73yzN6L7xgT3A-GP7x8S8ltmhtXo/view"
+    ],
+    "cover_highlights": [
+      "„Mów, gdyż sługa twój słucha”",
+      "Byłaś kiedyś piękna",
+      "„Będziesz je wpajał w twoich synów”",
+      "Przedrzeźniacz północny – optymizm w praktyce",
+      "Drogocenna Biblia Luanne"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2012-02-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Mów, gdyż sługa twój słucha”",
+      "title_clean": "Mów, gdyż sługa twój słucha",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "słuchanie",
+        "komunikacja",
+        "Bóg",
+        "posłuszeństwo",
+        "uprzejmość"
+      ],
+      "notes": [
+        "o słuchaniu ludzi i Boga na przykładzie Samuela (1 Sm 3,10)"
+      ]
+    },
+    {
+      "id": "2012-02-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "„Ja jestem Pan, a nie ma innego”",
+      "title_clean": "Ja jestem Pan, a nie ma innego",
+      "page": 5,
+      "authors": [
+        "William L. Schueler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "prawda",
+        "pokora",
+        "nadzieja",
+        "fałszywa nauka"
+      ],
+      "notes": [
+        "o suwerenności i absolutach Boga (Iz 45)",
+        "przedruk z The Christian Contender, czerwiec 2010"
+      ]
+    },
+    {
+      "id": "2012-02-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Zrozumienie pojęcia wieczności",
+      "title_clean": "Zrozumienie pojęcia wieczności",
+      "page": 7,
+      "authors": [
+        "Elvin Rohrer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wieczność",
+        "niebo",
+        "piekło",
+        "sąd",
+        "zbawienie",
+        "czas"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 30 nr 3"
+      ]
+    },
+    {
+      "id": "2012-02-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Konieczna reforma",
+      "title_clean": "Konieczna reforma",
+      "page": 10,
+      "authors": [
+        "Horace Bushnell"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "fałszywa nauka",
+        "nawrócenie",
+        "zbawienie",
+        "łaska"
+      ],
+      "notes": [
+        "krytyka „Ewangelii społecznej” przez XIX-wiecznego pastora kongregacjonalnego z Hartford",
+        "przedruk z Webster-Franklin Sixth Reader and Speaker, 1878"
+      ]
+    },
+    {
+      "id": "2012-02-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Byłaś kiedyś piękna",
+      "title_clean": "Byłaś kiedyś piękna",
+      "page": 11,
+      "authors": [
+        "Robert Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "skromność",
+        "ubiór",
+        "nakrycie głowy",
+        "odłączenie od świata",
+        "czystość"
+      ],
+      "notes": [
+        "podtytuł: traktat napisany z miłością",
+        "list do kobiety, która porzuciła nakrycie głowy i skromny ubiór",
+        "przedruk z Companions, styczeń 2010"
+      ]
+    },
+    {
+      "id": "2012-02-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Przebaczenie",
+      "title_clean": "Przebaczenie",
+      "page": 13,
+      "authors": [
+        "Genevieve M. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Córki Sary",
+        "original_title": "Daughters of Sarah",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "przebaczenie",
+        "uwielbienie",
+        "wdzięczność",
+        "uległość",
+        "rola żony"
+      ],
+      "notes": [
+        "z Daughters of Sarah ©1991 Brentwood Christian Press",
+        "artykuł napisany przez kobietę dla kobiet"
+      ]
+    },
+    {
+      "id": "2012-02-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Szacunek",
+      "title_clean": "Szacunek",
+      "page": 16,
+      "authors": [
+        "Philip Shenk"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szacunek",
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "miłość"
+      ],
+      "notes": [
+        "o okazywaniu czci współmałżonkowi",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2012-02-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "„Będziesz je wpajał w twoich synów”",
+      "title_clean": "Będziesz je wpajał w twoich synów",
+      "page": 18,
+      "authors": [
+        "Rodney Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "ojcostwo",
+        "Pismo Święte",
+        "rodzina",
+        "karcenie"
+      ],
+      "notes": [
+        "na podstawie 5 Mojżeszowej 6,6-7",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2012-02-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Rozwój Braci Szwajcarskich (część 2)",
+      "title_clean": "Rozwój Braci Szwajcarskich",
+      "page": 20,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozwój Braci Szwajcarskich",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "anabaptyści",
+        "historia Kościoła",
+        "Kościół",
+        "prześladowanie",
+        "modlitwa"
+      ],
+      "notes": [
+        "połowiczni anabaptyści, podział Ammann–Reist (1693), diakoni, nabożeństwa, modlitewniki",
+        "z książki Cup & Cross (Kielich i krzyż), Rod and Staff Publishers",
+        "w nagłówku: Część druga",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2012-02-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Ocet",
+      "title_clean": "Ocet",
+      "page": 25,
+      "authors": [
+        "Joseph Gehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "gospodarstwo domowe",
+        "historia",
+        "Pismo Święte",
+        "służba"
+      ],
+      "notes": [
+        "produkcja i historia octu, ocet w Biblii",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2012-02-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Spinela białobrewa — skromna piękność",
+      "title_clean": "Spinela białobrewa — skromna piękność",
+      "page": 26,
+      "authors": [
+        "Jonathan K. Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "skromność",
+        "zwierzęta",
+        "przyroda",
+        "ubiór"
+      ],
+      "notes": [
+        "ptak spinela białobrewa (wróblowate) jako lekcja prostoty",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2012-02-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Przedrzeźniacz północny – optymizm w praktyce",
+      "title_clean": "Przedrzeźniacz północny – optymizm w praktyce",
+      "page": 28,
+      "authors": [
+        "Jonathan K. Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "optymizm",
+        "radość",
+        "zwierzęta",
+        "przyroda",
+        "zachęta"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2012-02-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Czy możesz mi pomóc?",
+      "title_clean": "Czy możesz mi pomóc?",
+      "page": 29,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nieśmiałość",
+        "relacje",
+        "komunikacja",
+        "akceptacja siebie",
+        "młodość",
+        "uprzejmość"
+      ],
+      "notes": [
+        "list cichego dziewiętnastolatka o rozmowach z dziewczętami i odpowiedzi czytelników podpisane pseudonimami",
+        "przedruk z Young Companion, maj 2010"
+      ]
+    },
+    {
+      "id": "2012-02-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Podobać się Bogu",
+      "title_clean": "Podobać się Bogu",
+      "page": 33,
+      "authors": [
+        "Heidi Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "szacunek",
+        "starość",
+        "bliźni",
+        "uprzejmość"
+      ],
+      "notes": [
+        "odwiedziny u wdowy, pani Jones (Jk 1,27)",
+        "przedruk z Wee Lambs, lipiec 2010"
+      ]
+    },
+    {
+      "id": "2012-02-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Drogocenna Biblia Luanne",
+      "title_clean": "Drogocenna Biblia Luanne",
+      "page": 34,
+      "authors": [
+        "Esther"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "odpowiedzialność",
+        "posłuszeństwo rodzicom",
+        "karcenie"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, styczeń 2008, nr 13"
+      ]
+    },
+    {
+      "id": "2012-02-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Wyścig po ziemię Czirokezów (część 5)",
+      "title_clean": "Wyścig po ziemię Czirokezów",
+      "page": 35,
+      "authors": [
+        "Barbara Claassen Smucker"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wyścig po ziemię Czirokezów",
+        "original_title": "Cherokee Run",
+        "kind": "book",
+        "part": 5,
+        "chapter": null,
+        "part_label": "część 5"
+      },
+      "tags": [
+        "zgorzknienie",
+        "przebaczenie",
+        "gościnność",
+        "Indianie",
+        "emigracja"
+      ],
+      "notes": [
+        "fragment książki Cherokee Run ©1957 Herald Press",
+        "rozdziały 13–15 (numery w tekście): Indianie w domu, pożar prerii, ratunek Jeba Taylora, Boże Narodzenie",
+        "zakończenie książki („koniec”)"
+      ]
+    },
+    {
+      "id": "2012-02-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Z mych tysięcy godzin",
+      "title_clean": "Z mych tysięcy godzin",
+      "page": 43,
+      "authors": [
+        "P. V. Hardenberg"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "łaska",
+        "miłość",
+        "nawrócenie"
+      ],
+      "notes": [
+        "w spisie: God's Eye is Upon You"
+      ]
+    },
+    {
+      "id": "2012-02-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Pracowałem z Biblią",
+      "title_clean": "Pracowałem z Biblią",
+      "page": 44,
+      "authors": [
+        "Samuel Chadwick"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "mądrość",
+        "radość",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "z The Speaker's Quote Book ©1997 Roy B. Zuck, Kregel Publications"
+      ]
+    }
+  ],
+  "warnings": [
+    "Spis treści niezgodny z treścią dla 2012-02-17: spis podaje „God's Eye is Upon You” (str. 43), a na stronie 43 jest wiersz „Z mych tysięcy godzin” (P. V. Hardenberg); title = nagłówek z PDF",
+    "Strony 1, 2, 43 i 44 PDF są obrazami bez warstwy tekstowej; okładka, spis, wiersz i ostatnia strona odczytane z obrazów stron",
+    "Brak autora: 2012-02-13 listy i odpowiedzi czytelników podpisane pseudonimami",
+    "2012-02-09: seria „Rozwój Braci Szwajcarskich” (część 2); konwencja z 2011: seria Cup & Cross nazwana tytułem rozdziału, original_title = null",
+    "Seria „Wyścig po ziemię Czirokezów” (Cherokee Run): część 5 obejmuje rozdziały 13–15 i kończy książkę, chapter = null: 2012-02-16"
+  ]
+}

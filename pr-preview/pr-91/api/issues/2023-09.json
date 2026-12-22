@@ -1,0 +1,438 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 345,
+    "year": 2023,
+    "month": 9,
+    "pages": 36,
+    "source_file": "345September2023.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/345September2023.pdf",
+      "https://drive.google.com/file/d/12gEn1ss4aEsmVJFg-HxSFz4iOPooWTmO/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2023/07/345September2023-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Pokój",
+      "Życie przeżyte dla Jezusa",
+      "Prawdziwe szczęście",
+      "Bóg może",
+      "Odkryj swoje martwe pola",
+      "Jeden mężczyzna, jedna kobieta",
+      "Odpowiedzialność i kieszenie"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2023-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Pokój",
+      "title_clean": "Pokój",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokój",
+        "zaufanie",
+        "strach",
+        "myśli",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "o pokoju Bożym wobec złych wiadomości ze świata (Flp 4,8)",
+        "na str. 4 wstawka: cytat Stanforda z Quests and Conquests o drobnych zadaniach od Boga"
+      ]
+    },
+    {
+      "id": "2023-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Życie przeżyte dla Jezusa",
+      "title_clean": "Życie przeżyte dla Jezusa",
+      "page": 5,
+      "authors": [
+        "Matthew Sommers"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczniostwo",
+        "poświęcenie",
+        "wierność",
+        "wytrwałość",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "o Rz 12,1",
+        "przedruk z The Timely Truth, styczeń 2022"
+      ]
+    },
+    {
+      "id": "2023-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Spaczone umysły",
+      "title_clean": "Spaczone umysły",
+      "page": 9,
+      "authors": [
+        "Stanley Wine"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "odstępstwo",
+        "ewolucja",
+        "okultyzm",
+        "aborcja",
+        "powtórne przyjście Chrystusa"
+      ],
+      "notes": [
+        "o Rz 1,28",
+        "przedruk z The Eastern Mennonite Testimony, maj 2021, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2023-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Prawdziwe szczęście",
+      "title_clean": "Prawdziwe szczęście",
+      "page": 10,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "radość",
+        "materializm",
+        "grzech",
+        "nawrócenie",
+        "zadowolenie"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, kwiecień 2020, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Jeden mężczyzna, jedna kobieta",
+      "title_clean": "Jeden mężczyzna, jedna kobieta",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "rozwód",
+        "poligamia",
+        "stworzenie",
+        "Kościół"
+      ],
+      "notes": [
+        "fragment książki Biblical Family Living, TGS International, 2020",
+        "lekcja z pytaniami do dyskusji i do studium",
+        "śródtytuł: Poligamia w Starym Testamencie"
+      ]
+    },
+    {
+      "id": "2023-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Trzy klucze do szczęśliwego życia rodzinnego",
+      "title_clean": "Trzy klucze do szczęśliwego życia rodzinnego",
+      "page": 14,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "rola żony",
+        "rola męża",
+        "wychowanie dzieci",
+        "uległość"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 41 nr 1, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-09-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Przełom konstantyński (rozdział 9, część 2)",
+      "title_clean": "Przełom konstantyński",
+      "page": 16,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 9,
+        "part_label": "rozdział 9, część 2"
+      },
+      "tags": [
+        "Kościół a państwo",
+        "historia Kościoła",
+        "Konstantyn Wielki",
+        "odstępstwo",
+        "klasztor"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 29",
+        "o skutkach przełomu konstantyńskiego i początkach klasztorów",
+        "fragment książki From Church History: Resurrection to Reformation, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-09-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Odkryj swoje martwe pola",
+      "title_clean": "Odkryj swoje martwe pola",
+      "page": 19,
+      "authors": [
+        "Caleb E. Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Getting Along at Work",
+        "original_title": "Getting Along at Work",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "relacje",
+        "praca",
+        "osądzanie",
+        "pokora",
+        "gniew"
+      ],
+      "notes": [
+        "o irytacji współpracownikami podobnymi do nas",
+        "zawiera pytania do przemyślenia",
+        "fragment książki Getting Along at Work, Carlisle Press"
+      ]
+    },
+    {
+      "id": "2023-09-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Nierówna równonoc",
+      "title_clean": "Nierówna równonoc",
+      "page": 21,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "stworzenie",
+        "kalendarz",
+        "zima"
+      ],
+      "notes": [
+        "o równonocy i nierównej długości pór roku",
+        "przedruk z Nature Friend Magazine, wrzesień 2021"
+      ]
+    },
+    {
+      "id": "2023-09-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Waleczny ratel",
+      "title_clean": "Waleczny ratel",
+      "page": 22,
+      "authors": [
+        "Nan Christensen"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie",
+        "odwaga"
+      ],
+      "notes": [
+        "o ratelu miodożernym",
+        "przedruk z Nature Friend Magazine, wrzesień 2021"
+      ]
+    },
+    {
+      "id": "2023-09-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Bóg może",
+      "title_clean": "Bóg może",
+      "page": 23,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "Boża opatrzność",
+        "zaufanie",
+        "pokusa",
+        "nawrócenie",
+        "pokój"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "przykłady z życia, m.in. Nelson Bell, misjonarz w Chinach",
+        "przedruk z Companions, lipiec 2021, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-09-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Odpowiedzialność i kieszenie",
+      "title_clean": "Odpowiedzialność i kieszenie",
+      "page": 26,
+      "authors": [
+        "R. G."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "porządek",
+        "rodzeństwo",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, listopad 2020, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-09-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Poczekaj, to się przekonasz",
+      "title_clean": "Poczekaj, to się przekonasz",
+      "page": 27,
+      "authors": [
+        "Shawna"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "cierpliwość",
+        "ciekawość",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, kwiecień 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-09-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Pamięci Michaela (część dziewiąta)",
+      "title_clean": "Pamięci Michaela",
+      "page": 30,
+      "authors": [
+        "Wanda Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pamięci Michaela",
+        "original_title": "In Memory of Michael",
+        "kind": "book",
+        "part": 9,
+        "chapter": 9,
+        "part_label": "część dziewiąta"
+      },
+      "tags": [
+        "żałoba",
+        "rodzina",
+        "adopcja",
+        "dzieciństwo",
+        "modlitwa"
+      ],
+      "notes": [
+        "rozdział 9: Bliźnięta i ścieżka",
+        "o bliźniętach w rodzinie zastępczej",
+        "fragment książki Pamięci Michaela, Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2023-09-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Święci w chwale",
+      "title_clean": "Święci w chwale",
+      "page": 35,
+      "authors": [
+        "Isaac Watts"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "niebo",
+        "zwycięstwo",
+        "wiara",
+        "krzyż"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2023-09-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "Bóg jest dobry",
+      "title_clean": "Bóg jest dobry",
+      "page": 36,
+      "authors": [
+        "Dale E. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "błogosławieństwo",
+        "Pismo Święte",
+        "wdzięczność"
+      ],
+      "notes": [
+        "lista „dobrych rzeczy” w Biblii",
+        "przedruk z The Christian School Builder, luty 2020, Rod and Staff Publishers"
+      ]
+    }
+  ],
+  "warnings": [
+    "2023-09-05: brak podpisu autora (fragment książki Biblical Family Living, TGS International); seria jak w 2023-04–2023-08, numer rozdziału nie podany",
+    "2023-09-08: nota „Fragment książki Getting Along at Work, Carlisle Press” → book_excerpt z serią; wcześniejsze teksty z tej książki (2019-11, 2020-01, 2020-04, 2020-08, autor „Caleb E. Crider”) mają form article i series null – do ujednolicenia",
+    "2023-09-14: nota podaje tylko polski tytuł „Pamięci Michaela”; original_title zapisano jak w poprzednich odcinkach serii",
+    "2023-09-07: nota podaje „From Church History: Resurrection to Reformation”; original_title zapisano jak w poprzednich odcinkach serii",
+    "2023-09-12: autor podpisany tylko inicjałami",
+    "2023-09-13: autor podpisany tylko imieniem („Shawna”)"
+  ]
+}

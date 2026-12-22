@@ -1,0 +1,467 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2011,
+    "month": 8,
+    "pages": 44,
+    "source_file": "2011_08.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1dYK94aXccIvAIjbyw94j6GO8RJ_guINB/view"
+    ],
+    "cover_highlights": [
+      "O czym myślisz?",
+      "Strach",
+      "Leśne drapacze chmur",
+      "Konkretne modlitwy",
+      "Kominek"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2011-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "O czym myślisz?",
+      "title_clean": "O czym myślisz?",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "myśli",
+        "grzech",
+        "świętość",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 15"
+      ]
+    },
+    {
+      "id": "2011-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Usprawiedliwienie i płynące zeń korzyści",
+      "title_clean": "Usprawiedliwienie i płynące zeń korzyści",
+      "page": 5,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "usprawiedliwienie",
+        "wiara",
+        "zbawienie",
+        "łaska",
+        "Abraham",
+        "nadzieja"
+      ],
+      "notes": [
+        "podtytuł: Studium tekstu – List do Rzymian 3,21-5,10",
+        "przedruk z A Bible Helps Booklet No. 377 (Bible Helps)"
+      ]
+    },
+    {
+      "id": "2011-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Młody, bogaty Żyd wybiera ubóstwo",
+      "title_clean": "Młody, bogaty Żyd wybiera ubóstwo",
+      "page": 10,
+      "authors": [
+        "Norman Grubb"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "poświęcenie",
+        "pieniądze",
+        "uczniostwo",
+        "biografia"
+      ],
+      "notes": [
+        "historia Maurice'a Reubena, Rees Howells",
+        "zaczerpnięto z książki Rees Howells Intercessor (Norman Grubb), nieznacznie zmienione; traktat Pilgrim Tract Society",
+        "ciąg dalszy na str. 19"
+      ]
+    },
+    {
+      "id": "2011-08-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Pragnienie posiadania dzieci",
+      "title_clean": "Pragnienie posiadania dzieci",
+      "page": 12,
+      "authors": [
+        "Elvin Shertzer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "wychowanie dzieci",
+        "małżeństwo",
+        "macierzyństwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2011-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Strach",
+      "title_clean": "Strach",
+      "page": 14,
+      "authors": [
+        "Genevieve M. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Córki Sary",
+        "original_title": "Daughters of Sarah",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "strach",
+        "rola żony",
+        "zaufanie",
+        "uwielbienie",
+        "Sara"
+      ],
+      "notes": [
+        "zaczerpnięto z: Daughters of Sarah (Córki Sary), ©1991 Brentwood Christian Press",
+        "napisany przez kobietę i dla kobiet"
+      ]
+    },
+    {
+      "id": "2011-08-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Początek reformy Kościoła w Szwajcarii (Część druga)",
+      "title_clean": "Początek reformy Kościoła w Szwajcarii",
+      "page": 16,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Początek reformy Kościoła w Szwajcarii",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "Część druga"
+      },
+      "tags": [
+        "reformacja",
+        "anabaptyści",
+        "historia Kościoła",
+        "Ulrich Zwingli",
+        "Konrad Grebel"
+      ],
+      "notes": [
+        "druga dysputa zuryska, październik 1523",
+        "zaczerpnięto z książki Cup & Cross (Kielich i krzyż), Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2011-08-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Wielki chaos",
+      "title_clean": "Wielki chaos",
+      "page": 17,
+      "authors": [
+        "Roger L. Berry"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kościół",
+        "posłuszeństwo",
+        "czas",
+        "historia"
+      ],
+      "notes": [
+        "podpis: Opracował Roger L. Berry",
+        "historia ujednolicenia czasu na kolei a zasady Kościoła",
+        "zaczerpnięto z Companions, grudzień 1979, Christian Light Publications",
+        "na str. 19 cytat O. S. Hawkinsa o wykładaniu Słowa Bożego"
+      ]
+    },
+    {
+      "id": "2011-08-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Prawość w biznesie",
+      "title_clean": "Prawość w biznesie",
+      "page": 20,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Prowadzenie działalności gospodarczej",
+        "original_title": "S.A.L.T. Micro-Finance Solutions",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "Lekcja 1"
+      },
+      "tags": [
+        "uczciwość",
+        "praca",
+        "świadectwo",
+        "pieniądze",
+        "biznes"
+      ],
+      "notes": [
+        "nagłówek: Prowadzenie działalności gospodarczej, Lekcja 1, Lekcja na cichy czas",
+        "zaczerpnięto z S.A.L.T Micro-Finance Solutions, © 2008 TGS International"
+      ]
+    },
+    {
+      "id": "2011-08-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Leśne drapacze chmur",
+      "title_clean": "Leśne drapacze chmur",
+      "page": 21,
+      "authors": [
+        "T. Barnes"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "sekwoje w Kalifornii i Oregonie"
+      ]
+    },
+    {
+      "id": "2011-08-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Przechowywanie i konserwacja jabłek",
+      "title_clean": "Przechowywanie i konserwacja jabłek",
+      "page": 22,
+      "authors": [
+        "Marlin Eshbach",
+        "Irene Eshbach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "gospodarstwo domowe",
+        "ogród",
+        "przetwory"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, październik 2008"
+      ]
+    },
+    {
+      "id": "2011-08-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Modlitwa Tomka",
+      "title_clean": "Modlitwa Tomka",
+      "page": 24,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "ubóstwo",
+        "śmierć",
+        "niebo",
+        "dzieciństwo",
+        "alkohol"
+      ],
+      "notes": [
+        "autor nieznany",
+        "do śpiewania na melodię „Krople deszczu na dachu”",
+        "do użytku publicznego"
+      ]
+    },
+    {
+      "id": "2011-08-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Konkretne modlitwy",
+      "title_clean": "Konkretne modlitwy",
+      "page": 27,
+      "authors": [
+        "Melvin Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "wstawiennictwo",
+        "służba"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons, luty 2010"
+      ]
+    },
+    {
+      "id": "2011-08-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "1 List Jana",
+      "title_clean": "1 List Jana",
+      "page": 28,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "Nowy Testament",
+        "miłość",
+        "grzech"
+      ],
+      "notes": [
+        "tekst biblijny: 1 List Jana, rozdziały 1–2"
+      ]
+    },
+    {
+      "id": "2011-08-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Kominek",
+      "title_clean": "Kominek",
+      "page": 30,
+      "authors": [
+        "Mary"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "bezpieczeństwo",
+        "karcenie",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "podtytuł: Historia z dawnych lat",
+        "zaczerpnięto z Wee Lambs, sierpień 2008"
+      ]
+    },
+    {
+      "id": "2011-08-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Brudny dom",
+      "title_clean": "Brudny dom",
+      "page": 32,
+      "authors": [
+        "Jeanne Zornes"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "bliźni",
+        "starość",
+        "rodzina"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-08-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Cierpienie miłości (Część piąta)",
+      "title_clean": "Cierpienie miłości",
+      "page": 34,
+      "authors": [
+        "Edith Witmer"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Cierpienie miłości",
+        "original_title": "The Anguish of Love",
+        "kind": "book",
+        "part": 5,
+        "chapter": null,
+        "part_label": "Część piąta"
+      },
+      "tags": [
+        "rodzina",
+        "macierzyństwo",
+        "rodzeństwo",
+        "choroba"
+      ],
+      "notes": [
+        "fragment książki The Anguish of Love, Rod and Staff Publishers",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2011-08-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Dziękuj miłosiernemu Bogu",
+      "title_clean": "Dziękuj miłosiernemu Bogu",
+      "title_variants": [
+        "Dziękuję miłosiernemu Bogu"
+      ],
+      "page": 43,
+      "authors": [
+        "Irena Nowicka"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "Polska",
+        "Boża opatrzność",
+        "pogoda"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-08-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Ojcze nasz",
+      "title_clean": "Ojcze nasz",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Bóg",
+        "przebaczenie"
+      ],
+      "notes": [
+        "Modlitwa Pańska"
+      ]
+    }
+  ],
+  "warnings": [
+    "2011-08-03: brak podpisu; autor „Norman Grubb” wzięty z noty o źródle (książka Rees Howells Intercessor, nieznacznie zmienione) – do potwierdzenia",
+    "2011-08-06: seria „Początek reformy Kościoła w Szwajcarii” (część 2), z książki Cup & Cross",
+    "2011-08-07: podpis „Opracował Roger L. Berry” – wpisany jako autor, choć może to być opracowanie/kompilacja",
+    "2011-08-08: seria niepewna – nagłówek „Prowadzenie działalności gospodarczej, Lekcja 1”, źródło S.A.L.T Micro-Finance Solutions (TGS International); sprawdzić kolejne lekcje w następnych numerach",
+    "2011-08-11: podpis „autor nieznany”, authors puste",
+    "2011-08-14: podpis zawiera tylko imię „Mary”",
+    "2011-08-17: tytuł w spisie „Dziękuj miłosiernemu Bogu”, nagłówek wiersza „Dziękuję miłosiernemu Bogu”"
+  ]
+}
