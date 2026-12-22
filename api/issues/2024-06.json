@@ -1,0 +1,479 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 354,
+    "year": 2024,
+    "month": 6,
+    "pages": 36,
+    "source_file": "354June2024.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2024/07/354June2024.pdf",
+      "https://drive.google.com/file/d/177McCNA90vassjiyo-kxGtTOtZKYfVl-/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2024/07/354June2024-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Żyjąc pozytywnie w niewierzącym świecie",
+      "Książki robione w tajemnicy",
+      "Budowanie zaufania w małżeństwie",
+      "Szafarze Bożych zasobów",
+      "Melania i nieporozumienie"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Żyjąc pozytywnie w niewierzącym świecie",
+      "title_clean": "Żyjąc pozytywnie w niewierzącym świecie",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przysięga",
+        "mowa",
+        "optymizm",
+        "Kazanie na Górze",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "Mt 5,33-37; Ha 2,1-4; 2 Kor 1,19-20"
+      ]
+    },
+    {
+      "id": "2024-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Naczynie do użytku zaszczytnego",
+      "title_clean": "Naczynie do użytku zaszczytnego",
+      "page": 5,
+      "authors": [
+        "Stephen E. Byler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "oczyszczenie",
+        "cierpliwość",
+        "poświęcenie",
+        "cierpienie"
+      ],
+      "notes": [
+        "2 Tm 2,20-21",
+        "zaczerpnięto z The Christian Contender, czerwiec 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Biblijne spojrzenie na śmierć",
+      "title_clean": "Biblijne spojrzenie na śmierć",
+      "page": 6,
+      "authors": [
+        "Josh McClung"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "żałoba",
+        "Boża opatrzność",
+        "wieczność",
+        "cierpienie"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 27",
+        "zaczerpnięto z Partners, maj 2022, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-06-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Mąż jako głowa",
+      "title_clean": "Mąż jako głowa",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola męża",
+        "małżeństwo",
+        "przywództwo",
+        "rola żony",
+        "komunikacja"
+      ],
+      "notes": [
+        "Ef 5",
+        "zawiera pytania do dyskusji",
+        "zaczerpnięto z Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2024-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Ojcowie, którzy stoją w wyłomie",
+      "title_clean": "Ojcowie, którzy stoją w wyłomie",
+      "page": 13,
+      "authors": [
+        "Marlin Wadel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "przywództwo",
+        "rodzina",
+        "pycha",
+        "czujność"
+      ],
+      "notes": [
+        "Ez 22,30",
+        "zaczerpnięto z Home Horizons, sierpień 2020, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2024-06-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Budowanie zaufania w małżeństwie",
+      "title_clean": "Budowanie zaufania w małżeństwie",
+      "page": 15,
+      "authors": [
+        "Titus Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zaufanie",
+        "małżeństwo",
+        "wierność",
+        "szacunek",
+        "uczciwość"
+      ],
+      "notes": [
+        "zaczerpnięto ze Star of Hope, październik 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-06-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Konrad Grebel - droga do nawrócenia",
+      "title_clean": "Konrad Grebel – droga do nawrócenia",
+      "page": 16,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Konrad Grebel",
+        "nawrócenie",
+        "anabaptyści",
+        "reformacja",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "streszcza rozdział 1 „Student i grzesznik” książki March Forward with the Word! The Life of Conrad Grebel (Andrew V. Ste. Marie, Mike Atnip, 2016); wstęp do cyklu",
+        "Zurych, Paryż, Bazylea; 1498–1522"
+      ]
+    },
+    {
+      "id": "2024-06-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Prawa ręka reformatora (rozdział 2, część pierwsza)",
+      "title_clean": "Prawa ręka reformatora",
+      "page": 18,
+      "authors": [
+        "Andrew V. Ste. Marie",
+        "Mike Atnip"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Marsz naprzód ze Słowem!",
+        "original_title": "March Forward with the Word",
+        "kind": "book",
+        "part": null,
+        "chapter": 2,
+        "part_label": "rozdział 2, część pierwsza"
+      },
+      "tags": [
+        "Konrad Grebel",
+        "Ulrich Zwingli",
+        "reformacja",
+        "post",
+        "Pismo Święte",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "zerwanie postu w Zurychu, 1522; Christoph Froschauer",
+        "zaczerpnięto z March Forward with the Word! The Life of Conrad Grebel, Sermon on the Mount Publishing, 2016"
+      ]
+    },
+    {
+      "id": "2024-06-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Szafarze Bożych zasobów",
+      "title_clean": "Szafarze Bożych zasobów",
+      "page": 21,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": {
+        "title": "What the Bible Says About Financial Stewardship",
+        "original_title": "What the Bible Says About Financial Stewardship",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "szafarstwo",
+        "pieniądze",
+        "odpowiedzialność",
+        "sąd",
+        "materializm"
+      ],
+      "notes": [
+        "nawiązuje do poprzedniego artykułu („W ostatnim artykule…”)",
+        "zaczerpnięto z What the Bible Says About Financial Stewardship, Following Jesus in Everyday Life, TGS International, 2014"
+      ]
+    },
+    {
+      "id": "2024-06-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "„Schwytajcie nam lisy”",
+      "title_clean": "„Schwytajcie nam lisy”",
+      "page": 22,
+      "authors": [
+        "Dale Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "zwierzęta",
+        "czujność",
+        "pokusa"
+      ],
+      "notes": [
+        "Pnp 2,15",
+        "zaczerpnięto z Home Horizons, kwiecień 2021, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2024-06-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Przemienione życie",
+      "title_clean": "Przemienione życie",
+      "page": 23,
+      "authors": [
+        "Jonathan Whitmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przemiana",
+        "zbawienie",
+        "wolność",
+        "grzech",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "konspekt studium Listu do Rzymian",
+        "zaczerpnięto z Companions, marzec 2020, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-06-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Zegar życia",
+      "title_clean": "Zegar życia",
+      "page": 24,
+      "authors": [
+        "Rhoda Mast"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "starość",
+        "dziadkowie",
+        "narzekanie",
+        "czas",
+        "choroba"
+      ],
+      "notes": [
+        "zaczerpnięto z Partners, czerwiec 2020, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-06-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Książki robione w tajemnicy",
+      "title_clean": "Książki robione w tajemnicy",
+      "page": 26,
+      "authors": [
+        "Violet Miller"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "prześladowanie",
+        "książki",
+        "druk",
+        "komunizm",
+        "dziadkowie"
+      ],
+      "notes": [
+        "oparte na faktach",
+        "zaczerpnięto z The Timely Truth, lipiec 2022"
+      ]
+    },
+    {
+      "id": "2024-06-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "W jakim wieku jest Bóg?",
+      "title_clean": "W jakim wieku jest Bóg?",
+      "page": 28,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "wieczność",
+        "stworzenie",
+        "urodziny"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, lipiec 2022"
+      ]
+    },
+    {
+      "id": "2024-06-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Melania i nieporozumienie",
+      "title_clean": "Melania i nieporozumienie",
+      "page": 29,
+      "authors": [
+        "Sara Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "dziadkowie",
+        "komunikacja",
+        "egoizm"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, maj 2022, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-06-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Kropla miłosierdzia (część piąta)",
+      "title_clean": "Kropla miłosierdzia",
+      "page": 31,
+      "authors": [
+        "Becky McGurrin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Kropla miłosierdzia",
+        "original_title": "A Drop of Mercy",
+        "kind": "book",
+        "part": 5,
+        "chapter": 8,
+        "part_label": "część piąta"
+      },
+      "tags": [
+        "rodzina",
+        "wojna",
+        "wdzięczność",
+        "rolnictwo",
+        "bezbronność"
+      ],
+      "notes": [
+        "akcja: Germantown, wojna o niepodległość USA",
+        "Fragment książki A Drop of Mercy, Christian Light Publications, 2017"
+      ]
+    },
+    {
+      "id": "2024-06-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Głos Boga",
+      "title_clean": "Głos Boga",
+      "page": 35,
+      "authors": [
+        "Samuel Greg"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "zaufanie",
+        "modlitwa",
+        "śmierć",
+        "strach",
+        "Bóg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2024-06-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Niech błoto wyschnie",
+      "title_clean": "Niech błoto wyschnie",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "gniew",
+        "cierpliwość",
+        "przebaczenie",
+        "zemsta",
+        "mowa"
+      ],
+      "notes": [
+        "Jk 1,19",
+        "zaczerpnięto z Doran’s Minister’s Manual"
+      ]
+    }
+  ],
+  "warnings": [
+    "2024-06-08: autorzy (Andrew V. Ste. Marie, Mike Atnip) z podpisu w nagłówku; seria „Marsz naprzód ze Słowem!” (March Forward with the Word!) to nowy cykl – polski tytuł wzięty z przypisu w 2024-06-07; sprawdzić, czy 2024-06-07 (streszczenie rozdziału 1 tej książki) też powinno należeć do serii",
+    "2024-06-09: odcinek cyklu z książki What the Bible Says About Financial Stewardship (Gary Miller), bez numeru części; artykuł odwołuje się do poprzedniego odcinka – sprawdzić połączenie z wcześniejszymi numerami i formę (article vs book_excerpt)",
+    "2024-06-04: brak podpisu autora; seria Biblical Family Living jak w poprzednich numerach",
+    "2024-06-18: brak podpisu autora",
+    "2024-06-07: tytuł w spisie z łącznikiem („Konrad Grebel - droga…”), w nagłówku z półpauzą; title_clean wg nagłówka"
+  ]
+}

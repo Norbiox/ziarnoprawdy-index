@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 335,
+    "year": 2022,
+    "month": 11,
+    "pages": 36,
+    "source_file": "335November2022.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/11/335November2022.pdf",
+      "https://drive.google.com/file/d/15HBOH9abdCswHt9jGZuZ2lYObP6__d45/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/11/335November2022-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Należność czy wdzięczność?",
+      "Psy i okruchy",
+      "Dobrze przespana noc",
+      "Czy wszystkie narzędzia są równe?",
+      "Milliony diamentów",
+      "Wymówki",
+      "List do Nieba"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2022-11-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Należność czy wdzięczność?",
+      "title_clean": "Należność czy wdzięczność?",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "egoizm",
+        "zadowolenie",
+        "narzekanie",
+        "hojność"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-11-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Usprawiedliwienie z wiary",
+      "title_clean": "Usprawiedliwienie z wiary",
+      "page": 5,
+      "authors": [
+        "Paul M. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "usprawiedliwienie",
+        "wiara",
+        "łaska",
+        "posłuszeństwo",
+        "zbawienie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2020"
+      ]
+    },
+    {
+      "id": "2022-11-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "„Idź za mną”",
+      "title_clean": "„Idź za mną”",
+      "page": 6,
+      "authors": [
+        "Stephen E. Byler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczniostwo",
+        "posłuszeństwo",
+        "poświęcenie",
+        "krzyż",
+        "pokora"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2020"
+      ]
+    },
+    {
+      "id": "2022-11-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Psy i okruchy",
+      "title_clean": "Psy i okruchy",
+      "page": 8,
+      "authors": [
+        "James Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "pokora",
+        "modlitwa",
+        "łaska",
+        "błogosławieństwo"
+      ],
+      "notes": [
+        "o kobiecie kananejskiej (Mt 15)",
+        "przedruk z The Timely Truth, sierpień 2020"
+      ]
+    },
+    {
+      "id": "2022-11-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Relacje w Kościele (część E)",
+      "title_clean": "Relacje w Kościele",
+      "page": 10,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Relacje w Kościele",
+        "original_title": null,
+        "kind": "book",
+        "part": "E",
+        "chapter": null,
+        "part_label": "część E"
+      },
+      "tags": [
+        "relacje",
+        "Kościół",
+        "pycha",
+        "zazdrość",
+        "plotka",
+        "społeczność"
+      ],
+      "notes": [
+        "podtytuł: Wzajemne stosunki między siostrami",
+        "fragment książki Relationships that Bless, Rod and Staff Publishers",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-11-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Relacje w rodzinie (część E)",
+      "title_clean": "Relacje w rodzinie",
+      "page": 12,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Relacje w rodzinie",
+        "original_title": null,
+        "kind": "book",
+        "part": "E",
+        "chapter": null,
+        "part_label": "część E"
+      },
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "rodzina",
+        "bunt",
+        "zaufanie",
+        "młodość"
+      ],
+      "notes": [
+        "podtytuł: Stosunek dzieci do rodziców",
+        "przedruk z książki Relationships that Bless, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2022-11-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Zachęta dla młodych rodziców",
+      "title_clean": "Zachęta dla młodych rodziców",
+      "page": 14,
+      "authors": [
+        "Marlin Wadel"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "małżeństwo",
+        "karcenie",
+        "rodzina",
+        "radość",
+        "adopcja"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2022-11-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Dobrze przespana noc",
+      "title_clean": "Dobrze przespana noc",
+      "page": 15,
+      "authors": [
+        "Laurence Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sen",
+        "wychowanie dzieci",
+        "zdrowie",
+        "odpoczynek",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 21",
+        "przedruk z Home Horizons, styczeń 2020"
+      ]
+    },
+    {
+      "id": "2022-11-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Edukacja w czasach biblijnych (część druga)",
+      "title_clean": "Edukacja w czasach biblijnych",
+      "page": 16,
+      "authors": [
+        "Theodore Yoder"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Edukacja w czasach biblijnych",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "edukacja",
+        "szkoła",
+        "historia",
+        "Żydzi",
+        "Pismo Święte",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "szkolnictwo greckie i żydowskie w czasach Jezusa",
+        "przedruk z The Christian School Builder, maj 2020"
+      ]
+    },
+    {
+      "id": "2022-11-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Czy wszystkie narzędzia są równe? (rozdział 6)",
+      "title_clean": "Czy wszystkie narzędzia są równe?",
+      "page": 19,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": null,
+        "chapter": 6,
+        "part_label": "rozdział 6"
+      },
+      "tags": [
+        "technologia",
+        "pornografia",
+        "uzależnienie",
+        "pokusa",
+        "czujność"
+      ],
+      "notes": [
+        "smartfony i filtrowanie internetu",
+        "fragment książki Surviving the Tech Tsunami"
+      ]
+    },
+    {
+      "id": "2022-11-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Psy przewodnicy",
+      "title_clean": "Psy przewodnicy",
+      "page": 22,
+      "authors": [
+        "Heidi Good"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "niepełnosprawność",
+        "zmysły",
+        "historia"
+      ],
+      "notes": [
+        "ciekawostki o psach przewodnikach niewidomych",
+        "przedruk z Partners, sierpień 2020"
+      ]
+    },
+    {
+      "id": "2022-11-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Jozjasz",
+      "title_clean": "Jozjasz",
+      "page": 23,
+      "authors": [
+        "Nathan Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jozjasz",
+        "bałwochwalstwo",
+        "młodość",
+        "przebudzenie",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2019"
+      ]
+    },
+    {
+      "id": "2022-11-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Milliony diamentów",
+      "title_clean": "Miliony diamentów",
+      "page": 24,
+      "authors": [
+        "Anya Hursh"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zniechęcenie",
+        "nadzieja",
+        "łaska",
+        "zima",
+        "przyroda"
+      ],
+      "notes": [
+        "krótkie rozważanie: szron jako obraz Bożej łaski w cierpieniu",
+        "przedruk z Companions, lipiec 2020"
+      ]
+    },
+    {
+      "id": "2022-11-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Wymówki",
+      "title_clean": "Wymówki",
+      "page": 24,
+      "authors": [
+        "Dale E. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "grzech",
+        "pokora",
+        "uczciwość",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "biblijne przykłady wymówek (Adam, Mojżesz, Saul, Jeremiasz)",
+        "przedruk z The Christian School Builder, kwiecień 2020"
+      ]
+    },
+    {
+      "id": "2022-11-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Motto nastolatka (część druga)",
+      "title_clean": "Motto nastolatka",
+      "page": 25,
+      "authors": [
+        "Merle Sensenig"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Motto nastolatka",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "młodość",
+        "piękno",
+        "akceptacja siebie",
+        "łaska",
+        "dojrzałość duchowa"
+      ],
+      "notes": [
+        "wzrastanie jak Jezus (Łk 2,52)",
+        "przedruk z Home Horizons, sierpień 2020"
+      ]
+    },
+    {
+      "id": "2022-11-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "List do nieba",
+      "title_clean": "List do nieba",
+      "title_variants": [
+        "List do Nieba"
+      ],
+      "page": 27,
+      "authors": [
+        "Lorraine Yoder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "niebo",
+        "śmierć",
+        "żałoba",
+        "dzieciństwo",
+        "dziadkowie"
+      ],
+      "notes": [
+        "dziewczynka pisze list do zmarłej prababci",
+        "przedruk ze Story Mates, lipiec 2020"
+      ]
+    },
+    {
+      "id": "2022-11-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Z chęcią",
+      "title_clean": "Z chęcią",
+      "title_variants": [
+        "Chętnie"
+      ],
+      "page": 28,
+      "authors": [
+        "Kristin Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "narzekanie",
+        "przyjaźń",
+        "dzieciństwo",
+        "praca"
+      ],
+      "notes": [
+        "zakończenie na str. 34",
+        "przedruk ze Story Mates, listopad 2020"
+      ]
+    },
+    {
+      "id": "2022-11-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Sristi (część dziesiąta)",
+      "title_clean": "Sristi",
+      "page": 30,
+      "authors": [
+        "Jyoti Nepal"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Sristi",
+        "original_title": "Sristi",
+        "kind": "book",
+        "part": 10,
+        "chapter": 32,
+        "part_label": "część dziesiąta"
+      },
+      "tags": [
+        "wiara",
+        "rodzina",
+        "cierpienie",
+        "pokusa",
+        "nawrócenie"
+      ],
+      "notes": [
+        "rozdziały 32–34; rozdział 32: Porzuceni",
+        "fragment książki Sristi",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2022-11-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Hymn",
+      "title_clean": "Hymn",
+      "page": 35,
+      "authors": [
+        "Joseph Addison"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "astronomia",
+        "uwielbienie",
+        "Bóg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-11-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Czy moralne życie może nas zbawić?",
+      "title_clean": "Czy moralne życie może nas zbawić?",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "Kazanie na Górze",
+        "legalizm",
+        "serce",
+        "sprawiedliwość własna",
+        "usprawiedliwienie"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "2022-11-17: tytuł w spisie „Z chęcią”, nagłówek artykułu „Chętnie”",
+    "2022-11-13: literówka w spisie i na okładce („Milliony diamentów”), nagłówek: „Miliony diamentów”",
+    "2022-11-17: tekst kończy się na str. 34, po fragmencie książki Sristi",
+    "2022-11-05, 2022-11-06: „Relacje w Kościele” i „Relacje w rodzinie” pochodzą z tej samej książki Relationships that Bless (Isaac D. Martin), obie są częścią E; wspólny original_title połączy je w jedną serię – do decyzji koordynatora",
+    "2022-11-09, 2022-11-15: część druga – część pierwsza prawdopodobnie w numerze 2022-10 (jeszcze nie wyodrębnionym); seria do połączenia przez koordynatora",
+    "2022-11-07: brak daty przedruku z The Eastern Mennonite Testimony"
+  ]
+}

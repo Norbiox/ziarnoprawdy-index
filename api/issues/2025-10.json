@@ -1,0 +1,564 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 370,
+    "year": 2025,
+    "month": 10,
+    "pages": 36,
+    "source_file": "370October2025.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2025/12/370October2025.pdf",
+      "https://drive.google.com/file/d/1hKoJktJODwKpalK4riwc-QB8l7o5oH5i/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2025/12/370October2025-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Wiara warta naśladowania",
+      "Chrystus w was, nadzieja chwały",
+      "Małżeństwo: Boży dar dla mężczyzny",
+      "Jego szlachetny czyn jest ciągle żywy",
+      "Ucz się od własnych ekspertów",
+      "Wybory mają swoje konsekwencje",
+      "Bądź błogosławieństwem"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2025-10-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Wiara warta naśladowania",
+      "title_clean": "Wiara warta naśladowania",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "odwaga",
+        "postać biblijna",
+        "wierność",
+        "Dirk Willems"
+      ],
+      "notes": [
+        "Hbr 11; bohaterowie wiary Starego i Nowego Testamentu",
+        "zapowiedź ostatniego odcinka Niegasnącego płomienia i tekstu o Dirku Willemsie"
+      ]
+    },
+    {
+      "id": "2025-10-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Oddawanie chwały",
+      "title_clean": "Oddawanie chwały",
+      "page": 5,
+      "authors": [
+        "Ellis Kropf"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "bałwochwalstwo",
+        "modlitwa",
+        "nabożeństwo",
+        "pokuta"
+      ],
+      "notes": [
+        "Obj 19,10",
+        "przedruk z The Christian Contender, czerwiec 2023"
+      ]
+    },
+    {
+      "id": "2025-10-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Konieczność z 18 rozdziału Ewangelii Mateusza",
+      "title_clean": "Konieczność z 18 rozdziału Ewangelii Mateusza",
+      "page": 6,
+      "authors": [
+        "Kenneth Good"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "napomnienie",
+        "pojednanie",
+        "przebaczenie",
+        "Kościół",
+        "relacje"
+      ],
+      "notes": [
+        "braterskie napomnienie, Mt 18,15-18",
+        "przedruk z The Eastern Mennonite Testimony, marzec 2023"
+      ]
+    },
+    {
+      "id": "2025-10-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "„Chrystus w was, nadzieja chwały”",
+      "title_clean": "Chrystus w was, nadzieja chwały",
+      "page": 8,
+      "authors": [
+        "M. G. D."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Duch Święty",
+        "posłuszeństwo",
+        "owoc Ducha",
+        "świętość",
+        "łaska"
+      ],
+      "notes": [
+        "Kol 1,27",
+        "przedruk z The Christian Contender, sierpień 2023"
+      ]
+    },
+    {
+      "id": "2025-10-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "„Chwalimy was, bracia”",
+      "title_clean": "Chwalimy was, bracia",
+      "page": 10,
+      "authors": [
+        "Marvin Rohrer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zachęta",
+        "relacje",
+        "pokora",
+        "szacunek",
+        "jedność"
+      ],
+      "notes": [
+        "wzajemna pochwała wśród braci; ostrzeżenie przed pochlebstwem",
+        "ciąg dalszy na str. 17",
+        "przedruk z The Christian Contender, październik 2023"
+      ]
+    },
+    {
+      "id": "2025-10-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Boża genealogia (część druga)",
+      "title_clean": "Boża genealogia",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "dziedzictwo",
+        "wiara",
+        "rodzina",
+        "Stary Testament",
+        "Dawid"
+      ],
+      "notes": [
+        "Jakub i Ezaw, Rachab i Rut, Dawid",
+        "zaczerpnięto z „The Godly Home”, Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2025-10-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Mój synek i ja",
+      "title_clean": "Mój synek i ja",
+      "page": 15,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "dzieciństwo",
+        "wychowanie dzieci",
+        "służba"
+      ],
+      "notes": [
+        "refleksja matki prawie dwuletniego synka",
+        "przedruk z Family Life, grudzień 2022"
+      ]
+    },
+    {
+      "id": "2025-10-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Małżeństwo: Boży dar dla mężczyzny",
+      "title_clean": "Małżeństwo: Boży dar dla mężczyzny",
+      "page": 16,
+      "authors": [
+        "Marvin Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "młodość",
+        "stan wolny",
+        "egoizm",
+        "męskość"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, maj 2022"
+      ]
+    },
+    {
+      "id": "2025-10-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Jego szlachetny czyn jest ciągle żywy",
+      "title_clean": "Jego szlachetny czyn jest ciągle żywy",
+      "page": 18,
+      "authors": [
+        "David Erb"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość do wroga",
+        "anabaptyści",
+        "męczeństwo",
+        "odwaga",
+        "Dirk Willems"
+      ],
+      "notes": [
+        "Dirk Willems ratuje ścigającego go łowcę zbiegów, Asperen",
+        "przedruk z The Christian School Builder, maj 2022"
+      ]
+    },
+    {
+      "id": "2025-10-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Kafarnaum",
+      "title_clean": "Kafarnaum",
+      "page": 20,
+      "authors": [
+        "Martin Peters"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "geografia",
+        "Nowy Testament",
+        "Izrael",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "zaczerpnięto z serii „Geography of Bible Lands”, Home Horizons, październik 2022"
+      ]
+    },
+    {
+      "id": "2025-10-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Ucz się od własnych ekspertów",
+      "title_clean": "Ucz się od własnych ekspertów",
+      "page": 21,
+      "authors": [
+        "Caleb E. Crider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "relacje",
+        "charakter",
+        "przyjaźń",
+        "uprzejmość",
+        "pokora"
+      ],
+      "notes": [
+        "cechy ludzi, z którymi dobrze się żyje, w sześciu kategoriach",
+        "zaczerpnięto z Getting Along at Work, Carlisle Press, 2016"
+      ]
+    },
+    {
+      "id": "2025-10-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Zdrowie i bogactwo",
+      "title_clean": "Zdrowie i bogactwo",
+      "page": 23,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "materializm",
+        "pieniądze",
+        "fałszywa nauka",
+        "zadowolenie",
+        "szafarstwo"
+      ],
+      "notes": [
+        "ewangelia sukcesu",
+        "zaczerpnięto z „What the Bible Says About Financial Stewardship”, Following Jesus in Everyday Life, TGS International, 2014"
+      ]
+    },
+    {
+      "id": "2025-10-13",
+      "order": 13,
+      "category": "Część praktyczna",
+      "title": "Jak słudzy Chrystusa",
+      "title_clean": "Jak słudzy Chrystusa",
+      "page": 23,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "uczciwość",
+        "świadectwo",
+        "biznes",
+        "wierność"
+      ],
+      "notes": [
+        "Ef 6,6",
+        "zaczerpnięto z „What the Bible Says About Christian Businesses”, Following Jesus in Everyday Life, TGS International, 2014"
+      ]
+    },
+    {
+      "id": "2025-10-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Wybory mają swoje konsekwencje",
+      "title_clean": "Wybory mają swoje konsekwencje",
+      "page": 24,
+      "authors": [
+        "Lorraine Yoder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wybór",
+        "konsekwencja",
+        "alkohol",
+        "nawrócenie",
+        "przebaczenie",
+        "rodzina"
+      ],
+      "notes": [
+        "podtytuł: Oparte na prawdziwych wydarzeniach",
+        "akcja: Kostaryka",
+        "przedruk z Partners, listopad 2023"
+      ]
+    },
+    {
+      "id": "2025-10-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Pierwszy List Jana",
+      "title_clean": "Pierwszy List Jana",
+      "page": 26,
+      "authors": [
+        "Roger L. Berry"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Testament",
+        "Pismo Święte",
+        "pewność zbawienia",
+        "miłość",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "plan studium 1 Listu Jana",
+        "przedruk z Companions, wrzesień 2023"
+      ]
+    },
+    {
+      "id": "2025-10-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Matematyczny wzór pana Tomasza",
+      "title_clean": "Matematyczny wzór pana Tomasza",
+      "page": 27,
+      "authors": [
+        "D. K. R."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "radość",
+        "optymizm",
+        "niepełnosprawność",
+        "narzekanie",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, kwiecień 2023"
+      ]
+    },
+    {
+      "id": "2025-10-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Trzeba kochać wszystkich",
+      "title_clean": "Trzeba kochać wszystkich",
+      "page": 28,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "miłość",
+        "bliźni",
+        "hojność",
+        "ubóstwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2023"
+      ]
+    },
+    {
+      "id": "2025-10-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Bądź błogosławieństwem",
+      "title_clean": "Bądź błogosławieństwem",
+      "page": 29,
+      "authors": [
+        "Susie Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "cierpliwość",
+        "niepełnosprawność",
+        "szkoła",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Light of Life, t. 43, nr 1"
+      ]
+    },
+    {
+      "id": "2025-10-19",
+      "order": 19,
+      "category": "Kącik dla dzieci",
+      "title": "W inny sposób",
+      "title_clean": "W inny sposób",
+      "page": 30,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "modlitwa",
+        "zwierzęta",
+        "zaufanie"
+      ],
+      "notes": [
+        "dziewczynka boi się psów",
+        "przedruk ze Story Mates, listopad 2022"
+      ]
+    },
+    {
+      "id": "2025-10-20",
+      "order": 20,
+      "category": "Fragment książki",
+      "title": "Niegasnący płomień (część dziesiąta)",
+      "title_clean": "Niegasnący płomień",
+      "page": 31,
+      "authors": [
+        "Claudia Esh"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Niegasnący płomień",
+        "original_title": null,
+        "kind": "book",
+        "part": 10,
+        "chapter": 9,
+        "part_label": "część dziesiąta"
+      },
+      "tags": [
+        "prześladowanie",
+        "anabaptyści",
+        "męczeństwo",
+        "proces sądowy",
+        "historia Kościoła",
+        "Dirk Willems"
+      ],
+      "notes": [
+        "nagłówek: Część dziesiąta, Rozdział 9: Kolejny początek",
+        "akcja: maj 1569",
+        "ostatni odcinek (—KONIEC); dodatek: relacja o Dirku Willemsie ze Zwierciadła męczenników, s. 741–742",
+        "fragment książki A Flame Forever Bright, CAM Books, 2016"
+      ]
+    },
+    {
+      "id": "2025-10-21",
+      "order": 21,
+      "category": "Poezja",
+      "title": "Twój Ojciec Niebiański wie",
+      "title_clean": "Twój Ojciec Niebiański wie",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "zaufanie",
+        "pocieszenie",
+        "cierpienie"
+      ],
+      "notes": [
+        "refren: On wie"
+      ]
+    },
+    {
+      "id": "2025-10-22",
+      "order": 22,
+      "category": "Ostatnia strona",
+      "title": "Kiedy jest najlepszy czas?",
+      "title_clean": "Kiedy jest najlepszy czas?",
+      "page": 36,
+      "authors": [
+        "Allen Hoover"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "łaska",
+        "przypowieść",
+        "czas",
+        "starość"
+      ],
+      "notes": [
+        "przypowieść o robotnikach w winnicy; Hbr 4,7",
+        "zaczerpnięto z Tägliches Manna [Daily Manna], Plain Precepts, styczeń-luty 2023"
+      ]
+    }
+  ],
+  "warnings": [
+    "2025-10-05: w ukrytej warstwie PDF jest drugi podpis „—Anonymous”; na stronie widoczny tylko „—Marvin Rohrer”, wpisano tego autora",
+    "2025-10-06: brak podpisu autora (zaczerpnięto z „The Godly Home”, Biblical Family Living, TGS International, 2020); seria przypisana do „Biblical Family Living” jak w 2025-09 (część pierwsza cyklu „Boża genealogia”)",
+    "2025-10-07: brak podpisu autora",
+    "2025-10-21: brak podpisu autora i noty o źródle",
+    "2025-10-20: ostatni odcinek serii „Niegasnący płomień” (—KONIEC)"
+  ]
+}

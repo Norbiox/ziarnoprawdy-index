@@ -880,6 +880,54 @@
         "issue": "2013-12",
         "part": null,
         "part_label": null
+      },
+      {
+        "article_id": "2014-01-02",
+        "issue": "2014-01",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-02-02",
+        "issue": "2014-02",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-03-02",
+        "issue": "2014-03",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-04-03",
+        "issue": "2014-04",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-05-02",
+        "issue": "2014-05",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-06-03",
+        "issue": "2014-06",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-08-02",
+        "issue": "2014-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-09-02",
+        "issue": "2014-09",
+        "part": null,
+        "part_label": null
       }
     ]
   },
@@ -912,6 +960,66 @@
       {
         "article_id": "2013-09-09",
         "issue": "2013-09",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-01-09",
+        "issue": "2014-01",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2014-10-08",
+        "issue": "2014-10",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2014-11-07",
+        "issue": "2014-11",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2015-03-09",
+        "issue": "2015-03",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2015-05-07",
+        "issue": "2015-05",
+        "part": 1,
+        "part_label": "Część 1"
+      },
+      {
+        "article_id": "2015-06-08",
+        "issue": "2015-06",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2015-08-08",
+        "issue": "2015-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2016-08-09",
+        "issue": "2016-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2017-04-09",
+        "issue": "2017-04",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2020-08-08",
+        "issue": "2020-08",
         "part": null,
         "part_label": null
       }
@@ -1008,6 +1116,86 @@
         "issue": "2013-12",
         "part": 2,
         "part_label": "Część 2"
+      },
+      {
+        "article_id": "2014-01-19",
+        "issue": "2014-01",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2014-02-16",
+        "issue": "2014-02",
+        "part": 4,
+        "part_label": "część 4"
+      },
+      {
+        "article_id": "2014-03-17",
+        "issue": "2014-03",
+        "part": 5,
+        "part_label": "część 5"
+      },
+      {
+        "article_id": "2014-04-19",
+        "issue": "2014-04",
+        "part": 6,
+        "part_label": "część 6"
+      },
+      {
+        "article_id": "2014-05-16",
+        "issue": "2014-05",
+        "part": 7,
+        "part_label": "część 7"
+      },
+      {
+        "article_id": "2014-06-15",
+        "issue": "2014-06",
+        "part": 8,
+        "part_label": "część 8"
+      }
+    ]
+  },
+  {
+    "slug": "huteryci",
+    "title": "Huteryci",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2014-01-08",
+        "issue": "2014-01",
+        "part": 1,
+        "part_label": "część1"
+      },
+      {
+        "article_id": "2014-02-07",
+        "issue": "2014-02",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2014-03-08",
+        "issue": "2014-03",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2014-04-09",
+        "issue": "2014-04",
+        "part": 4,
+        "part_label": "część 4"
+      },
+      {
+        "article_id": "2014-05-08",
+        "issue": "2014-05",
+        "part": 5,
+        "part_label": "część 5"
+      },
+      {
+        "article_id": "2014-06-07",
+        "issue": "2014-06",
+        "part": 6,
+        "part_label": "część 6"
       }
     ]
   },
@@ -1022,6 +1210,1296 @@
         "issue": "2014-07",
         "part": 1,
         "part_label": "cześć 1"
+      },
+      {
+        "article_id": "2014-08-14",
+        "issue": "2014-08",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2014-09-17",
+        "issue": "2014-09",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2014-10-17",
+        "issue": "2014-10",
+        "part": 4,
+        "part_label": "część 4"
+      },
+      {
+        "article_id": "2014-11-15",
+        "issue": "2014-11",
+        "part": 5,
+        "part_label": "część 5"
+      },
+      {
+        "article_id": "2014-12-18",
+        "issue": "2014-12",
+        "part": 6,
+        "part_label": "część 6"
+      },
+      {
+        "article_id": "2015-01-17",
+        "issue": "2015-01",
+        "part": 7,
+        "part_label": "część 7"
+      },
+      {
+        "article_id": "2015-02-17",
+        "issue": "2015-02",
+        "part": 8,
+        "part_label": "część 8"
+      },
+      {
+        "article_id": "2015-03-15",
+        "issue": "2015-03",
+        "part": 9,
+        "part_label": "część 9"
+      },
+      {
+        "article_id": "2015-04-19",
+        "issue": "2015-04",
+        "part": 10,
+        "part_label": "część 10"
+      },
+      {
+        "article_id": "2015-05-15",
+        "issue": "2015-05",
+        "part": 11,
+        "part_label": "część 11"
+      },
+      {
+        "article_id": "2015-06-16",
+        "issue": "2015-06",
+        "part": 12,
+        "part_label": "część 12"
+      },
+      {
+        "article_id": "2015-07-17",
+        "issue": "2015-07",
+        "part": 13,
+        "part_label": "część 13"
+      },
+      {
+        "article_id": "2015-08-16",
+        "issue": "2015-08",
+        "part": 14,
+        "part_label": "część 14"
+      },
+      {
+        "article_id": "2015-09-19",
+        "issue": "2015-09",
+        "part": 15,
+        "part_label": "część 15"
+      },
+      {
+        "article_id": "2015-10-19",
+        "issue": "2015-10",
+        "part": 16,
+        "part_label": "część 16"
+      }
+    ]
+  },
+  {
+    "slug": "boze-krolestwo-pokoju",
+    "title": "Boże królestwo pokoju",
+    "original_title": "The Peaceable Kingdom of God",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2014-08-04",
+        "issue": "2014-08",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2014-09-03",
+        "issue": "2014-09",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2014-10-02",
+        "issue": "2014-10",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2014-11-02",
+        "issue": "2014-11",
+        "part": 4,
+        "part_label": "część 4"
+      }
+    ]
+  },
+  {
+    "slug": "waldensi",
+    "title": "Waldensi",
+    "original_title": "The Kingdom That Turned The World Upside Down",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2014-08-07",
+        "issue": "2014-08",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2014-09-08",
+        "issue": "2014-09",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2015-02-08",
+        "issue": "2015-02",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "dzielenie-sie-boza-miloscia",
+    "title": "Dzielenie się Bożą miłością",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2014-08-11",
+        "issue": "2014-08",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2014-09-13",
+        "issue": "2014-09",
+        "part": 2,
+        "part_label": "część 2"
+      }
+    ]
+  },
+  {
+    "slug": "mroczne-dni-nelly",
+    "title": "Mroczne dni Nelly",
+    "original_title": "Nelly's Dark Days",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2015-01-13",
+        "issue": "2015-01",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2015-02-13",
+        "issue": "2015-02",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2015-03-11",
+        "issue": "2015-03",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2015-04-13",
+        "issue": "2015-04",
+        "part": 4,
+        "part_label": "część 4"
+      },
+      {
+        "article_id": "2015-05-10",
+        "issue": "2015-05",
+        "part": 5,
+        "part_label": "część 5"
+      },
+      {
+        "article_id": "2015-06-11",
+        "issue": "2015-06",
+        "part": 6,
+        "part_label": "część 6"
+      },
+      {
+        "article_id": "2015-07-11",
+        "issue": "2015-07",
+        "part": 7,
+        "part_label": "część 7"
+      }
+    ]
+  },
+  {
+    "slug": "rozwazanie-listu-do-filipian",
+    "title": "Rozważanie Listu do Filipian",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2015-04-04",
+        "issue": "2015-04",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "zlosc-i-jej-gorzki-owoc",
+    "title": "Złość i jej gorzki owoc",
+    "original_title": "Helen; or Temper and Its Consequences",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2015-11-19",
+        "issue": "2015-11",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2015-12-17",
+        "issue": "2015-12",
+        "part": 2,
+        "part_label": "Część 2"
+      },
+      {
+        "article_id": "2016-01-18",
+        "issue": "2016-01",
+        "part": 3,
+        "part_label": "Część 3"
+      },
+      {
+        "article_id": "2016-02-19",
+        "issue": "2016-02",
+        "part": 4,
+        "part_label": "część 4"
+      },
+      {
+        "article_id": "2016-03-18",
+        "issue": "2016-03",
+        "part": 5,
+        "part_label": "część 5"
+      }
+    ]
+  },
+  {
+    "slug": "odwaga-z-usmiechem",
+    "title": "Odwaga z uśmiechem",
+    "original_title": "Courage With a Smile",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2016-04-21",
+        "issue": "2016-04",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2016-06-17",
+        "issue": "2016-06",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2016-07-19",
+        "issue": "2016-07",
+        "part": 4,
+        "part_label": "część 4"
+      },
+      {
+        "article_id": "2016-08-19",
+        "issue": "2016-08",
+        "part": 5,
+        "part_label": "Część Piąta"
+      },
+      {
+        "article_id": "2016-09-17",
+        "issue": "2016-09",
+        "part": 6,
+        "part_label": "Część Szósta"
+      }
+    ]
+  },
+  {
+    "slug": "pochodzenie-anabaptystow",
+    "title": "Pochodzenie anabaptystów",
+    "original_title": "Cup & Cross",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2016-06-08",
+        "issue": "2016-06",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2016-07-10",
+        "issue": "2016-07",
+        "part": 3,
+        "part_label": "część 3"
+      }
+    ]
+  },
+  {
+    "slug": "pamietajmy-o-manierach",
+    "title": "Pamiętajmy o manierach",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2016-10-09",
+        "issue": "2016-10",
+        "part": 1,
+        "part_label": "Część 1"
+      }
+    ]
+  },
+  {
+    "slug": "pionier",
+    "title": "Pionier",
+    "original_title": "Trailblazer",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2016-10-17",
+        "issue": "2016-10",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2016-11-18",
+        "issue": "2016-11",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2016-12-21",
+        "issue": "2016-12",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2017-01-21",
+        "issue": "2017-01",
+        "part": 4,
+        "part_label": "część 4"
+      },
+      {
+        "article_id": "2017-02-18",
+        "issue": "2017-02",
+        "part": 5,
+        "part_label": "część 5"
+      },
+      {
+        "article_id": "2017-03-17",
+        "issue": "2017-03",
+        "part": 6,
+        "part_label": "część 6"
+      },
+      {
+        "article_id": "2017-04-17",
+        "issue": "2017-04",
+        "part": 7,
+        "part_label": "część 7"
+      },
+      {
+        "article_id": "2017-06-19",
+        "issue": "2017-06",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2017-07-16",
+        "issue": "2017-07",
+        "part": 10,
+        "part_label": "część dziesiąta"
+      },
+      {
+        "article_id": "2017-08-20",
+        "issue": "2017-08",
+        "part": 11,
+        "part_label": "Część 11"
+      },
+      {
+        "article_id": "2017-09-18",
+        "issue": "2017-09",
+        "part": 12,
+        "part_label": "część dwunasta"
+      },
+      {
+        "article_id": "2017-10-19",
+        "issue": "2017-10",
+        "part": 13,
+        "part_label": "część trzynasta"
+      },
+      {
+        "article_id": "2017-11-20",
+        "issue": "2017-11",
+        "part": 14,
+        "part_label": "część czternasta"
+      },
+      {
+        "article_id": "2017-12-18",
+        "issue": "2017-12",
+        "part": 15,
+        "part_label": "część piętnasta"
+      },
+      {
+        "article_id": "2018-01-18",
+        "issue": "2018-01",
+        "part": 16,
+        "part_label": "część szesnasta"
+      },
+      {
+        "article_id": "2018-02-16",
+        "issue": "2018-02",
+        "part": 17,
+        "part_label": "część siedemnasta"
+      },
+      {
+        "article_id": "2018-03-15",
+        "issue": "2018-03",
+        "part": 18,
+        "part_label": "część osiemnasta"
+      },
+      {
+        "article_id": "2018-04-19",
+        "issue": "2018-04",
+        "part": 20,
+        "part_label": "część dwudziesta"
+      },
+      {
+        "article_id": "2018-05-15",
+        "issue": "2018-05",
+        "part": 21,
+        "part_label": "część dwudziesta pierwsza"
+      }
+    ]
+  },
+  {
+    "slug": "czoop",
+    "title": "Czoop",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2017-02-09",
+        "issue": "2017-02",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2017-03-08",
+        "issue": "2017-03",
+        "part": 2,
+        "part_label": "część 2"
+      }
+    ]
+  },
+  {
+    "slug": "od-chrystusa-do-krucjat",
+    "title": "Od Chrystusa do krucjat",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2017-06-08",
+        "issue": "2017-06",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2017-07-07",
+        "issue": "2017-07",
+        "part": 3,
+        "part_label": "część 3"
+      }
+    ]
+  },
+  {
+    "slug": "renesans-i-reformacja-1300-1600",
+    "title": "Renesans i reformacja 1300–1600",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2017-08-08",
+        "issue": "2017-08",
+        "part": 1,
+        "part_label": "część 1"
+      },
+      {
+        "article_id": "2017-09-09",
+        "issue": "2017-09",
+        "part": 2,
+        "part_label": "część 2"
+      },
+      {
+        "article_id": "2017-10-10",
+        "issue": "2017-10",
+        "part": 3,
+        "part_label": "część 3"
+      },
+      {
+        "article_id": "2017-11-09",
+        "issue": "2017-11",
+        "part": 4,
+        "part_label": "część czwarta"
+      }
+    ]
+  },
+  {
+    "slug": "wojny-religijne-od-polowy-xvi-do-polowy-xvii-wieku",
+    "title": "Wojny religijne od połowy XVI do połowy XVII wieku",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2018-01-09",
+        "issue": "2018-01",
+        "part": 1,
+        "part_label": "Część 1"
+      },
+      {
+        "article_id": "2018-02-09",
+        "issue": "2018-02",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2018-03-08",
+        "issue": "2018-03",
+        "part": 3,
+        "part_label": "część trzecia"
+      }
+    ]
+  },
+  {
+    "slug": "gdy-inni-utrudniaja-nam-zycie",
+    "title": "Gdy inni utrudniają nam życie",
+    "original_title": "When Others Make Your Life Difficult",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2018-02-10",
+        "issue": "2018-02",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2018-03-09",
+        "issue": "2018-03",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2018-04-12",
+        "issue": "2018-04",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2018-05-09",
+        "issue": "2018-05",
+        "part": 4,
+        "part_label": "część czwarta"
+      }
+    ]
+  },
+  {
+    "slug": "garsc-ognistego-smaku",
+    "title": "Garść ognistego smaku",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2018-05-08",
+        "issue": "2018-05",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2018-05-10",
+        "issue": "2018-05",
+        "part": 1,
+        "part_label": "część pierwsza"
+      }
+    ]
+  },
+  {
+    "slug": "walki-w-anglii-1603-1689",
+    "title": "Walki w Anglii: 1603-1689",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2018-06-09",
+        "issue": "2018-06",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2018-07-08",
+        "issue": "2018-07",
+        "part": 2,
+        "part_label": "część druga"
+      }
+    ]
+  },
+  {
+    "slug": "schronienie-dla-betteken",
+    "title": "Schronienie dla Betteken",
+    "original_title": "Betteken's Refuge",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2018-06-18",
+        "issue": "2018-06",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2018-07-18",
+        "issue": "2018-07",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2018-08-13",
+        "issue": "2018-08",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2018-09-21",
+        "issue": "2018-09",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2018-10-17",
+        "issue": "2018-10",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2018-11-15",
+        "issue": "2018-11",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2018-12-17",
+        "issue": "2018-12",
+        "part": 7,
+        "part_label": "część siódma"
+      }
+    ]
+  },
+  {
+    "slug": "wprowadzenie-do-pism-ojcow-apostolskich",
+    "title": "Wprowadzenie do pism Ojców Apostolskich",
+    "original_title": "An Introduction to the Apostolic Fathers",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2018-08-07",
+        "issue": "2018-08",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2018-09-10",
+        "issue": "2018-09",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2018-10-09",
+        "issue": "2018-10",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2018-11-09",
+        "issue": "2018-11",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2018-12-09",
+        "issue": "2018-12",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2019-02-08",
+        "issue": "2019-02",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2019-03-07",
+        "issue": "2019-03",
+        "part": null,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2019-04-08",
+        "issue": "2019-04",
+        "part": null,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2019-05-08",
+        "issue": "2019-05",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2019-06-10",
+        "issue": "2019-06",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2019-07-08",
+        "issue": "2019-07",
+        "part": null,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2019-08-08",
+        "issue": "2019-08",
+        "part": null,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2019-09-09",
+        "issue": "2019-09",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "wiatr-posrod-palm",
+    "title": "Wiatr pośród palm",
+    "original_title": "Wind in the Cohunes",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2019-01-18",
+        "issue": "2019-01",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2019-02-17",
+        "issue": "2019-02",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2019-03-16",
+        "issue": "2019-03",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2019-04-17",
+        "issue": "2019-04",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2019-05-17",
+        "issue": "2019-05",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2019-06-20",
+        "issue": "2019-06",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2019-07-16",
+        "issue": "2019-07",
+        "part": 7,
+        "part_label": "część siódma"
+      },
+      {
+        "article_id": "2019-08-19",
+        "issue": "2019-08",
+        "part": 8,
+        "part_label": "część ósma"
+      },
+      {
+        "article_id": "2019-09-19",
+        "issue": "2019-09",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2019-10-17",
+        "issue": "2019-10",
+        "part": 10,
+        "part_label": "część dziesiąta"
+      },
+      {
+        "article_id": "2019-11-18",
+        "issue": "2019-11",
+        "part": 11,
+        "part_label": "część jedenasta"
+      },
+      {
+        "article_id": "2019-12-20",
+        "issue": "2019-12",
+        "part": 12,
+        "part_label": "część dwunasta"
+      }
+    ]
+  },
+  {
+    "slug": "wiernosc-braterska",
+    "title": "Wierność braterska",
+    "original_title": "Brotherly Faithfulness",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2019-09-10",
+        "issue": "2019-09",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2019-10-08",
+        "issue": "2019-10",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2019-11-09",
+        "issue": "2019-11",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2019-12-09",
+        "issue": "2019-12",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2020-01-07",
+        "issue": "2020-01",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2020-02-07",
+        "issue": "2020-02",
+        "part": 6,
+        "part_label": "część szósta"
+      }
+    ]
+  },
+  {
+    "slug": "potrojny-sznur",
+    "title": "Potrójny sznur",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2019-10-05",
+        "issue": "2019-10",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2020-01-05",
+        "issue": "2020-01",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2020-01-09",
+        "issue": "2020-01",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2020-02-06",
+        "issue": "2020-02",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2020-03-05",
+        "issue": "2020-03",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-03-11",
+        "issue": "2020-03",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-04-05",
+        "issue": "2020-04",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2020-04-12",
+        "issue": "2020-04",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2020-05-04",
+        "issue": "2020-05",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2020-06-05",
+        "issue": "2020-06",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-08-05",
+        "issue": "2020-08",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2020-09-05",
+        "issue": "2020-09",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-10-05",
+        "issue": "2020-10",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2020-11-05",
+        "issue": "2020-11",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-12-04",
+        "issue": "2020-12",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2021-01-05",
+        "issue": "2021-01",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2021-03-05",
+        "issue": "2021-03",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "jak-efektywnie-przemawiac",
+    "title": "Jak efektywnie przemawiać",
+    "original_title": "Plain Speaking",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2020-01-02",
+        "issue": "2020-01",
+        "part": 1,
+        "part_label": null
+      },
+      {
+        "article_id": "2020-02-02",
+        "issue": "2020-02",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-03-04",
+        "issue": "2020-03",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2020-04-02",
+        "issue": "2020-04",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2020-05-02",
+        "issue": "2020-05",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2020-06-02",
+        "issue": "2020-06",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2020-08-02",
+        "issue": "2020-08",
+        "part": 8,
+        "part_label": "część ósma"
+      },
+      {
+        "article_id": "2020-09-02",
+        "issue": "2020-09",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2020-11-02",
+        "issue": "2020-11",
+        "part": 11,
+        "part_label": "część jedenasta"
+      },
+      {
+        "article_id": "2020-12-02",
+        "issue": "2020-12",
+        "part": 12,
+        "part_label": "część dwunasta"
+      },
+      {
+        "article_id": "2021-01-02",
+        "issue": "2021-01",
+        "part": 13,
+        "part_label": "część trzynasta"
+      },
+      {
+        "article_id": "2021-02-02",
+        "issue": "2021-02",
+        "part": 14,
+        "part_label": "część czternasta"
+      }
+    ]
+  },
+  {
+    "slug": "z-panem-na-zawsze",
+    "title": "Z Panem na zawsze",
+    "original_title": "Forever with the Lord",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2020-01-13",
+        "issue": "2020-01",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2020-02-18",
+        "issue": "2020-02",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-03-16",
+        "issue": "2020-03",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2020-04-18",
+        "issue": "2020-04",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2020-05-15",
+        "issue": "2020-05",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2020-06-14",
+        "issue": "2020-06",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2020-08-15",
+        "issue": "2020-08",
+        "part": 8,
+        "part_label": "część ósma"
+      }
+    ]
+  },
+  {
+    "slug": "anabaptysci-ani-katolicy-ani-protestanci",
+    "title": "Anabaptyści – ani katolicy, ani protestanci",
+    "original_title": "The Anabaptists: Neither Catholics Nor Protestants",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2020-03-07",
+        "issue": "2020-03",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2020-04-08",
+        "issue": "2020-04",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-05-07",
+        "issue": "2020-05",
+        "part": 3,
+        "part_label": "cześć trzecia"
+      },
+      {
+        "article_id": "2020-06-07",
+        "issue": "2020-06",
+        "part": 4,
+        "part_label": "część czwarta"
+      }
+    ]
+  },
+  {
+    "slug": "przydatna-dla-zywych-i-martwych",
+    "title": "Przydatna dla żywych i martwych",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2020-09-09",
+        "issue": "2020-09",
+        "part": 1,
+        "part_label": "część pierwsza"
+      }
+    ]
+  },
+  {
+    "slug": "tesknota-za-abigail",
+    "title": "Tęsknota za Abigail",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2020-09-16",
+        "issue": "2020-09",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2020-10-16",
+        "issue": "2020-10",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2020-11-16",
+        "issue": "2020-11",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2020-12-15",
+        "issue": "2020-12",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2021-01-15",
+        "issue": "2021-01",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2021-02-15",
+        "issue": "2021-02",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2021-03-14",
+        "issue": "2021-03",
+        "part": 7,
+        "part_label": "część siódma"
+      },
+      {
+        "article_id": "2021-04-16",
+        "issue": "2021-04",
+        "part": 8,
+        "part_label": "część ósma"
+      },
+      {
+        "article_id": "2021-05-15",
+        "issue": "2021-05",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2021-06-16",
+        "issue": "2021-06",
+        "part": 10,
+        "part_label": "część dziesiąta"
+      },
+      {
+        "article_id": "2021-07-17",
+        "issue": "2021-07",
+        "part": 11,
+        "part_label": "część jedenasta"
+      },
+      {
+        "article_id": "2021-08-17",
+        "issue": "2021-08",
+        "part": 12,
+        "part_label": "część dwunasta"
+      },
+      {
+        "article_id": "2021-09-14",
+        "issue": "2021-09",
+        "part": 13,
+        "part_label": "część trzynasta"
+      },
+      {
+        "article_id": "2021-10-15",
+        "issue": "2021-10",
+        "part": 14,
+        "part_label": "część czternasta"
+      },
+      {
+        "article_id": "2021-11-20",
+        "issue": "2021-11",
+        "part": 15,
+        "part_label": "część piętnasta"
+      },
+      {
+        "article_id": "2021-12-18",
+        "issue": "2021-12",
+        "part": 16,
+        "part_label": "część szesnasta"
+      },
+      {
+        "article_id": "2022-01-17",
+        "issue": "2022-01",
+        "part": 17,
+        "part_label": "część siedemnasta"
       }
     ]
   },
@@ -1040,20 +2518,6 @@
     ]
   },
   {
-    "slug": "potrojny-sznur",
-    "title": "Potrójny sznur",
-    "original_title": null,
-    "kind": "book",
-    "episodes": [
-      {
-        "article_id": "2020-10-05",
-        "issue": "2020-10",
-        "part": 1,
-        "part_label": "część pierwsza"
-      }
-    ]
-  },
-  {
     "slug": "rury-bambusowe-miasto-soli-i-pochylone-domy",
     "title": "Rury bambusowe, Miasto Soli, i Pochylone Domy",
     "original_title": null,
@@ -1068,16 +2532,1300 @@
     ]
   },
   {
-    "slug": "tesknota-za-abigail",
-    "title": "Tęsknota za Abigail",
+    "slug": "pobor",
+    "title": "Pobór",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2020-12-06",
+        "issue": "2020-12",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2021-01-06",
+        "issue": "2021-01",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2021-02-08",
+        "issue": "2021-02",
+        "part": 3,
+        "part_label": "część trzecia"
+      }
+    ]
+  },
+  {
+    "slug": "najwiekszy-wynalazek",
+    "title": "Największy wynalazek",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2021-05-08",
+        "issue": "2021-05",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2021-06-08",
+        "issue": "2021-06",
+        "part": 2,
+        "part_label": "część druga"
+      }
+    ]
+  },
+  {
+    "slug": "pielgrzym-i-technologia",
+    "title": "Pielgrzym i technologia",
+    "original_title": "The Pilgrim and Technology",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2021-08-11",
+        "issue": "2021-08",
+        "part": 3,
+        "part_label": "Część trzecia"
+      },
+      {
+        "article_id": "2021-10-08",
+        "issue": "2021-10",
+        "part": 4,
+        "part_label": "Część czwarta"
+      },
+      {
+        "article_id": "2021-12-09",
+        "issue": "2021-12",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "malzenstwo-rodzina-i-chrzescijanski-dom",
+    "title": "Małżeństwo, rodzina i chrześcijański dom",
+    "original_title": "Marriage, Family and the Christian Home",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2021-09-04",
+        "issue": "2021-09",
+        "part": null,
+        "part_label": "Część pierwsza"
+      },
+      {
+        "article_id": "2021-10-04",
+        "issue": "2021-10",
+        "part": null,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2021-11-09",
+        "issue": "2021-11",
+        "part": null,
+        "part_label": "Część pierwsza"
+      },
+      {
+        "article_id": "2021-12-07",
+        "issue": "2021-12",
+        "part": null,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2022-01-06",
+        "issue": "2022-01",
+        "part": null,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2022-02-06",
+        "issue": "2022-02",
+        "part": null,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2022-03-05",
+        "issue": "2022-03",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "poczatki-reformacji-protestanckiej",
+    "title": "Początki reformacji protestanckiej",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2021-10-06",
+        "issue": "2021-10",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2021-10-07",
+        "issue": "2021-10",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2021-11-10",
+        "issue": "2021-11",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2021-12-08",
+        "issue": "2021-12",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2022-01-08",
+        "issue": "2022-01",
+        "part": 5,
+        "part_label": "część piąta"
+      }
+    ]
+  },
+  {
+    "slug": "uwazaj-na-cukier",
+    "title": "Uważaj na cukier!",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2021-11-13",
+        "issue": "2021-11",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2021-12-10",
+        "issue": "2021-12",
+        "part": 2,
+        "part_label": "część druga"
+      }
+    ]
+  },
+  {
+    "slug": "technologiczne-tsunami",
+    "title": "Technologiczne tsunami",
+    "original_title": "Surviving the Tech Tsunami",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2022-01-10",
+        "issue": "2022-01",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2022-03-08",
+        "issue": "2022-03",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2022-05-09",
+        "issue": "2022-05",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2022-07-10",
+        "issue": "2022-07",
+        "part": null,
+        "part_label": "rozdział 4"
+      },
+      {
+        "article_id": "2022-09-09",
+        "issue": "2022-09",
+        "part": null,
+        "part_label": "rozdział 5"
+      },
+      {
+        "article_id": "2022-11-10",
+        "issue": "2022-11",
+        "part": null,
+        "part_label": "rozdział 6"
+      },
+      {
+        "article_id": "2023-01-11",
+        "issue": "2023-01",
+        "part": null,
+        "part_label": "Rozdział 7"
+      },
+      {
+        "article_id": "2023-03-08",
+        "issue": "2023-03",
+        "part": null,
+        "part_label": "Rozdział 8"
+      },
+      {
+        "article_id": "2023-06-08",
+        "issue": "2023-06",
+        "part": null,
+        "part_label": "rozdział 9"
+      },
+      {
+        "article_id": "2023-08-07",
+        "issue": "2023-08",
+        "part": null,
+        "part_label": "rozdział 10"
+      },
+      {
+        "article_id": "2023-10-11",
+        "issue": "2023-10",
+        "part": null,
+        "part_label": "rozdział 11"
+      },
+      {
+        "article_id": "2024-01-09",
+        "issue": "2024-01",
+        "part": null,
+        "part_label": "rozdział 12"
+      },
+      {
+        "article_id": "2024-03-07",
+        "issue": "2024-03",
+        "part": null,
+        "part_label": "rozdział 13"
+      },
+      {
+        "article_id": "2024-04-08",
+        "issue": "2024-04",
+        "part": null,
+        "part_label": "rozdział 14"
+      },
+      {
+        "article_id": "2024-09-08",
+        "issue": "2024-09",
+        "part": null,
+        "part_label": "rozdział 15"
+      },
+      {
+        "article_id": "2025-03-10",
+        "issue": "2025-03",
+        "part": null,
+        "part_label": "Rozdział 16"
+      },
+      {
+        "article_id": "2025-08-11",
+        "issue": "2025-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2025-11-11",
+        "issue": "2025-11",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "historia-kosciola-od-zmartwychwstania-do-reformacji",
+    "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+    "original_title": "Church History: Resurrection to Reformation",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2022-02-08",
+        "issue": "2022-02",
+        "part": null,
+        "part_label": "Wstęp"
+      },
+      {
+        "article_id": "2022-02-09",
+        "issue": "2022-02",
+        "part": null,
+        "part_label": "Rozdział 1 (część pierwsza)"
+      },
+      {
+        "article_id": "2022-03-07",
+        "issue": "2022-03",
+        "part": null,
+        "part_label": "chapter 1, part two"
+      },
+      {
+        "article_id": "2022-04-08",
+        "issue": "2022-04",
+        "part": null,
+        "part_label": "rozdział 2, część pierwsza"
+      },
+      {
+        "article_id": "2022-05-07",
+        "issue": "2022-05",
+        "part": null,
+        "part_label": "rozdział 2, część druga"
+      },
+      {
+        "article_id": "2022-05-08",
+        "issue": "2022-05",
+        "part": null,
+        "part_label": "rozdział 3, część pierwsza"
+      },
+      {
+        "article_id": "2022-06-07",
+        "issue": "2022-06",
+        "part": null,
+        "part_label": "rozdział 3, część druga"
+      },
+      {
+        "article_id": "2022-07-09",
+        "issue": "2022-07",
+        "part": null,
+        "part_label": "rozdział 4, część pierwsza"
+      },
+      {
+        "article_id": "2022-08-07",
+        "issue": "2022-08",
+        "part": null,
+        "part_label": "rozdział 4, część druga"
+      },
+      {
+        "article_id": "2022-08-08",
+        "issue": "2022-08",
+        "part": null,
+        "part_label": "rozdział 5, część pierwsza"
+      },
+      {
+        "article_id": "2022-09-08",
+        "issue": "2022-09",
+        "part": null,
+        "part_label": "rozdział 5, część druga"
+      },
+      {
+        "article_id": "2022-12-09",
+        "issue": "2022-12",
+        "part": null,
+        "part_label": "rozdział 6, część pierwsza"
+      },
+      {
+        "article_id": "2023-01-09",
+        "issue": "2023-01",
+        "part": null,
+        "part_label": "Rozdział 6, część druga"
+      },
+      {
+        "article_id": "2023-03-07",
+        "issue": "2023-03",
+        "part": null,
+        "part_label": "Rozdział 7, część pierwsza"
+      },
+      {
+        "article_id": "2023-04-08",
+        "issue": "2023-04",
+        "part": null,
+        "part_label": "rozdział 7, część druga"
+      },
+      {
+        "article_id": "2023-06-06",
+        "issue": "2023-06",
+        "part": null,
+        "part_label": "rozdział 8, część 1"
+      },
+      {
+        "article_id": "2023-07-08",
+        "issue": "2023-07",
+        "part": null,
+        "part_label": "rozdział 8, część 2"
+      },
+      {
+        "article_id": "2023-08-05",
+        "issue": "2023-08",
+        "part": null,
+        "part_label": "rozdział 9, część 1"
+      },
+      {
+        "article_id": "2023-09-07",
+        "issue": "2023-09",
+        "part": null,
+        "part_label": "rozdział 9, część 2"
+      },
+      {
+        "article_id": "2023-11-08",
+        "issue": "2023-11",
+        "part": null,
+        "part_label": "rozdział 10, część pierwsza"
+      },
+      {
+        "article_id": "2023-12-09",
+        "issue": "2023-12",
+        "part": null,
+        "part_label": "rozdział 10, część druga"
+      },
+      {
+        "article_id": "2024-02-07",
+        "issue": "2024-02",
+        "part": null,
+        "part_label": "rozdział 11, część pierwsza"
+      },
+      {
+        "article_id": "2024-03-06",
+        "issue": "2024-03",
+        "part": null,
+        "part_label": "rozdział 11, część druga"
+      },
+      {
+        "article_id": "2026-01-08",
+        "issue": "2026-01",
+        "part": null,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2026-02-07",
+        "issue": "2026-02",
+        "part": null,
+        "part_label": "rozdział 12, część druga"
+      },
+      {
+        "article_id": "2026-04-07",
+        "issue": "2026-04",
+        "part": null,
+        "part_label": "rozdział 13, część pierwsza"
+      }
+    ]
+  },
+  {
+    "slug": "sristi",
+    "title": "Sristi",
+    "original_title": "Sristi",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2022-02-19",
+        "issue": "2022-02",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2022-03-16",
+        "issue": "2022-03",
+        "part": 2,
+        "part_label": "part two"
+      },
+      {
+        "article_id": "2022-04-17",
+        "issue": "2022-04",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2022-05-16",
+        "issue": "2022-05",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2022-06-17",
+        "issue": "2022-06",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2022-07-18",
+        "issue": "2022-07",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2022-08-17",
+        "issue": "2022-08",
+        "part": 7,
+        "part_label": "część siódma"
+      },
+      {
+        "article_id": "2022-09-16",
+        "issue": "2022-09",
+        "part": 8,
+        "part_label": "część ósma"
+      },
+      {
+        "article_id": "2022-10-17",
+        "issue": "2022-10",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2022-11-18",
+        "issue": "2022-11",
+        "part": 10,
+        "part_label": "część dziesiąta"
+      },
+      {
+        "article_id": "2022-12-19",
+        "issue": "2022-12",
+        "part": 11,
+        "part_label": "część jedenasta"
+      }
+    ]
+  },
+  {
+    "slug": "the-complete-writings-of-menno-simons",
+    "title": "The Complete Writings of Menno Simons",
+    "original_title": "The Complete Writings of Menno Simons",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2022-03-03",
+        "issue": "2022-03",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "relacje-w-rodzinie",
+    "title": "Relacje w rodzinie",
     "original_title": null,
     "kind": "book",
     "episodes": [
       {
-        "article_id": "2020-10-16",
-        "issue": "2020-10",
+        "article_id": "2022-05-05",
+        "issue": "2022-05",
+        "part": "A",
+        "part_label": "część A"
+      },
+      {
+        "article_id": "2022-06-06",
+        "issue": "2022-06",
+        "part": "B",
+        "part_label": "część B"
+      },
+      {
+        "article_id": "2022-07-06",
+        "issue": "2022-07",
+        "part": "B",
+        "part_label": "część B"
+      },
+      {
+        "article_id": "2022-08-04",
+        "issue": "2022-08",
+        "part": "C",
+        "part_label": "część C"
+      },
+      {
+        "article_id": "2022-09-05",
+        "issue": "2022-09",
+        "part": "C",
+        "part_label": "część C"
+      },
+      {
+        "article_id": "2022-10-06",
+        "issue": "2022-10",
+        "part": "D",
+        "part_label": "część D"
+      },
+      {
+        "article_id": "2022-11-06",
+        "issue": "2022-11",
+        "part": "E",
+        "part_label": "część E"
+      },
+      {
+        "article_id": "2022-12-05",
+        "issue": "2022-12",
+        "part": "F",
+        "part_label": "część F"
+      }
+    ]
+  },
+  {
+    "slug": "relacje-w-kosciele",
+    "title": "Relacje w Kościele",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2022-06-02",
+        "issue": "2022-06",
+        "part": "A",
+        "part_label": "część A"
+      },
+      {
+        "article_id": "2022-07-02",
+        "issue": "2022-07",
+        "part": "B",
+        "part_label": "część B"
+      },
+      {
+        "article_id": "2022-08-02",
+        "issue": "2022-08",
+        "part": "C",
+        "part_label": "część C"
+      },
+      {
+        "article_id": "2022-09-02",
+        "issue": "2022-09",
+        "part": "D",
+        "part_label": "część D"
+      },
+      {
+        "article_id": "2022-10-02",
+        "issue": "2022-10",
+        "part": "D",
+        "part_label": "część D"
+      },
+      {
+        "article_id": "2022-11-05",
+        "issue": "2022-11",
+        "part": "E",
+        "part_label": "część E"
+      },
+      {
+        "article_id": "2022-12-02",
+        "issue": "2022-12",
+        "part": "F",
+        "part_label": "część F i G"
+      },
+      {
+        "article_id": "2023-01-03",
+        "issue": "2023-01",
+        "part": "H",
+        "part_label": "część H"
+      }
+    ]
+  },
+  {
+    "slug": "edukacja-w-czasach-biblijnych",
+    "title": "Edukacja w czasach biblijnych",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2022-10-08",
+        "issue": "2022-10",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2022-11-09",
+        "issue": "2022-11",
         "part": 2,
         "part_label": "część druga"
+      }
+    ]
+  },
+  {
+    "slug": "motto-nastolatka",
+    "title": "Motto nastolatka",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2022-10-11",
+        "issue": "2022-10",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2022-11-15",
+        "issue": "2022-11",
+        "part": 2,
+        "part_label": "część druga"
+      }
+    ]
+  },
+  {
+    "slug": "pamieci-michaela",
+    "title": "Pamięci Michaela",
+    "original_title": "In Memory of Michael",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2023-01-16",
+        "issue": "2023-01",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2023-02-18",
+        "issue": "2023-02",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2023-03-15",
+        "issue": "2023-03",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2023-04-15",
+        "issue": "2023-04",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2023-05-16",
+        "issue": "2023-05",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2023-06-14",
+        "issue": "2023-06",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2023-07-15",
+        "issue": "2023-07",
+        "part": 7,
+        "part_label": "część siódma"
+      },
+      {
+        "article_id": "2023-08-14",
+        "issue": "2023-08",
+        "part": 8,
+        "part_label": "część ósma"
+      },
+      {
+        "article_id": "2023-09-14",
+        "issue": "2023-09",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2023-10-17",
+        "issue": "2023-10",
+        "part": 10,
+        "part_label": "część dzieciąta"
+      },
+      {
+        "article_id": "2023-11-18",
+        "issue": "2023-11",
+        "part": 11,
+        "part_label": "część jedenasta"
+      },
+      {
+        "article_id": "2023-12-19",
+        "issue": "2023-12",
+        "part": 12,
+        "part_label": "część dwunasta"
+      },
+      {
+        "article_id": "2024-01-15",
+        "issue": "2024-01",
+        "part": 13,
+        "part_label": "część trzynasta"
+      }
+    ]
+  },
+  {
+    "slug": "wzajemne-relacje-w-szkole",
+    "title": "Wzajemne relacje w szkole",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2023-02-02",
+        "issue": "2023-02",
+        "part": "A",
+        "part_label": "część A"
+      },
+      {
+        "article_id": "2023-03-03",
+        "issue": "2023-03",
+        "part": "B",
+        "part_label": "część B"
+      }
+    ]
+  },
+  {
+    "slug": "powstawanie-stref-czasowych",
+    "title": "Powstawanie stref czasowych",
+    "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2023-02-09",
+        "issue": "2023-02",
+        "part": 1,
+        "part_label": "części pierwsza i druga"
+      }
+    ]
+  },
+  {
+    "slug": "biblical-family-living",
+    "title": "Biblical Family Living",
+    "original_title": "Biblical Family Living",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2023-04-06",
+        "issue": "2023-04",
+        "part": null,
+        "part_label": "rozdział 1"
+      },
+      {
+        "article_id": "2023-05-05",
+        "issue": "2023-05",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2023-06-04",
+        "issue": "2023-06",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2023-07-07",
+        "issue": "2023-07",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2023-08-04",
+        "issue": "2023-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2023-09-05",
+        "issue": "2023-09",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2023-10-06",
+        "issue": "2023-10",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2023-11-05",
+        "issue": "2023-11",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2023-12-05",
+        "issue": "2023-12",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2024-01-05",
+        "issue": "2024-01",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2024-02-05",
+        "issue": "2024-02",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2024-03-04",
+        "issue": "2024-03",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2024-05-04",
+        "issue": "2024-05",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2024-06-04",
+        "issue": "2024-06",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2024-08-05",
+        "issue": "2024-08",
+        "part": null,
+        "part_label": "Część druga"
+      },
+      {
+        "article_id": "2024-09-06",
+        "issue": "2024-09",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2024-10-06",
+        "issue": "2024-10",
+        "part": null,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2024-11-05",
+        "issue": "2024-11",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2025-01-07",
+        "issue": "2025-01",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2025-02-06",
+        "issue": "2025-02",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2025-08-05",
+        "issue": "2025-08",
+        "part": null,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2025-09-05",
+        "issue": "2025-09",
+        "part": null,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2025-10-06",
+        "issue": "2025-10",
+        "part": null,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2026-01-05",
+        "issue": "2026-01",
+        "part": null,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2026-06-06",
+        "issue": "2026-06",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2026-07-07",
+        "issue": "2026-07",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2026-08-06",
+        "issue": "2026-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2026-09-06",
+        "issue": "2026-09",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2026-10-07",
+        "issue": "2026-10",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "wzajemne-relacje-w-spolecznosci",
+    "title": "Wzajemne relacje w społeczności",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2023-05-03",
+        "issue": "2023-05",
+        "part": "A",
+        "part_label": "część A"
+      },
+      {
+        "article_id": "2023-06-03",
+        "issue": "2023-06",
+        "part": "B",
+        "part_label": "część B"
+      }
+    ]
+  },
+  {
+    "slug": "dobry-pastor",
+    "title": "Dobry pastor",
+    "original_title": "A Good Minister",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2023-05-04",
+        "issue": "2023-05",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2023-06-02",
+        "issue": "2023-06",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2023-07-05",
+        "issue": "2023-07",
+        "part": 3,
+        "part_label": "część trzecia"
+      }
+    ]
+  },
+  {
+    "slug": "getting-along-at-work",
+    "title": "Getting Along at Work",
+    "original_title": "Getting Along at Work",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2023-09-08",
+        "issue": "2023-09",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2025-02-10",
+        "issue": "2025-02",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2025-06-11",
+        "issue": "2025-06",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2026-03-13",
+        "issue": "2026-03",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2026-08-08",
+        "issue": "2026-08",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "kropla-milosierdzia",
+    "title": "Kropla miłosierdzia",
+    "original_title": "A Drop of Mercy",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2024-02-16",
+        "issue": "2024-02",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2024-03-13",
+        "issue": "2024-03",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2024-04-14",
+        "issue": "2024-04",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2024-05-14",
+        "issue": "2024-05",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2024-06-16",
+        "issue": "2024-06",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2024-07-14",
+        "issue": "2024-07",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2024-08-14",
+        "issue": "2024-08",
+        "part": 7,
+        "part_label": "część siódma"
+      },
+      {
+        "article_id": "2024-09-14",
+        "issue": "2024-09",
+        "part": 8,
+        "part_label": "część ósma"
+      },
+      {
+        "article_id": "2024-10-18",
+        "issue": "2024-10",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2024-11-15",
+        "issue": "2024-11",
+        "part": 10,
+        "part_label": "część dziesiąta"
+      }
+    ]
+  },
+  {
+    "slug": "marsz-naprzod-ze-slowem",
+    "title": "Marsz naprzód ze Słowem!",
+    "original_title": "March Forward with the Word",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2024-06-08",
+        "issue": "2024-06",
+        "part": null,
+        "part_label": "rozdział 2, część pierwsza"
+      },
+      {
+        "article_id": "2024-07-06",
+        "issue": "2024-07",
+        "part": null,
+        "part_label": "rozdział 2, część druga"
+      },
+      {
+        "article_id": "2024-08-06",
+        "issue": "2024-08",
+        "part": null,
+        "part_label": "rozdział 2, część trzecia"
+      },
+      {
+        "article_id": "2024-08-07",
+        "issue": "2024-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2024-09-07",
+        "issue": "2024-09",
+        "part": null,
+        "part_label": "rozdział 3, część pierwsza"
+      },
+      {
+        "article_id": "2024-10-10",
+        "issue": "2024-10",
+        "part": null,
+        "part_label": "rozdział 3, część druga"
+      },
+      {
+        "article_id": "2024-11-07",
+        "issue": "2024-11",
+        "part": null,
+        "part_label": "rozdział 4, część pierwsza"
+      },
+      {
+        "article_id": "2025-01-08",
+        "issue": "2025-01",
+        "part": null,
+        "part_label": "rozdział 5, część pierwsza"
+      },
+      {
+        "article_id": "2025-02-09",
+        "issue": "2025-02",
+        "part": null,
+        "part_label": "rozdział 5, część druga"
+      },
+      {
+        "article_id": "2025-03-07",
+        "issue": "2025-03",
+        "part": null,
+        "part_label": "rozdział 5, część 3"
+      }
+    ]
+  },
+  {
+    "slug": "what-the-bible-says-about-financial-stewardship",
+    "title": "What the Bible Says About Financial Stewardship",
+    "original_title": "What the Bible Says About Financial Stewardship",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2024-06-09",
+        "issue": "2024-06",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "niegasnacy-plomien",
+    "title": "Niegasnący płomień",
+    "original_title": null,
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2025-01-19",
+        "issue": "2025-01",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2025-02-17",
+        "issue": "2025-02",
+        "part": 2,
+        "part_label": "część druga"
+      },
+      {
+        "article_id": "2025-03-17",
+        "issue": "2025-03",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2025-04-15",
+        "issue": "2025-04",
+        "part": 4,
+        "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2025-05-16",
+        "issue": "2025-05",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2025-06-17",
+        "issue": "2025-06",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2025-08-17",
+        "issue": "2025-08",
+        "part": 8,
+        "part_label": "część ósma"
+      },
+      {
+        "article_id": "2025-09-19",
+        "issue": "2025-09",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2025-10-20",
+        "issue": "2025-10",
+        "part": 10,
+        "part_label": "część dziesiąta"
       }
     ]
   },
@@ -1092,20 +3840,198 @@
         "issue": "2025-04",
         "part": 1,
         "part_label": "rozdział 6, część 1"
+      },
+      {
+        "article_id": "2025-05-07",
+        "issue": "2025-05",
+        "part": 2,
+        "part_label": "rozdział 6, część druga"
+      },
+      {
+        "article_id": "2025-06-08",
+        "issue": "2025-06",
+        "part": 3,
+        "part_label": "rozdział 6, część trzecia"
       }
     ]
   },
   {
-    "slug": "niegasnacy-plomien",
-    "title": "Niegasnący płomień",
+    "slug": "o-weglu-slow-kilka",
+    "title": "O węglu słów kilka",
     "original_title": null,
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2025-06-10",
+        "issue": "2025-06",
+        "part": 1,
+        "part_label": "Część 1"
+      }
+    ]
+  },
+  {
+    "slug": "geography-of-bible-lands",
+    "title": "Geography of Bible Lands",
+    "original_title": "Geography of Bible Lands",
+    "kind": "article_series",
+    "episodes": [
+      {
+        "article_id": "2025-08-09",
+        "issue": "2025-08",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2025-11-09",
+        "issue": "2025-11",
+        "part": null,
+        "part_label": null
+      },
+      {
+        "article_id": "2025-11-10",
+        "issue": "2025-11",
+        "part": null,
+        "part_label": null
+      }
+    ]
+  },
+  {
+    "slug": "duchowa-dynamika-w-rodzinie",
+    "title": "Duchowa dynamika w rodzinie",
+    "original_title": "The Spiritual Dynamic of the Home",
     "kind": "book",
     "episodes": [
       {
-        "article_id": "2025-04-15",
-        "issue": "2025-04",
+        "article_id": "2025-11-07",
+        "issue": "2025-11",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2026-03-06",
+        "issue": "2026-03",
+        "part": null,
+        "part_label": "Część pierwsza"
+      },
+      {
+        "article_id": "2026-04-06",
+        "issue": "2026-04",
+        "part": null,
+        "part_label": "część druga"
+      }
+    ]
+  },
+  {
+    "slug": "co-widzial-niewidomy",
+    "title": "Co widział niewidomy?",
+    "original_title": "What the Blind Man Saw",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2025-11-17",
+        "issue": "2025-11",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2026-01-15",
+        "issue": "2026-01",
+        "part": 3,
+        "part_label": "część trzecia"
+      },
+      {
+        "article_id": "2026-02-15",
+        "issue": "2026-02",
         "part": 4,
         "part_label": "część czwarta"
+      },
+      {
+        "article_id": "2026-03-19",
+        "issue": "2026-03",
+        "part": 5,
+        "part_label": "część piąta"
+      },
+      {
+        "article_id": "2026-04-17",
+        "issue": "2026-04",
+        "part": 6,
+        "part_label": "część szósta"
+      },
+      {
+        "article_id": "2026-06-19",
+        "issue": "2026-06",
+        "part": 8,
+        "part_label": "część ósma"
+      },
+      {
+        "article_id": "2026-07-18",
+        "issue": "2026-07",
+        "part": 9,
+        "part_label": "część dziewiąta"
+      },
+      {
+        "article_id": "2026-08-16",
+        "issue": "2026-08",
+        "part": 10,
+        "part_label": "część dziesiąta"
+      }
+    ]
+  },
+  {
+    "slug": "odwoluje-sie-do-biblii",
+    "title": "Odwołuję się do Biblii",
+    "original_title": "I Appeal to Scripture",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2026-06-09",
+        "issue": "2026-06",
+        "part": null,
+        "part_label": "rozdział 1"
+      },
+      {
+        "article_id": "2026-07-08",
+        "issue": "2026-07",
+        "part": null,
+        "part_label": "rozdział 2, część pierwsza"
+      },
+      {
+        "article_id": "2026-08-07",
+        "issue": "2026-08",
+        "part": null,
+        "part_label": "rozdział 2, część druga"
+      },
+      {
+        "article_id": "2026-09-07",
+        "issue": "2026-09",
+        "part": null,
+        "part_label": "rozdział 2, część trzecia"
+      },
+      {
+        "article_id": "2026-10-09",
+        "issue": "2026-10",
+        "part": null,
+        "part_label": "rozdział 3"
+      }
+    ]
+  },
+  {
+    "slug": "gdy-lato-znow-nadchodzi",
+    "title": "Gdy lato znów nadchodzi",
+    "original_title": "When Summer Comes Again",
+    "kind": "book",
+    "episodes": [
+      {
+        "article_id": "2026-09-14",
+        "issue": "2026-09",
+        "part": 1,
+        "part_label": "część pierwsza"
+      },
+      {
+        "article_id": "2026-10-19",
+        "issue": "2026-10",
+        "part": 2,
+        "part_label": "część druga"
       }
     ]
   }

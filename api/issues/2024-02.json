@@ -1,0 +1,461 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 350,
+    "year": 2024,
+    "month": 2,
+    "pages": 36,
+    "source_file": "350February2024pl.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2024/04/350February2024pl.pdf",
+      "https://drive.google.com/file/d/11Uep4ZoFTaeGDSWAP1JWcA29acyrAQMS/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2024/04/350February2024pl-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Tajemnice stworzenia",
+      "Ludzie czystego serca",
+      "Bóg i przymierze",
+      "Jak znaleźć wolę Bożą",
+      "Biblia a nauka",
+      "Zbiegłe króliki"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-02-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Tajemnice stworzenia",
+      "title_clean": "Tajemnice stworzenia",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "Bóg",
+        "Pismo Święte",
+        "ateizm",
+        "zbawienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2024-02-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Ludzie czystego serca",
+      "title_clean": "Ludzie czystego serca",
+      "page": 5,
+      "authors": [
+        "Isaac Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czystość",
+        "serce",
+        "oczyszczenie",
+        "nawrócenie",
+        "pornografia"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, luty 2022, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-02-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Co mogą zrobić najsłabsi i co mogą dać najbiedniejsi",
+      "title_clean": "Co mogą zrobić najsłabsi i co mogą dać najbiedniejsi",
+      "page": 6,
+      "authors": [
+        "Dwight Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "wstawiennictwo",
+        "choroba",
+        "ubóstwo",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 41, nr 1, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-02-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Starajcie się",
+      "title_clean": "Starajcie się",
+      "page": 7,
+      "authors": [
+        "Paul Shirk"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pewność zbawienia",
+        "predestynacja",
+        "dojrzałość duchowa",
+        "wiara",
+        "niebo"
+      ],
+      "notes": [
+        "podtytuł: Studium 2 Listu Piotra 1,10−11",
+        "przedruk z Bible Helps"
+      ]
+    },
+    {
+      "id": "2024-02-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Bóg i przymierze",
+      "title_clean": "Bóg i przymierze",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "przymierze",
+        "małżeństwo",
+        "obietnica",
+        "Abraham",
+        "Noe"
+      ],
+      "notes": [
+        "lekcja z pytaniami do dyskusji",
+        "zaczerpnięto z „God’s Design for Marriage”, Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2024-02-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wskazówki na temat relacji rodziców z dziećmi",
+      "title_clean": "Wskazówki na temat relacji rodziców z dziećmi",
+      "page": 15,
+      "authors": [
+        "James L. Boll"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "karcenie",
+        "relacje",
+        "cierpliwość",
+        "wpływ"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 41, nr 3, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2024-02-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Spór z polityką w tle Kościół Wschodni (rozdział 11, część pierwsza)",
+      "title_clean": "Spór z polityką w tle. Kościół Wschodni",
+      "title_variants": [
+        "Kościół Wschodni"
+      ],
+      "page": 16,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 11,
+        "part_label": "rozdział 11, część pierwsza"
+      },
+      "tags": [
+        "historia Kościoła",
+        "Kościół a państwo",
+        "fałszywa nauka",
+        "Trójca",
+        "Jan Chryzostom",
+        "Ariusz",
+        "prawosławie"
+      ],
+      "notes": [
+        "okres: 325–1500 n.e.",
+        "sobory: Nicejski, Konstantynopolitański, Efeski; Nestoriusz, Atanazy"
+      ]
+    },
+    {
+      "id": "2024-02-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Przydomowe szklarnie",
+      "title_clean": "Przydomowe szklarnie",
+      "page": 20,
+      "authors": [
+        "Nathan i Rosene Gehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, sierpień 2021, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2024-02-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Nogi łań",
+      "title_clean": "Nogi łań",
+      "page": 21,
+      "authors": [
+        "Andrew Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "zaufanie",
+        "strach",
+        "Habakuk"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2021"
+      ]
+    },
+    {
+      "id": "2024-02-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Przeciwdziałanie oparzeniom",
+      "title_clean": "Przeciwdziałanie oparzeniom",
+      "page": 22,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "pierwsza pomoc",
+        "dzieciństwo",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "przedruk z Plain News"
+      ]
+    },
+    {
+      "id": "2024-02-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Biblia a nauka",
+      "title_clean": "Biblia a nauka",
+      "page": 23,
+      "authors": [
+        "Jane Zook"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "ewolucja",
+        "nauka",
+        "szkoła",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, marzec 2022, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2024-02-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Jak znaleźć wolę Bożą",
+      "title_clean": "Jak znaleźć wolę Bożą",
+      "page": 24,
+      "authors": [
+        "E. Lamar Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prowadzenie Boże",
+        "modlitwa",
+        "post",
+        "praca",
+        "rozeznanie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, sierpień 2021, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2024-02-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Ja jestem Drogą, Prawdą i Życiem",
+      "title_clean": "Ja jestem Drogą, Prawdą i Życiem",
+      "page": 26,
+      "authors": [
+        "Earl Koch"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "prawda",
+        "zbawienie",
+        "wieczność",
+        "niebo"
+      ],
+      "notes": [
+        "przedruk z Midwest Mennonite Focus, listopad/grudzień 2020"
+      ]
+    },
+    {
+      "id": "2024-02-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Zbiegłe króliki",
+      "title_clean": "Zbiegłe króliki",
+      "page": 27,
+      "authors": [
+        "Shayla Bender"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "uczciwość",
+        "zwierzęta",
+        "konsekwencja",
+        "rodzina"
+      ],
+      "notes": [
+        "oparte na prawdziwych zdarzeniach",
+        "przedruk ze Story Mates, luty 2022, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-02-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Spróbuj raz jeszcze",
+      "title_clean": "Spróbuj raz jeszcze",
+      "page": 29,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wytrwałość",
+        "porażka",
+        "rodzeństwo",
+        "odwaga"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2021"
+      ]
+    },
+    {
+      "id": "2024-02-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Kropla miłosierdzia (część pierwsza)",
+      "title_clean": "Kropla miłosierdzia",
+      "page": 30,
+      "authors": [
+        "Becky McGurrin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Kropla miłosierdzia",
+        "original_title": "A Drop of Mercy",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "bezbronność",
+        "wojna",
+        "miłosierdzie",
+        "anabaptyści",
+        "historia"
+      ],
+      "notes": [
+        "fragment książki A Drop of Mercy, Christian Light Publications, 2017",
+        "zawiera słowo od autorki",
+        "akcja: Germantown, jesień 1777, rewolucja amerykańska"
+      ]
+    },
+    {
+      "id": "2024-02-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Moje „ja”",
+      "title_clean": "Moje „ja”",
+      "page": 35,
+      "authors": [
+        "Frederick William Faber"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "egoizm",
+        "poświęcenie",
+        "służba",
+        "pokora"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2024-02-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Światło wieczności",
+      "title_clean": "Światło wieczności",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wieczność",
+        "zbawienie",
+        "nadzieja",
+        "cel życia",
+        "materializm"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "2024-02-07: tytuł w spisie łączy dwie linie nagłówka („Spór z polityką w tle” / „Kościół Wschodni”); title_clean ustalony jako „Spór z polityką w tle. Kościół Wschodni” – do sprawdzenia",
+    "2024-02-13: podpis w druku „—Earl. Koch”; zapisano „Earl Koch”",
+    "2024-02-05: odcinek Biblical Family Living bez numeru rozdziału (tekst odwołuje się do lekcji 4 i 14; prawdopodobnie lekcja 13)",
+    "2024-02-10: brak podpisu autora"
+  ]
+}

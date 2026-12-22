@@ -1,0 +1,546 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 300,
+    "year": 2019,
+    "month": 12,
+    "pages": 36,
+    "source_file": "300December2019.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/300December2019.pdf",
+      "https://drive.google.com/file/d/1-Hy6_DCV7DvKkBJaZdWTeDyeIkCq-VVE/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/300December2019-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Zdumiewajcie się nad Cudownym",
+      "Szukając Króla",
+      "Wiara budowniczych arki",
+      "Chrystus przyszedł zbawić",
+      "Inne święta Tomka"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2019-12-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Zdumiewajcie się nad Cudownym",
+      "title_clean": "Zdumiewajcie się nad Cudownym",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "Boże Narodzenie",
+        "uwielbienie",
+        "cud"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2019-12-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Świąteczne życzenia od Wszechmocnego Boga",
+      "title_clean": "Świąteczne życzenia od Wszechmocnego Boga",
+      "page": 5,
+      "authors": [
+        "John D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "zbawienie",
+        "miłość",
+        "nawrócenie",
+        "strach"
+      ],
+      "notes": [
+        "traktat Pilgrim Tract Society",
+        "list pisany w imieniu Boga"
+      ]
+    },
+    {
+      "id": "2019-12-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Największy dar",
+      "title_clean": "Największy dar",
+      "page": 6,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "zbawienie",
+        "łaska",
+        "Boże Narodzenie"
+      ],
+      "notes": [
+        "traktat Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2019-12-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Oblubienica Baranka – Kościół",
+      "title_clean": "Oblubienica Baranka – Kościół",
+      "page": 6,
+      "authors": [
+        "J. S."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kościół",
+        "Boża opatrzność",
+        "anabaptyści",
+        "posłuszeństwo",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "przedruk z Family Life, styczeń 2018"
+      ]
+    },
+    {
+      "id": "2019-12-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Szukając Króla",
+      "title_clean": "Szukając Króla",
+      "page": 9,
+      "authors": [
+        "David Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "wiara",
+        "Jezus Chrystus",
+        "uwielbienie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "o mędrcach ze Wschodu (Mt 2,1–12)",
+        "przedruk ze Sword and Trumpet, grudzień 2017",
+        "tekst nazywa się częścią drugą; część pierwsza omawiała wiarę wczesnego Kościoła"
+      ]
+    },
+    {
+      "id": "2019-12-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wiara budowniczych arki",
+      "title_clean": "Wiara budowniczych arki",
+      "page": 10,
+      "authors": [
+        "Lamar Hege"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "rodzina",
+        "Noe",
+        "świadectwo",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2019-12-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Mówienie dziecku „Nie!”",
+      "title_clean": "Mówienie dziecku „Nie!”",
+      "page": 12,
+      "authors": [
+        "Kevin Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "konsekwencja",
+        "karcenie",
+        "posłuszeństwo rodzicom",
+        "samodyscyplina"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2013"
+      ]
+    },
+    {
+      "id": "2019-12-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "On samotnym daje dom na mieszkanie",
+      "title_clean": "On samotnym daje dom na mieszkanie",
+      "page": 13,
+      "authors": [
+        "Christopher Nierwienski"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "relacje",
+        "przyjaźń",
+        "małżeństwo",
+        "komunikacja",
+        "gościnność"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 29",
+        "przedruk z Home Horizons, wrzesień 2017"
+      ]
+    },
+    {
+      "id": "2019-12-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wierność braterska (część czwarta)",
+      "title_clean": "Wierność braterska",
+      "page": 15,
+      "authors": [
+        "Jakob Hutter"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wierność braterska",
+        "original_title": "Brotherly Faithfulness",
+        "kind": "book",
+        "part": 4,
+        "chapter": null,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "prześladowanie",
+        "huteryci",
+        "anabaptyści",
+        "bezbronność",
+        "Kościół a państwo",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "podtytuł: Listy z czasów prześladowań",
+        "list IV do gubernatora Moraw, po wypędzeniu z Auspitz w 1535",
+        "z książki Brotherly Faithfulness © 1979 Plough Publishing House"
+      ]
+    },
+    {
+      "id": "2019-12-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Michael Sattler",
+      "title_clean": "Michael Sattler",
+      "page": 17,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Michael Sattler",
+        "męczeństwo",
+        "anabaptyści",
+        "Kościół a państwo",
+        "prześladowanie"
+      ],
+      "notes": [
+        "przedruk z Daily Truth for Godly Youth ©2006 Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2019-12-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Właściwe obchodzenie się z żywnością",
+      "title_clean": "Właściwe obchodzenie się z żywnością",
+      "page": 18,
+      "authors": [
+        "Millard Hahn"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "żywność",
+        "gospodarstwo domowe",
+        "zdrowie",
+        "bezpieczeństwo",
+        "choroba"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2017"
+      ]
+    },
+    {
+      "id": "2019-12-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Bezpieczeństwo podczas zabaw zimowych",
+      "title_clean": "Bezpieczeństwo podczas zabaw zimowych",
+      "page": 20,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "zima",
+        "zabawa",
+        "zdrowie"
+      ],
+      "notes": [
+        "sanki, łyżwy, grubość lodu, odmrożenie i hipotermia",
+        "przedruk z Partners, maj 2016"
+      ]
+    },
+    {
+      "id": "2019-12-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Królestwo Boże",
+      "title_clean": "Królestwo Boże",
+      "page": 22,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Królestwo Boże",
+        "Duch Święty",
+        "serce",
+        "Izrael"
+      ],
+      "notes": [
+        "pytanie i odpowiedź o Łk 17,20–21",
+        "przedruk ze Star of Hope, lipiec 2017"
+      ]
+    },
+    {
+      "id": "2019-12-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Szacunek dla rodziców",
+      "title_clean": "Szacunek dla rodziców",
+      "page": 23,
+      "authors": [
+        "Marlin Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szacunek",
+        "posłuszeństwo rodzicom",
+        "młodość",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, listopad 2017"
+      ]
+    },
+    {
+      "id": "2019-12-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Chrystus przyszedł zbawić",
+      "title_clean": "Chrystus przyszedł zbawić",
+      "page": 24,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "zbawienie",
+        "krzyż",
+        "poświęcenie",
+        "pożar"
+      ],
+      "notes": [
+        "ilustracja: pies King ratuje rodzinę z pożaru",
+        "przedruk z Companions, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2019-12-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Coś do poczytania",
+      "title_clean": "Coś do poczytania",
+      "page": 25,
+      "authors": [
+        "Marie Yoder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "ewangelizacja",
+        "niepełnosprawność",
+        "świadectwo",
+        "Boże Narodzenie"
+      ],
+      "notes": [
+        "rozdawanie traktatów"
+      ]
+    },
+    {
+      "id": "2019-12-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "But Jerzyka",
+      "title_clean": "But Jerzyka",
+      "page": 26,
+      "authors": [
+        "Laura Mae"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "wdzięczność",
+        "dzieciństwo",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, wrzesień 2017"
+      ]
+    },
+    {
+      "id": "2019-12-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Inne święta Tomka",
+      "title_clean": "Inne święta Tomka",
+      "page": 27,
+      "authors": [
+        "Karla Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "zadowolenie",
+        "bliźni",
+        "gościnność",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2019-12-19",
+      "order": 19,
+      "category": "Kącik dla dzieci",
+      "title": "Złodziej mydła",
+      "title_clean": "Złodziej mydła",
+      "page": 28,
+      "authors": [
+        "Elta Gehman"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "osądzanie",
+        "uprzedzenia",
+        "szkoła",
+        "zwierzęta"
+      ],
+      "notes": [
+        "akcja: Paragwaj",
+        "przedruk z Home Horizons, maj 2017"
+      ]
+    },
+    {
+      "id": "2019-12-20",
+      "order": 20,
+      "category": "Fragment książki",
+      "title": "Wiatr pośród palm (część dwunasta)",
+      "title_clean": "Wiatr pośród palm",
+      "page": 30,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wiatr pośród palm",
+        "original_title": "Wind in the Cohunes",
+        "kind": "book",
+        "part": 12,
+        "chapter": 23,
+        "part_label": "część dwunasta"
+      },
+      "tags": [
+        "uzdrowienie",
+        "modlitwa",
+        "przywództwo",
+        "Kościół",
+        "rodzina"
+      ],
+      "notes": [
+        "rozdział 23: Uzdrowienie",
+        "akcja: Belize",
+        "nagłówek artykułu: „Część jedenasta”"
+      ]
+    },
+    {
+      "id": "2019-12-21",
+      "order": 21,
+      "category": "Poezja",
+      "title": "Niechaj milczy wszelkie ciało",
+      "title_clean": "Niechaj milczy wszelkie ciało",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "Jezus Chrystus",
+        "anioł",
+        "bojaźń Boża"
+      ],
+      "notes": [
+        "fragment Liturgii św. Jakuba",
+        "dobro publiczne"
+      ]
+    },
+    {
+      "id": "2019-12-22",
+      "order": 22,
+      "category": "Ostatnia strona",
+      "title": "Bóg, nasz przewodnik",
+      "title_clean": "Bóg, nasz przewodnik",
+      "page": 36,
+      "authors": [
+        "Charles Orr"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prowadzenie Boże",
+        "zaufanie",
+        "zmartwienie",
+        "cierpliwość"
+      ],
+      "notes": [
+        "przedruk z Food For Lambs"
+      ]
+    }
+  ],
+  "warnings": [
+    "2019-12-20: spis podaje „część dwunasta”, nagłówek artykułu „Część jedenasta” (rozdział 23); przyjęto część 12 zgodnie z ciągłością serii (2019-08 = część 8)",
+    "2019-12-05: tekst nazywa siebie częścią drugą cyklu (część pierwsza o wierze wczesnego Kościoła), brak oznaczenia w spisie; series = null, sprawdzić powiązanie",
+    "2019-12-09: forma niepewna (list z książki Brotherly Faithfulness, bez noty „Fragment książki”); przyjęto article",
+    "2019-12-03, 2019-12-12, 2019-12-13: brak podpisu autora",
+    "2019-12-21: brak autora; nota „Fragment Liturgii św. Jakuba”"
+  ]
+}

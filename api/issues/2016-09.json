@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 261,
+    "year": 2016,
+    "month": 9,
+    "pages": 44,
+    "source_file": "261September2016.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1pKIFPeyJebjmFDMCxjAJlOmK0HfQSIQ-/view"
+    ],
+    "cover_highlights": [
+      "Porzucić wszystko",
+      "Trwałość i świętość małżeństwa",
+      "Czosnek – Boży prowiant",
+      "Pięniądze to nie wszystko",
+      "Książka na dachu"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2016-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Porzucić wszystko",
+      "title_clean": "Porzucić wszystko",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczniostwo",
+        "poświęcenie",
+        "odłączenie od świata",
+        "Królestwo Boże",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "podtytuł: Uczniostwo według Ewangelii Łukasza",
+        "Łk 14,25–33"
+      ]
+    },
+    {
+      "id": "2016-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Ty jesteś tym mężem!",
+      "title_clean": "Ty jesteś tym mężem!",
+      "page": 5,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "osądzanie",
+        "grzech",
+        "hipokryzja",
+        "Dawid",
+        "pokuta"
+      ],
+      "notes": [
+        "Dawid i Natan (2 Sm 12); Mt 7,3–5",
+        "przedruk z Family Life, październik 2013"
+      ]
+    },
+    {
+      "id": "2016-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "„Daj mi tę górę”",
+      "title_clean": "Daj mi tę górę",
+      "page": 7,
+      "authors": [
+        "Alvin Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "zwycięstwo",
+        "odwaga",
+        "Kaleb",
+        "grzech"
+      ],
+      "notes": [
+        "Joz 14; Kaleb",
+        "przedruk z The Christian Contender, styczeń 2014"
+      ]
+    },
+    {
+      "id": "2016-09-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Trwałość i świętość małżeństwa",
+      "title_clean": "Trwałość i świętość małżeństwa",
+      "page": 10,
+      "authors": [
+        "David J. Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rozwód",
+        "świętość",
+        "rodzina",
+        "przysięga"
+      ],
+      "notes": [
+        "omówienie pytań przysięgi małżeńskiej",
+        "przedruk z The Christian Example, listopad 2014"
+      ]
+    },
+    {
+      "id": "2016-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Jak ukierunkować ciekawość dziecka",
+      "title_clean": "Jak ukierunkować ciekawość dziecka",
+      "page": 12,
+      "authors": [
+        "Dwight Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "ciekawość",
+        "edukacja",
+        "książki",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, styczeń 2014"
+      ]
+    },
+    {
+      "id": "2016-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Zajęcia pozaszkolne dla nastolatków",
+      "title_clean": "Zajęcia pozaszkolne dla nastolatków",
+      "page": 13,
+      "authors": [
+        "Dwayne Heatwole"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "młodość",
+        "ojcostwo",
+        "praca",
+        "czas"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, styczeń 2014"
+      ]
+    },
+    {
+      "id": "2016-09-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Dawid i Jonatan",
+      "title_clean": "Dawid i Jonatan",
+      "page": 15,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Willem Janss",
+        "męczeństwo",
+        "anabaptyści",
+        "przyjaźń",
+        "prześladowanie"
+      ],
+      "notes": [
+        "akcja: Amsterdam, 1569; Pieter Pieterss Beckjen i Willem Janss",
+        "z Drummer's Wife and other stories from Martyrs' Mirror, 1968"
+      ]
+    },
+    {
+      "id": "2016-09-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Willem Janss",
+      "title_clean": "Willem Janss",
+      "page": 18,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Willem Janss",
+        "męczeństwo",
+        "anabaptyści",
+        "prześladowanie",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "akcja: Amsterdam, 1569",
+        "zaczerpnięto z Martyrs' Mirror, str. 831–832"
+      ]
+    },
+    {
+      "id": "2016-09-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Czosnek – Boży prowiant",
+      "title_clean": "Czosnek – Boży prowiant",
+      "page": 20,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zdrowie",
+        "rośliny",
+        "ogród",
+        "przyroda"
+      ],
+      "notes": [
+        "przepisy: syrop czosnkowy, pesto",
+        "przedruk z Keepers at Home, jesień 2013"
+      ]
+    },
+    {
+      "id": "2016-09-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Waga ciężka",
+      "title_clean": "Waga ciężka",
+      "page": 21,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "stworzenie",
+        "nauka"
+      ],
+      "notes": [
+        "gęstość gwiazd, białe karły, Syriusz B",
+        "przedruk z Nature Friend Magazine, lipiec 2013"
+      ]
+    },
+    {
+      "id": "2016-09-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Podręczna lista modlitewna",
+      "title_clean": "Podręczna lista modlitewna",
+      "page": 23,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "wstawiennictwo",
+        "rodzina",
+        "dziadkowie"
+      ],
+      "notes": [
+        "modlitwa na pięciu palcach dłoni",
+        "przedruk z Family Life, grudzień 2013"
+      ]
+    },
+    {
+      "id": "2016-09-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Pieniądze to nie wszystko",
+      "title_clean": "Pieniądze to nie wszystko",
+      "title_variants": [
+        "Pięniądze to nie wszystko"
+      ],
+      "page": 24,
+      "authors": [
+        "Marvin Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "zadowolenie",
+        "nawrócenie",
+        "pokój"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, październik 2012"
+      ]
+    },
+    {
+      "id": "2016-09-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Przypowieść o ogniu",
+      "title_clean": "Przypowieść o ogniu",
+      "page": 25,
+      "authors": [
+        "Marvin Beachy"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czystość",
+        "małżeństwo",
+        "młodość",
+        "pokusa",
+        "grzech"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, luty 2013",
+        "ten sam tekst także w numerach 2015-08 i 2016-04"
+      ]
+    },
+    {
+      "id": "2016-09-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "„Błogosławieni...”",
+      "title_clean": "Błogosławieni...",
+      "page": 26,
+      "authors": [
+        "Anthony Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłosierdzie",
+        "współczucie",
+        "przebaczenie",
+        "służba"
+      ],
+      "notes": [
+        "Mt 5,7: błogosławieni miłosierni",
+        "przedruk z Light of Life, tom 33 nr 1"
+      ]
+    },
+    {
+      "id": "2016-09-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Książka na dachu",
+      "title_clean": "Książka na dachu",
+      "page": 27,
+      "authors": [
+        "Janet Sensenig"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "bliźni",
+        "świadectwo",
+        "rodzina"
+      ],
+      "notes": [
+        "zguba oddana właścicielowi",
+        "przedruk z Wee Lambs, maj 2014"
+      ]
+    },
+    {
+      "id": "2016-09-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Uważaj!",
+      "title_clean": "Uważaj!",
+      "page": 29,
+      "authors": [
+        "Laura Wadel"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "samodyscyplina",
+        "posłuszeństwo",
+        "szkoła",
+        "słuchanie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2016-09-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Odwaga z uśmiechem (Część Szósta)",
+      "title_clean": "Odwaga z uśmiechem",
+      "page": 31,
+      "authors": [
+        "Janet Sensenig"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Odwaga z uśmiechem",
+        "original_title": "Courage With a Smile",
+        "kind": "book",
+        "part": 6,
+        "chapter": 15,
+        "part_label": "Część Szósta"
+      },
+      "tags": [
+        "niepełnosprawność",
+        "rodzina",
+        "odwaga",
+        "przyjaźń",
+        "optymizm"
+      ],
+      "notes": [
+        "rozdziały 15–20 (rozdział 15: Dwa tygodnie poza domem)",
+        "zakończenie z epilogiem o dalszym życiu Lamara Martina"
+      ]
+    },
+    {
+      "id": "2016-09-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Powrót",
+      "title_clean": "Powrót",
+      "page": 43,
+      "authors": [
+        "Leopold Staff"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "zwątpienie",
+        "wiara",
+        "Jezus Chrystus",
+        "nawrócenie"
+      ],
+      "notes": [
+        "dobro publiczne"
+      ]
+    },
+    {
+      "id": "2016-09-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Jak małe dziecko",
+      "title_clean": "Jak małe dziecko",
+      "page": 44,
+      "authors": [
+        "Rainsford"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Królestwo Boże",
+        "pokora",
+        "zbawienie",
+        "dzieciństwo",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "podpis: Rainsford"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak podpisu autora: 2016-09-02, 2016-09-07, 2016-09-08, 2016-09-09, 2016-09-11",
+    "2016-09-07: tekst z Drummer's Wife and other stories from Martyrs' Mirror bez podpisu (w 2016-04 analogiczny tekst przypisano Josephowi Stollowi)",
+    "2016-09-07: forma story niepewna (fabularyzowana relacja z Martyrs' Mirror w kategorii Część historyczna)",
+    "2016-09-13: ten sam tytuł i autor co w 2015-08 i 2016-04 – sprawdzić, czy to powtórny przedruk",
+    "2016-09-12: na okładce literówka „Pięniądze to nie wszystko” (zapisana w cover_highlights i title_variants)",
+    "2016-09-17: chapter = 15 (odcinek obejmuje rozdziały 15–20); odcinek prawdopodobnie ostatni (epilog)"
+  ]
+}

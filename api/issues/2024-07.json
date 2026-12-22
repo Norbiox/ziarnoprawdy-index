@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 355,
+    "year": 2024,
+    "month": 7,
+    "pages": 36,
+    "source_file": "355July2024.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2024/07/355July2024.pdf",
+      "https://drive.google.com/file/d/1h6hh1sEWduH7-djeF4o6tESrjI69QF9v/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2024/07/355July2024-pdf-231x300.jpg",
+    "cover_highlights": [
+      "To mógł być twój ostatni...",
+      "Zespolone serca",
+      "Klucz do życia wiecznego",
+      "Cenniejsza od złota",
+      "Niechętna zgoda",
+      "Siostry czy myszy?",
+      "Cudowny pokarm"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-07-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "To mógł być twój ostatni...",
+      "title_clean": "To mógł być twój ostatni...",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czujność",
+        "bezpieczeństwo",
+        "samochód",
+        "powtórne przyjście Chrystusa",
+        "śmierć"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2024-07-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Zespolone serca",
+      "title_clean": "Zespolone serca",
+      "page": 5,
+      "authors": [
+        "Daniel Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "jedność",
+        "Kościół",
+        "miłość",
+        "społeczność",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, czerwiec 2022",
+        "na podstawie Listu do Kolosan, rozdział 2; tekst Kol 2 wydrukowany na str. 7"
+      ]
+    },
+    {
+      "id": "2024-07-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wtem umarł Samuel",
+      "title_clean": "Wtem umarł Samuel",
+      "page": 7,
+      "authors": [
+        "Aaron Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Samuel",
+        "śmierć",
+        "wierność",
+        "starość",
+        "cel życia"
+      ],
+      "notes": [
+        "przedruk z Calvary Messenger, czerwiec 2022"
+      ]
+    },
+    {
+      "id": "2024-07-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Klucz do życia wiecznego",
+      "title_clean": "Klucz do życia wiecznego",
+      "page": 9,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "nawrócenie",
+        "zbawienie",
+        "przypowieść",
+        "hipokryzja"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, maj 2022",
+        "przypowieść o dwóch synach (Mt 21,28-32)"
+      ]
+    },
+    {
+      "id": "2024-07-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Pożegnanie o zmierzchu",
+      "title_clean": "Pożegnanie o zmierzchu",
+      "page": 11,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "choroba",
+        "starość",
+        "rodzina",
+        "żałoba",
+        "cierpliwość"
+      ],
+      "notes": [
+        "przedruk z Family Life, kwiecień 2021",
+        "choroba Alzheimera ojca, opieka nad rodzicami"
+      ]
+    },
+    {
+      "id": "2024-07-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Asystent reformatora (rozdział 2, część druga)",
+      "title_clean": "Asystent reformatora",
+      "page": 16,
+      "authors": [
+        "Andrew V. Ste. Marie",
+        "Mike Atnip"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Marsz naprzód ze Słowem!",
+        "original_title": "March Forward with the Word",
+        "kind": "book",
+        "part": null,
+        "chapter": 2,
+        "part_label": "rozdział 2, część druga"
+      },
+      "tags": [
+        "reformacja",
+        "anabaptyści",
+        "Konrad Grebel",
+        "Ulrich Zwingli",
+        "dziesięcina",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "fragment książki March Forward with the Word: The Life of Conrad Grebel, Sermon on the Mount Publishing",
+        "akcja: Zurych, 1523"
+      ]
+    },
+    {
+      "id": "2024-07-07",
+      "order": 7,
+      "category": "Część praktyczna",
+      "title": "Refleksje o drzewach",
+      "title_clean": "Refleksje o drzewach",
+      "page": 19,
+      "authors": [
+        "Justin Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "przyroda",
+        "stworzenie",
+        "Pismo Święte",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z Mennonite Air Missions Newsletter, wrzesień–październik 2021",
+        "drzewa w Biblii; pomysł na quiz biblijny"
+      ]
+    },
+    {
+      "id": "2024-07-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Cenniejsza od złota",
+      "title_clean": "Cenniejsza od złota",
+      "page": 21,
+      "authors": [
+        "David Nelson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "cierpliwość",
+        "cierpienie",
+        "oczyszczenie",
+        "przemiana"
+      ],
+      "notes": [
+        "przedruk z Companions, sierpień 2022",
+        "właściwości złota jako obraz wiary"
+      ]
+    },
+    {
+      "id": "2024-07-09",
+      "order": 9,
+      "category": "Dla młodzieży",
+      "title": "Niechętna zgoda",
+      "title_clean": "Niechętna zgoda",
+      "page": 22,
+      "authors": [
+        "Kerwin Gehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uległość",
+        "posłuszeństwo rodzicom",
+        "bunt",
+        "młodość",
+        "przemiana"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, październik 2021"
+      ]
+    },
+    {
+      "id": "2024-07-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Głos Pana",
+      "title_clean": "Głos Pana",
+      "page": 24,
+      "authors": [
+        "Seth Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "Pismo Święte",
+        "słuchanie",
+        "posłuszeństwo",
+        "Duch Święty"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, luty 2022"
+      ]
+    },
+    {
+      "id": "2024-07-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Siostry czy myszy?",
+      "title_clean": "Siostry czy myszy?",
+      "page": 25,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzeństwo",
+        "egoizm",
+        "hojność",
+        "cierpliwość"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, maj 2022"
+      ]
+    },
+    {
+      "id": "2024-07-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Cudowny pokarm",
+      "title_clean": "Cudowny pokarm",
+      "page": 27,
+      "authors": [
+        "V. Helmuth"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Boża opatrzność",
+        "sierociniec",
+        "wdzięczność",
+        "żywność"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, styczeń 2022",
+        "sierociniec po tajfunie"
+      ]
+    },
+    {
+      "id": "2024-07-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Nie teraz",
+      "title_clean": "Nie teraz",
+      "page": 29,
+      "authors": [
+        "Francis Avery Patton"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "lenistwo",
+        "praca",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, marzec 2021"
+      ]
+    },
+    {
+      "id": "2024-07-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Kropla miłosierdzia (część szósta)",
+      "title_clean": "Kropla miłosierdzia",
+      "page": 31,
+      "authors": [
+        "Becky McGurrin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Kropla miłosierdzia",
+        "original_title": "A Drop of Mercy",
+        "kind": "book",
+        "part": 6,
+        "chapter": 9,
+        "part_label": "część szósta"
+      },
+      "tags": [
+        "przebaczenie",
+        "nadzieja",
+        "nawrócenie",
+        "bezbronność",
+        "wojna"
+      ],
+      "notes": [
+        "fragment książki A Drop of Mercy, Christian Light Publications, 2017",
+        "rozdział 9",
+        "akcja: Pensylwania, rewolucja amerykańska"
+      ]
+    },
+    {
+      "id": "2024-07-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Ojcze, jeśli Twoja panująca wola",
+      "title_clean": "Ojcze, jeśli Twoja panująca wola",
+      "page": 35,
+      "authors": [
+        "Anne Steele"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "zadowolenie",
+        "uległość",
+        "wdzięczność",
+        "modlitwa"
+      ],
+      "notes": [
+        "wiersz z 1760 roku"
+      ]
+    },
+    {
+      "id": "2024-07-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "Biblia",
+      "title_clean": "Biblia",
+      "page": 36,
+      "authors": [
+        "J. R. Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "mądrość",
+        "edukacja",
+        "prawda"
+      ],
+      "notes": [
+        "zaadaptowane z Bible Readings for the Home Circle"
+      ]
+    }
+  ],
+  "warnings": [
+    "2024-07-05: brak podpisu autora (przedruk z Family Life, kwiecień 2021)",
+    "2024-07-06: nota podaje tylko angielski tytuł książki (March Forward with the Word: The Life of Conrad Grebel); seria nazwana po oryginale; część pierwsza (rozdział 2) prawdopodobnie w 2024-05 lub 2024-06, do połączenia",
+    "2024-07-11: brak podpisu autora (przedruk z The Christian Pathway, maj 2022)",
+    "2024-07-14: części 4–5 serii „Kropla miłosierdzia” (A Drop of Mercy) nie ma jeszcze w data/issues; do połączenia z 2024-05 i 2024-06"
+  ]
+}

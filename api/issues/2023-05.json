@@ -1,0 +1,489 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 341,
+    "year": 2023,
+    "month": 5,
+    "pages": 36,
+    "source_file": "341May2023pl.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2023/06/341May2023pl.pdf",
+      "https://drive.google.com/file/d/1N6XwgL2Q8QP-KPzvlmR6opaUsqIDMnbe/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2023/06/341May2023pl-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Szukając życiowego celu",
+      "Chrystus w was",
+      "Niech cię inny chwali",
+      "Wzajemne relacje w społeczności",
+      "Okazja nie trwa wiecznie",
+      "Tomek poznaje ogień"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2023-05-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Szukając życiowego celu",
+      "title_clean": "Szukając życiowego celu",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cel życia",
+        "nawrócenie",
+        "pycha",
+        "egoizm",
+        "świadectwo"
+      ],
+      "notes": [
+        "Ps 16,8; Dz 2,40"
+      ]
+    },
+    {
+      "id": "2023-05-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Chrystus w was",
+      "title_clean": "Chrystus w was",
+      "page": 5,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "nawrócenie",
+        "miłość",
+        "pokora",
+        "owoc Ducha"
+      ],
+      "notes": [
+        "życie z Chrystusem i bez Niego (Ga 5,19-21)",
+        "przedruk z The Christian Contender, kwiecień 2021, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-05-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wzajemne relacje w społeczności (część A)",
+      "title_clean": "Wzajemne relacje w społeczności",
+      "page": 7,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wzajemne relacje w społeczności",
+        "original_title": null,
+        "kind": "book",
+        "part": "A",
+        "chapter": null,
+        "part_label": "część A"
+      },
+      "tags": [
+        "relacje",
+        "świadectwo",
+        "odłączenie od świata",
+        "patriotyzm",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "przedruk z Relationships that Bless, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-05-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Duchowe cechy pastora (część pierwsza)",
+      "title_clean": "Duchowe cechy pastora",
+      "page": 9,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Dobry pastor",
+        "original_title": "A Good Minister",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "pastor",
+        "przywództwo",
+        "trzeźwość",
+        "charakter",
+        "służba"
+      ],
+      "notes": [
+        "kwalifikacje usługującego z 1 Tm 3",
+        "przedruk z A Good Minister, Christian Light Publications, 2009"
+      ]
+    },
+    {
+      "id": "2023-05-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Rola rodziny w lokalnej społeczności",
+      "title_clean": "Rola rodziny w lokalnej społeczności",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rodzina",
+        "wpływ",
+        "świadectwo",
+        "sól",
+        "światłość",
+        "miłość"
+      ],
+      "notes": [
+        "lekcja z pytaniami do dyskusji: rodzina jako sól ziemi i światłość świata",
+        "fragment książki Biblical Family Living, TGS International, 2020"
+      ]
+    },
+    {
+      "id": "2023-05-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Mały płaszczyk",
+      "title_clean": "Mały płaszczyk",
+      "page": 14,
+      "authors": [
+        "Jason Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "wpływ",
+        "Anna",
+        "wychowanie dzieci",
+        "modlitwa"
+      ],
+      "notes": [
+        "Anna i Samuel (1 Sm 1–2)",
+        "przedruk z Home Horizons, maj 2021, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2023-05-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Konstantyn",
+      "title_clean": "Konstantyn",
+      "title_variants": [
+        "Konstantyn. Wolność dla chrześcijan"
+      ],
+      "page": 16,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Konstantyn Wielki",
+        "historia Kościoła",
+        "Kościół a państwo",
+        "prześladowanie",
+        "wczesny Kościół"
+      ],
+      "notes": [
+        "podtytuł: Wolność dla chrześcijan",
+        "272–337 n.e.; edykt mediolański 313",
+        "zaczerpnięto z książki Great Figures in History (Lamp and Light Publishers)"
+      ]
+    },
+    {
+      "id": "2023-05-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Sylas",
+      "title_clean": "Sylas",
+      "page": 18,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Sylas",
+        "męczeństwo",
+        "prześladowanie",
+        "wczesny Kościół",
+        "apostołowie"
+      ],
+      "notes": [
+        "męczennik ok. 70 r. n.e.; Filippi (Dz 16)",
+        "zaczerpnięto ze Zwierciadła męczenników Thielemana J. van Braghta, 1660"
+      ]
+    },
+    {
+      "id": "2023-05-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Relacje między chrześcijańskim pracodawcą a pracownikiem",
+      "title_clean": "Relacje między chrześcijańskim pracodawcą a pracownikiem",
+      "page": 19,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "biznes",
+        "lojalność",
+        "uczciwość",
+        "szacunek"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 26",
+        "przedruk z Relationships that Bless, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-05-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Niech cię inny chwali",
+      "title_clean": "Niech cię inny chwali",
+      "page": 22,
+      "authors": [
+        "A. S."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "pycha",
+        "pokora",
+        "praca",
+        "dziadkowie",
+        "lenistwo"
+      ],
+      "notes": [
+        "Prz 27,2",
+        "przedruk z The Christian Pathway, lipiec 2020, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-05-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Daj mi tę górę",
+      "title_clean": "Daj mi tę górę",
+      "page": 24,
+      "authors": [
+        "Anthony Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "Kaleb",
+        "odwaga",
+        "obietnica",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "Kaleb i góra Hebron (Joz 14)",
+        "przedruk z Light of Life, tom 41 nr 3, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-05-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Okazja nie trwa wiecznie",
+      "title_clean": "Okazja nie trwa wiecznie",
+      "page": 25,
+      "authors": [
+        "Wilmer Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "talenty",
+        "szafarstwo",
+        "czujność",
+        "przypowieść"
+      ],
+      "notes": [
+        "przypowieść o talentach i o pannach",
+        "przedruk z The Eastern Mennonite Testimony, czerwiec 2021"
+      ]
+    },
+    {
+      "id": "2023-05-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Pan Pazurek",
+      "title_clean": "Pan Pazurek",
+      "page": 27,
+      "authors": [
+        "LuAnne Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "miłość",
+        "Dzień Ojca",
+        "ojcostwo",
+        "hojność",
+        "zwierzęta"
+      ],
+      "notes": [
+        "prezent-obrazek dla taty na Dzień Ojca",
+        "przedruk ze Story Mates, czerwiec 2020, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-05-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Tomek poznaje ogień",
+      "title_clean": "Tomek poznaje ogień",
+      "page": 28,
+      "authors": [
+        "Rachel Schwartz"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "pożar",
+        "bezpieczeństwo",
+        "ciekawość",
+        "pokusa"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, styczeń 2021, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2023-05-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Kuzyn Filip",
+      "title_clean": "Kuzyn Filip",
+      "page": 29,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "niepełnosprawność",
+        "akceptacja",
+        "rodzina",
+        "nieśmiałość",
+        "uprzejmość"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "przedruk z Wee Lambs, październik 2020, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2023-05-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Pamięci Michaela (część piąta)",
+      "title_clean": "Pamięci Michaela",
+      "page": 31,
+      "authors": [
+        "Wanda Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pamięci Michaela",
+        "original_title": "In Memory of Michael",
+        "kind": "book",
+        "part": 5,
+        "chapter": 5,
+        "part_label": "część piąta"
+      },
+      "tags": [
+        "śmierć",
+        "żałoba",
+        "rodzina",
+        "współczucie",
+        "niebo"
+      ],
+      "notes": [
+        "rozdział 5: Niech spoczywa w spokoju",
+        "pogrzeb niemowlęcia",
+        "fragment książki In Memory of Michael, Christian Light Publications, 1998",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2023-05-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Dopóki nieba baldachim",
+      "title_clean": "Dopóki nieba baldachim",
+      "page": 35,
+      "authors": [
+        "Lidia Sacewicz"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "wieczność",
+        "materializm",
+        "śmierć",
+        "nawrócenie"
+      ],
+      "notes": [
+        "motto: Mt 6,19",
+        "ze zbioru wierszy Patrząc w niebo"
+      ]
+    },
+    {
+      "id": "2023-05-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Czy naprawdę Bóg powiedział?",
+      "title_clean": "Czy naprawdę Bóg powiedział?",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "szatan",
+        "posłuszeństwo",
+        "prawda",
+        "ateizm"
+      ],
+      "notes": [
+        "Ps 14,1; Rdz 3"
+      ]
+    }
+  ],
+  "warnings": [
+    "2023-05-05: brak podpisu autora (fragment książki Biblical Family Living, TGS International); w nagłówku brak numeru rozdziału (poprzedni odcinek 2023-04-06 był „rozdział 1”), chapter = null",
+    "2023-05-08: brak podpisu autora (Zwierciadło męczenników, zebrał Thieleman J. van Braght)",
+    "2023-05-15: brak podpisu autora; na str. 34 nota „ciąg dalszy na str. 30” zamiast „ze str. 30”",
+    "2023-05-03: seria „Wzajemne relacje w społeczności” – original_title null jak w pozostałych cyklach Isaaca D. Martina z Relationships that Bless",
+    "2023-05-09: ciąg dalszy z Relationships that Bless (Isaac D. Martin), bez oznaczenia części – series = null",
+    "2023-05-07: forma article i series null jak w poprzednich tekstach z Great Figures in History (2021-11, 2022-01), choć nota mówi „Fragment książki”"
+  ]
+}

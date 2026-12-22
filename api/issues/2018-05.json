@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 281,
+    "year": 2018,
+    "month": 5,
+    "pages": 36,
+    "source_file": "281May2018.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1CnjJK4ek66qGvpI4FT67g9b8bdaKxd_6/view"
+    ],
+    "cover_highlights": [
+      "„Wybierz życie, abyś żył”",
+      "Bezpieczeństwo i stabilność emocjonalna",
+      "Miłość wszystko zwycięża",
+      "Świetliki - żywe Boże latarenki",
+      "Sałatka z mleczy"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2018-05-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Wybierz życie, abyś żył”",
+      "title_clean": "„Wybierz życie, abyś żył”",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wybór",
+        "bojaźń Boża",
+        "zbawienie",
+        "posłuszeństwo",
+        "rodzina"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2018-05-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "„Abyście wiedzieli”",
+      "title_clean": "„Abyście wiedzieli”",
+      "page": 5,
+      "authors": [
+        "Martin Gerber"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "wiara",
+        "posłuszeństwo",
+        "sumienie",
+        "miłość"
+      ],
+      "notes": [
+        "fragmenty kazania",
+        "przedruk z The Christian Contender, luty 2015",
+        "rozważanie 1 Listu Jana"
+      ]
+    },
+    {
+      "id": "2018-05-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Codzienne życie w ufności",
+      "title_clean": "Codzienne życie w ufności",
+      "page": 8,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zaufanie",
+        "wiara",
+        "zwycięstwo",
+        "modlitwa",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "podtytuł: Studium Pierwszego Listu Jana 5,1-15",
+        "przedruk z Bible Helps"
+      ]
+    },
+    {
+      "id": "2018-05-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "O co chodzi z „brakującym ogniwem”",
+      "title_clean": "O co chodzi z „brakującym ogniwem”",
+      "page": 12,
+      "authors": [
+        "Roger Patterson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ewolucja",
+        "stworzenie",
+        "nauka",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Answers, kwiecień–czerwiec 2016",
+        "skamieniałość Lucy, człowiek z Piltdown"
+      ]
+    },
+    {
+      "id": "2018-05-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Bezpieczeństwo i stabilność emocjonalna",
+      "title_clean": "Bezpieczeństwo i stabilność emocjonalna",
+      "page": 14,
+      "authors": [
+        "Joel Brubaker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "wychowanie dzieci",
+        "strach",
+        "zaufanie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, marzec 2016"
+      ]
+    },
+    {
+      "id": "2018-05-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Cele relacji małżeńskich",
+      "title_clean": "Cele relacji małżeńskich",
+      "page": 15,
+      "authors": [
+        "Peter Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "miłość",
+        "jedność"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, lipiec 2016"
+      ]
+    },
+    {
+      "id": "2018-05-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Polikarp – sędziwy męczennik",
+      "title_clean": "Polikarp – sędziwy męczennik",
+      "page": 17,
+      "authors": [
+        "Mark Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Polikarp",
+        "męczeństwo",
+        "wczesny Kościół",
+        "prześladowanie",
+        "wierność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2018-05-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Garść ognistego smaku (część druga)",
+      "title_clean": "Garść ognistego smaku",
+      "page": 18,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Garść ognistego smaku",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "historia",
+        "handel",
+        "rośliny"
+      ],
+      "notes": [
+        "podtytuł: Historia i wykorzystanie pieprzu",
+        "przedruk z The Christian School Builder, lipiec 2016",
+        "uzupełnia część pierwszą na str. 22"
+      ]
+    },
+    {
+      "id": "2018-05-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Gdy inni utrudniają ci życie (część czwarta)",
+      "title_clean": "Gdy inni utrudniają ci życie",
+      "title_variants": [
+        "Gdy inni utrudniają nam życie"
+      ],
+      "page": 20,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Gdy inni utrudniają nam życie",
+        "original_title": "When Others Make Your Life Difficult",
+        "kind": "book",
+        "part": 4,
+        "chapter": null,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "przebaczenie",
+        "zgorzknienie",
+        "cierpienie",
+        "relacje",
+        "miłość do wroga"
+      ],
+      "notes": [
+        "podtytuł: Przebaczenie",
+        "ostatnia część (—koniec)",
+        "Fragment książki When Others Make Your Life Difficult ©2014 TGS International"
+      ]
+    },
+    {
+      "id": "2018-05-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Garść ognistego smaku (część pierwsza)",
+      "title_clean": "Garść ognistego smaku",
+      "page": 22,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Garść ognistego smaku",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "rośliny",
+        "przyroda",
+        "pogoda"
+      ],
+      "notes": [
+        "podtytuł: Charakterystyka i uprawa",
+        "przedruk z The Christian School Builder, czerwiec 2016",
+        "uprawa pieprzu"
+      ]
+    },
+    {
+      "id": "2018-05-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Miłość wszystko zwycięża",
+      "title_clean": "Miłość wszystko zwycięża",
+      "page": 23,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "miłość",
+        "hojność",
+        "bliźni",
+        "krzyż",
+        "starość"
+      ],
+      "notes": [
+        "przedruk z Partners, kwiecień 2015"
+      ]
+    },
+    {
+      "id": "2018-05-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Świetliki – żywe Boże latarenki",
+      "title_clean": "Świetliki – żywe Boże latarenki",
+      "title_variants": [
+        "Świetliki - żywe Boże latarenki"
+      ],
+      "page": 25,
+      "authors": [
+        "Sonia A. Randall"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "przyroda",
+        "nauka",
+        "technologia"
+      ],
+      "notes": [
+        "przedruk z Partners, czerwiec 2015",
+        "bioluminescencja"
+      ]
+    },
+    {
+      "id": "2018-05-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Kto odpowiada, zanim wysłucha",
+      "title_clean": "Kto odpowiada, zanim wysłucha",
+      "page": 26,
+      "authors": [
+        "Katrina Weaver"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "osądzanie",
+        "zazdrość",
+        "słuchanie",
+        "przyjaźń",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk z Blackboard Bulletin, styczeń 2016",
+        "Przypowieści 18,13"
+      ]
+    },
+    {
+      "id": "2018-05-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Sałatka z mleczy",
+      "title_clean": "Sałatka z mleczy",
+      "page": 27,
+      "authors": [
+        "S. Brubacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "dziadkowie",
+        "rośliny",
+        "gospodarstwo domowe"
+      ],
+      "notes": [
+        "zawiera przepis na sałatkę z mleczy",
+        "przedruk z czasopisma Christian Light Publications, marzec 2015"
+      ]
+    },
+    {
+      "id": "2018-05-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Pionier (część dwudziesta pierwsza)",
+      "title_clean": "Pionier",
+      "page": 29,
+      "authors": [
+        "Rachael Lofgren",
+        "Pablo Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pionier",
+        "original_title": "Trailblazer",
+        "kind": "book",
+        "part": 21,
+        "chapter": 24,
+        "part_label": "część dwudziesta pierwsza"
+      },
+      "tags": [
+        "misja",
+        "misjonarze",
+        "Kościół",
+        "rodzina",
+        "starość"
+      ],
+      "notes": [
+        "podtytuł: Podróż wizjonera",
+        "rozdział dwudziesty czwarty: Żniwa",
+        "zawiera epilog podpisany przez Pablo Yodera",
+        "ostatnia część (—koniec)",
+        "akcja: Kostaryka",
+        "Fragment książki Trailblazer ©2014 TGS International"
+      ]
+    },
+    {
+      "id": "2018-05-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Co obiecał Bóg",
+      "title_clean": "Co obiecał Bóg",
+      "page": 35,
+      "authors": [
+        "Annie Johnson Flint"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "łaska",
+        "cierpienie",
+        "pokój",
+        "nadzieja"
+      ],
+      "notes": [
+        "dobro publiczne"
+      ]
+    },
+    {
+      "id": "2018-05-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Czego można się nauczyć od dziadków",
+      "title_clean": "Czego można się nauczyć od dziadków",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dziadkowie",
+        "śmierć",
+        "rodzina",
+        "niebo",
+        "dziedzictwo"
+      ],
+      "notes": [
+        "podpis: Wdzięczna wnuczka",
+        "przedruk z Home Horizons, wrzesień 2016"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak numeru 281 (maj 2018) w archiwum ziarnoprawdy.pl; urls zawiera tylko link Drive, brak thumbnail_url",
+    "2018-05-08, 2018-05-10: spis podaje część drugą (str. 18) przed częścią pierwszą (str. 22); dwa uzupełniające się artykuły w jednym numerze, seria article_series",
+    "2018-05-09: brak podpisu autora; książka When Others Make Your Life Difficult (TGS International); nagłówek „Gdy inni utrudniają nam życie”, spis „ci życie”; tytuł serii według części pierwszej (2018-02), w 2018-04 zapisano „Gdy inni utrudniają ci życie” – ujednolicić",
+    "2018-05-11: brak podpisu autora (przedruk z Partners)",
+    "2018-05-14: nazwa czasopisma w nocie źródłowej pusta („Zaczerpnięto ze … marzec 2015”, Christian Light Publications)",
+    "2018-05-15: w nagłówku wydrukowano „Rachel Lofgren”, w poprzednich numerach zapisano „Rachael Lofgren”; epilog podpisany „—Pablo Yoder”, dodany jako drugi autor – sprawdzić",
+    "2018-05-17: brak autora – podpis „Wdzięczna wnuczka”"
+  ]
+}

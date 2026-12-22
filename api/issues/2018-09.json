@@ -1,0 +1,571 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 285,
+    "year": 2018,
+    "month": 9,
+    "pages": 36,
+    "source_file": "285September2018.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1qjRirGVTRnM5eGHdxffzfpu-LrDxsSTC/view"
+    ],
+    "cover_highlights": [
+      "Żywa ofiara",
+      "Szczęki życia",
+      "Wartość spokojnego czasu",
+      "Bezpieczne korzystanie z elektryczności",
+      "Z kolcami czy bez?",
+      "Skarb w ziemi"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2018-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Żywa ofiara",
+      "title_clean": "Żywa ofiara",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "poświęcenie",
+        "świętość",
+        "krzyż",
+        "Stary Testament",
+        "Kazanie na Górze"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2018-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Nowe narodzenie",
+      "title_clean": "Nowe narodzenie",
+      "page": 5,
+      "authors": [
+        "Stephen E. Byler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "wiara",
+        "pokuta",
+        "dojrzałość duchowa"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, kwiecień 2016"
+      ]
+    },
+    {
+      "id": "2018-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Co to jest wiara?",
+      "title_clean": "Co to jest wiara?",
+      "page": 6,
+      "authors": [
+        "Stephen E. Byler"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "postać biblijna",
+        "Stary Testament",
+        "posłuszeństwo",
+        "nadzieja"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, maj 2016",
+        "rozważanie na podstawie Hbr 11"
+      ]
+    },
+    {
+      "id": "2018-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Zbawieni, by służyć",
+      "title_clean": "Zbawieni, by służyć",
+      "page": 7,
+      "authors": [
+        "Herbert Torkelson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "bliźni",
+        "współczucie",
+        "poświęcenie",
+        "przypowieść",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2016",
+        "przypowieść o miłosiernym Samarytaninie"
+      ]
+    },
+    {
+      "id": "2018-09-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Szczęki życia",
+      "title_clean": "Szczęki życia",
+      "page": 9,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "mowa",
+        "milczenie",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Answers Magazine, kwiecień-czerwiec 2016 (Answers in Genesis)",
+        "o mrówce Odontomachus (trap-jaw ant)"
+      ]
+    },
+    {
+      "id": "2018-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "„Błogosławieni ubodzy w duchu”",
+      "title_clean": "Błogosławieni ubodzy w duchu",
+      "page": 10,
+      "authors": [
+        "Mitchell Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokora",
+        "Kazanie na Górze",
+        "rodzina",
+        "pieniądze",
+        "skromność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2016"
+      ]
+    },
+    {
+      "id": "2018-09-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Duch krytykanctwa",
+      "title_clean": "Duch krytykanctwa",
+      "page": 11,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "krytyka",
+        "osądzanie",
+        "pycha",
+        "Kościół",
+        "małżeństwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, wrzesień 2016"
+      ]
+    },
+    {
+      "id": "2018-09-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Pytanie o powtórne małżeństwo",
+      "title_clean": "Pytanie o powtórne małżeństwo",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rozwód",
+        "małżeństwo",
+        "prawo Boże",
+        "serce",
+        "grzech"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, czerwiec 2016",
+        "pytanie i odpowiedź, Mt 19,8-9"
+      ]
+    },
+    {
+      "id": "2018-09-09",
+      "order": 9,
+      "category": "Dla rodziców",
+      "title": "Wartość spokojnego czasu",
+      "title_clean": "Wartość spokojnego czasu",
+      "page": 12,
+      "authors": [
+        "Karl Rau"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "rodzina",
+        "modlitwa",
+        "rozmyślanie",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, maj 2016"
+      ]
+    },
+    {
+      "id": "2018-09-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Wprowadzenie do pism Ojców Apostolskich (część druga)",
+      "title_clean": "Wprowadzenie do pism Ojców Apostolskich",
+      "page": 14,
+      "authors": [
+        "M. R. McGrath"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wprowadzenie do pism Ojców Apostolskich",
+        "original_title": "An Introduction to the Apostolic Fathers",
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Ojcowie Apostolscy",
+        "Klemens Rzymski",
+        "jedność",
+        "pokora"
+      ],
+      "notes": [
+        "podtytuł: Pisarze wczesnochrześcijańscy: 60-150 r. n.e.",
+        "III. Klemens Rzymski; 1 List Klemensa do Koryntian",
+        "przedruk z An Introduction to the Apostolic Fathers, Abana Books",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2018-09-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Bezpieczne korzystanie z elektryczności",
+      "title_clean": "Bezpieczne korzystanie z elektryczności",
+      "page": 17,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "technologia",
+        "dom",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "zasady bezpieczeństwa dla dzieci"
+      ]
+    },
+    {
+      "id": "2018-09-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Oglądanie filmów",
+      "title_clean": "Oglądanie filmów",
+      "page": 19,
+      "authors": [
+        "Frank Reed"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "film",
+        "odłączenie od świata",
+        "wpływ",
+        "młodość",
+        "rozeznanie"
+      ],
+      "notes": [
+        "przedruk z Midwest Mennonite Focus (red. Howard Bean)"
+      ]
+    },
+    {
+      "id": "2018-09-13",
+      "order": 13,
+      "category": "Część praktyczna",
+      "title": "(K)łamliwość",
+      "title_clean": "Kłamliwość",
+      "page": 20,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kłamstwo",
+        "uczciwość",
+        "Abraham",
+        "Izaak",
+        "charakter"
+      ],
+      "notes": [
+        "przedruk z Companions, czerwiec 2013"
+      ]
+    },
+    {
+      "id": "2018-09-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Badaj Pisma",
+      "title_clean": "Badaj Pisma",
+      "page": 21,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "prawda",
+        "zbawienie",
+        "Jezus Chrystus",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, wrzesień 2016",
+        "pytanie i odpowiedź: jak być wolnym od grzechu"
+      ]
+    },
+    {
+      "id": "2018-09-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Blizna",
+      "title_clean": "Blizna",
+      "page": 22,
+      "authors": [
+        "Bradley Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "gniew",
+        "dziadkowie",
+        "samodyscyplina",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z Partners, październik 2016"
+      ]
+    },
+    {
+      "id": "2018-09-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Z kolcami czy bez?",
+      "title_clean": "Z kolcami czy bez?",
+      "page": 23,
+      "authors": [
+        "F. R. D."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "rośliny",
+        "ogród",
+        "wdzięczność",
+        "zniechęcenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2016"
+      ]
+    },
+    {
+      "id": "2018-09-17",
+      "order": 17,
+      "category": "Dla młodzieży",
+      "title": "Pieśni ze Słowa Bożego",
+      "title_clean": "Pieśni ze Słowa Bożego",
+      "page": 24,
+      "authors": [
+        "Joanne Wilson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śpiew",
+        "uwielbienie",
+        "Pismo Święte",
+        "historia Kościoła",
+        "Isaac Watts"
+      ],
+      "notes": [
+        "przedruk z Partners, maj 2016",
+        "o Psalmach i autorach pieśni: Isaac Watts, Fanny Crosby, Philip Bliss, Charles Wesley"
+      ]
+    },
+    {
+      "id": "2018-09-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Za mały",
+      "title_clean": "Za mały",
+      "page": 25,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "dzieciństwo",
+        "akceptacja siebie",
+        "rodzina",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, sierpień 2016"
+      ]
+    },
+    {
+      "id": "2018-09-19",
+      "order": 19,
+      "category": "Kącik dla dzieci",
+      "title": "„Czy miłujesz Shelley?”",
+      "title_clean": "Czy miłujesz Shelley?",
+      "page": 26,
+      "authors": [
+        "J. H."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "miłość",
+        "uprzedzenia",
+        "osądzanie",
+        "bliźni",
+        "przyjaźń"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, sierpień 2016"
+      ]
+    },
+    {
+      "id": "2018-09-20",
+      "order": 20,
+      "category": "Kącik dla dzieci",
+      "title": "Skarb w ziemi",
+      "title_clean": "Skarb w ziemi",
+      "page": 27,
+      "authors": [
+        "Katrina Weaver"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "stworzenie",
+        "cierpliwość",
+        "ogród"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, grudzień 2015",
+        "ciąg dalszy na str. 34"
+      ]
+    },
+    {
+      "id": "2018-09-21",
+      "order": 21,
+      "category": "Fragment książki",
+      "title": "Schronienie dla Betteken (część czwarta)",
+      "title_clean": "Schronienie dla Betteken",
+      "page": 28,
+      "authors": [
+        "Diane Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Schronienie dla Betteken",
+        "original_title": "Betteken's Refuge",
+        "kind": "book",
+        "part": 4,
+        "chapter": 7,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "anabaptyści",
+        "prześladowanie",
+        "więzienie",
+        "Mayeken Wens",
+        "rodzina",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "podtytuł: Historia Mayeken Wens widziana oczami jej córki",
+        "Seria: pierwsi anabaptyści",
+        "rozdział 7: Powrót ojca; rozdział 8: Kogóż mam się lękać?; rozdział 9: Pytania Adriaena",
+        "Fragment książki Betteken’s Refuge ©2015 TGS International",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2018-09-22",
+      "order": 22,
+      "category": "Poezja",
+      "title": "Boża łaskawość",
+      "title_clean": "Boża łaskawość",
+      "page": 35,
+      "authors": [
+        "Wacław Pomorski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "łaska",
+        "miłosierdzie",
+        "modlitwa",
+        "wdzięczność",
+        "pokora"
+      ],
+      "notes": [
+        "ze zbioru Czas gasnącego słońca"
+      ]
+    },
+    {
+      "id": "2018-09-23",
+      "order": 23,
+      "category": "Ostatnia strona",
+      "title": "Posłuszeństwo, pogoda ducha i czynienie pokoju",
+      "title_clean": "Posłuszeństwo, pogoda ducha i czynienie pokoju",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "radość",
+        "pokój",
+        "dzieciństwo",
+        "Kazanie na Górze"
+      ],
+      "notes": [
+        "przedruk z The Little Gleaner, 1888"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak numeru 285September2018.pdf w Archiwum PDF na ziarnoprawdy.pl (z 2018 roku są tylko czerwiec, lipiec, październik i grudzień, wg poprzednich numerów): urls zawiera tylko link Drive, brak thumbnail_url",
+    "Brak podpisu autora (2018-09-05, 2018-09-07, 2018-09-08, 2018-09-11, 2018-09-14, 2018-09-18, 2018-09-23)",
+    "2018-09-10: niepewna forma – tekst z książki An Introduction to the Apostolic Fathers bez noty „Fragment książki”; form=article, series.kind=book (jak w 2018-08-07)",
+    "2018-09-21: pisownia postaci w poprzednich numerach niejednolita („Mayeken Wens” / „Maeyken Wens” w 2018-08-13); użyto „Mayeken Wens” jak w druku",
+    "2018-09-12: podpis „—Frank Reed”, ale nota źródłowa podaje „Midwest Mennonite Focus, Redaktor: Howard Bean”; autor = Frank Reed"
+  ]
+}

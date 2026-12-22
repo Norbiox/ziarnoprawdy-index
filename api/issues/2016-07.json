@@ -1,0 +1,526 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 259,
+    "year": 2016,
+    "month": 7,
+    "pages": 44,
+    "source_file": "259July2016.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1M3MdWpE2mN_2qUHzE3-lxsbn8dRN8fhJ/view"
+    ],
+    "cover_highlights": [
+      "Z Panem zwycięstwo jest pewne",
+      "Odruch współczucia",
+      "Tajemnica pamięci",
+      "Chrześcijanie w czasach niedbalstwa",
+      "Lepsze niz ofiara"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2016-07-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Z Panem zwycięstwo jest pewne.",
+      "title_clean": "Z Panem zwycięstwo jest pewne",
+      "page": 3,
+      "authors": [
+        "Gicu Cotlet"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwycięstwo",
+        "modlitwa",
+        "Jehoszafat",
+        "jedność",
+        "zaufanie"
+      ],
+      "notes": [
+        "2 Krn 20"
+      ]
+    },
+    {
+      "id": "2016-07-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Bo jest powszedni",
+      "title_clean": "Bo jest powszedni",
+      "page": 5,
+      "authors": [
+        "J. D. M."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "grzech",
+        "odłączenie od świata",
+        "lenistwo",
+        "przemoc"
+      ],
+      "notes": [
+        "chleb utrapienia, lenistwa, nieprawości",
+        "przedruk z The Christian Contender, marzec 2014"
+      ]
+    },
+    {
+      "id": "2016-07-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wiara jak ziarnko gorczycy",
+      "title_clean": "Wiara jak ziarnko gorczycy",
+      "page": 7,
+      "authors": [
+        "Silas Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "poświęcenie",
+        "modlitwa",
+        "zaufanie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, marzec 2014"
+      ]
+    },
+    {
+      "id": "2016-07-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Edukacja",
+      "title_clean": "Edukacja",
+      "page": 8,
+      "authors": [
+        "Thomas Leinbach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "edukacja",
+        "mądrość",
+        "grzech",
+        "krzyż"
+      ],
+      "notes": [
+        "pytanie: dlaczego edukacja nie jest odpowiedzią na problemy społeczne?",
+        "przedruk ze Star of Hope, kwiecień 2013"
+      ]
+    },
+    {
+      "id": "2016-07-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Odruch współczucia",
+      "title_clean": "Odruch współczucia",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "współczucie",
+        "miłosierdzie",
+        "Oded",
+        "Stary Testament",
+        "odwaga"
+      ],
+      "notes": [
+        "2 Krn 28: Oded, Azariasz, Berekiasz, Hiskiasz, Amasa",
+        "przedruk z Family Life, marzec 2013"
+      ]
+    },
+    {
+      "id": "2016-07-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Inspiracja do lojalności wobec Kościoła",
+      "title_clean": "Inspiracja do lojalności wobec Kościoła",
+      "page": 10,
+      "authors": [
+        "Jay R. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "lojalność",
+        "Kościół",
+        "wychowanie dzieci",
+        "szacunek",
+        "śpiew"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, październik 2013"
+      ]
+    },
+    {
+      "id": "2016-07-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Podobanie się Bogu",
+      "title_clean": "Podobanie się Bogu",
+      "page": 11,
+      "authors": [
+        "Bonita Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "kłamstwo",
+        "sumienie",
+        "rodzina"
+      ],
+      "notes": [
+        "bohaterowie: Susanne i Mark Miller",
+        "przedruk z Home Horizons, kwiecień 2013"
+      ]
+    },
+    {
+      "id": "2016-07-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Wyjaśnianie kultury biblijnej",
+      "title_clean": "Wyjaśnianie kultury biblijnej",
+      "page": 13,
+      "authors": [
+        "J. F. M."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "edukacja",
+        "historia",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, luty 2012"
+      ]
+    },
+    {
+      "id": "2016-07-09",
+      "order": 9,
+      "category": "Dla rodziców",
+      "title": "„Kiedy siedzę i kiedy wstaję”",
+      "title_clean": "Kiedy siedzę i kiedy wstaję",
+      "page": 14,
+      "authors": [
+        "James Baltozer",
+        "Sherita Baltozer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "porządek",
+        "odpoczynek",
+        "ojcostwo",
+        "samodyscyplina",
+        "rodzina"
+      ],
+      "notes": [
+        "Kzn 3,1",
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2016-07-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Pochodzenie anabaptystów (część 3)",
+      "title_clean": "Pochodzenie anabaptystów",
+      "page": 15,
+      "authors": [
+        "Michael S. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Pochodzenie anabaptystów",
+        "original_title": "Cup & Cross",
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "anabaptyści",
+        "chrzest",
+        "historia Kościoła",
+        "reformacja",
+        "waldensi"
+      ],
+      "notes": [
+        "podtytuł: „Wiedertaufer”",
+        "Zaczerpnięto z Cup & Cross. An Introduction to Anabaptist History, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2016-07-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Tajemnica pamięci",
+      "title_clean": "Tajemnica pamięci",
+      "page": 21,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pamięć",
+        "edukacja",
+        "samodyscyplina",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, grudzień 2013"
+      ]
+    },
+    {
+      "id": "2016-07-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Spontaniczny śpiew",
+      "title_clean": "Spontaniczny śpiew",
+      "page": 23,
+      "authors": [
+        "Andrew Carpenter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śpiew",
+        "radość",
+        "uwielbienie",
+        "rodzina"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2016-07-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Coś więcej niż pieniądze",
+      "title_clean": "Coś więcej niż pieniądze",
+      "page": 24,
+      "authors": [
+        "Kristin Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "praca",
+        "wytrwałość",
+        "odpowiedzialność",
+        "dziadkowie",
+        "pieniądze"
+      ],
+      "notes": [
+        "bohaterowie: Karol, dziadek, Billy; zbieranie borówek",
+        "przedruk z Partners, czerwiec 2014"
+      ]
+    },
+    {
+      "id": "2016-07-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Chrześcijanie w czasach niedbalstwa",
+      "title_clean": "Chrześcijanie w czasach niedbalstwa",
+      "page": 26,
+      "authors": [
+        "RLB"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "niedbalstwo",
+        "Kościół",
+        "ubiór",
+        "szacunek",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "przedruk z Companions, czerwiec 2014"
+      ]
+    },
+    {
+      "id": "2016-07-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Studium postaci proroka Daniela",
+      "title_clean": "Studium postaci proroka Daniela",
+      "page": 28,
+      "authors": [
+        "Nathan Benner"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Daniel",
+        "modlitwa",
+        "posłuszeństwo",
+        "wierność",
+        "postać biblijna"
+      ],
+      "notes": [
+        "plan studium biblijnego",
+        "przedruk z Companions, lipiec 2014"
+      ]
+    },
+    {
+      "id": "2016-07-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Zwierzęta wymieniane przez Jezusa",
+      "title_clean": "Zwierzęta wymieniane przez Jezusa",
+      "page": 30,
+      "authors": [
+        "Sonia A. Randall"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "Jezus Chrystus",
+        "przypowieść",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "quiz: dopasuj zwierzę do wersetu",
+        "przedruk z Partners, styczeń 2013"
+      ]
+    },
+    {
+      "id": "2016-07-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Mocno stać w wierze",
+      "title_clean": "Mocno stać w wierze",
+      "page": 31,
+      "authors": [
+        "Ruth O’Neil"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "wiara",
+        "przyjaźń",
+        "prześladowanie",
+        "świadectwo",
+        "Kościół"
+      ],
+      "notes": [
+        "bohaterki: Monika, Jessica",
+        "przedruk ze Story Mates, marzec 2013"
+      ]
+    },
+    {
+      "id": "2016-07-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Lepsze niż ofiara",
+      "title_clean": "Lepsze niż ofiara",
+      "title_variants": [
+        "Lepsze niz ofiara"
+      ],
+      "page": 33,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "book_excerpt",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "posłuszeństwo",
+        "kłamstwo",
+        "dzieciństwo"
+      ],
+      "notes": [
+        "bohaterka: Esterka",
+        "fragment z Esther Starts From Home"
+      ]
+    },
+    {
+      "id": "2016-07-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Odwaga z uśmiechem (część 4)",
+      "title_clean": "Odwaga z uśmiechem",
+      "page": 35,
+      "authors": [
+        "Janet Sensenig"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Odwaga z uśmiechem",
+        "original_title": "Courage With a Smile",
+        "kind": "book",
+        "part": 4,
+        "chapter": 9,
+        "part_label": "część 4"
+      },
+      "tags": [
+        "Boża opatrzność",
+        "choroba",
+        "hojność",
+        "rodzina",
+        "pożar"
+      ],
+      "notes": [
+        "rozdziały 9–11 (rozdział 9: Bóg zaopatruje)",
+        "akcja: Lamar Martin, tata w szpitalu, pożar stodoły sąsiada George'a"
+      ]
+    },
+    {
+      "id": "2016-07-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Wędrówka",
+      "title_clean": "Wędrówka",
+      "page": 43,
+      "authors": [
+        "Barbara Figura"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "wiara",
+        "ewangelizacja",
+        "wytrwałość",
+        "zbawienie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2016-07-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Miłość",
+      "title_clean": "Miłość",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość",
+        "służba",
+        "zachęta"
+      ],
+      "notes": [
+        "źródło: Heart Talks"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak podpisu autora (2016-07-05, 2016-07-21; 2016-07-21 podpisany tylko źródłem „Heart Talks”)",
+    "Seria 2016-07-10: „Pochodzenie anabaptystów” – original_title „Cup & Cross” wzięty z noty „Zaczerpnięto z Cup & Cross. An Introduction to Anabaptist History”; kind „book” niepewny; części 1–2 prawdopodobnie w 2016-05/2016-06",
+    "Forma 2016-07-18 niepewna: nota „Fragment z Esther starts from home” → book_excerpt bez serii",
+    "Okładka: „Lepsze niz ofiara” (literówka w druku, w spisie „Lepsze niż ofiara”)"
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 272,
+    "year": 2017,
+    "month": 8,
+    "pages": 36,
+    "source_file": "272August2017.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/18a09oKLoLYudfUt-PeuApljrDnYwbBb_/view"
+    ],
+    "cover_highlights": [
+      "Aktywność w służbie",
+      "Łowienie dla Chrystusa",
+      "Radość chrześcijańskiego rodzicielstwa",
+      "Renesans i reformacja",
+      "Życzliwość rośnie"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2017-08-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Aktywność w służbie",
+      "title_clean": "Aktywność w służbie",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "ewangelizacja",
+        "świadectwo",
+        "współczucie",
+        "hojność"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-08-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Język",
+      "title_clean": "Język",
+      "page": 5,
+      "authors": [
+        "Michael Hughes"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mowa",
+        "gniew",
+        "milczenie",
+        "serce"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, marzec 2014"
+      ]
+    },
+    {
+      "id": "2017-08-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Łowienie dla Chrystusa",
+      "title_clean": "Łowienie dla Chrystusa",
+      "page": 6,
+      "authors": [
+        "Brendon Halteman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ewangelizacja",
+        "uczniostwo",
+        "świadectwo",
+        "współczucie"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-08-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Siedem cnót tych, którzy są solą i światłością",
+      "title_clean": "Siedem cnót tych, którzy są solą i światłością",
+      "page": 8,
+      "authors": [
+        "Paul Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kazanie na Górze",
+        "światłość",
+        "pokora",
+        "miłosierdzie",
+        "pokój"
+      ],
+      "notes": [
+        "z przesłania Paula Horsta",
+        "omówienie błogosławieństw z Mt 5",
+        "przedruk z The Timely Truth, październik 2014"
+      ]
+    },
+    {
+      "id": "2017-08-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Radość chrześcijańskiego rodzicielstwa",
+      "title_clean": "Radość chrześcijańskiego rodzicielstwa",
+      "page": 12,
+      "authors": [
+        "Timothy J. Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "radość",
+        "rodzina",
+        "praca",
+        "dziadkowie"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 35 nr 1"
+      ]
+    },
+    {
+      "id": "2017-08-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Budowanie charakteru czy szlifowanie osobowości?",
+      "title_clean": "Budowanie charakteru czy szlifowanie osobowości?",
+      "page": 14,
+      "authors": [
+        "Stephen R. Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "charakter",
+        "serce",
+        "odpowiedzialność",
+        "pokora"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, październik 2014"
+      ]
+    },
+    {
+      "id": "2017-08-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Wskazówki do czytania na głos",
+      "title_clean": "Wskazówki do czytania na głos",
+      "page": 15,
+      "authors": [
+        "Gerald Hostetter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "edukacja",
+        "książki",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, październik 2014"
+      ]
+    },
+    {
+      "id": "2017-08-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Renesans i reformacja 1300-1600 (część 1)",
+      "title_clean": "Renesans i reformacja 1300-1600",
+      "page": 16,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Renesans i reformacja 1300–1600",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część 1"
+      },
+      "tags": [
+        "renesans",
+        "humanizm",
+        "reformacja",
+        "historia",
+        "edukacja"
+      ],
+      "notes": [
+        "z podręcznika szkolnego Understanding the Past Five Centuries, A Christian Perspective (Rod and Staff Publishers)",
+        "zawiera pytania do ćwiczeń",
+        "Leonardo da Vinci, Michał Anioł, Gutenberg"
+      ]
+    },
+    {
+      "id": "2017-08-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Kosa grabkowa",
+      "title_clean": "Kosa grabkowa",
+      "page": 18,
+      "authors": [
+        "Luke Shertzer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "praca",
+        "rodzina",
+        "historia"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2013",
+        "żniwa przed mechanizacją, XIX wiek"
+      ]
+    },
+    {
+      "id": "2017-08-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Wybierając zwycięstwo nad gniewem",
+      "title_clean": "Wybierając zwycięstwo nad gniewem",
+      "page": 19,
+      "authors": [
+        "Dale Schnupp"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "gniew",
+        "odpowiedzialność",
+        "komunikacja",
+        "pokuta"
+      ],
+      "notes": [
+        "przedruk z The Mid-Atlantic Informer"
+      ]
+    },
+    {
+      "id": "2017-08-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Lekcje z winnicy",
+      "title_clean": "Lekcje z winnicy",
+      "page": 20,
+      "authors": [
+        "Gabriel Burkey"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "rośliny",
+        "ogród",
+        "pokuta"
+      ],
+      "notes": [
+        "przedruk z Companions, maj 2015"
+      ]
+    },
+    {
+      "id": "2017-08-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Szanujcie książki",
+      "title_clean": "Szanujcie książki",
+      "page": 21,
+      "authors": [
+        "Clair Eby"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "książki",
+        "szacunek",
+        "porządek"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, grudzień 2011",
+        "lista rad"
+      ]
+    },
+    {
+      "id": "2017-08-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Wszyscy zostaliśmy adoptowani",
+      "title_clean": "Wszyscy zostaliśmy adoptowani",
+      "page": 22,
+      "authors": [
+        "Rhoda Mast"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "adopcja",
+        "akceptacja siebie",
+        "rodzina",
+        "dokuczanie"
+      ],
+      "notes": [
+        "przedruk z Partners, wrzesień 2015"
+      ]
+    },
+    {
+      "id": "2017-08-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Orzechówka popielata i sosna",
+      "title_clean": "Orzechówka popielata i sosna",
+      "page": 24,
+      "authors": [
+        "Sonia A. Randall"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "zwierzęta",
+        "rośliny",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Partners, grudzień 2015"
+      ]
+    },
+    {
+      "id": "2017-08-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Zawiść",
+      "title_clean": "Zawiść",
+      "page": 25,
+      "authors": [
+        "Luke Vale"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zazdrość",
+        "grzech",
+        "Józef",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z Companions, czerwiec 2014"
+      ]
+    },
+    {
+      "id": "2017-08-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Wyjątkowa sobota",
+      "title_clean": "Wyjątkowa sobota",
+      "page": 26,
+      "authors": [
+        "Jane Landreth"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "starość",
+        "szacunek",
+        "zadowolenie",
+        "uprzejmość"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 34",
+        "przedruk z Partners, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-08-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Opieszałość Tymka",
+      "title_clean": "Opieszałość Tymka",
+      "page": 27,
+      "authors": [
+        "S. V. C."
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "lenistwo",
+        "odpowiedzialność",
+        "praca"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, lipiec 2014"
+      ]
+    },
+    {
+      "id": "2017-08-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Życzliwość rośnie",
+      "title_clean": "Życzliwość rośnie",
+      "page": 28,
+      "authors": [
+        "Agnes Penhart"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "gniew",
+        "dokuczanie",
+        "imię"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-08-19",
+      "order": 19,
+      "category": "Kącik dla dzieci",
+      "title": "Wysoki nieznajomy",
+      "title_clean": "Wysoki nieznajomy",
+      "page": 29,
+      "authors": [
+        "Eugenie Daniels"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "stworzenie",
+        "akceptacja siebie",
+        "uprzedzenia"
+      ],
+      "notes": [
+        "o żyrafie",
+        "przedruk z Partners, wrzesień 2014"
+      ]
+    },
+    {
+      "id": "2017-08-20",
+      "order": 20,
+      "category": "Fragment książki",
+      "title": "Pionier (Część 11)",
+      "title_clean": "Pionier",
+      "page": 31,
+      "authors": [
+        "Rachael Lofgren"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pionier",
+        "original_title": "Trailblazer",
+        "kind": "book",
+        "part": 11,
+        "chapter": 15,
+        "part_label": "Część 11"
+      },
+      "tags": [
+        "ojcostwo",
+        "karcenie",
+        "wychowanie dzieci",
+        "misja",
+        "emigracja"
+      ],
+      "notes": [
+        "podtytuł: Podróż wizjonera",
+        "rozdział piętnasty: Zmiana serc",
+        "bohater: Sanford; Misja Wiary, plany osiedlenia w Kostaryce",
+        "Fragment książki Trailblazer ©2014 TGS International",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2017-08-21",
+      "order": 21,
+      "category": "Poezja",
+      "title": "Przebudzenie",
+      "title_clean": "Przebudzenie",
+      "title_variants": [
+        "Przybudzenie"
+      ],
+      "page": 35,
+      "authors": [
+        "Agnieszka Szczepanik"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "przebudzenie",
+        "prawda",
+        "światłość",
+        "nawrócenie"
+      ],
+      "notes": [
+        "ze zbioru Sercem i piórem"
+      ]
+    },
+    {
+      "id": "2017-08-22",
+      "order": 22,
+      "category": "Ostatnia strona",
+      "title": "Zastanów się, zanim postanowisz",
+      "title_clean": "Zastanów się, zanim postanowisz",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "szafarstwo",
+        "młodość",
+        "Królestwo Boże",
+        "wybór"
+      ],
+      "notes": [
+        "podtytuł: Rób jak najlepszy użytek z pieniędzy",
+        "zaczerpnięto z Charting A Course © 2011 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2017-08-04: autor z noty „Z przesłania Paula Horsta”, bez podpisu",
+    "2017-08-08: brak autora (podręcznik szkolny Rod and Staff); seria jako book z original_title „Understanding the Past Five Centuries” – do sprawdzenia",
+    "2017-08-21: nagłówek wiersza w druku „Przybudzenie” (literówka), w spisie „Przebudzenie”; podpis w druku „Agnieszka szczepanik” – poprawiono wielką literę",
+    "2017-08-22: brak podpisu autora (fragment Charting A Course, TGS International)"
+  ]
+}
