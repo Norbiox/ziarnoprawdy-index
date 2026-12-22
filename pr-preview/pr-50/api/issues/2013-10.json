@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 10,
+    "pages": 44,
+    "source_file": "2013_10.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/11-OOvr4xISsv9Ckg9kAM6HJ7LAzSO4vq/view"
+    ],
+    "cover_highlights": [
+      "Boży plan dla małżeństwa",
+      "Żona pastora",
+      "Podróż Marii",
+      "Szlaban",
+      "Prezent urodzinowy od Boga"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-10-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Boży plan dla małżeństwa",
+      "title_clean": "Boży plan dla małżeństwa",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "rozwód",
+        "szafarstwo"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 13"
+      ]
+    },
+    {
+      "id": "2013-10-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Święty krzyż?",
+      "title_clean": "Święty krzyż?",
+      "page": 5,
+      "authors": [
+        "Clay Zimmerman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "uczniostwo",
+        "świętość",
+        "odłączenie od świata",
+        "zbawienie"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, wrzesień 2011"
+      ]
+    },
+    {
+      "id": "2013-10-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Żona pastora",
+      "title_clean": "Żona pastora",
+      "page": 7,
+      "authors": [
+        "Aaron Stoner"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rola żony",
+        "przywództwo",
+        "Kościół",
+        "rodzina",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)",
+        "zawiera też rady dla pastora"
+      ]
+    },
+    {
+      "id": "2013-10-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Jezus Chrystus",
+      "title_clean": "Jezus Chrystus",
+      "page": 9,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "Jezus Chrystus",
+        "zbawienie",
+        "wstawiennictwo",
+        "posłuszeństwo",
+        "przebaczenie"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium",
+        "przedruk z Instructions for Christian Living and Church Membership"
+      ]
+    },
+    {
+      "id": "2013-10-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Słowo Boże",
+      "title_clean": "Słowo Boże",
+      "page": 12,
+      "authors": [
+        "Homer Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "prawda",
+        "fałszywa nauka",
+        "posłuszeństwo",
+        "szatan"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, wrzesień 2011"
+      ]
+    },
+    {
+      "id": "2013-10-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Zjednoczenie (część 2)",
+      "title_clean": "Zjednoczenie",
+      "page": 15,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tajemnica małżeństwa",
+        "original_title": "The Mystery of Marriage",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "jedność",
+        "rola męża",
+        "rola żony",
+        "uległość"
+      ],
+      "notes": [
+        "przedruk z The Mystery of Marriage (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2013-10-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Złożoność",
+      "title_clean": "Złożoność",
+      "page": 18,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tajemnica małżeństwa",
+        "original_title": "The Mystery of Marriage",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "komunikacja",
+        "jedność",
+        "rola męża",
+        "zgorzknienie"
+      ],
+      "notes": [
+        "przedruk z The Mystery of Marriage (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2013-10-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Docenić męża",
+      "title_clean": "Docenić męża",
+      "page": 20,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola żony",
+        "uległość",
+        "wdzięczność",
+        "zadowolenie"
+      ],
+      "notes": [
+        "przedruk z Family Life, sierpień-wrzesień 2010"
+      ]
+    },
+    {
+      "id": "2013-10-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wkład Żydów do światowej kultury (część 2)",
+      "title_clean": "Wkład Żydów do światowej kultury",
+      "page": 21,
+      "authors": [
+        "Clair Schnum"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wkład Żydów do światowej kultury",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "Żydzi",
+        "Izrael",
+        "historia",
+        "nauka",
+        "emigracja"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)",
+        "o Żydach w Ameryce i powstaniu państwa Izrael"
+      ]
+    },
+    {
+      "id": "2013-10-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Podróż Marii",
+      "title_clean": "Podróż Marii",
+      "page": 23,
+      "authors": [
+        "Elizabeth Hershberger Bauman"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Coals of Fire",
+        "original_title": "Coals of Fire",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "uchodźcy",
+        "służba",
+        "odwaga",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "fragment książki Coals of Fire (Herald Press, 1954, 1982)",
+        "akcja: obóz uchodźców El Shatt na Synaju i powrót uchodźców do Jugosławii"
+      ]
+    },
+    {
+      "id": "2013-10-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Zastosowania i odmiany pomarańczy",
+      "title_clean": "Zastosowania i odmiany pomarańczy",
+      "page": 25,
+      "authors": [
+        "JFM"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wonna historia",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rośliny",
+        "stworzenie",
+        "historia"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, lipiec 2011"
+      ]
+    },
+    {
+      "id": "2013-10-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Lekcja cudownego Bożego stworzenia",
+      "title_clean": "Lekcja cudownego Bożego stworzenia",
+      "page": 27,
+      "authors": [
+        "Joan Keener"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stworzenie",
+        "przyroda",
+        "zwierzęta",
+        "technologia",
+        "nauka"
+      ],
+      "notes": [
+        "przedruk z Companions, październik 2011",
+        "wynalazki wzorowane na przyrodzie"
+      ]
+    },
+    {
+      "id": "2013-10-13",
+      "order": 13,
+      "category": "Część praktyczna",
+      "title": "Trzęsienia ziemi",
+      "title_clean": "Trzęsienia ziemi",
+      "page": 28,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "trzęsienie ziemi",
+        "Boża opatrzność",
+        "sąd",
+        "powtórne przyjście Chrystusa"
+      ],
+      "notes": [
+        "przedruk z Midwest Mennonite Focus"
+      ]
+    },
+    {
+      "id": "2013-10-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Szlaban",
+      "title_clean": "Szlaban",
+      "page": 29,
+      "authors": [
+        "Z. K. Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "bunt",
+        "modlitwa",
+        "zaufanie",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z Partners, marzec 2012"
+      ]
+    },
+    {
+      "id": "2013-10-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Szacunek dla stróżów prawa",
+      "title_clean": "Szacunek dla stróżów prawa",
+      "page": 31,
+      "authors": [
+        "John Eby"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kościół a państwo",
+        "szacunek",
+        "uległość",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2013-10-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "O kowalu, który się modlił",
+      "title_clean": "O kowalu, który się modlił",
+      "page": 32,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "mowa",
+        "świadectwo",
+        "praca",
+        "zwierzęta"
+      ],
+      "notes": [
+        "przedruk z Family Life, listopad 2011",
+        "imiona zmienione, historia prawdziwa"
+      ]
+    },
+    {
+      "id": "2013-10-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Prezent urodzinowy od Boga",
+      "title_clean": "Prezent urodzinowy od Boga",
+      "page": 36,
+      "authors": [
+        "L. Beachy"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "rodzeństwo",
+        "samotność",
+        "modlitwa",
+        "rodzina",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, październik 2011"
+      ]
+    },
+    {
+      "id": "2013-10-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "To tylko sen",
+      "title_clean": "To tylko sen",
+      "page": 38,
+      "authors": [
+        "Heidi Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "rodzina",
+        "Mojżesz"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, luty 2012"
+      ]
+    },
+    {
+      "id": "2013-10-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Męczennicy z katakumb (część 10)",
+      "title_clean": "Męczennicy z katakumb",
+      "page": 39,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Męczennicy z katakumb",
+        "original_title": "The Martyr of the Catacombs",
+        "kind": "book",
+        "part": 10,
+        "chapter": 15,
+        "part_label": "część 10"
+      },
+      "tags": [
+        "męczeństwo",
+        "prześladowanie",
+        "wczesny Kościół",
+        "przyjaźń",
+        "wieczność"
+      ],
+      "notes": [
+        "rozdział XV: Lucjusz",
+        "ostatni odcinek (KONIEC)"
+      ]
+    },
+    {
+      "id": "2013-10-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Kiedyś - teraz",
+      "title_clean": "Kiedyś - teraz",
+      "page": 43,
+      "authors": [
+        "Leonard Jaworski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "łaska",
+        "nadzieja",
+        "nawrócenie",
+        "radość",
+        "samotność"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2013-10-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Co jest dla człowieka dobre?",
+      "title_clean": "Co jest dla człowieka dobre?",
+      "page": 44,
+      "authors": [
+        "J. F. Clarke"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwątpienie",
+        "modlitwa",
+        "wiara",
+        "nadzieja"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "2013-10-04: seria „Instrukcje życia chrześcijańskiego i członkostwa w kościele” ustalona z nagłówka nad tytułem (w druku literówka „w kościelnego”) i noty źródłowej; brak numeru części",
+    "2013-10-06, 2013-10-07: autor podpisany „Izaak D. Martin”; ujednolicono do „Isaac D. Martin” jak w 2010–2013",
+    "2013-10-06: „część 2” odnosi się do rozdziału „Zjednoczenie” książki Tajemnica małżeństwa (część 1 rozdziału w 2013-09-05), nie do numeru odcinka całej serii; series.part = null jak w innych odcinkach serii",
+    "2013-10-07: nagłówek „Tajemnica małżeństwa – Złożoność”; seria Tajemnica małżeństwa (The Mystery of Marriage) z nagłówka i noty na str. 20; brak numeru części",
+    "2013-10-11: seria „Wonna historia” (część 2) z 2013-09-11 (ten sam podpis JFM, zapowiedź części drugiej); w druku bez oznaczenia części",
+    "2013-10-10: nota „Fragment Coals of Fire ©1954, 1982 Herald Press” → forma book_excerpt, seria „Coals of Fire” bez polskiego tytułu całości; książka to zbiór samodzielnych opowieści – seria do sprawdzenia",
+    "2013-10-16: forma story (prawdziwa historia ze zmienionymi imionami, pisana jak opowiadanie z dialogami) – niepewna, możliwe article",
+    "2013-10-19: odcinek obejmuje rozdział XV (chapter = 15) i kończy książkę („KONIEC”); autor książki niepodany w druku",
+    "Nie ustalono autora: 2013-10-04, 2013-10-08, 2013-10-13, 2013-10-16, 2013-10-19",
+    "Brak linku z ziarnoprawdy.pl (archiwum online od 2018); urls zawiera tylko link Drive"
+  ]
+}

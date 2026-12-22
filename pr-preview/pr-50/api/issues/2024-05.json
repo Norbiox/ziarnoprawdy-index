@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 353,
+    "year": 2024,
+    "month": 5,
+    "pages": 36,
+    "source_file": "353May2024pol.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2024/04/353May2024pol.pdf",
+      "https://drive.google.com/file/d/14bdqwPn2frLYXUwXC0ti08fgTN5iId5p/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2024/04/353May2024pol-pdf-231x300.jpg",
+    "cover_highlights": [
+      "God Being Glorified in All Things",
+      "Zadowolenie z braterskich relacji",
+      "Zrozumieć, do kogo to wszystko należy",
+      "Tak trudno się poddać",
+      "Głodne króliki i głodni chłopcy"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2024-05-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Editorial",
+      "title": "God Being Glorified in All Things",
+      "title_clean": "God Being Glorified in All Things",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "służba",
+        "cel życia",
+        "posłuszeństwo",
+        "modlitwa"
+      ],
+      "notes": [
+        "tekst wydrukowany po angielsku, bez przekładu na polski",
+        "tekst przewodni: 1 List Piotra 4,10-11"
+      ]
+    },
+    {
+      "id": "2024-05-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Tydzień paschalny",
+      "title_clean": "Tydzień paschalny",
+      "page": 5,
+      "authors": [
+        "Edgar Kissinger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Wielkanoc",
+        "zmartwychwstanie",
+        "Jezus Chrystus",
+        "Wieczerza Pańska",
+        "wolność"
+      ],
+      "notes": [
+        "przedruk z Sword and Trumpet, kwiecień 2022",
+        "części: wjazd do Jerozolimy, Ostatnia Wieczerza, zmartwychwstanie, wolność w Królu (Ewangelia Jana 8,31-38)"
+      ]
+    },
+    {
+      "id": "2024-05-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Zadowolenie z braterskich relacji",
+      "title_clean": "Zadowolenie z braterskich relacji",
+      "page": 9,
+      "authors": [
+        "Josh McClung"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "społeczność",
+        "Kościół",
+        "jedność",
+        "zadowolenie",
+        "uległość"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, sierpień 2022",
+        "przekonania lokalnej społeczności kościelnej"
+      ]
+    },
+    {
+      "id": "2024-05-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Duchowe złamanie",
+      "title_clean": "Duchowe złamanie",
+      "page": 11,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "pokora",
+        "małżeństwo",
+        "pokuta",
+        "przemiana",
+        "miłość"
+      ],
+      "notes": [
+        "zaczerpnięto z Building Your Marriage, Biblical Family Living, TGS International, 2020",
+        "lekcja z pytaniami do dyskusji"
+      ]
+    },
+    {
+      "id": "2024-05-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Droga do małżeństwa",
+      "title_clean": "Droga do małżeństwa",
+      "page": 14,
+      "authors": [
+        "Peter Kraybill"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "wychowanie dzieci",
+        "ślub",
+        "prywatność",
+        "lojalność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, czerwiec 2021, Eastern Mennonite Publications",
+        "rola rodziców wobec dorosłych dzieci po ślubie"
+      ]
+    },
+    {
+      "id": "2024-05-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Wspomnienie początków ruchu anabaptystycznego",
+      "title_clean": "Wspomnienie początków ruchu anabaptystycznego",
+      "page": 16,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "anabaptyści",
+        "historia Kościoła",
+        "reformacja",
+        "Konrad Grebel"
+      ],
+      "notes": [
+        "zapowiedź serii artykułów na 500. rocznicę ruchu anabaptystycznego (2025), m.in. biografii Konrada Grebela",
+        "cytat z March Forward with the Word! The Life of Conrad Grebel, Sermon on the Mount Publishing, 2016"
+      ]
+    },
+    {
+      "id": "2024-05-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Reformacja Luterańska",
+      "title_clean": "Reformacja luterańska",
+      "page": 17,
+      "authors": [
+        "John Christian Wenger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "reformacja",
+        "Marcin Luter",
+        "historia Kościoła",
+        "Kościół a państwo",
+        "chrzest"
+      ],
+      "notes": [
+        "zaczerpnięto z Glimpses of Mennonite History and Doctrine, Herald Press, 1947, 1959",
+        "95 tez, odpusty, Tetzel, Karlstadt"
+      ]
+    },
+    {
+      "id": "2024-05-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Reformacja zwingliańska",
+      "title_clean": "Reformacja zwingliańska",
+      "page": 19,
+      "authors": [
+        "John Christian Wenger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "reformacja",
+        "Ulrich Zwingli",
+        "historia Kościoła",
+        "Wieczerza Pańska",
+        "Kościół a państwo"
+      ],
+      "notes": [
+        "zaczerpnięto z Glimpses of Mennonite History and Doctrine, Herald Press, 1947, 1959",
+        "Zurych, Bazylea, Berno, Strasburg"
+      ]
+    },
+    {
+      "id": "2024-05-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Zrozumieć, do kogo to wszystko należy",
+      "title_clean": "Zrozumieć, do kogo to wszystko należy",
+      "page": 21,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szafarstwo",
+        "pieniądze",
+        "stworzenie",
+        "zmartwienie",
+        "zaufanie"
+      ],
+      "notes": [
+        "zaczerpnięto z What the Bible Says About Financial Stewardship, Following Jesus in Everyday Life, TGS International, 2014"
+      ]
+    },
+    {
+      "id": "2024-05-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Paweł − apostoł pogan",
+      "title_clean": "Paweł − apostoł pogan",
+      "page": 22,
+      "authors": [
+        "Dale Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Paweł",
+        "nawrócenie",
+        "misja",
+        "prześladowanie",
+        "apostołowie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, kwiecień 2022, Eastern Mennonite Publications",
+        "na str. 23 wstawka: List do Filemona 1,1-9"
+      ]
+    },
+    {
+      "id": "2024-05-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Tak trudno się poddać...",
+      "title_clean": "Tak trudno się poddać",
+      "page": 24,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uległość",
+        "władza",
+        "narzekanie",
+        "Kościół a państwo",
+        "misja"
+      ],
+      "notes": [
+        "przedruk z The Christian Example, czerwiec 2022, Rod and Staff Publishers",
+        "budowa domu i inspektor budowlany; wspomnienie z misji w Afryce"
+      ]
+    },
+    {
+      "id": "2024-05-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Głodne króliki i głodni chłopcy",
+      "title_clean": "Głodne króliki i głodni chłopcy",
+      "page": 27,
+      "authors": [
+        "Miriam Miller"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "zwierzęta",
+        "niedbalstwo"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, maj 2022, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-05-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Rodzina i przepełnione serce",
+      "title_clean": "Rodzina i przepełnione serce",
+      "page": 29,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "miłość",
+        "serce",
+        "uprzejmość",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, marzec 2021, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2024-05-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Kropla miłosierdzia (część czwarta)",
+      "title_clean": "Kropla miłosierdzia",
+      "page": 30,
+      "authors": [
+        "Becky McGurrin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Kropla miłosierdzia",
+        "original_title": "A Drop of Mercy",
+        "kind": "book",
+        "part": 4,
+        "chapter": 6,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "miłosierdzie",
+        "wojna",
+        "zemsta",
+        "śmierć",
+        "przebaczenie"
+      ],
+      "notes": [
+        "fragment książki A Drop of Mercy, Christian Light Publications, 2017",
+        "rozdział 6",
+        "akcja: menonici w Pensylwanii podczas wojny o niepodległość USA",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2024-05-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Let the Whole Creation Cry",
+      "title_clean": "Let the Whole Creation Cry",
+      "page": 35,
+      "authors": [
+        "Stopford A. Brooke"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "uwielbienie",
+        "stworzenie",
+        "Bóg"
+      ],
+      "notes": [
+        "wiersz wydrukowany po angielsku, bez przekładu na polski"
+      ]
+    },
+    {
+      "id": "2024-05-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "Wdowa i kupiec",
+      "title_clean": "Wdowa i kupiec",
+      "page": 36,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "hojność",
+        "ubóstwo"
+      ],
+      "notes": [
+        "zaczerpnięto z The Third McGuffey Reader"
+      ]
+    }
+  ],
+  "warnings": [
+    "Artykuł wstępny (2024-05-01) i wiersz (2024-05-15) wydrukowano po angielsku, bez przekładu; spis podaje kategorię „Editorial” zamiast „Słowo od redakcji”.",
+    "2024-05-04: forma book_excerpt i seria Biblical Family Living przyjęte jak w 2024-02-05 i 2024-03-04 (w 2024-01-05 i 2024-04-05 jako article bez serii) – do ujednolicenia.",
+    "2024-05-07, 2024-05-08: teksty z książki Glimpses of Mennonite History and Doctrine (J.C. Wenger) zapisane jako article bez serii; możliwy początek cyklu historycznego na 500-lecie anabaptyzmu (zapowiedź w 2024-05-06).",
+    "2024-05-11, 2024-05-16: brak podpisu autora.",
+    "2024-05-09: kategoria „Cześć praktyczna” w spisie to literówka, zmapowana na „Część praktyczna”."
+  ]
+}

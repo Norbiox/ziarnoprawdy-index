@@ -1,0 +1,509 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 325,
+    "year": 2022,
+    "month": 1,
+    "pages": 36,
+    "source_file": "325January2022.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/325January2022.pdf",
+      "https://drive.google.com/file/d/1ZOM3dOV7saBoGBG591quBz7mz2DKwS3g/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/325January2022-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Drzwi naszego życia",
+      "Niesprzeciwianie się złu w społeczeństwie",
+      "Uzupełnianie się",
+      "„Nie odrzucaj nauki swojej matki”",
+      "Spotkanie na szczycie",
+      "W rękach garncarza",
+      "Nauka cierpliwości"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2022-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Drzwi naszego życia",
+      "title_clean": "Drzwi naszego życia",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "zbawienie",
+        "Nowy Rok",
+        "prowadzenie Boże",
+        "mowa"
+      ],
+      "notes": [
+        "biblijna metafora drzwi"
+      ]
+    },
+    {
+      "id": "2022-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Szczęśliwego Nowego Roku!",
+      "title_clean": "Szczęśliwego Nowego Roku!",
+      "page": 5,
+      "authors": [
+        "J. J. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Nowy Rok",
+        "radość",
+        "posłuszeństwo",
+        "zbawienie",
+        "pragnienia"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, styczeń 2019"
+      ]
+    },
+    {
+      "id": "2022-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Witalność biblijnego, konserwatywnego Kościoła",
+      "title_clean": "Witalność biblijnego, konserwatywnego Kościoła",
+      "page": 6,
+      "authors": [
+        "Enos Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kościół",
+        "odstępstwo",
+        "przebudzenie",
+        "Pismo Święte",
+        "odłączenie od świata",
+        "anabaptyści"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, marzec 2020"
+      ]
+    },
+    {
+      "id": "2022-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Niesprzeciwianie się złu w społeczeństwie",
+      "title_clean": "Niesprzeciwianie się złu w społeczeństwie",
+      "page": 8,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezbronność",
+        "miłość do wroga",
+        "bliźni",
+        "społeczeństwo",
+        "samochód"
+      ],
+      "notes": [
+        "przedruk z Companions, wrzesień 2019"
+      ]
+    },
+    {
+      "id": "2022-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Wpływ rodziny na Kościół",
+      "title_clean": "Wpływ rodziny na Kościół",
+      "page": 10,
+      "authors": [
+        "Nevin Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "Kościół",
+        "ojcostwo",
+        "młodość",
+        "wpływ"
+      ],
+      "notes": [
+        "fragment kazania Nevina Nolta",
+        "ciąg dalszy na str. 14",
+        "przedruk z Home Horizons, styczeń 2020"
+      ]
+    },
+    {
+      "id": "2022-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Nauczanie dzieci cnót charakteru (część trzecia)",
+      "title_clean": "Nauczanie dzieci cnót charakteru",
+      "page": 12,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Małżeństwo, rodzina i chrześcijański dom",
+        "original_title": "Marriage, Family and the Christian Home",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "wychowanie dzieci",
+        "charakter",
+        "bojaźń Boża",
+        "szacunek",
+        "pokora"
+      ],
+      "notes": [
+        "fragment książki Marriage, Family and the Christian Home, Brethren Revival Fellowship"
+      ]
+    },
+    {
+      "id": "2022-01-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Uzupełnianie się",
+      "title_clean": "Uzupełnianie się",
+      "page": 13,
+      "authors": [
+        "James Dale Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "jedność",
+        "charakter"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, maj 2019"
+      ]
+    },
+    {
+      "id": "2022-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Początek reformacji (część piąta)",
+      "title_clean": "Początek reformacji",
+      "page": 15,
+      "authors": [
+        "Matthew Crawford"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Początki reformacji protestanckiej",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 5,
+        "chapter": null,
+        "part_label": "część piąta"
+      },
+      "tags": [
+        "reformacja",
+        "Marcin Luter",
+        "papiestwo",
+        "przekład Biblii",
+        "historia Kościoła",
+        "anabaptyści"
+      ],
+      "notes": [
+        "część piąta cyklu „Początki reformacji protestanckiej”",
+        "odpusty, 95 tez, Luter, Tyndale, Zwingli, bracia szwajcarscy",
+        "przedruk z The Christian School Builder, marzec 2019"
+      ]
+    },
+    {
+      "id": "2022-01-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Patryk − „apostoł” Irlandii",
+      "title_clean": "Patryk − „apostoł” Irlandii",
+      "page": 18,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Patryk",
+        "misjonarze",
+        "ewangelizacja",
+        "historia Kościoła",
+        "niewolnictwo"
+      ],
+      "notes": [
+        "385–461 n.e.",
+        "Irlandia",
+        "zaczerpnięto z książki Great Figures in History (Lamp & Light Publishers)"
+      ]
+    },
+    {
+      "id": "2022-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Technologiczne tsunami (część pierwsza)",
+      "title_clean": "Technologiczne tsunami",
+      "page": 19,
+      "authors": [
+        "Gary Miller"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Technologiczne tsunami",
+        "original_title": "Surviving the Tech Tsunami",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "technologia",
+        "społeczeństwo",
+        "kultura",
+        "prawda"
+      ],
+      "notes": [
+        "fragment książki Surviving the Tech Tsunami, ©2019 TGS International",
+        "prawo Moore’a"
+      ]
+    },
+    {
+      "id": "2022-01-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Spotkanie na szczycie",
+      "title_clean": "Spotkanie na szczycie",
+      "page": 21,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "nauka",
+        "stworzenie",
+        "technologia",
+        "Nowy Rok"
+      ],
+      "notes": [
+        "sonda New Horizons, Ultima Thule",
+        "przedruk z Nature Friend Magazine, maj 2019"
+      ]
+    },
+    {
+      "id": "2022-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "„Nie odrzucaj nauki swojej matki”",
+      "title_clean": "„Nie odrzucaj nauki swojej matki”",
+      "page": 22,
+      "authors": [
+        "Maeyken Boosers"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "anabaptyści",
+        "macierzyństwo",
+        "prześladowanie",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "listy męczennicy Maeyken Boosers (1564) do dzieci",
+        "zaczerpnięto z Martyrs’ Mirror, str. 668–669"
+      ]
+    },
+    {
+      "id": "2022-01-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "„Strzeż się, abyś nie zapomniał PANA”",
+      "title_clean": "„Strzeż się, abyś nie zapomniał PANA”",
+      "page": 23,
+      "authors": [
+        "Delmer Leinbach"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wdzięczność",
+        "materializm",
+        "zadowolenie",
+        "Boża opatrzność",
+        "pycha"
+      ],
+      "notes": [
+        "Pwt 6,12",
+        "przedruk z Home Horizons, maj 2019"
+      ]
+    },
+    {
+      "id": "2022-01-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "W rękach garncarza",
+      "title_clean": "W rękach garncarza",
+      "page": 24,
+      "authors": [
+        "Teresa Flora"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "garncarstwo",
+        "uległość",
+        "cierpliwość",
+        "cierpienie",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "przedruk z Family Life, styczeń 2020"
+      ]
+    },
+    {
+      "id": "2022-01-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Chcę potrzymać dzidziusia",
+      "title_clean": "Chcę potrzymać dzidziusia",
+      "page": 26,
+      "authors": [
+        "Jenny"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "macierzyństwo",
+        "cierpliwość",
+        "hojność",
+        "nabożeństwo"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, luty 2020"
+      ]
+    },
+    {
+      "id": "2022-01-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Nauka cierpliwości",
+      "title_clean": "Nauka cierpliwości",
+      "page": 27,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "cierpliwość",
+        "rodzeństwo",
+        "uprzejmość",
+        "ojcostwo",
+        "zima"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, styczeń 2019"
+      ]
+    },
+    {
+      "id": "2022-01-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część siedemnasta)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 30,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 17,
+        "chapter": 32,
+        "part_label": "część siedemnasta"
+      },
+      "tags": [
+        "modlitwa",
+        "wstawiennictwo",
+        "nawrócenie",
+        "ślub",
+        "przebaczenie"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "rozdział trzydziesty drugi",
+        "ostatnia część (—Koniec)",
+        "fragment książki Weeping for Abigail, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2022-01-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Przebudź się, duszo",
+      "title_clean": "Przebudź się, duszo",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "powtórne przyjście Chrystusa",
+        "czujność",
+        "niebo",
+        "sąd",
+        "zmartwychwstanie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-01-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Córka Króla",
+      "title_clean": "Córka Króla",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "młodość",
+        "piękno",
+        "wychowanie dzieci",
+        "świętość",
+        "skromność"
+      ],
+      "notes": [
+        "Ps 45,13"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak autora (2022-01-16): „Nauka cierpliwości” bez podpisu",
+    "Brak autora (2022-01-18): wiersz „Przebudź się, duszo” bez podpisu",
+    "Nagłówek 2022-01-18 na str. 35 wydrukowany z brakującymi glifami („Przebud si, duszo”); tytuł ze spisu poprawny",
+    "Autor 2022-01-05: podpis „Fragment kazania Nevina Nolta”; wpisano Nevin Nolt",
+    "Autor 2022-01-12: list męczennicy Maeyken Boosers (Martyrs’ Mirror); wpisano ją jako autorkę",
+    "Seria 2022-01-06: „część trzecia”, fragment książki Marriage, Family and the Christian Home (Harold S. Martin); part = null jak w 2021-11 i 2021-12 – ujednolicić numerację części",
+    "Seria 2022-01-17: nota podaje oryginał Weeping for Abigail, original_title = null jak we wcześniejszych odcinkach; ostatni odcinek (—Koniec)",
+    "Seria 2022-01-10: nowa seria „Technologiczne tsunami” (Gary Miller, Surviving the Tech Tsunami), część pierwsza",
+    "2022-01-09: fragment książki Great Figures in History bez numeru części; jak 2021-11-11 zapisano bez serii"
+  ]
+}

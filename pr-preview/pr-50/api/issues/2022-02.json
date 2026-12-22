@@ -1,0 +1,511 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 326,
+    "year": 2022,
+    "month": 2,
+    "pages": 36,
+    "source_file": "326February2022.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/326February2022.pdf",
+      "https://drive.google.com/file/d/1QNKw0YKTKdwZYBmf47yS5q-PeE6LYPEH/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/326February2022-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Czytanie ze zrozumieniem",
+      "Prowadząc codzienne życie w pokoju",
+      "Sen to zdrowie",
+      "Wybór należy do nas",
+      "Czy twoja lampa świeci?",
+      "Zrobić to dla Jezusa"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2022-02-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Czytanie ze zrozumieniem",
+      "title_clean": "Czytanie ze zrozumieniem",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "książki",
+        "edukacja",
+        "pisanie",
+        "mądrość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Prawdziwe znaczenie Wieczerzy Pańskiej",
+      "title_clean": "Prawdziwe znaczenie Wieczerzy Pańskiej",
+      "page": 5,
+      "authors": [
+        "Raymond Sommers"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Wieczerza Pańska",
+        "krzyż",
+        "zbawienie",
+        "społeczność",
+        "odłączenie od świata"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Prowadząc codzienne życie w pokoju",
+      "title_clean": "Prowadząc codzienne życie w pokoju",
+      "page": 7,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezbronność",
+        "pokój",
+        "gniew",
+        "przebaczenie",
+        "mowa",
+        "relacje"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Biblijna pewność zbawienia",
+      "title_clean": "Biblijna pewność zbawienia",
+      "page": 8,
+      "authors": [
+        "Marvin Wise"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pewność zbawienia",
+        "zbawienie",
+        "posłuszeństwo",
+        "fałszywa nauka",
+        "Pismo Święte"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Co mówi Biblia o więzi małżeńskiej?",
+      "title_clean": "Co mówi Biblia o więzi małżeńskiej?",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "rozwód",
+        "cudzołóstwo",
+        "prawo Boże"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, marzec 2020 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2022-02-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Nauczanie dzieci cnót charakteru (część czwarta)",
+      "title_clean": "Nauczanie dzieci cnót charakteru",
+      "page": 11,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Małżeństwo, rodzina i chrześcijański dom",
+        "original_title": "Marriage, Family and the Christian Home",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "wychowanie dzieci",
+        "charakter",
+        "uczciwość",
+        "kłamstwo",
+        "lenistwo",
+        "wytrwałość"
+      ],
+      "notes": [
+        "fragment książki Marriage, Family and the Christian Home (Brethren Revival Fellowship)",
+        "omawia wiarygodność i pilność"
+      ]
+    },
+    {
+      "id": "2022-02-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Inspirująca modlitwa rodzinna",
+      "title_clean": "Inspirująca modlitwa rodzinna",
+      "page": 13,
+      "authors": [
+        "Nathan Rohrer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "rodzina",
+        "wychowanie dzieci",
+        "Pismo Święte",
+        "śpiew"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Historia Kościoła: Od Zmartwychwstania do reformacji – Wstęp",
+      "title_clean": "Historia Kościoła: Od Zmartwychwstania do reformacji – Wstęp",
+      "page": 15,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": "Wstęp"
+      },
+      "tags": [
+        "historia Kościoła",
+        "Kościół",
+        "wczesny Kościół",
+        "historia"
+      ],
+      "notes": [
+        "pierwszy fragment książki o trzydziestu rozdziałach, publikowanej w odcinkach przez kilka lat"
+      ]
+    },
+    {
+      "id": "2022-02-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Pełnia czasu, Rozdział 1 (część pierwsza)",
+      "title_clean": "Pełnia czasu",
+      "page": 16,
+      "authors": [
+        "Keith Crider"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Historia Kościoła: Od Zmartwychwstania do reformacji",
+        "original_title": "Church History: Resurrection to Reformation",
+        "kind": "book",
+        "part": null,
+        "chapter": 1,
+        "part_label": "Rozdział 1 (część pierwsza)"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "historia Kościoła",
+        "Boża opatrzność",
+        "Żydzi",
+        "historia"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 22",
+        "przedruk z Church History: Resurrection to Reformation (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2022-02-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Bezpieczne przechowywanie niebezpiecznych przedmiotów",
+      "title_clean": "Bezpieczne przechowywanie niebezpiecznych przedmiotów",
+      "page": 19,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "gospodarstwo domowe",
+        "odpowiedzialność",
+        "dzieciństwo",
+        "rolnictwo"
+      ],
+      "notes": [
+        "przedruk z Plain News",
+        "podtytuł: Odpowiedzialność, która chroni"
+      ]
+    },
+    {
+      "id": "2022-02-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Sen to zdrowie",
+      "title_clean": "Sen to zdrowie",
+      "page": 21,
+      "authors": [
+        "Elvin Shertzer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sen",
+        "zdrowie",
+        "odpoczynek",
+        "ciało człowieka"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Wymioty",
+      "title_clean": "Wymioty",
+      "page": 22,
+      "authors": [
+        "Samuel Matthews"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "choroba",
+        "zdrowie",
+        "pierwsza pomoc",
+        "dzieciństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Wybór należy do nas",
+      "title_clean": "Wybór należy do nas",
+      "page": 23,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wybór",
+        "alkohol",
+        "dziedzictwo",
+        "rodzina",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przedruk z Family Life, luty 2020 (Pathway Publishers)"
+      ]
+    },
+    {
+      "id": "2022-02-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Czy twoja lampa świeci?",
+      "title_clean": "Czy twoja lampa świeci?",
+      "page": 23,
+      "authors": [
+        "Brian Campbell"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "światłość",
+        "młodość",
+        "praca",
+        "samochód"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, maj 2019 (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2022-02-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Służąca Naamana",
+      "title_clean": "Służąca Naamana",
+      "page": 25,
+      "authors": [
+        "Nathan Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "postać biblijna",
+        "Naaman",
+        "wiara",
+        "odwaga"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Byłem w błędzie",
+      "title_clean": "Byłem w błędzie",
+      "page": 26,
+      "authors": [
+        "David Lehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokora",
+        "pokuta",
+        "uczciwość",
+        "pycha",
+        "przebaczenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Zrobić to dla Jezusa",
+      "title_clean": "Zrobić to dla Jezusa",
+      "page": 27,
+      "authors": [
+        "Clara Mast"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "starość",
+        "dziadkowie",
+        "Jezus Chrystus",
+        "rodzina"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Cena nieposłuszeństwa",
+      "title_clean": "Cena nieposłuszeństwa",
+      "page": 28,
+      "authors": [
+        "Christa Long"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "konsekwencja",
+        "bezpieczeństwo",
+        "przebaczenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2022-02-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Sristi (część pierwsza)",
+      "title_clean": "Sristi",
+      "page": 30,
+      "authors": [
+        "Jyoti Nepal"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Sristi",
+        "original_title": "Sristi",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "uchodźcy",
+        "Bhutan",
+        "ubóstwo",
+        "rodzina",
+        "hinduizm",
+        "pożar"
+      ],
+      "notes": [
+        "wstęp i rozdziały 1–3",
+        "akcja: obozy uchodźców z Bhutanu w Nepalu",
+        "Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2022-02-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Wszędzie Jezus Sam mną kieruje",
+      "title_clean": "Wszędzie Jezus Sam mną kieruje",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "prowadzenie Boże",
+        "uwielbienie",
+        "Jezus Chrystus",
+        "radość"
+      ],
+      "notes": [
+        "tekst pieśni z refrenem „Chwała Mu i cześć!”"
+      ]
+    },
+    {
+      "id": "2022-02-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Jezus nie może się ukryć",
+      "title_clean": "Jezus nie może się ukryć",
+      "page": 36,
+      "authors": [
+        "James Baer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "świadectwo",
+        "światłość",
+        "świętość"
+      ],
+      "notes": []
+    }
+  ],
+  "warnings": [
+    "Nowy tag: „Bhutan” (2022-02-19)",
+    "Brak podpisu autora (2022-02-05, przedruk ze Star of Hope; 2022-02-10, przedruk z Plain News; 2022-02-13, przedruk z Family Life; 2022-02-20, wiersz)",
+    "2022-02-06: część czwarta serii z Marriage, Family and the Christian Home; w data/issues brak części trzeciej (2022-01), poprzednie odcinki (2021-11, 2021-12) mają part null",
+    "2022-02-08, 2022-02-09: nowa seria książkowa Keitha Cridera (Church History: Resurrection to Reformation); Wstęp bez numeru części"
+  ]
+}

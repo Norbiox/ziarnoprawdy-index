@@ -1,0 +1,551 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 297,
+    "year": 2019,
+    "month": 9,
+    "pages": 36,
+    "source_file": "297September2019.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/297September2019.pdf",
+      "https://drive.google.com/file/d/1xaGihNCWcTMNDf1N4oJCZ2OESonvDc_H/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/297September2019-pdf-231x300.jpg",
+    "cover_highlights": [
+      "„Idźcie na osobność...”",
+      "Aniołowie, szatan i demony",
+      "Prosta wiara",
+      "Negatywne myślenie",
+      "Błędna ocena motywacji",
+      "W obliczu wroga",
+      "Zmartwienie Wiktorii"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2019-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Idźcie na osobność...”",
+      "title_clean": "„Idźcie na osobność...”",
+      "title_variants": [
+        "„Idźcie na osobność… i odpocznijcie nieco”"
+      ],
+      "page": 3,
+      "authors": [
+        "Gicu Cotleț"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpoczynek",
+        "czas",
+        "Jezus Chrystus",
+        "modlitwa",
+        "rozmyślanie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2019-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Aniołowie, szatan i demony",
+      "title_clean": "Aniołowie, szatan i demony",
+      "page": 5,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "anioł",
+        "szatan",
+        "okultyzm",
+        "Pismo Święte",
+        "fałszywa nauka"
+      ],
+      "notes": [
+        "przedruk z Bible Helps",
+        "tekst na str. 5–8"
+      ]
+    },
+    {
+      "id": "2019-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Czyste środowisko",
+      "title_clean": "Czyste środowisko",
+      "page": 9,
+      "authors": [
+        "Henry Martens"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "oczyszczenie",
+        "grzech",
+        "stworzenie",
+        "zbawienie",
+        "przyroda"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, sierpień 2017"
+      ]
+    },
+    {
+      "id": "2019-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Władza pod władzą",
+      "title_clean": "Władza pod władzą",
+      "page": 10,
+      "authors": [
+        "Linford Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "władza",
+        "uległość",
+        "bunt",
+        "Kościół",
+        "przywództwo"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, wrzesień 2017"
+      ]
+    },
+    {
+      "id": "2019-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Komunikacja z naszą młodzieżą",
+      "title_clean": "Komunikacja z naszą młodzieżą",
+      "page": 11,
+      "authors": [
+        "Paul M. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "komunikacja",
+        "młodość",
+        "wychowanie dzieci",
+        "relacje",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, wrzesień 2017"
+      ]
+    },
+    {
+      "id": "2019-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Lepsza postawa",
+      "title_clean": "Lepsza postawa",
+      "page": 13,
+      "authors": [
+        "Arlin Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokora",
+        "pycha",
+        "władza",
+        "Saul",
+        "mądrość"
+      ],
+      "notes": [
+        "zawiera cytat z Johna Donne'a („Żaden człowiek nie jest samoistną wyspą”)",
+        "przedruk z Home Horizons, wrzesień 2017"
+      ]
+    },
+    {
+      "id": "2019-09-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Emocjonalne zdrowie kobiety",
+      "title_clean": "Emocjonalne zdrowie kobiety",
+      "page": 14,
+      "authors": [
+        "Karen de la Rosa"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zdrowie",
+        "zmartwienie",
+        "odpoczynek",
+        "zgorzknienie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z Companions, czerwiec 2017"
+      ]
+    },
+    {
+      "id": "2019-09-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Prosta wiara",
+      "title_clean": "Prosta wiara",
+      "page": 15,
+      "authors": [
+        "Laurence Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wiara",
+        "posłuszeństwo",
+        "prowadzenie Boże",
+        "zaufanie",
+        "rodzina"
+      ],
+      "notes": [
+        "przykład: wdowa z Sarepty",
+        "przedruk z Home Horizons, lipiec 2016"
+      ]
+    },
+    {
+      "id": "2019-09-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "The Apostolic Fathers: Wnioski",
+      "title_clean": "The Apostolic Fathers: Wnioski",
+      "title_variants": [
+        "The Apostolic Fathers: Concluding Comments"
+      ],
+      "page": 16,
+      "authors": [
+        "M. R. McGrath"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wprowadzenie do pism Ojców Apostolskich",
+        "original_title": "An Introduction to the Apostolic Fathers",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "Ojcowie Apostolscy",
+        "wczesny Kościół",
+        "historia Kościoła",
+        "męczeństwo",
+        "wierność"
+      ],
+      "notes": [
+        "nagłówek po angielsku: The Apostolic Fathers: Concluding Comments",
+        "zakończenie cyklu (The End)",
+        "Zaczerpnięto z An Introduction to the Apostolic Fathers © Abana Books"
+      ]
+    },
+    {
+      "id": "2019-09-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Wierność braterska (część pierwsza)",
+      "title_clean": "Wierność braterska",
+      "page": 17,
+      "authors": [
+        "Jakob Hutter"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Wierność braterska",
+        "original_title": "Brotherly Faithfulness",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "huteryci",
+        "prześladowanie",
+        "Jakob Hutter",
+        "anabaptyści",
+        "wierność",
+        "męczeństwo"
+      ],
+      "notes": [
+        "podtytuł: Listy z czasów prześladowań",
+        "wstęp: Heini Arnold",
+        "List 1: z Tyrolu, 1530, do braci w Austerlitz i Bucovic na Morawach",
+        "ciąg dalszy na str. 29",
+        "Zaczerpnięto z Brotherly Faithfulness © 1979 Plough Publishing House"
+      ]
+    },
+    {
+      "id": "2019-09-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Od jabłek cydrowych do odmiany Fuji",
+      "title_clean": "Od jabłek cydrowych do odmiany Fuji",
+      "page": 19,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "ogród",
+        "historia",
+        "przyroda"
+      ],
+      "notes": [
+        "historia uprawy jabłoni w Ameryce, szczepienie drzew",
+        "przedruk z Home Horizons, sierpień 2016"
+      ]
+    },
+    {
+      "id": "2019-09-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Negatywne myślenie",
+      "title_clean": "Negatywne myślenie",
+      "page": 20,
+      "authors": [
+        "Denver Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "myśli",
+        "odpowiedzialność",
+        "psychologia",
+        "technologia",
+        "zniechęcenie"
+      ],
+      "notes": [
+        "m.in. o lekach psychotropowych i sieciach społecznościowych",
+        "przedruk z The Christian Contender, marzec 2016"
+      ]
+    },
+    {
+      "id": "2019-09-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Udział w dyskusji studium biblijnego",
+      "title_clean": "Udział w dyskusji studium biblijnego",
+      "page": 22,
+      "authors": [
+        "Millard Hollingshead"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "słuchanie",
+        "pokora",
+        "Kościół",
+        "edukacja"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, marzec 2017"
+      ]
+    },
+    {
+      "id": "2019-09-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Błędna ocena motywacji",
+      "title_clean": "Błędna ocena motywacji",
+      "page": 23,
+      "authors": [
+        "Robert Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "osądzanie",
+        "bezbronność",
+        "wojna",
+        "świadectwo",
+        "uprzedzenia"
+      ],
+      "notes": [
+        "wspomnienie z poboru w czasie wojny w Wietnamie, służba zastępcza",
+        "przedruk z Companions, kwiecień 2017"
+      ]
+    },
+    {
+      "id": "2019-09-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "W obliczu wroga",
+      "title_clean": "W obliczu wroga",
+      "page": 24,
+      "authors": [
+        "J. D. M."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokusa",
+        "pokuta",
+        "szatan",
+        "materializm",
+        "Piotr"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, czerwiec 2017"
+      ]
+    },
+    {
+      "id": "2019-09-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Miasta w Biblii",
+      "title_clean": "Miasta w Biblii",
+      "page": 25,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "geografia",
+        "Nowy Testament",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "quiz: dopasuj miasto do wydarzenia",
+        "odpowiedzi na str. 35",
+        "przedruk z Home Horizons, lipiec 2017"
+      ]
+    },
+    {
+      "id": "2019-09-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Zmartwienie Wiktorii",
+      "title_clean": "Zmartwienie Wiktorii",
+      "page": 26,
+      "authors": [
+        "Dianne Eby"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zmartwienie",
+        "myśli",
+        "choroba",
+        "strach",
+        "szkoła"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, maj 2017"
+      ]
+    },
+    {
+      "id": "2019-09-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Nowe buty",
+      "title_clean": "Nowe buty",
+      "page": 28,
+      "authors": [
+        "Susan Schwartz"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Boża opatrzność",
+        "ubóstwo",
+        "bliźni",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, styczeń 2017"
+      ]
+    },
+    {
+      "id": "2019-09-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Wiatr pośród palm (część dziewiąta)",
+      "title_clean": "Wiatr pośród palm",
+      "page": 30,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wiatr pośród palm",
+        "original_title": "Wind in the Cohunes",
+        "kind": "book",
+        "part": 9,
+        "chapter": 17,
+        "part_label": "część dziewiąta"
+      },
+      "tags": [
+        "małżeństwo",
+        "ubiór",
+        "nakrycie głowy",
+        "Kościół",
+        "nawrócenie"
+      ],
+      "notes": [
+        "rozdział 17: Budowanie życia",
+        "ciąg dalszy nastąpi",
+        "Fragment książki Wind in the Cohunes © Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2019-09-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Ty, co zapalasz gwiazdy",
+      "title_clean": "Ty, co zapalasz gwiazdy",
+      "page": 35,
+      "authors": [
+        "Alfreda Furgała"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Bóg",
+        "miłość",
+        "niebo",
+        "wiara"
+      ],
+      "notes": [
+        "Zaczerpnięto z Jezus i ja i kwiaty miłości"
+      ]
+    },
+    {
+      "id": "2019-09-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Przekazywanie dzieciom zasad zarządzania finansami",
+      "title_clean": "Przekazywanie dzieciom zasad zarządzania finansami",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pieniądze",
+        "wychowanie dzieci",
+        "szafarstwo",
+        "materializm",
+        "hojność"
+      ],
+      "notes": [
+        "Zaczerpnięto z Kingdom Focused Finances © 2010 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "2019-09-09: nagłówek artykułu po angielsku („The Apostolic Fathers: Concluding Comments”), spis podaje „The Apostolic Fathers: Wnioski”; seria przypisana do „Wprowadzenie do pism Ojców Apostolskich” jak w 2019-02/05/06/07 (2019-08 używa tytułu „Didache”), do ujednolicenia przez koordynatora",
+    "2019-09-10: listy Jakoba Huttera z Brotherly Faithfulness (książka), wstęp mówi o „serii artykułów”; przyjęto form article i kind article_series – do przejrzenia; autor wstępu (Heini Arnold) tylko w notes",
+    "2019-09-21: brak podpisu autora; tekst z książki Kingdom Focused Finances (TGS International), autor nie podany w druku",
+    "2019-09-16: quiz bez podpisu autora"
+  ]
+}

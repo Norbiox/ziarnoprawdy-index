@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 304,
+    "year": 2020,
+    "month": 4,
+    "pages": 36,
+    "source_file": "304April2020.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/304April2020.pdf",
+      "https://drive.google.com/file/d/1fcbyQS1ClAegw4j9jkGFursK8zdUATkh/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/304April2020-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Jesteście światłością świata",
+      "Jezus Chrystus i zasłona w świątyni",
+      "Córki, które są odbiciem prawdy",
+      "Humor na właściwym miejscu",
+      "Kaznodzieja i kacza rodzinka"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2020-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Jesteście światłością świata",
+      "title_clean": "Jesteście światłością świata",
+      "page": 3,
+      "authors": [
+        "Gicu Cotleț"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "światłość",
+        "świadectwo",
+        "Jezus Chrystus",
+        "wpływ"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-04-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Wybór właściwego tematu (część czwarta)",
+      "title_clean": "Wybór właściwego tematu",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 4,
+        "chapter": null,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "kazanie",
+        "komunikacja",
+        "mowa",
+        "przywództwo"
+      ],
+      "notes": [
+        "nagłówek cyklu: Jak efektywnie przemawiać",
+        "zawiera pytania i ćwiczenia dla uczestników kursu",
+        "przedruk z Plain Speaking © 2007 David W. Bercot, Scroll Publishing"
+      ]
+    },
+    {
+      "id": "2020-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Picie wina w czasach biblijnych",
+      "title_clean": "Picie wina w czasach biblijnych",
+      "page": 7,
+      "authors": [
+        "Aaron S. Glick"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "alkohol",
+        "Pismo Święte",
+        "Wieczerza Pańska",
+        "wczesny Kościół",
+        "trzeźwość"
+      ],
+      "notes": [
+        "przedruk z Calvary Messenger"
+      ]
+    },
+    {
+      "id": "2020-04-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Jezus Chrystus i zasłona w świątyni",
+      "title_clean": "Jezus Chrystus i zasłona w świątyni",
+      "page": 8,
+      "authors": [
+        "Paul M. Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "Jezus Chrystus",
+        "Stary Testament",
+        "pojednanie",
+        "świętość"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 14",
+        "przedruk z The Eastern Mennonite Testimony, luty 2018"
+      ]
+    },
+    {
+      "id": "2020-04-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "„Opuści ojca i matkę” (część pierwsza)",
+      "title_clean": "„Opuści ojca i matkę”",
+      "page": 10,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "małżeństwo",
+        "rodzina",
+        "relacje",
+        "ślub"
+      ],
+      "notes": [
+        "fragment książki Potrójny sznur (A Threefold Cord © 1996 Gospel Publishers)"
+      ]
+    },
+    {
+      "id": "2020-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Córki, które są odbiciem prawdy",
+      "title_clean": "Córki, które są odbiciem prawdy",
+      "page": 12,
+      "authors": [
+        "J. Luke Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "uległość",
+        "skromność",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Light of Life, tom 38, nr 2"
+      ]
+    },
+    {
+      "id": "2020-04-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Prywatność i przestrzeń osobista",
+      "title_clean": "Prywatność i przestrzeń osobista",
+      "page": 13,
+      "authors": [
+        "Wain Neuenschwander"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "prywatność",
+        "relacje",
+        "szacunek",
+        "dobre maniery",
+        "samotność"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, luty 2018"
+      ]
+    },
+    {
+      "id": "2020-04-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Anabaptyści – ani katolicy, ani protestanci (część druga)",
+      "title_clean": "Anabaptyści – ani katolicy, ani protestanci",
+      "page": 15,
+      "authors": [
+        "William R. McGrath"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Anabaptyści – ani katolicy, ani protestanci",
+        "original_title": "The Anabaptists: Neither Catholics Nor Protestants",
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "anabaptyści",
+        "reformacja",
+        "historia Kościoła",
+        "bałwochwalstwo",
+        "Kościół a państwo"
+      ],
+      "notes": [
+        "przedruk z The Anabaptists: Neither Catholics Nor Protestants, Abana Books"
+      ]
+    },
+    {
+      "id": "2020-04-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Dirk Willems",
+      "title_clean": "Dirk Willems",
+      "page": 18,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "miłość do wroga",
+        "Dirk Willems",
+        "anabaptyści",
+        "męczeństwo",
+        "prześladowanie"
+      ],
+      "notes": [
+        "tekst do przeczytania: Mt 5,43-48",
+        "przedruk z Daily Truth for Godly Youth ©2006 Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2020-04-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Zrozumienie wysiłku i poświęcenia",
+      "title_clean": "Zrozumienie wysiłku i poświęcenia",
+      "page": 19,
+      "authors": [
+        "Caleb E. Crider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "praca",
+        "relacje",
+        "łagodność",
+        "zazdrość",
+        "przebaczenie"
+      ],
+      "notes": [
+        "przedruk z Getting Along at Work ©2016 Carlisle Press"
+      ]
+    },
+    {
+      "id": "2020-04-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Jak palma",
+      "title_clean": "Jak palma",
+      "page": 21,
+      "authors": [
+        "Delphine Ramer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "przyroda",
+        "geografia",
+        "stworzenie"
+      ],
+      "notes": [
+        "Republika Dominikany",
+        "przedruk z Partners, marzec 2018"
+      ]
+    },
+    {
+      "id": "2020-04-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Przygotowania (część trzecia)",
+      "title_clean": "Przygotowania",
+      "page": 22,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część trzecia"
+      },
+      "tags": [
+        "małżeństwo",
+        "młodość",
+        "szacunek",
+        "posłuszeństwo rodzicom",
+        "dojrzałość duchowa"
+      ],
+      "notes": [
+        "fragment książki Potrójny sznur"
+      ]
+    },
+    {
+      "id": "2020-04-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Humor na właściwym miejscu",
+      "title_clean": "Humor na właściwym miejscu",
+      "page": 24,
+      "authors": [
+        "Gerald Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "humor",
+        "radość",
+        "mowa",
+        "szacunek"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, październik 2017"
+      ]
+    },
+    {
+      "id": "2020-04-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Pośród wielu słów",
+      "title_clean": "Pośród wielu słów",
+      "page": 25,
+      "authors": [
+        "Richard Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "mowa",
+        "milczenie",
+        "plotka",
+        "komunikacja"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, październik 2017"
+      ]
+    },
+    {
+      "id": "2020-04-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Lepsza atmosfera",
+      "title_clean": "Lepsza atmosfera",
+      "page": 26,
+      "authors": [
+        "Arlin Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "dom",
+        "rodzina",
+        "zadowolenie",
+        "miłość"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 28",
+        "przedruk z Home Horizons, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2020-04-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Getting Ready",
+      "title_clean": "Getting Ready",
+      "page": 27,
+      "authors": [
+        "Kristin Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "pogoda",
+        "strach",
+        "zaufanie",
+        "rodzeństwo"
+      ],
+      "notes": [
+        "tytuł po angielsku w spisie i nagłówku",
+        "przedruk ze Story Mates, maj 2016"
+      ]
+    },
+    {
+      "id": "2020-04-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Kaznodzieja i kacza rodzinka",
+      "title_clean": "Kaznodzieja i kacza rodzinka",
+      "page": 29,
+      "authors": [
+        "Delphine Ramer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "współczucie",
+        "służba",
+        "przyroda"
+      ],
+      "notes": [
+        "na podstawie prawdziwej historii",
+        "przedruk ze Story Mates, marzec 2017"
+      ]
+    },
+    {
+      "id": "2020-04-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Na zawsze z Panem (część czwarta)",
+      "title_clean": "Na zawsze z Panem",
+      "page": 30,
+      "authors": [
+        "Angela Zehr"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Z Panem na zawsze",
+        "original_title": "Forever with the Lord",
+        "kind": "book",
+        "part": 4,
+        "chapter": 7,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "Michael Sattler",
+        "anabaptyści",
+        "prześladowanie",
+        "męczeństwo",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "rozdział 7: Szukając odpowiedzi",
+        "historia Michaela Sattlera, który zmarł śmiercią męczeńską w 1527 roku",
+        "Forever with the Lord © 2015 TGS International"
+      ],
+      "title_variants": [
+        "Z Panem na zawsze"
+      ]
+    },
+    {
+      "id": "2020-04-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Śpiesz się do Zbawcy!",
+      "title_clean": "Śpiesz się do Zbawcy!",
+      "page": 35,
+      "authors": [
+        "Alfreda Furgała"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "przebaczenie",
+        "powtórne przyjście Chrystusa"
+      ],
+      "notes": [
+        "pod podpisem autorki: Ostatni Zew"
+      ]
+    },
+    {
+      "id": "2020-04-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Pogoda ducha, odwaga i przewidywanie",
+      "title_clean": "Pogoda ducha, odwaga i przewidywanie",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "charakter",
+        "radość",
+        "odwaga",
+        "mądrość",
+        "optymizm"
+      ],
+      "notes": [
+        "przedruk z The Little Gleaner, 1888"
+      ]
+    }
+  ],
+  "warnings": [
+    "Autor nieustalony: 2020-04-20",
+    "2020-04-16: tytuł „Getting Ready” po angielsku w spisie i nagłówku, nie przetłumaczony",
+    "2020-04-05 i 2020-04-12: dwa odcinki książki Potrójny sznur w jednym numerze; numery części dotyczą rozdziałów („Opuści ojca i matkę” cz. 1, „Przygotowania” cz. 3), nie całej książki",
+    "2020-04-19: pod podpisem autorki „Ostatni Zew” – prawdopodobnie tytuł zbioru, nie ustalono",
+    "Stopka na str. 14 brzmi „The Seed of Truth • February 2020” (błąd składu)"
+  ]
+}

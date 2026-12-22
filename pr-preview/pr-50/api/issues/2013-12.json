@@ -1,0 +1,537 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 12,
+    "pages": 44,
+    "source_file": "2013_12.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1N1kuZTsx04nLro7XhXLaxwpMMK03ygtm/view"
+    ],
+    "cover_highlights": [
+      "Prawdziwe znaczenie historii",
+      "Wspólne dziedzictwo",
+      "Więzienie lub nieczyste sumienie",
+      "O piórach i kaznodziejach",
+      "Dziecię w żłóbku"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-12-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Prawdziwe znaczenie historii",
+      "title_clean": "Prawdziwe znaczenie historii",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "poświęcenie",
+        "pokój"
+      ],
+      "notes": [
+        "o rozejmie bożonarodzeniowym w czasie I wojny światowej"
+      ]
+    },
+    {
+      "id": "2013-12-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "„Przygotujcie drogę”",
+      "title_clean": "„Przygotujcie drogę”",
+      "page": 5,
+      "authors": [
+        "Daniel N. Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "grzech",
+        "nawrócenie",
+        "Jan Chrzciciel"
+      ],
+      "notes": [
+        "przedruk z Star of Hope, czerwiec 2011"
+      ]
+    },
+    {
+      "id": "2013-12-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Co powinien przemyśleć usługujący",
+      "title_clean": "Co powinien przemyśleć usługujący",
+      "page": 6,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "kazanie",
+        "przywództwo",
+        "Kościół",
+        "odpowiedzialność"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, luty 2012",
+        "13 rad dla kaznodziei"
+      ]
+    },
+    {
+      "id": "2013-12-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Czytanie Biblii i modlitwa",
+      "title_clean": "Czytanie Biblii i modlitwa",
+      "page": 7,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "modlitwa",
+        "Pismo Święte",
+        "wiara",
+        "rozmyślanie"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium",
+        "przedruk z Instructions for Christian Living (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2013-12-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Bielsze niż śnieg",
+      "title_clean": "Bielsze niż śnieg",
+      "page": 11,
+      "authors": [
+        "Lester Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "grzech",
+        "przebaczenie",
+        "zbawienie",
+        "łaska"
+      ],
+      "notes": [
+        "przedruk z Star of Hope, grudzień 2010"
+      ]
+    },
+    {
+      "id": "2013-12-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wspólne dziedzictwo",
+      "title_clean": "Wspólne dziedzictwo",
+      "page": 12,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Tajemnica małżeństwa",
+        "original_title": "The Mystery of Marriage",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "komunikacja",
+        "szacunek"
+      ],
+      "notes": [
+        "przedruk z The Mystery of Marriage (Rod and Staff Publishers)",
+        "na str. 14 wiersz bez tytułu o myśli o Bogu, podpisany „Frederick L. Hosnzei; 1880 r” (zapewne Frederick L. Hosmer)"
+      ]
+    },
+    {
+      "id": "2013-12-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Wychowywanie dzieci dla Boga",
+      "title_clean": "Wychowywanie dzieci dla Boga",
+      "page": 14,
+      "authors": [
+        "Edward Payson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "odpowiedzialność",
+        "Mojżesz"
+      ],
+      "notes": [
+        "przedruk z Free Grace Broadcaster",
+        "na podstawie Wj 2,9: „Weź to dziecko i wykarm je dla mnie”"
+      ]
+    },
+    {
+      "id": "2013-12-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Wytrwać w dobrym dziele",
+      "title_clean": "Wytrwać w dobrym dziele",
+      "page": 17,
+      "authors": [
+        "Jesse S. Hursh"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "wytrwałość",
+        "rodzina",
+        "zniechęcenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-12-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Życie modlitwą",
+      "title_clean": "Życie modlitwą",
+      "page": 18,
+      "authors": [
+        "Al Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Życie modlitwą",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "Część 2"
+      },
+      "tags": [
+        "George Müller",
+        "modlitwa",
+        "wiara",
+        "Boża opatrzność",
+        "sierociniec"
+      ],
+      "notes": [
+        "przedruk z Partners, luty 2012",
+        "o sierocińcach Jerzego Müllera w Bristolu"
+      ]
+    },
+    {
+      "id": "2013-12-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Więzienie lub nieczyste sumienie",
+      "title_clean": "Więzienie lub nieczyste sumienie",
+      "page": 20,
+      "authors": [
+        "Joanna F. Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "anabaptyści",
+        "więzienie",
+        "prześladowanie",
+        "sumienie",
+        "Jakub Falk"
+      ],
+      "notes": [
+        "akcja: Grüningen, Szwajcaria, 1527",
+        "Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2013-12-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Gaszenie pożaru w kuchni (część 2)",
+      "title_clean": "Gaszenie pożaru w kuchni",
+      "page": 22,
+      "authors": [
+        "Millard Hahn"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Zasady przeciwpożarowe w kuchni",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "bezpieczeństwo",
+        "pożar",
+        "gospodarstwo domowe",
+        "dom"
+      ],
+      "notes": [
+        "gaśnice, pożar instalacji elektrycznej, zapalone ubranie"
+      ]
+    },
+    {
+      "id": "2013-12-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Żołądek",
+      "title_clean": "Żołądek",
+      "page": 23,
+      "authors": [
+        "Jonathan Erb"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "zdrowie",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z Home Horizons"
+      ]
+    },
+    {
+      "id": "2013-12-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "O piórach i kaznodziejach",
+      "title_clean": "O piórach i kaznodziejach",
+      "page": 25,
+      "authors": [
+        "S. J. Petre"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "kazanie",
+        "krytyka",
+        "sprawiedliwość własna",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Young Companion, grudzień 2011"
+      ]
+    },
+    {
+      "id": "2013-12-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Dziecię w żłóbku",
+      "title_clean": "Dziecię w żłóbku",
+      "page": 27,
+      "authors": [
+        "Nathan Zook"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "Boże Narodzenie",
+        "uczniostwo",
+        "Herod"
+      ],
+      "notes": [
+        "przedruk z Companions, grudzień 2010"
+      ]
+    },
+    {
+      "id": "2013-12-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Co mogę dać?",
+      "title_clean": "Co mogę dać?",
+      "page": 28,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "służba",
+        "Boże Narodzenie",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Partners, grudzień 2010",
+        "lista pomysłów na obdarowanie innych"
+      ]
+    },
+    {
+      "id": "2013-12-16",
+      "order": 16,
+      "category": "Dla młodzieży",
+      "title": "Pokój na ziemi",
+      "title_clean": "Pokój na ziemi",
+      "page": 29,
+      "authors": [
+        "Ezra Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokój",
+        "Boże Narodzenie",
+        "krzyż",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z Star of Hope, grudzień 2010"
+      ]
+    },
+    {
+      "id": "2013-12-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Sąsiedzka miłość bliźniego",
+      "title_clean": "Sąsiedzka miłość bliźniego",
+      "page": 30,
+      "authors": [
+        "Evelyn Horan"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "bliźni",
+        "samotność",
+        "hojność",
+        "Boże Narodzenie",
+        "zwierzęta"
+      ],
+      "notes": [
+        "przedruk z Story Mates, grudzień 2011"
+      ]
+    },
+    {
+      "id": "2013-12-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Kurtka Darka",
+      "title_clean": "Kurtka Darka",
+      "page": 32,
+      "authors": [
+        "L. Beachy"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "szkoła",
+        "uczciwość",
+        "odpowiedzialność",
+        "strach"
+      ],
+      "notes": [
+        "przedruk z Story Mates, luty 2012"
+      ]
+    },
+    {
+      "id": "2013-12-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Rozkochani w prawdzie (Część 2)",
+      "title_clean": "Rozkochani w prawdzie",
+      "page": 34,
+      "authors": [
+        "Naomi Rosenberry"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozkochani w prawdzie",
+        "original_title": "Lovers of the Truth",
+        "kind": "book",
+        "part": 2,
+        "chapter": 3,
+        "part_label": "Część 2"
+      },
+      "tags": [
+        "anabaptyści",
+        "niewolnictwo",
+        "islam",
+        "wiara",
+        "prześladowanie"
+      ],
+      "notes": [
+        "rozdziały 3 „Daleko od domu” i 4 „Ucieczka Osmana”",
+        "akcja: spływ Dunajem do Belgradu, XVI w.",
+        "Fragment książki Lovers of The Truth (Eastern Mennonite Publications)",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2013-12-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Cicha noc",
+      "title_clean": "Cicha noc",
+      "page": 43,
+      "authors": [
+        "Joseph Mohr"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "zbawienie",
+        "śpiew"
+      ],
+      "notes": [
+        "Pieśń nr 36, Śpiewnik Pielgrzyma"
+      ]
+    },
+    {
+      "id": "2013-12-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Mateusza 2,1-11",
+      "title_clean": "Mateusza 2,1-11",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "mędrcy ze Wschodu",
+        "Jezus Chrystus",
+        "Herod"
+      ],
+      "notes": [
+        "tekst biblijny Mt 2,1-11"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-12-04: seria „Instrukcje życia chrześcijańskiego i członkostwa w kościele” ustalona z nagłówka nad tytułem i noty „Zaczerpnięto z Instructions for Christian Living”; brak numeru lekcji",
+    "2013-12-06: seria „Tajemnica małżeństwa” (The Mystery of Marriage) ustalona z nagłówka nad tytułem i noty „Zaczerpnięto z”; brak numeru części",
+    "2013-12-06: wiersz bez tytułu na str. 14 podpisany „Frederick L. Hosnzei” (prawdopodobnie literówka: Frederick L. Hosmer); opisany w notes",
+    "2013-12-09: oznaczenie „Część 2” tylko w nagłówku artykułu (spis go nie podaje); seria article_series „Życie modlitwą” (część 2), część 1 w 2013-11-09",
+    "2013-12-11: seria „Zasady przeciwpożarowe w kuchni” (część 2), tytuł serii z części 1 (2013-11-11, Millard Hahn); odcinek ma tytuł „Gaszenie pożaru w kuchni”",
+    "2013-12-10: forma story (fabularyzowana opowieść historyczna z dialogami) – do sprawdzenia",
+    "2013-12-19: spis podaje „Część 2”, nagłówek artykułu na str. 34 – „Część 1”; przyjęto part = 2 ze spisu (odcinek zawiera rozdziały 3 i 4)",
+    "2013-12-08: nagłówek artykułu wyekstrahowany jako „Wy trwać w dobrym dziele” (rozstrzelony krój); tytuł wg spisu",
+    "Nie ustalono autora: 2013-12-03, 2013-12-04, 2013-12-15",
+    "Brak linku z ziarnoprawdy.pl (archiwum online od 2018); urls zawiera tylko link Drive"
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 316,
+    "year": 2021,
+    "month": 4,
+    "pages": 36,
+    "source_file": "316April2021.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/316April2021.pdf",
+      "https://drive.google.com/file/d/117ZFFOXXi4gBm9AFHBEeTwmnDEDEfsWW/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/316April2021-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Poważne wezwanie",
+      "Chrześcijanie, śpiewajcie",
+      "Reakcja na wpływy sąsiedztwa",
+      "Nieobecna obecność",
+      "Już nie ofiara",
+      "Boże dzieła na Plutonie",
+      "Pewnego ciepłego dnia"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2021-04-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Poważne wezwanie",
+      "title_clean": "Poważne wezwanie",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "fałszywa nauka",
+        "prawda",
+        "Pismo Święte",
+        "czujność",
+        "odstępstwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2021-04-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Jezus, najlepszy Nauczyciel",
+      "title_clean": "Jezus, najlepszy Nauczyciel",
+      "page": 5,
+      "authors": [
+        "Timothy Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "edukacja",
+        "charakter",
+        "pokora",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z The Christian School Builder, luty 2019"
+      ]
+    },
+    {
+      "id": "2021-04-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Chrześcijanie, śpiewajcie",
+      "title_clean": "Chrześcijanie, śpiewajcie",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śpiew",
+        "muzyka",
+        "uwielbienie",
+        "wpływ",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, czerwiec 2018"
+      ]
+    },
+    {
+      "id": "2021-04-04",
+      "order": 4,
+      "category": "Dla rodziców",
+      "title": "Reakcja na wpływy sąsiedztwa",
+      "title_clean": "Reakcja na wpływy sąsiedztwa",
+      "page": 11,
+      "authors": [
+        "Galen Shaum"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wpływ",
+        "bliźni",
+        "wychowanie dzieci",
+        "bezpieczeństwo",
+        "przyjaźń"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, marzec 2019"
+      ]
+    },
+    {
+      "id": "2021-04-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Żona − cicha uległość",
+      "title_clean": "Żona − cicha uległość",
+      "page": 12,
+      "authors": [
+        "Harold S. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rola żony",
+        "uległość",
+        "małżeństwo",
+        "dom",
+        "macierzyństwo"
+      ],
+      "notes": [
+        "z Marriage, Family, and the Christian Home"
+      ]
+    },
+    {
+      "id": "2021-04-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Jak zniszczyć dziecko?",
+      "title_clean": "Jak zniszczyć dziecko?",
+      "page": 14,
+      "authors": [
+        "David B. Kauffman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "karcenie",
+        "konsekwencja",
+        "grzech"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 21",
+        "przedruk z The Christian School Builder, sierpień 2019"
+      ]
+    },
+    {
+      "id": "2021-04-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Septuaginta",
+      "title_clean": "Septuaginta",
+      "page": 15,
+      "authors": [
+        "Daryl L. Huber"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "Stary Testament",
+        "Żydzi",
+        "historia",
+        "wczesny Kościół"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, sierpień 2018"
+      ]
+    },
+    {
+      "id": "2021-04-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Kanon Pism",
+      "title_clean": "Kanon Pism",
+      "page": 16,
+      "authors": [
+        "Daryl L. Huber"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "Stary Testament",
+        "Nowy Testament",
+        "historia Kościoła",
+        "wczesny Kościół"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2018"
+      ]
+    },
+    {
+      "id": "2021-04-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Dwunastu chrześcijan w Brugii",
+      "title_clean": "Dwunastu chrześcijan w Brugii",
+      "page": 17,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "anabaptyści",
+        "prześladowanie",
+        "historia Kościoła",
+        "odwaga"
+      ],
+      "notes": [
+        "z Martyrs Mirror, str. 655-656",
+        "Brugia, Flandria, 1561"
+      ]
+    },
+    {
+      "id": "2021-04-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Uprawa wspaniałych ziemniaków",
+      "title_clean": "Uprawa wspaniałych ziemniaków",
+      "page": 18,
+      "authors": [
+        "Ken Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ogród",
+        "rośliny",
+        "rolnictwo",
+        "żywność"
+      ],
+      "notes": [
+        "przedruk z Nature Friend Magazine, marzec 2018"
+      ]
+    },
+    {
+      "id": "2021-04-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Nieobecna obecność",
+      "title_clean": "Nieobecna obecność",
+      "page": 20,
+      "authors": [
+        "Luke Bennetch"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "technologia",
+        "komunikacja",
+        "relacje",
+        "rodzina",
+        "słuchanie"
+      ],
+      "notes": [
+        "z The Pilgrim and Technology"
+      ]
+    },
+    {
+      "id": "2021-04-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Już nie ofiara",
+      "title_clean": "Już nie ofiara",
+      "page": 22,
+      "authors": [
+        "Daniel Amstutz"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "zgorzknienie",
+        "wolność",
+        "pokój",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, sierpień 2018"
+      ]
+    },
+    {
+      "id": "2021-04-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Boże dzieła na Plutonie",
+      "title_clean": "Boże dzieła na Plutonie",
+      "page": 23,
+      "authors": [
+        "Nathan Wine"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "stworzenie",
+        "nauka"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2018"
+      ]
+    },
+    {
+      "id": "2021-04-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Czy muszę jechać?",
+      "title_clean": "Czy muszę jechać?",
+      "page": 25,
+      "authors": [
+        "K. Good"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "rodzina",
+        "bliźni",
+        "strach",
+        "zaufanie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, sierpień 2018"
+      ]
+    },
+    {
+      "id": "2021-04-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Pewnego ciepłego dnia",
+      "title_clean": "Pewnego ciepłego dnia",
+      "page": 26,
+      "authors": [
+        "Linda S. Nolt"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "strach",
+        "pożar",
+        "ojcostwo",
+        "wdzięczność"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, czerwiec 2018"
+      ]
+    },
+    {
+      "id": "2021-04-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część ósma)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 28,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 8,
+        "chapter": 14,
+        "part_label": "część ósma"
+      },
+      "tags": [
+        "bunt",
+        "młodość",
+        "rodzina",
+        "dziadkowie",
+        "nawrócenie"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "rozdział czternasty",
+        "fragment książki Weeping for Abigail, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2021-04-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Na krzyżu",
+      "title_clean": "Na krzyżu",
+      "page": 35,
+      "authors": [
+        "Bartosz Baran"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "zbawienie",
+        "wdzięczność",
+        "miłość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2021-04-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Małe rzeczy",
+      "title_clean": "Małe rzeczy",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zaufanie",
+        "modlitwa",
+        "Boża opatrzność",
+        "zmartwienie"
+      ],
+      "notes": [
+        "z Light for the Path, Weaverland Mennonite Publications",
+        "tekst z Biblii: Psalm 146"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak podpisu autora (2021-04-03): tekst bez nazwiska, przedruk z The Timely Truth",
+    "Brak autora (2021-04-09): tekst z Martyrs Mirror bez podpisu",
+    "Brak podpisu autora (2021-04-18)",
+    "Seria 2021-04-16: original_title „Weeping for Abigail” z noty; wcześniejsze odcinki (2020-09…2020-12) mają original_title null – do ujednolicenia"
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2013,
+    "month": 11,
+    "pages": 44,
+    "source_file": "2013_11.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1FA0NhJjOfPO2c5i9hwSHSB8ZIs_k8eBd/view"
+    ],
+    "cover_highlights": [
+      "„Listy na Bożą chwałę”",
+      "Przechodzenie żałoby",
+      "Inżynier w futrze",
+      "„Weź mą wolę”",
+      "Czemu tata jest na strychu?"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2013-11-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "„Listy na Bożą chwałę”",
+      "title_clean": "„Listy na Bożą chwałę”",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pisanie",
+        "zachęta",
+        "komunikacja",
+        "społeczność",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "o pisaniu listów zachęty"
+      ]
+    },
+    {
+      "id": "2013-11-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Nowe narodzenie",
+      "title_clean": "Nowe narodzenie",
+      "page": 5,
+      "authors": [
+        "Daniel N. Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "Duch Święty",
+        "uczniostwo",
+        "Nikodem"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, luty 2012 (Rod and Staff Publishers)"
+      ]
+    },
+    {
+      "id": "2013-11-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Przechodzenie żałoby",
+      "title_clean": "Przechodzenie żałoby",
+      "page": 8,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "żałoba",
+        "śmierć",
+        "cierpienie",
+        "współczucie",
+        "Hiob"
+      ],
+      "notes": [
+        "przedruk z Family Life, listopad 2011 (Pathway Publishers)",
+        "autor wspomina śmierć własnych dzieci",
+        "w tekście krótki wiersz"
+      ]
+    },
+    {
+      "id": "2013-11-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Duch Święty",
+      "title_clean": "Duch Święty",
+      "page": 10,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "Duch Święty",
+        "nawrócenie",
+        "stworzenie",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "lekcja z pytaniami do studium",
+        "przedruk z Instructions for Christian Living and Church Membership (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2013-11-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Sekret",
+      "title_clean": "Sekret",
+      "page": 14,
+      "authors": [
+        "Isaac D. Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Tajemnica małżeństwa",
+        "original_title": "The Mystery of Marriage",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "miłość",
+        "pojednanie",
+        "przebaczenie",
+        "Bóg"
+      ],
+      "notes": [
+        "przedruk z The Mystery of Marriage (Rod and Staff Publishers)",
+        "nad tytułem nagłówek „Tajemnica małżeństwa”"
+      ]
+    },
+    {
+      "id": "2013-11-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wstawiennictwo rodziców za dziećmi",
+      "title_clean": "Wstawiennictwo rodziców za dziećmi",
+      "page": 15,
+      "authors": [
+        "William Law"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wstawiennictwo",
+        "modlitwa",
+        "wychowanie dzieci",
+        "ojcostwo",
+        "świętość"
+      ],
+      "notes": [
+        "przedruk z Herald of His Coming (Gospel Revivals Inc.)"
+      ]
+    },
+    {
+      "id": "2013-11-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Dąb – siła i stałość",
+      "title_clean": "Dąb – siła i stałość",
+      "page": 16,
+      "authors": [
+        "Simeon V. Rudolph"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wytrwałość",
+        "wierność",
+        "wychowanie dzieci",
+        "ojcostwo",
+        "rośliny"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)",
+        "dąb jako symbol stałości; stałość a upór"
+      ]
+    },
+    {
+      "id": "2013-11-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Dziesięć lekcji z Titanica",
+      "title_clean": "Dziesięć lekcji z Titanica",
+      "page": 18,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Titanic",
+        "pycha",
+        "śmierć",
+        "zbawienie",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)",
+        "katastrofa Titanica, 1912; John Harper"
+      ]
+    },
+    {
+      "id": "2013-11-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Życie modlitwą",
+      "title_clean": "Życie modlitwą",
+      "page": 21,
+      "authors": [
+        "Al Martin"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Życie modlitwą",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "Część 1"
+      },
+      "tags": [
+        "modlitwa",
+        "George Müller",
+        "wiara",
+        "nawrócenie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "przedruk z Partners, luty 2012 (Christian Light Publications)",
+        "oznaczenie „część 1” tylko w nagłówku, nie w spisie"
+      ]
+    },
+    {
+      "id": "2013-11-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Inżynier w futrze",
+      "title_clean": "Inżynier w futrze",
+      "page": 22,
+      "authors": [
+        "Ronald N. Rood"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie"
+      ],
+      "notes": [
+        "przedruk z The Fishwrapper",
+        "o bobrach"
+      ]
+    },
+    {
+      "id": "2013-11-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Zasady przeciwpożarowe w kuchni (część 1)",
+      "title_clean": "Zasady przeciwpożarowe w kuchni",
+      "page": 24,
+      "authors": [
+        "Millard Hahn"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Zasady przeciwpożarowe w kuchni",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część 1"
+      },
+      "tags": [
+        "bezpieczeństwo",
+        "gospodarstwo domowe",
+        "pożar",
+        "dom"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2013-11-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Jeśli Go miłujemy, kochamy i słuchamy naszych nauczycieli",
+      "title_clean": "Jeśli Go miłujemy, kochamy i słuchamy naszych nauczycieli",
+      "page": 26,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szacunek",
+        "wdzięczność",
+        "edukacja",
+        "miłość",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z Love for the Savior"
+      ]
+    },
+    {
+      "id": "2013-11-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Młodzi o prawych sercach",
+      "title_clean": "Młodzi o prawych sercach",
+      "page": 26,
+      "authors": [
+        "Rodrick Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "młodość",
+        "sumienie",
+        "technologia",
+        "hipokryzja"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)",
+        "przykład afery Watergate"
+      ]
+    },
+    {
+      "id": "2013-11-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "„Weź mą wolę”",
+      "title_clean": "„Weź mą wolę”",
+      "title_variants": [
+        "Weź mą wolę"
+      ],
+      "page": 27,
+      "authors": [
+        "Gerald Auker"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uległość",
+        "posłuszeństwo",
+        "odłączenie od świata",
+        "ubiór",
+        "skromność"
+      ],
+      "notes": [
+        "przedruk z Home Horizons (Eastern Mennonite Publications)"
+      ]
+    },
+    {
+      "id": "2013-11-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Czemu Hania tak się rządzi?",
+      "title_clean": "Czemu Hania tak się rządzi?",
+      "page": 29,
+      "authors": [
+        "Rosanna Esh"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uprzejmość",
+        "miłość",
+        "rodzina",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Story Mates, październik 2011 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2013-11-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Czemu tata jest na strychu?",
+      "title_clean": "Czemu tata jest na strychu?",
+      "page": 31,
+      "authors": [
+        "Lois Graber"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "rodzina",
+        "wdzięczność",
+        "modlitwa"
+      ],
+      "notes": [
+        "przedruk z Story Mates, październik 2011 (Christian Light Publications)"
+      ]
+    },
+    {
+      "id": "2013-11-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Tajemniczy grzmot",
+      "title_clean": "Tajemniczy grzmot",
+      "page": 32,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "odwaga",
+        "odpowiedzialność",
+        "zwierzęta",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "przedruk z Story Mates, październik 2011 (Christian Light Publications)",
+        "o owcach, które znają głos pasterza"
+      ]
+    },
+    {
+      "id": "2013-11-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Rozkochani w prawdzie (cześć 1)",
+      "title_clean": "Rozkochani w prawdzie",
+      "page": 34,
+      "authors": [
+        "Naomi Rosenberry"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Rozkochani w prawdzie",
+        "original_title": "Lovers of the Truth",
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "cześć 1"
+      },
+      "tags": [
+        "anabaptyści",
+        "historia Kościoła",
+        "prześladowanie",
+        "Morawy",
+        "islam"
+      ],
+      "notes": [
+        "fragment książki Lovers of The Truth (Eastern Mennonite Publications)",
+        "zaczyna się wstępem od wydawcy",
+        "akcja: Morawy, najazd turecki, XVI w."
+      ]
+    },
+    {
+      "id": "2013-11-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "Odrodzenie",
+      "title_clean": "Odrodzenie",
+      "page": 43,
+      "authors": [
+        "Leonard Jaworski"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "nadzieja",
+        "Pismo Święte"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2013-11-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Miłość na twarzy i w sercu",
+      "title_clean": "Miłość na twarzy i w sercu",
+      "page": 44,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przebaczenie",
+        "misjonarze",
+        "Chiny",
+        "miłość",
+        "nawrócenie"
+      ],
+      "notes": [
+        "anegdota o nawróceniu młodego Chińczyka podczas powstania bokserów"
+      ]
+    }
+  ],
+  "warnings": [
+    "2013-11-04: seria „Instrukcje życia chrześcijańskiego i członkostwa w kościele” (Instructions for Christian Living and Church Membership) ustalona z nagłówka nad tytułem i noty „Zaczerpnięto z”; brak numeru części",
+    "2013-11-05: seria „Tajemnica małżeństwa” (The Mystery of Marriage) ustalona z nagłówka nad tytułem i noty „Zaczerpnięto z”; brak numeru części",
+    "2013-11-09: oznaczenie „część 1” tylko w nagłówku artykułu, spis go nie podaje; seria article_series niepewna",
+    "2013-11-18: spis ma literówkę „cześć 1” zamiast „część 1”; part_label jak w spisie; original_title z noty „Fragment książki Lovers of The Truth”",
+    "Nie ustalono autora: 2013-11-03, 2013-11-04, 2013-11-12, 2013-11-20",
+    "Brak linku z ziarnoprawdy.pl (archiwum online od 2018); urls zawiera tylko link Drive"
+  ]
+}

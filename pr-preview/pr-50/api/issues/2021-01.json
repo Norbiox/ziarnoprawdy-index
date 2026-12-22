@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 313,
+    "year": 2021,
+    "month": 1,
+    "pages": 36,
+    "source_file": "313January2021.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/313January2021.pdf",
+      "https://drive.google.com/file/d/1Bfp_qC3MVcxVBgWdcb7E4qI10DcRlDLr/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/03/313January2021-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Dawanie i branie",
+      "Spełnienie w modlitwie i życiu z Bogiem",
+      "Właściwe wzorce myślowe",
+      "Unikaj błędów z konsekwencjami na przyszłość",
+      "Straszne drzwi"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2021-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Dawanie i branie",
+      "title_clean": "Dawanie i branie",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "wdzięczność",
+        "poświęcenie",
+        "lojalność",
+        "Dawid"
+      ],
+      "notes": [
+        "o trzech wojownikach Dawida (2 Sm 23) i ubogiej wdowie (Mk 12)"
+      ]
+    },
+    {
+      "id": "2021-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Niech twoje rozważania będą czymś szczególnym (część trzynasta)",
+      "title_clean": "Niech twoje rozważania będą czymś szczególnym",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 13,
+        "chapter": null,
+        "part_label": "część trzynasta"
+      },
+      "tags": [
+        "kazanie",
+        "nabożeństwo",
+        "Pismo Święte",
+        "komunikacja",
+        "mowa"
+      ],
+      "notes": [
+        "nagłówek: Jak efektywnie przemawiać",
+        "o krótkich rozważaniach biblijnych przed kazaniem; z pytaniami do dyskusji",
+        "przedruk z Plain Speaking © 2007 David W. Bercot, Scroll Publishing",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2021-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Spełnienie w modlitwie i życiu z Bogiem",
+      "title_clean": "Spełnienie w modlitwie i życiu z Bogiem",
+      "page": 7,
+      "authors": [
+        "Herbert Torkelson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Pismo Święte",
+        "rozmyślanie",
+        "samodyscyplina",
+        "dojrzałość duchowa"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2018"
+      ]
+    },
+    {
+      "id": "2021-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Braterskie pojednanie",
+      "title_clean": "Braterskie pojednanie",
+      "page": 8,
+      "authors": [
+        "David Schrock"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pojednanie",
+        "przebaczenie",
+        "pokora",
+        "miłość",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, styczeń 2019",
+        "Jakub i Ezaw, Filemon"
+      ]
+    },
+    {
+      "id": "2021-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Właściwe wzorce myślowe",
+      "title_clean": "Właściwe wzorce myślowe",
+      "page": 11,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "małżeństwo",
+        "myśli",
+        "egoizm",
+        "rola męża",
+        "rola żony"
+      ],
+      "notes": [
+        "fragment książki Potrójny sznur (A Threefold Cord © 1996 Gospel Publishers)"
+      ]
+    },
+    {
+      "id": "2021-01-06",
+      "order": 6,
+      "category": "Część historyczna",
+      "title": "Pobór (część druga)",
+      "title_clean": "Pobór",
+      "page": 15,
+      "authors": [
+        "Janis Good"
+      ],
+      "form": "story",
+      "series": {
+        "title": "Pobór",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "bezbronność",
+        "wojna",
+        "sumienie",
+        "prześladowanie",
+        "historia"
+      ],
+      "notes": [
+        "przedruk z Companions, wrzesień 2018",
+        "obóz poborowych odmawiających służby ze względu na sumienie, USA",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2021-01-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Polikarp",
+      "title_clean": "Polikarp",
+      "page": 18,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Polikarp",
+        "męczeństwo",
+        "wczesny Kościół",
+        "bezbronność",
+        "miłość do wroga"
+      ],
+      "notes": [
+        "przedruk z Daily Truth for Godly Youth ©2006 Christian Light Publications",
+        "z tekstem Obj 2,1–11"
+      ]
+    },
+    {
+      "id": "2021-01-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Dlaczego nie gramy na loterii",
+      "title_clean": "Dlaczego nie gramy na loterii",
+      "page": 19,
+      "authors": [
+        "Darvin Gehman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hazard",
+        "chciwość",
+        "pieniądze",
+        "zadowolenie",
+        "materializm"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony, styczeń 2018"
+      ]
+    },
+    {
+      "id": "2021-01-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Siniaki, nadwyrężenia i skręcenia",
+      "title_clean": "Siniaki, nadwyrężenia i skręcenia",
+      "page": 20,
+      "authors": [
+        "Samuel Matthews"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pierwsza pomoc",
+        "zdrowie",
+        "ciało człowieka"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2021-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Unikaj błędów z konsekwencjami na przyszłość",
+      "title_clean": "Unikaj błędów z konsekwencjami na przyszłość",
+      "page": 21,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wybór",
+        "konsekwencja",
+        "mądrość",
+        "Paweł"
+      ],
+      "notes": [
+        "przedruk z Companions, sierpień 2018",
+        "katastrofa statku Pawła (Dz 27)"
+      ]
+    },
+    {
+      "id": "2021-01-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Stary brązowy dom",
+      "title_clean": "Stary brązowy dom",
+      "page": 22,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "samotność",
+        "starość",
+        "Duch Święty",
+        "wpływ"
+      ],
+      "notes": [
+        "podpis: Nieznany autor",
+        "adaptacja fragmentu książki The King's Daughter"
+      ]
+    },
+    {
+      "id": "2021-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Wdowie drewno i mąka",
+      "title_clean": "Wdowie drewno i mąka",
+      "page": 24,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "modlitwa",
+        "ubóstwo",
+        "wiara",
+        "zima"
+      ],
+      "notes": [
+        "prawdziwa historia; zebrał i opracował S. B. Shaw",
+        "tekst zaadaptowano z Touching Incidents and Remarkable Answers to Prayer",
+        "ciąg dalszy na str. 27"
+      ]
+    },
+    {
+      "id": "2021-01-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Straszne drzwi",
+      "title_clean": "Straszne drzwi",
+      "page": 25,
+      "authors": [
+        "K. M. Mast"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "modlitwa",
+        "zaufanie",
+        "zima"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, grudzień 2018"
+      ]
+    },
+    {
+      "id": "2021-01-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Powrót do domu",
+      "title_clean": "Powrót do domu",
+      "page": 26,
+      "authors": [
+        "K. Sensenig"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "niebo",
+        "dziadkowie",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, styczeń 2019"
+      ]
+    },
+    {
+      "id": "2021-01-15",
+      "order": 15,
+      "category": "Fragment książki",
+      "title": "Tęsknota za Abigail (część piąta)",
+      "title_clean": "Tęsknota za Abigail",
+      "page": 28,
+      "authors": [
+        "Lily Bear"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Tęsknota za Abigail",
+        "original_title": null,
+        "kind": "book",
+        "part": 5,
+        "chapter": null,
+        "part_label": "część piąta"
+      },
+      "tags": [
+        "młodość",
+        "hipokryzja",
+        "alkohol",
+        "bunt",
+        "praca"
+      ],
+      "notes": [
+        "podtytuł: Powrót córki marnotrawnej",
+        "fragment książki Weeping for Abigail, Christian Light Publications",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2021-01-16",
+      "order": 16,
+      "category": "Poezja",
+      "title": "Płomień Boży",
+      "title_clean": "Płomień Boży",
+      "page": 35,
+      "authors": [
+        "Amy Carmichael"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "poświęcenie",
+        "krzyż",
+        "odwaga",
+        "wiara"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2021-01-17",
+      "order": 17,
+      "category": "Ostatnia strona",
+      "title": "Wyłączność Chrystusa",
+      "title_clean": "Wyłączność Chrystusa",
+      "page": 36,
+      "authors": [
+        "Oswald Chambers"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jezus Chrystus",
+        "uczciwość",
+        "Duch Święty",
+        "posłuszeństwo"
+      ],
+      "notes": [
+        "przedruk z My Utmost for His Highest",
+        "„Przyjdźcie do Mnie” (Mt 11,28)"
+      ]
+    }
+  ],
+  "warnings": [
+    "2021-01-05: nota podaje oryginał „A Threefold Cord”, ale wcześniejsze odcinki Potrójnego sznura mają original_title null; zostawiono null dla spójności serii",
+    "2021-01-15: nota podaje oryginał „Weeping for Abigail”, ale wcześniejsze odcinki mają original_title null; zostawiono null dla spójności serii",
+    "2021-01-11: podpis „Nieznany autor”, authors = []; adaptacja fragmentu książki The King's Daughter zapisana jako story, nie book_excerpt",
+    "2021-01-12: autor nieustalony (S. B. Shaw jako kompilator, authors = []); prawdziwa historia z dialogami zapisana jako story",
+    "2021-01-06: opowieść z Companions w odcinkach zapisana jako article_series; forma story",
+    "ziarnoprawdy.pl: wpis 317May2021 linkuje do tego samego PDF 313January2021.pdf (błąd na stronie)"
+  ]
+}

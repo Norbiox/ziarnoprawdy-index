@@ -1,0 +1,474 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 288,
+    "year": 2018,
+    "month": 12,
+    "pages": 36,
+    "source_file": "288December2018.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/288December2018.pdf",
+      "https://drive.google.com/file/d/1mwknwYVjFZxJZFi0LjLB0O2d5Q-nb22U/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/288December2018-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Wypełnienie czasu",
+      "Jaki jest mój życiowy cel?",
+      "Stałe oddanie w małżeństwie",
+      "Jak okazywać gościnność",
+      "Odśnieżanie i usługiwanie"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2018-12-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Wypełnienie czasu",
+      "title_clean": "Wypełnienie czasu",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "czas",
+        "Boża opatrzność",
+        "służba"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2018-12-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Stworzenie: Boży cykl",
+      "title_clean": "Stworzenie: Boży cykl",
+      "page": 5,
+      "authors": [
+        "David L. Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "Maria",
+        "anioł",
+        "Nowy Testament"
+      ],
+      "notes": [
+        "cztery lekcje szkółki niedzielnej o zapowiedzi i narodzeniu Jezusa (Łk 1–2) z pytaniami do dyskusji",
+        "przedruk ze Sword and Trumpet, grudzień 2016"
+      ]
+    },
+    {
+      "id": "2018-12-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Jaki jest mój życiowy cel?",
+      "title_clean": "Jaki jest mój życiowy cel?",
+      "page": 9,
+      "authors": [
+        "Herbert Torkelson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cel życia",
+        "Salomon",
+        "pieniądze",
+        "bojaźń Boża",
+        "wieczność"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, lipiec 2016, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2018-12-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Znaczenie Świąt Bożego Narodzenia",
+      "title_clean": "Znaczenie Świąt Bożego Narodzenia",
+      "page": 11,
+      "authors": [
+        "Ezra Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "materializm",
+        "Jezus Chrystus",
+        "uwielbienie"
+      ],
+      "notes": [
+        "zestawienie Bożego Narodzenia w Ameryce w 2018 r. z narodzinami Jezusa w Judei"
+      ]
+    },
+    {
+      "id": "2018-12-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Budowanie szacunku",
+      "title_clean": "Budowanie szacunku",
+      "page": 12,
+      "authors": [
+        "Linford Weaver"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "szacunek",
+        "wychowanie dzieci",
+        "bojaźń Boża",
+        "władza",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, luty 2017, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2018-12-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Stałe oddanie w małżeństwie",
+      "title_clean": "Stałe oddanie w małżeństwie",
+      "page": 13,
+      "authors": [
+        "Keith Zook"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "wierność",
+        "relacje",
+        "miłość"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2018-12-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Wyraźna komunikacja",
+      "title_clean": "Wyraźna komunikacja",
+      "page": 14,
+      "authors": [
+        "Keith Zook"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "komunikacja",
+        "modlitwa",
+        "relacje"
+      ],
+      "notes": [
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2018-12-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Anna – potęga modlitwy",
+      "title_clean": "Anna – potęga modlitwy",
+      "page": 15,
+      "authors": [
+        "Seth Carpenter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "Anna",
+        "macierzyństwo",
+        "wiara"
+      ],
+      "notes": [
+        "o Annie, matce Samuela (1 Sm 1)",
+        "przedruk z Home Horizons, styczeń 2017, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2018-12-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Wprowadzenie do pism Ojców Apostolskich (część piąta)",
+      "title_clean": "Wprowadzenie do pism Ojców Apostolskich",
+      "page": 17,
+      "authors": [
+        "M. R. McGrath"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Wprowadzenie do pism Ojców Apostolskich",
+        "original_title": "An Introduction to the Apostolic Fathers",
+        "kind": "book",
+        "part": 5,
+        "chapter": null,
+        "part_label": "część piąta"
+      },
+      "tags": [
+        "wczesny Kościół",
+        "Ignacy z Antiochii",
+        "Ojcowie Apostolscy",
+        "fałszywa nauka",
+        "jedność"
+      ],
+      "notes": [
+        "podtytuł: Pisarze wczesnochrześcijańscy: 60-150 r. n.e.",
+        "o siedmiu listach Ignacego z Antiochii",
+        "przedruk z An Introduction to the Apostolic Fathers, Abana Books"
+      ]
+    },
+    {
+      "id": "2018-12-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Zapobieganie upadkom",
+      "title_clean": "Zapobieganie upadkom",
+      "page": 20,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "dzieciństwo",
+        "wychowanie dzieci",
+        "dom"
+      ],
+      "notes": [
+        "porady o zapobieganiu upadkom dzieci w domu i w gospodarstwie"
+      ]
+    },
+    {
+      "id": "2018-12-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Jak okazywać gościnność",
+      "title_clean": "Jak okazywać gościnność",
+      "page": 22,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "gościnność",
+        "dom",
+        "służba",
+        "dobre maniery"
+      ],
+      "notes": [
+        "ciąg dalszy na str. 26",
+        "przedruk z Companions, grudzień 2015, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2018-12-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Śladami Jezusa",
+      "title_clean": "Śladami Jezusa",
+      "page": 23,
+      "authors": [
+        "Nelson Diem"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "uczniostwo",
+        "Jezus Chrystus",
+        "posłuszeństwo rodzicom",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2016, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2018-12-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "„Podarowali mu… złoto…”",
+      "title_clean": "Podarowali mu… złoto…",
+      "page": 25,
+      "authors": [
+        "Bethany Shank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "Boże Narodzenie",
+        "nauka"
+      ],
+      "notes": [
+        "ciekawostki o złocie w nawiązaniu do darów mędrców",
+        "przedruk z Nature Friend Magazine, grudzień 2015, Dogwood Ridge Outdoors"
+      ]
+    },
+    {
+      "id": "2018-12-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Kto potrzebuje Chrystusa w czasie Świąt Bożego Narodzenia?",
+      "title_clean": "Kto potrzebuje Chrystusa w czasie Świąt Bożego Narodzenia?",
+      "page": 25,
+      "authors": [
+        "Betty Friesen"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "ewangelizacja",
+        "śpiew",
+        "materializm",
+        "pokora"
+      ],
+      "notes": [
+        "kolędowanie po domach",
+        "przedruk z Companions, grudzień 2014, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2018-12-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Odśnieżanie i usługiwanie",
+      "title_clean": "Odśnieżanie i usługiwanie",
+      "page": 27,
+      "authors": [
+        "Francis Avery Patton"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "dziadkowie",
+        "praca",
+        "radość"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, luty 2017, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2018-12-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Cebula i papryka",
+      "title_clean": "Cebula i papryka",
+      "page": 29,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "oszustwo",
+        "posłuszeństwo rodzicom",
+        "karcenie"
+      ],
+      "notes": [
+        "przedruk z Wee Lambs, grudzień 2016, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2018-12-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Schronienie dla Betteken (część siódma)",
+      "title_clean": "Schronienie dla Betteken",
+      "page": 30,
+      "authors": [
+        "Diane Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Schronienie dla Betteken",
+        "original_title": "Betteken's Refuge",
+        "kind": "book",
+        "part": 7,
+        "chapter": 15,
+        "part_label": "część siódma"
+      },
+      "tags": [
+        "anabaptyści",
+        "Mayeken Wens",
+        "prześladowanie",
+        "męczeństwo",
+        "rodzina",
+        "emigracja"
+      ],
+      "notes": [
+        "rozdział 15: Pomnik w popiołach",
+        "Seria: pierwsi anabaptyści; Historia Mayeken Wens widziana oczami jej córki",
+        "ostatnia część (KONIEC)",
+        "Fragment książki Betteken’s Refuge, ©2015 TGS International"
+      ]
+    },
+    {
+      "id": "2018-12-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Nadszedł czas epoki nowej",
+      "title_clean": "Nadszedł czas epoki nowej",
+      "page": 35,
+      "authors": [
+        "Wincenty Bryćko"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "Boże Narodzenie",
+        "Jezus Chrystus",
+        "zbawienie",
+        "radość"
+      ],
+      "notes": [
+        "z tomu Wiersze. Moja wdzięczność Chrystusowi za Ewangelię, s. 330"
+      ]
+    },
+    {
+      "id": "2018-12-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Bóg Stwórca",
+      "title_clean": "Bóg Stwórca",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "stworzenie",
+        "astronomia",
+        "uwielbienie"
+      ],
+      "notes": [
+        "przedruk z The Celestial Message, ©2013 TGS International"
+      ]
+    }
+  ],
+  "warnings": [
+    "Spis treści ma literówkę w nazwie kategorii: „Fragment ksiąki” (2018-12-17) – zmapowano na „Fragment książki”",
+    "2018-12-02: cztery lekcje szkółki niedzielnej pod wspólnym tytułem „Stworzenie: Boży cykl” – możliwy cykl z innych numerów (Sword and Trumpet), series = null",
+    "2018-12-10: brak podpisu autora",
+    "2018-12-12: forma article niepewna (artykuł otwarty krótką sceną z dialogiem)",
+    "2018-12-14: forma story niepewna (relacja wspomnieniowa z kolędowania, z dialogami)",
+    "2018-12-16: brak podpisu autora",
+    "2018-12-19: brak podpisu autora (fragment The Celestial Message; forma article, choć to wyjątek z książki)",
+    "2018-12-17: części czwarta–szósta serii „Schronienie dla Betteken” nie występują jeszcze w data/issues/"
+  ]
+}

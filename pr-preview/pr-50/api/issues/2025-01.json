@@ -1,0 +1,548 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 361,
+    "year": 2025,
+    "month": 1,
+    "pages": 36,
+    "source_file": "361January2025.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2025/01/361January2025.pdf",
+      "https://drive.google.com/file/d/1qweRtHK9BGPcjpV7X1piINIL6r8wTkG1/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2025/01/361January2025-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Obchody początków ruchu anabaptystycznego",
+      "Usprawiedliwieni z wiary",
+      "Bóg jest dobry",
+      "Komunikacja w małżeństwie",
+      "Wyraziste charaktery",
+      "Pielgrzymka",
+      "Wierne naśladowanie Księcia Pokoju"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2025-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Obchody początków ruchu anabaptystycznego",
+      "title_clean": "Obchody początków ruchu anabaptystycznego",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "anabaptyści",
+        "reformacja",
+        "chrzest",
+        "historia Kościoła",
+        "męczeństwo",
+        "Felix Manz"
+      ],
+      "notes": [
+        "500-lecie pierwszego chrztu anabaptystycznego w Zurychu (21 stycznia 1525)",
+        "Zwingli, Konrad Grebel, Felix Manz; tablica nad rzeką Limmat"
+      ]
+    },
+    {
+      "id": "2025-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Usprawiedliwieni z wiary",
+      "title_clean": "Usprawiedliwieni z wiary",
+      "page": 5,
+      "authors": [
+        "John Christian Wenger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "usprawiedliwienie",
+        "wiara",
+        "łaska",
+        "anabaptyści",
+        "legalizm",
+        "Menno Simons"
+      ],
+      "notes": [
+        "adaptacja tekstu Even Unto Death, John Christian Wenger, 1961",
+        "cytaty z Menno Simonsa i Wyznania wiary z 1552 r."
+      ]
+    },
+    {
+      "id": "2025-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Wierne naśladowanie Księcia Pokoju",
+      "title_clean": "Wierne naśladowanie Księcia Pokoju",
+      "page": 6,
+      "authors": [
+        "John Christian Wenger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezbronność",
+        "uczniostwo",
+        "anabaptyści",
+        "miłość do wroga",
+        "Kościół a państwo"
+      ],
+      "notes": [
+        "adaptacja tekstu Even Unto Death, John Christian Wenger, 1961",
+        "wzmianka o Benjaminie Rushu"
+      ]
+    },
+    {
+      "id": "2025-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Obfitość pełna miłości",
+      "title_clean": "Obfitość pełna miłości",
+      "page": 7,
+      "authors": [
+        "Charles Diller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "nabożeństwo",
+        "modlitwa",
+        "cud",
+        "ojcostwo",
+        "Kościół"
+      ],
+      "notes": [
+        "rozmnożenie chleba i ryb jako obraz nabożeństwa: sześć elementów",
+        "zaczerpnięto z The Christian Contender, kwiecień 2023"
+      ]
+    },
+    {
+      "id": "2025-01-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Bóg jest dobry",
+      "title_clean": "Bóg jest dobry",
+      "page": 9,
+      "authors": [
+        "Jonathan Hershberger"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Bóg",
+        "miłosierdzie",
+        "zbawienie",
+        "nawrócenie",
+        "świadectwo"
+      ],
+      "notes": [
+        "ciąg dalszy na s. 19",
+        "zaczerpnięto z The Timely Truth, marzec 2022"
+      ]
+    },
+    {
+      "id": "2025-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Edukacja dzieci",
+      "title_clean": "Edukacja dzieci",
+      "page": 10,
+      "authors": [
+        "Menno Simons"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "edukacja",
+        "rodzina",
+        "Pismo Święte",
+        "Menno Simons"
+      ],
+      "notes": [
+        "ciąg dalszy na s. 30",
+        "z The Complete Works of Menno Simons (John F. Funk, 1871)"
+      ]
+    },
+    {
+      "id": "2025-01-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Komunikacja w małżeństwie",
+      "title_clean": "Komunikacja w małżeństwie",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Biblical Family Living",
+        "original_title": "Biblical Family Living",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "komunikacja",
+        "małżeństwo",
+        "rola męża",
+        "rola żony",
+        "Estera"
+      ],
+      "notes": [
+        "zaczerpnięto z The Married Life, Biblical Family Living, TGS International, 2020",
+        "Mary i Ben – przykładowa rozmowa; Estera jako wzór"
+      ]
+    },
+    {
+      "id": "2025-01-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Misjonarz (rozdział 5, część pierwsza)",
+      "title_clean": "Misjonarz",
+      "page": 15,
+      "authors": [
+        "Andrew V. Ste. Marie",
+        "Mike Atnip"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Marsz naprzód ze Słowem!",
+        "original_title": "March Forward with the Word",
+        "kind": "book",
+        "part": null,
+        "chapter": 5,
+        "part_label": "rozdział 5, część pierwsza"
+      },
+      "tags": [
+        "Konrad Grebel",
+        "anabaptyści",
+        "chrzest",
+        "misja",
+        "przebudzenie",
+        "reformacja"
+      ],
+      "notes": [
+        "pierwszy chrzest w domu matki Felixa Manza, 21 stycznia 1525; przebudzenie w Zollikon; St. Gall",
+        "fragment książki March Forward with the Word: The Life of Conrad Grebel, Sermon on the Mount Publishing, 2016"
+      ]
+    },
+    {
+      "id": "2025-01-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Radykalny tercet",
+      "title_clean": "Radykalny tercet",
+      "page": 18,
+      "authors": [
+        "David L. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "anabaptyści",
+        "Konrad Grebel",
+        "Felix Manz",
+        "Georg Blaurock",
+        "męczeństwo",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "podtytuł: Bracia szwajcarscy posuwają się naprzód (1525-1529)",
+        "zaczerpnięto z Great Figures in History, Lamp & Light Publishers"
+      ]
+    },
+    {
+      "id": "2025-01-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Wyraziste charaktery",
+      "title_clean": "Wyraziste charaktery",
+      "page": 20,
+      "authors": [
+        "Nelson Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "świadectwo",
+        "mowa",
+        "sól",
+        "wpływ",
+        "charakter"
+      ],
+      "notes": [
+        "zaczerpnięto z Companions, marzec 2022"
+      ]
+    },
+    {
+      "id": "2025-01-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Czas",
+      "title_clean": "Czas",
+      "page": 21,
+      "authors": [
+        "Alfred N. Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "wieczność",
+        "Bóg",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "zaczerpnięto z Companions, czerwiec 2022"
+      ]
+    },
+    {
+      "id": "2025-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Przesłanie od jabłoni",
+      "title_clean": "Przesłanie od jabłoni",
+      "page": 22,
+      "authors": [
+        "Melanie Horning"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "anabaptyści",
+        "prześladowanie",
+        "wierność",
+        "żałoba",
+        "wytrwałość"
+      ],
+      "notes": [
+        "podtytuł: Z wczesnego okresu ruchu anabaptystów",
+        "zaczerpnięto z Partners, kwiecień 2017"
+      ]
+    },
+    {
+      "id": "2025-01-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Pielgrzymka",
+      "title_clean": "Pielgrzymka",
+      "page": 24,
+      "authors": [
+        "D. K. R."
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Jakub",
+        "starość",
+        "wytrwałość",
+        "materializm",
+        "zgorzknienie"
+      ],
+      "notes": [
+        "zaczerpnięto z The Christian Example, maj 2022"
+      ]
+    },
+    {
+      "id": "2025-01-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Do mojej niezamężnej cioci",
+      "title_clean": "Do mojej niezamężnej cioci",
+      "page": 25,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "stan wolny",
+        "służba",
+        "zachęta",
+        "wdzięczność",
+        "rodzina"
+      ],
+      "notes": [
+        "list podpisany „Twoja siostrzenica”",
+        "zaczerpnięto z Family Life, grudzień 2022"
+      ]
+    },
+    {
+      "id": "2025-01-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Andrzej naucza Słowa Bożego",
+      "title_clean": "Andrzej naucza Słowa Bożego",
+      "page": 26,
+      "authors": [
+        "Sharon M. See"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Andreas Castelberger",
+        "Pismo Święte",
+        "książki",
+        "anabaptyści",
+        "niepełnosprawność"
+      ],
+      "notes": [
+        "Andrzej to Andreas Castelberger (przypis wydawcy, odsyła do s. 17)",
+        "zaczerpnięto z Godly Heroes of the Past"
+      ]
+    },
+    {
+      "id": "2025-01-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Im więcej Georg nauczał...",
+      "title_clean": "Im więcej Georg nauczał...",
+      "page": 27,
+      "authors": [
+        "Sharon M. See"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Georg Blaurock",
+        "miłość do wroga",
+        "przebaczenie",
+        "więzienie",
+        "anabaptyści"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-01-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Kocięta dla Michałka",
+      "title_clean": "Kocięta dla Michałka",
+      "page": 28,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "zwierzęta",
+        "Boża opatrzność",
+        "wdzięczność"
+      ],
+      "notes": [
+        "zaczerpnięto ze Story Mates, październik 2022"
+      ]
+    },
+    {
+      "id": "2025-01-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Chcę być chłopcem",
+      "title_clean": "Chcę być chłopcem",
+      "page": 29,
+      "authors": [
+        "Elizabeth Wagler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "akceptacja siebie",
+        "kobieta",
+        "dziadkowie",
+        "dzieciństwo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2025-01-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Niegasnący płomień (część pierwsza)",
+      "title_clean": "Niegasnący płomień",
+      "page": 31,
+      "authors": [
+        "Claudia Esh"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Niegasnący płomień",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": 1,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "prześladowanie",
+        "anabaptyści",
+        "rodzina",
+        "odwaga",
+        "wojna"
+      ],
+      "notes": [
+        "rozdział 1: Początek",
+        "akcja: Niderlandy (Asperen, Rotterdam), książę Alby",
+        "fragment książki A Flame Forever Bright, CAM Books, 2016"
+      ]
+    },
+    {
+      "id": "2025-01-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Będę rozkoszował się śpiewem",
+      "title_clean": "Będę rozkoszował się śpiewem",
+      "title_variants": [
+        "Będę radował się śpiewem"
+      ],
+      "page": 35,
+      "authors": [
+        "Felix Manz"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "śpiew",
+        "radość",
+        "łaska",
+        "męczeństwo",
+        "Felix Manz"
+      ],
+      "notes": [
+        "wiersz napisany na krótko przed męczeńską śmiercią"
+      ]
+    },
+    {
+      "id": "2025-01-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Modlitwa pocieszenia",
+      "title_clean": "Modlitwa pocieszenia",
+      "page": 36,
+      "authors": [
+        "George Blaurock",
+        "Hans van der Reve"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "pocieszenie",
+        "męczeństwo",
+        "wiara",
+        "Georg Blaurock"
+      ],
+      "notes": [
+        "zaczerpnięto z książki Zwierciadło męczenników, s. 431",
+        "napisano na krótko przed męczeńską śmiercią autorów"
+      ]
+    }
+  ],
+  "warnings": [
+    "Brak podpisu autora: 2025-01-07, 2025-01-14 (list podpisany „Twoja siostrzenica”), 2025-01-17",
+    "Tytuł w spisie „Będę rozkoszował się śpiewem”, nagłówek wiersza „Będę radował się śpiewem”: 2025-01-20",
+    "Odcinek 2025-01-08: część pierwsza rozdziału 5 zapisana jako part 1; wcześniejsze odcinki serii „Marsz naprzód ze Słowem!” (2024) mają part null przy oznaczeniu „rozdział N, część …”",
+    "Seria „Niegasnący płomień” ma original_title „A Flame Forever Bright” (nota na s. 34); w 2025-04-15 original_title jest null",
+    "Wydanie upamiętniające 500-lecie początków anabaptyzmu (podtytuł na okładce)"
+  ]
+}

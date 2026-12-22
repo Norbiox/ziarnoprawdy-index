@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 282,
+    "year": 2018,
+    "month": 6,
+    "pages": 36,
+    "source_file": "282June2018.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/282June2018.pdf",
+      "https://drive.google.com/file/d/1MTUVXt0ubHcvIBv1HE_s45V_N6pwCYrO/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2026/04/282June2018-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Drzwi zostały zamknięte",
+      "Siła pychy",
+      "Kto tu rządzi?",
+      "Wzajemna pomoc",
+      "Zwycięzki wybór",
+      "Fałszywy krok Leny"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2018-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Drzwi zostały zamknięte",
+      "title_clean": "Drzwi zostały zamknięte",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "Jezus Chrystus",
+        "powtórne przyjście Chrystusa",
+        "czujność",
+        "sąd"
+      ],
+      "notes": [
+        "o drzwiach arki Noego, pannach mądrych i głupich oraz Jezusie jako drzwiach",
+        "punkt wyjścia: spóźnienie na samolot w Atlancie"
+      ]
+    },
+    {
+      "id": "2018-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Siła pychy",
+      "title_clean": "Siła pychy",
+      "page": 5,
+      "authors": [
+        "Galen Eberly"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pycha",
+        "pokora",
+        "bunt",
+        "myśli",
+        "pokuta"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, grudzień 2015, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2018-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Strzeż się chciwości",
+      "title_clean": "Strzeż się chciwości",
+      "page": 6,
+      "authors": [
+        "Philip Nighswander"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "chciwość",
+        "pieniądze",
+        "bałwochwalstwo",
+        "pokusa",
+        "zadowolenie"
+      ],
+      "notes": [
+        "o przypowieści o bogaczu i stodołach (Łk 12,15-21)",
+        "przedruk z The Christian Contender, wrzesień 2016, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2018-06-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Opieka duszpasterska nad zgromadzeniem",
+      "title_clean": "Opieka duszpasterska nad zgromadzeniem",
+      "page": 8,
+      "authors": [
+        "Wendell Eberly"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przywództwo",
+        "Kościół",
+        "służba",
+        "pokora",
+        "modlitwa"
+      ],
+      "notes": [
+        "o 1 P 5,1-5",
+        "przedruk z The Eastern Mennonite Testimony"
+      ]
+    },
+    {
+      "id": "2018-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Składniki szczęścia domowego",
+      "title_clean": "Składniki szczęścia domowego",
+      "page": 10,
+      "authors": [
+        "James Dale Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rodzina",
+        "mądrość",
+        "wdzięczność",
+        "akceptacja",
+        "radość"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, październik 2015, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2018-06-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Kto tu rządzi?",
+      "title_clean": "Kto tu rządzi?",
+      "page": 11,
+      "authors": [
+        "Betty"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "władza",
+        "pycha",
+        "jedność",
+        "małżeństwo",
+        "uległość"
+      ],
+      "notes": [
+        "relacja kobiety o wspólnym sprzątaniu szkoły i chęci kierowania pracą",
+        "motto: Diotrefes (3 J 9)",
+        "przedruk z Family Life, sierpień-wrzesień 2015, Pathway Publishers"
+      ]
+    },
+    {
+      "id": "2018-06-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Boaz—upuszczanie kłosów",
+      "title_clean": "Boaz – upuszczanie kłosów",
+      "page": 12,
+      "authors": [
+        "Ronald Ebersole"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ojcostwo",
+        "Boaz",
+        "wychowanie dzieci",
+        "hojność",
+        "wpływ"
+      ],
+      "notes": [
+        "o Boazie i Rut (Rt 2) jako wzorze dla ojców",
+        "przedruk z Home Horizons, wrzesień 2015, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2018-06-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Dzieci są dziedzictwem Boga",
+      "title_clean": "Dzieci są dziedzictwem Boga",
+      "page": 14,
+      "authors": [
+        "Melvin Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "dziedzictwo",
+        "rodzina",
+        "macierzyństwo",
+        "ojcostwo"
+      ],
+      "notes": [
+        "o kontroli urodzeń i wartości dzieci",
+        "przedruk z Light of Life, tom 35 nr 2, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2018-06-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Walki w Anglii: 1603-1689 (część pierwsza)",
+      "title_clean": "Walki w Anglii: 1603-1689",
+      "page": 15,
+      "authors": [
+        "Mark Burkholder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Walki w Anglii: 1603-1689",
+        "original_title": null,
+        "kind": "book",
+        "part": 1,
+        "chapter": null,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "historia Kościoła",
+        "purytanie",
+        "Kościół a państwo",
+        "Pismo Święte",
+        "historia"
+      ],
+      "notes": [
+        "z podręcznika Understanding the Past Five Centuries, A Christian Perspective (Rod and Staff Publishers)",
+        "kontynuacja serii o historii Europy",
+        "o życiu w XVII-wiecznej Anglii, Jakubie I, przekładzie Biblii, purytanach, Karolu I i wojnie domowej",
+        "zawiera pytania kontrolne"
+      ]
+    },
+    {
+      "id": "2018-06-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Wzajemna pomoc",
+      "title_clean": "Wzajemna pomoc",
+      "page": 18,
+      "authors": [
+        "Joan Keener"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "zwierzęta",
+        "stworzenie",
+        "rośliny",
+        "pokój"
+      ],
+      "notes": [
+        "o symbiozie w przyrodzie (akacja i mrówki, termity i pierwotniaki)",
+        "przedruk z Companions, maj 2015, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2018-06-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Bezpieczne korzystanie z wody",
+      "title_clean": "Bezpieczne korzystanie z wody",
+      "page": 19,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "wychowanie dzieci",
+        "dzieciństwo",
+        "zdrowie"
+      ],
+      "notes": [
+        "porady o oparzeniach, kąpieli i utonięciach dzieci",
+        "przedruk z Plain News"
+      ]
+    },
+    {
+      "id": "2018-06-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Przerażający skok",
+      "title_clean": "Przerażający skok",
+      "page": 21,
+      "authors": [
+        "Billy Caudill"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "wiara",
+        "zwierzęta",
+        "odwaga",
+        "Jan Chrzciciel"
+      ],
+      "notes": [
+        "o kaczce karolince (Aix sponsa), której pisklęta skaczą z dziupli",
+        "przedruk z Partners, grudzień 2014, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2018-06-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Zwycięski wybór",
+      "title_clean": "Zwycięski wybór",
+      "page": 22,
+      "authors": [
+        "Galen Kreider"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wybór",
+        "odłączenie od świata",
+        "pokusa",
+        "młodość",
+        "Kościół",
+        "zwycięstwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, wrzesień 2015, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2018-06-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Hermon – góra jedności",
+      "title_clean": "Hermon – góra jedności",
+      "page": 23,
+      "authors": [
+        "Glen Ray Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "jedność",
+        "rodzina",
+        "Kościół",
+        "służba"
+      ],
+      "notes": [
+        "o Ps 133 i rosie Hermonu",
+        "przedruk z Home Horizons, marzec 2016, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2018-06-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Dwie rady dla panny młodej i pana młodego",
+      "title_clean": "Dwie rady dla panny młodej i pana młodego",
+      "page": 24,
+      "authors": [
+        "Daniel R. Horst"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "dom",
+        "radość",
+        "modlitwa",
+        "młodość"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, kwiecień 2016"
+      ]
+    },
+    {
+      "id": "2018-06-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Znamię",
+      "title_clean": "Znamię",
+      "page": 26,
+      "authors": [
+        "Miriam Burkholder"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "akceptacja siebie",
+        "ciało człowieka",
+        "przyjaźń",
+        "stworzenie"
+      ],
+      "notes": [
+        "chłopiec chce zeskrobać znamię z twarzy",
+        "przedruk ze Story Mates, lipiec 2016, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2018-06-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Fałszywy krok Leny",
+      "title_clean": "Fałszywy krok Leny",
+      "page": 27,
+      "authors": [
+        "Faythelma Bechtel"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "lenistwo",
+        "gniew",
+        "konsekwencja"
+      ],
+      "notes": [
+        "dziewczynka unika zbierania truskawek i nadeptuje na gwóźdź",
+        "przedruk ze Story Mates, czerwiec 2016, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2018-06-18",
+      "order": 18,
+      "category": "Fragment książki",
+      "title": "Schronienie dla Betteken (część pierwsza)",
+      "title_clean": "Schronienie dla Betteken",
+      "title_variants": [
+        "Schronienie dla Bettken"
+      ],
+      "page": 29,
+      "authors": [
+        "Diane Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Schronienie dla Betteken",
+        "original_title": "Betteken's Refuge",
+        "kind": "book",
+        "part": 1,
+        "chapter": 1,
+        "part_label": "część pierwsza"
+      },
+      "tags": [
+        "anabaptyści",
+        "Mayeken Wens",
+        "prześladowanie",
+        "rodzina",
+        "historia Kościoła"
+      ],
+      "notes": [
+        "podtytuł: Historia Mayeken Wens widziana oczami jej córki",
+        "seria: pierwsi anabaptyści",
+        "rozdział 1: Świat Betteken; rozdział 2: Spacer po mieście",
+        "akcja: Antwerpia, Niderlandy hiszpańskie",
+        "Fragment książki Betteken’s Refuge ©2015 TGS International",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2018-06-19",
+      "order": 19,
+      "category": "Poezja",
+      "title": "List pisany sercem",
+      "title_clean": "List pisany sercem",
+      "page": 35,
+      "authors": [
+        "Ewa Furmańska"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "miłość",
+        "Bóg",
+        "przebaczenie",
+        "krzyż"
+      ],
+      "notes": [
+        "wiersz datowany 19.08.1997"
+      ]
+    },
+    {
+      "id": "2018-06-20",
+      "order": 20,
+      "category": "Ostatnia strona",
+      "title": "Spotkanie z lwem",
+      "title_clean": "Spotkanie z lwem",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "cierpienie",
+        "posłuszeństwo",
+        "pokój",
+        "Daniel"
+      ],
+      "notes": [
+        "o proroku zabitym przez lwa (1 Krl 13) i Danielu w lwiej jamie",
+        "przedruk z Heart Talks"
+      ]
+    }
+  ],
+  "warnings": [
+    "2018-06-06: autor podpisany pseudonimem „Betty” (w cudzysłowie); forma story niepewna (relacja wspomnieniowa z dialogami)",
+    "2018-06-09: nowa seria z podręcznika Understanding the Past Five Centuries; tytuł serii według nagłówka, original_title null jak w poprzednich częściach podręcznika (2018-01…03)",
+    "2018-06-11: brak podpisu autora (przedruk z Plain News)",
+    "2018-06-12: podpis wydrukowany jako „Pani Billy Caudill”; zapisano „Billy Caudill”",
+    "2018-06-13: na okładce „Zwycięzki wybór” (literówka), w spisie i nagłówku „Zwycięski wybór”",
+    "2018-06-18: nagłówek artykułu „Schronienie dla Bettken” (literówka), w spisie i tekście „Betteken”; odcinek zawiera rozdziały 1 i 2",
+    "2018-06-20: brak podpisu autora (przedruk z Heart Talks)"
+  ]
+}

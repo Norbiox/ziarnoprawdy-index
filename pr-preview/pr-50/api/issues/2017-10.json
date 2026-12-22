@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 274,
+    "year": 2017,
+    "month": 10,
+    "pages": 36,
+    "source_file": "274October2017.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/17vsc1Uek46ymHkAh-zfRMxI43V0onptS/view"
+    ],
+    "cover_highlights": [
+      "Żywe kamienie",
+      "Tragedia hipokryzji",
+      "Pragnienie Króla",
+      "Czy małżeństwo jest przestarzałe?",
+      "Niecałą minutę później"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2017-10-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Żywe kamienie",
+      "title_clean": "Żywe kamienie",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Kościół",
+        "Jezus Chrystus",
+        "świętość",
+        "posłuszeństwo",
+        "jedność"
+      ],
+      "notes": [
+        "rozważanie nad 1 Listem Piotra 2,1–5"
+      ]
+    },
+    {
+      "id": "2017-10-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Wieczność",
+      "title_clean": "Wieczność",
+      "page": 5,
+      "authors": [
+        "Wilbur D. Kropf"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wieczność",
+        "czas",
+        "niebo",
+        "piekło",
+        "wybór"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, listopad 2014"
+      ]
+    },
+    {
+      "id": "2017-10-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Doktryna życia pozagrobowego",
+      "title_clean": "Doktryna życia pozagrobowego",
+      "page": 8,
+      "authors": [
+        "Herbert Torkelson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "śmierć",
+        "zmartwychwstanie",
+        "niebo",
+        "piekło",
+        "dusza",
+        "sąd"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, wrzesień 2014",
+        "wstęp od redaktora naczelnego"
+      ]
+    },
+    {
+      "id": "2017-10-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Paradoksy",
+      "title_clean": "Paradoksy",
+      "page": 10,
+      "authors": [
+        "Michael Hughes"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "paradoks",
+        "zwycięstwo",
+        "śmierć",
+        "pokora",
+        "służba"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, styczeń 2014"
+      ]
+    },
+    {
+      "id": "2017-10-05",
+      "order": 5,
+      "category": "Nauczanie",
+      "title": "Tragedia hipokryzji",
+      "title_clean": "Tragedia hipokryzji",
+      "page": 11,
+      "authors": [
+        "Kenneth Witmer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hipokryzja",
+        "łaska",
+        "grzech",
+        "zwycięstwo",
+        "śpiew"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, grudzień 2015"
+      ]
+    },
+    {
+      "id": "2017-10-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Wyrazy uznania dla naszych seniorów",
+      "title_clean": "Wyrazy uznania dla naszych seniorów",
+      "page": 12,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "szacunek",
+        "cierpienie",
+        "nadzieja"
+      ],
+      "notes": [
+        "przedruk z Family Life, czerwiec 2015"
+      ]
+    },
+    {
+      "id": "2017-10-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Czy małżeństwo jest przestarzałe?",
+      "title_clean": "Czy małżeństwo jest przestarzałe?",
+      "page": 13,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "przysięga",
+        "miłość",
+        "rozwód",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, luty 2015"
+      ]
+    },
+    {
+      "id": "2017-10-08",
+      "order": 8,
+      "category": "Dla rodziców",
+      "title": "Przekonania wpojone w sumienie",
+      "title_clean": "Przekonania wpojone w sumienie",
+      "page": 14,
+      "authors": [
+        "Omar Miller"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "sumienie",
+        "wychowanie dzieci",
+        "prawda",
+        "karcenie",
+        "strach"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, marzec 2015"
+      ]
+    },
+    {
+      "id": "2017-10-09",
+      "order": 9,
+      "category": "Dla rodziców",
+      "title": "Błogosławieństwo od starszych osób",
+      "title_clean": "Błogosławieństwo od starszych osób",
+      "page": 15,
+      "authors": [
+        "Matthew Carpenter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "starość",
+        "szacunek",
+        "wychowanie dzieci",
+        "mądrość",
+        "wpływ"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, kwiecień 2015"
+      ]
+    },
+    {
+      "id": "2017-10-10",
+      "order": 10,
+      "category": "Część historyczna",
+      "title": "Renesans i reformacja: 1300-1600 (część 3)",
+      "title_clean": "Renesans i reformacja: 1300-1600",
+      "page": 17,
+      "authors": [],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Renesans i reformacja 1300–1600",
+        "original_title": null,
+        "kind": "book",
+        "part": 3,
+        "chapter": null,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "reformacja",
+        "anabaptyści",
+        "historia Kościoła",
+        "Ulrich Zwingli",
+        "Menno Simons",
+        "prześladowanie"
+      ],
+      "notes": [
+        "z podręcznika Understanding the Past Five Centuries, A Christian Perspective (Rod and Staff Publishers)",
+        "podtytuł: Reformacja protestancka w Szwajcarii",
+        "o Zwinglim, Henryku VIII, Braciach Szwajcarskich i Menno Simonsie"
+      ]
+    },
+    {
+      "id": "2017-10-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Halloween: Co powinniście o tym wiedzieć",
+      "title_clean": "Halloween: Co powinniście o tym wiedzieć",
+      "page": 20,
+      "authors": [
+        "Roger L. Berry"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Halloween",
+        "okultyzm",
+        "przesąd",
+        "bałwochwalstwo",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "przedruk z Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2017-10-12",
+      "order": 12,
+      "category": "Część praktyczna",
+      "title": "Konserwacja drewna",
+      "title_clean": "Konserwacja drewna",
+      "page": 22,
+      "authors": [
+        "Leon Zeiset"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "gospodarstwo domowe",
+        "praca",
+        "szafarstwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, styczeń 2015"
+      ]
+    },
+    {
+      "id": "2017-10-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Dzisiaj czy jutro?",
+      "title_clean": "Dzisiaj czy jutro?",
+      "page": 23,
+      "authors": [
+        "Darla Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "uczciwość",
+        "rodzeństwo",
+        "sumienie",
+        "pojednanie",
+        "grzech"
+      ],
+      "notes": [
+        "przedruk z The Christian Pathway, listopad 2013"
+      ]
+    },
+    {
+      "id": "2017-10-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Pragnienie Króla",
+      "title_clean": "Pragnienie Króla",
+      "page": 25,
+      "authors": [
+        "Esther Joy Freed"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "piękno",
+        "akceptacja siebie",
+        "rodzeństwo",
+        "cierpliwość",
+        "świadectwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, listopad 2012"
+      ]
+    },
+    {
+      "id": "2017-10-15",
+      "order": 15,
+      "category": "Dla młodzieży",
+      "title": "Niecałą minutę później",
+      "title_clean": "Niecałą minutę później",
+      "title_variants": [
+        "Niecałą minutę później..."
+      ],
+      "page": 26,
+      "authors": [
+        "Robert Stauffer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "posłuszeństwo",
+        "bezpieczeństwo",
+        "pycha",
+        "młodość",
+        "mądrość"
+      ],
+      "notes": [
+        "przedruk z Companions, wrzesień 2010",
+        "wypadek w warsztacie; Red Lake"
+      ]
+    },
+    {
+      "id": "2017-10-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Kiedy Piotruś nie słyszał",
+      "title_clean": "Kiedy Piotruś nie słyszał",
+      "page": 28,
+      "authors": [
+        "S. Brubacher"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "lenistwo",
+        "praca",
+        "rodzeństwo",
+        "dziadkowie"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, październik 2014"
+      ]
+    },
+    {
+      "id": "2017-10-17",
+      "order": 17,
+      "category": "Kącik dla dzieci",
+      "title": "Kłopoty",
+      "title_clean": "Kłopoty",
+      "page": 29,
+      "authors": [
+        "Lucy Hochstedler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "choroba",
+        "dziadkowie",
+        "zaufanie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, październik 2014"
+      ]
+    },
+    {
+      "id": "2017-10-18",
+      "order": 18,
+      "category": "Kącik dla dzieci",
+      "title": "Pomoc Roberta",
+      "title_clean": "Pomoc Roberta",
+      "page": 30,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "służba",
+        "Kościół",
+        "porządek",
+        "uprzejmość"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, styczeń 2015"
+      ]
+    },
+    {
+      "id": "2017-10-19",
+      "order": 19,
+      "category": "Fragment książki",
+      "title": "Pionier (część trzynasta)",
+      "title_clean": "Pionier",
+      "page": 31,
+      "authors": [
+        "Rachael Lofgren"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Pionier",
+        "original_title": "Trailblazer",
+        "kind": "book",
+        "part": 13,
+        "chapter": 15,
+        "part_label": "część trzynasta"
+      },
+      "tags": [
+        "misja",
+        "emigracja",
+        "Boża opatrzność",
+        "rodzina",
+        "przeprowadzka"
+      ],
+      "notes": [
+        "podtytuł: Podróż wizjonera",
+        "rozdział 15: Na czas taki jak ten",
+        "akcja: Kostaryka, 1968, wybuch wulkanu",
+        "Fragment książki Trailblazer ©2014 TGS International"
+      ]
+    },
+    {
+      "id": "2017-10-20",
+      "order": 20,
+      "category": "Poezja",
+      "title": "Nowe życie",
+      "title_clean": "Nowe życie",
+      "page": 35,
+      "authors": [],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "nawrócenie",
+        "zbawienie",
+        "strach",
+        "łaska",
+        "nadzieja"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2017-10-21",
+      "order": 21,
+      "category": "Ostatnia strona",
+      "title": "Tylko dwa grosze!",
+      "title_clean": "Tylko dwa grosze!",
+      "page": 36,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "hojność",
+        "pieniądze",
+        "serce",
+        "ubóstwo",
+        "szafarstwo"
+      ],
+      "notes": [
+        "przedruk z Charting a Course, © 2001 TGS International",
+        "o ubogiej wdowie (Mk 12,41–44)"
+      ]
+    }
+  ],
+  "warnings": [
+    "2017-10-06: brak podpisu autora (przedruk z Family Life)",
+    "2017-10-07: brak podpisu autora (przedruk ze Star of Hope)",
+    "2017-10-10: brak podpisu autora; seria oznaczona jako book (fragment podręcznika Understanding the Past Five Centuries), tytuł serii jak w 2017-09-09",
+    "2017-10-11: brak noty o czasopiśmie źródłowym, tylko Christian Light Publications",
+    "2017-10-15: forma article, choć to relacja autora z dialogami; do potwierdzenia",
+    "2017-10-18: brak podpisu autora (przedruk z Home Horizons)",
+    "2017-10-20: brak podpisu autora wiersza",
+    "2017-10-21: brak podpisu autora (przedruk z Charting a Course, TGS International)"
+  ]
+}

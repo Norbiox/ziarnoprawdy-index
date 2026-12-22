@@ -1,0 +1,470 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2011,
+    "month": 1,
+    "pages": 44,
+    "source_file": "2011_01.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1pK-uz9n_QBtPmEa-j0ldEAJ4NoooMM8w/view"
+    ],
+    "cover_highlights": [
+      "Czas",
+      "Drzewo o jadalnej korze",
+      "Razem jest lepiej",
+      "Wspólne dźwiganie brzemion",
+      "Kiedy pszczoła urządliła moją mamę"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2011-01-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Czas",
+      "title_clean": "Czas",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czas",
+        "wieczność",
+        "pokuta",
+        "Nowy Rok",
+        "stworzenie"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-01-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Telewizja",
+      "title_clean": "Telewizja",
+      "page": 5,
+      "authors": [
+        "Felipe Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "telewizja",
+        "rodzina",
+        "odłączenie od świata",
+        "czystość",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "podtytuł: wirus zła dwudziestego pierwszego wieku",
+        "przedruk z Publicadora La Merced, Pital de San Carlos, Kostaryka"
+      ]
+    },
+    {
+      "id": "2011-01-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Pokusy",
+      "title_clean": "Pokusy",
+      "page": 8,
+      "authors": [
+        "James D. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokusa",
+        "szatan",
+        "grzech",
+        "zwycięstwo",
+        "modlitwa"
+      ],
+      "notes": [
+        "na podstawie kazania",
+        "przedruk z The Christian Contender, listopad 2009"
+      ]
+    },
+    {
+      "id": "2011-01-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Księga, która mówi",
+      "title_clean": "Księga, która mówi",
+      "page": 10,
+      "authors": [
+        "David Menton"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "Henry M. Stanley",
+        "nawrócenie",
+        "świadectwo",
+        "samotność"
+      ],
+      "notes": [
+        "świadectwo Henry'ego M. Stanleya z Afryki",
+        "przedruk z The Prairie Overcomer"
+      ]
+    },
+    {
+      "id": "2011-01-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Córki Sary",
+      "title_clean": "Córki Sary",
+      "page": 11,
+      "authors": [
+        "Genevieve M. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Córki Sary",
+        "original_title": "Daughters of Sarah",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola żony",
+        "małżeństwo",
+        "uległość",
+        "dom",
+        "Pismo Święte"
+      ],
+      "notes": [
+        "fragment książki Daughters of Sarah, ©1991 Brentwood Christian Press",
+        "zawiera wstęp do książki"
+      ]
+    },
+    {
+      "id": "2011-01-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Synowie Abrahama",
+      "title_clean": "Synowie Abrahama",
+      "page": 15,
+      "authors": [
+        "Walter F. White"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Synowie Abrahama",
+        "original_title": "Sons of Abraham",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "rola męża",
+        "małżeństwo",
+        "ojcostwo",
+        "odpowiedzialność",
+        "rodzina"
+      ],
+      "notes": [
+        "fragment książki Sons of Abraham, ©1998 Brentwood Christian Press",
+        "zawiera wstęp do książki"
+      ]
+    },
+    {
+      "id": "2011-01-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Listy z Syberii",
+      "title_clean": "Listy z Syberii",
+      "page": 20,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Listy z Syberii",
+        "original_title": null,
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "prześladowanie",
+        "komunizm",
+        "cierpienie",
+        "ewangelizacja",
+        "rodzina"
+      ],
+      "notes": [
+        "listy więźnia z Syberii do żony, 1945",
+        "ciąg dalszy na str. 30",
+        "ciąg dalszy nastąpi",
+        "z książki They Would Not Be Silent, ©2001 TGS International"
+      ]
+    },
+    {
+      "id": "2011-01-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Drzewo o jadalnej korze",
+      "title_clean": "Drzewo o jadalnej korze",
+      "page": 22,
+      "authors": [
+        "Diane Ambur"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "rośliny",
+        "przyroda",
+        "praca",
+        "historia"
+      ],
+      "notes": [
+        "o cynamonie",
+        "przedruk z Nature Friend, grudzień 2007"
+      ]
+    },
+    {
+      "id": "2011-01-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Sieć życia",
+      "title_clean": "Sieć życia",
+      "page": 23,
+      "authors": [
+        "John Hudson Tiner"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "przyroda",
+        "zwierzęta",
+        "rośliny",
+        "stworzenie"
+      ],
+      "notes": [
+        "o symbiozie w przyrodzie"
+      ]
+    },
+    {
+      "id": "2011-01-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Strzeżmy swych serc",
+      "title_clean": "Strzeżmy swych serc",
+      "page": 25,
+      "authors": [
+        "Rodney Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "czystość",
+        "młodość",
+        "myśli",
+        "małżeństwo",
+        "samodyscyplina"
+      ],
+      "notes": [
+        "przedruk z The Christian Contender, lipiec 2009"
+      ]
+    },
+    {
+      "id": "2011-01-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Razem jest lepiej",
+      "title_clean": "Razem jest lepiej",
+      "page": 27,
+      "authors": [
+        "Muriel Larson"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "jedność",
+        "zwierzęta",
+        "rodzina",
+        "praca",
+        "posłuszeństwo rodzicom"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2011-01-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Wspólne dźwiganie brzemion",
+      "title_clean": "Wspólne dźwiganie brzemion",
+      "page": 28,
+      "authors": [],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "jedność",
+        "komunikacja",
+        "pokora",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Family Life, grudzień 2008"
+      ]
+    },
+    {
+      "id": "2011-01-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Kiedy pszczoła urządliła moją mamę",
+      "title_clean": "Kiedy pszczoła użądliła moją mamę",
+      "page": 29,
+      "authors": [],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "krzyż",
+        "Jezus Chrystus",
+        "nawrócenie",
+        "macierzyństwo"
+      ],
+      "notes": [
+        "traktat Pilgrim Tract Society"
+      ]
+    },
+    {
+      "id": "2011-01-14",
+      "order": 14,
+      "category": "Kącik dla dzieci",
+      "title": "Kto się o was troszczy?",
+      "title_clean": "Kto się o was troszczy?",
+      "page": 31,
+      "authors": [
+        "Mrs. Luke Detwiler"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "zaufanie",
+        "żałoba",
+        "rodzina",
+        "Kościół"
+      ],
+      "notes": [
+        "przedruk z Story Mates, październik 2009"
+      ]
+    },
+    {
+      "id": "2011-01-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Zagubione pisklęta",
+      "title_clean": "Zagubione pisklęta",
+      "page": 32,
+      "authors": [
+        "Mrs. Tobie Schmucker"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "posłuszeństwo rodzicom",
+        "bezpieczeństwo",
+        "zwierzęta",
+        "rodzina"
+      ],
+      "notes": [
+        "przedruk z Family Life, październik 2008"
+      ]
+    },
+    {
+      "id": "2011-01-16",
+      "order": 16,
+      "category": "Fragment książki",
+      "title": "W poszukiwaniu domu (część 10)",
+      "title_clean": "W poszukiwaniu domu",
+      "page": 35,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "W poszukiwaniu domu",
+        "original_title": "In Search of Home",
+        "kind": "book",
+        "part": 10,
+        "chapter": null,
+        "part_label": "część 10"
+      },
+      "tags": [
+        "uchodźcy",
+        "Boża opatrzność",
+        "modlitwa",
+        "uzdrowienie",
+        "rodzina"
+      ],
+      "notes": [
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2011-01-17",
+      "order": 17,
+      "category": "Poezja",
+      "title": "Studnia życia",
+      "title_clean": "Studnia życia",
+      "page": 43,
+      "authors": [
+        "Hanna Kowalczyk"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "krzyż",
+        "zbawienie",
+        "Jezus Chrystus",
+        "ewangelizacja"
+      ],
+      "notes": [
+        "ze zbioru poezji Wzgórze Hańby",
+        "datowany 29.08.2007"
+      ]
+    },
+    {
+      "id": "2011-01-18",
+      "order": 18,
+      "category": "Ostatnia strona",
+      "title": "Codzienne skarby duchowe",
+      "title_clean": "Codzienne skarby duchowe",
+      "page": 44,
+      "authors": [
+        "Lester Troyer"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Duch Święty",
+        "praca",
+        "czystość",
+        "modlitwa"
+      ],
+      "notes": [
+        "kilka krótkich myśli i modlitwa",
+        "z Daily Devotional Treasures"
+      ]
+    }
+  ],
+  "warnings": [
+    "Autor nieustalony (brak podpisu): 2011-01-12, 2011-01-13",
+    "Literówka w tytule (spis, okładka i nagłówek: „urządliła”); title_clean poprawiony na „użądliła”: 2011-01-13",
+    "Niepewna seria: 2011-01-05 i 2011-01-06 to fragmenty książek (Daughters of Sarah, Sons of Abraham) bez numeru części; zawierają wstęp, więc mogą być kontynuowane w kolejnych numerach",
+    "Seria „Listy z Syberii” (2011-01-07, -02-09, -03-11) z antologii They Would Not Be Silent: original_title = null jak „Pusta kobieta” (2010) i „Do zobaczenia w Niebie”, by nie łączyć różnych historii z tej książki; 2011-01-07 bez numeru części, kończy się „ciąg dalszy nastąpi”",
+    "Niepewna forma (listy, historia oparta na faktach, z książki; book_excerpt czy article): 2011-01-07",
+    "Niepewna forma (anegdota z dialogiem i wykładem; article czy story): 2011-01-12, 2011-01-13"
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": 306,
+    "year": 2020,
+    "month": 6,
+    "pages": 36,
+    "source_file": "306June2020.pdf",
+    "urls": [
+      "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/306June2020.pdf",
+      "https://drive.google.com/file/d/1gsPrGCG7JULsipUBSietipwgr14QgxOG/view"
+    ],
+    "thumbnail_url": "https://ziarnoprawdy.pl/wp-content/uploads/2022/06/306June2020-pdf-231x300.jpg",
+    "cover_highlights": [
+      "Pokuta – w Gilgal, w Jerychu i w naszych sercach",
+      "Prawdziwe bezpieczeństwo",
+      "Zawsze obfitujący w służbie",
+      "Ktoś widzi"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2020-06-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "title": "Pokuta – w Gilgal, w Jerychu i w naszych sercach",
+      "title_clean": "Pokuta – w Gilgal, w Jerychu i w naszych sercach",
+      "page": 3,
+      "authors": [
+        "James K. Nolt"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pokuta",
+        "posłuszeństwo",
+        "sprawiedliwość własna",
+        "Saul",
+        "Zacheusz"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-06-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Kazanie łatwiej zapamiętać dzięki ilustracjom (część szósta)",
+      "title_clean": "Kazanie łatwiej zapamiętać dzięki ilustracjom",
+      "page": 5,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Jak efektywnie przemawiać",
+        "original_title": "Plain Speaking",
+        "kind": "book",
+        "part": 6,
+        "chapter": null,
+        "part_label": "część szósta"
+      },
+      "tags": [
+        "kazanie",
+        "komunikacja",
+        "mowa",
+        "przywództwo"
+      ],
+      "notes": [
+        "nagłówek cyklu: Jak efektywnie przemawiać",
+        "przedruk z Plain Speaking © 2007 David W. Bercot, Scroll Publishing"
+      ]
+    },
+    {
+      "id": "2020-06-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Rozmyślania nad Psalmem 78",
+      "title_clean": "Rozmyślania nad Psalmem 78",
+      "page": 9,
+      "authors": [
+        "David Keeney"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Stary Testament",
+        "Izrael",
+        "pamięć",
+        "Boża opatrzność",
+        "historia"
+      ],
+      "notes": [
+        "przedruk z The Timely Truth, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2020-06-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "Prawdziwe bezpieczeństwo",
+      "title_clean": "Prawdziwe bezpieczeństwo",
+      "page": 11,
+      "authors": [
+        "John David Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "bezpieczeństwo",
+        "zaufanie",
+        "materializm",
+        "wieczność",
+        "pokuta"
+      ],
+      "notes": [
+        "przedruk ze Star of Hope, maj 2018"
+      ]
+    },
+    {
+      "id": "2020-06-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "„Mężowie, miłujcie” (część druga)",
+      "title_clean": "„Mężowie, miłujcie”",
+      "page": 12,
+      "authors": [
+        "Richard Koehn"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Potrójny sznur",
+        "original_title": null,
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część druga"
+      },
+      "tags": [
+        "rola męża",
+        "małżeństwo",
+        "miłość",
+        "rola żony",
+        "komunikacja"
+      ],
+      "notes": [
+        "fragment książki Potrójny sznur (A Threefold Cord © 1996 Gospel Publishers)",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2020-06-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Gdy życzliwość spotyka się z uległością",
+      "title_clean": "Gdy życzliwość spotyka się z uległością",
+      "page": 14,
+      "authors": [
+        "Jeremy Burkholder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "małżeństwo",
+        "uległość",
+        "rola męża",
+        "rola żony",
+        "uprzejmość",
+        "przywództwo"
+      ],
+      "notes": [
+        "przedruk z Home Horizons, lipiec 2018, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2020-06-07",
+      "order": 7,
+      "category": "Część historyczna",
+      "title": "Anabaptyści – ani katolicy, ani protestanci (część czwarta)",
+      "title_clean": "Anabaptyści – ani katolicy, ani protestanci",
+      "page": 16,
+      "authors": [
+        "William R. McGrath"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Anabaptyści – ani katolicy, ani protestanci",
+        "original_title": "The Anabaptists: Neither Catholics Nor Protestants",
+        "kind": "book",
+        "part": 4,
+        "chapter": null,
+        "part_label": "część czwarta"
+      },
+      "tags": [
+        "anabaptyści",
+        "reformacja",
+        "historia Kościoła",
+        "misja",
+        "Kościół a państwo"
+      ],
+      "notes": [
+        "fragment książki The Anabaptists: Neither Catholics Nor Protestants",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2020-06-08",
+      "order": 8,
+      "category": "Część praktyczna",
+      "title": "Krew ratująca życie",
+      "title_clean": "Krew ratująca życie",
+      "page": 20,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "krzyż",
+        "usprawiedliwienie",
+        "oczyszczenie",
+        "Jezus Chrystus"
+      ],
+      "notes": [
+        "przedruk z Companions, kwiecień 2017, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2020-06-09",
+      "order": 9,
+      "category": "Część praktyczna",
+      "title": "Zawsze obfitujący w służbie",
+      "title_clean": "Zawsze obfitujący w służbie",
+      "page": 21,
+      "authors": [
+        "Howard Bean"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "czas",
+        "punktualność",
+        "szafarstwo",
+        "uprzejmość"
+      ],
+      "notes": [
+        "przedruk z Companions, styczeń 2018, Christian Light Publications"
+      ]
+    },
+    {
+      "id": "2020-06-10",
+      "order": 10,
+      "category": "Dla młodzieży",
+      "title": "Zrzucanie winy",
+      "title_clean": "Zrzucanie winy",
+      "page": 23,
+      "authors": [
+        "Cephas Kauffman"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "odpowiedzialność",
+        "grzech",
+        "pokuta",
+        "wybór"
+      ],
+      "notes": [
+        "przedruk z Our Young People, © 2016 Freda Kauffman"
+      ]
+    },
+    {
+      "id": "2020-06-11",
+      "order": 11,
+      "category": "Dla młodzieży",
+      "title": "Badajmy Pisma: Szacunek dla władzy",
+      "title_clean": "Szacunek dla władzy",
+      "page": 24,
+      "authors": [
+        "Arlin Sensenig"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "władza",
+        "szacunek",
+        "Kościół a państwo",
+        "bunt",
+        "uległość"
+      ],
+      "notes": [
+        "rubryka: Badajmy Pisma",
+        "przedruk ze Star of Hope, maj 2018, Rod and Staff Publishers"
+      ]
+    },
+    {
+      "id": "2020-06-12",
+      "order": 12,
+      "category": "Kącik dla dzieci",
+      "title": "Ktoś widzi",
+      "title_clean": "Ktoś widzi",
+      "page": 26,
+      "authors": [
+        "Karen Martin"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "Boża opatrzność",
+        "Bóg",
+        "żałoba",
+        "przeprowadzka",
+        "rodzina"
+      ],
+      "notes": [
+        "podtytuł: oparte na prawdziwych wydarzeniach z dawnych lat",
+        "przedruk ze Story Mates, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2020-06-13",
+      "order": 13,
+      "category": "Kącik dla dzieci",
+      "title": "Niebo jest cudowne",
+      "title_clean": "Niebo jest cudowne",
+      "page": 28,
+      "authors": [
+        "Romaine Stauffer"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "niebo",
+        "dziadkowie",
+        "zmartwychwstanie",
+        "wieczność"
+      ],
+      "notes": [
+        "przedruk ze Story Mates, kwiecień 2018"
+      ]
+    },
+    {
+      "id": "2020-06-14",
+      "order": 14,
+      "category": "Fragment książki",
+      "title": "Z Panem na zawsze (część szósta)",
+      "title_clean": "Z Panem na zawsze",
+      "page": 29,
+      "authors": [
+        "Angela Zehr"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Z Panem na zawsze",
+        "original_title": "Forever with the Lord",
+        "kind": "book",
+        "part": 6,
+        "chapter": 11,
+        "part_label": "część szósta"
+      },
+      "tags": [
+        "anabaptyści",
+        "chrzest",
+        "prześladowanie",
+        "niebo",
+        "Michael Sattler"
+      ],
+      "notes": [
+        "podtytuł: Historia Michaela Sattlera, który zmarł śmiercią męczeńską w 1527 roku",
+        "rozdział 11",
+        "fragment książki Forever with the Lord © 2015 TGS International"
+      ]
+    },
+    {
+      "id": "2020-06-15",
+      "order": 15,
+      "category": "Poezja",
+      "title": "Modlitwa",
+      "title_clean": "Modlitwa",
+      "page": 35,
+      "authors": [
+        "Soren Kierkegaard"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "milczenie",
+        "Bóg",
+        "prowadzenie Boże"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2020-06-16",
+      "order": 16,
+      "category": "Ostatnia strona",
+      "title": "List Joosa Verbeecka",
+      "title_clean": "List Joosa Verbeecka",
+      "page": 36,
+      "authors": [
+        "Joos Verbeeck"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "męczeństwo",
+        "anabaptyści",
+        "więzienie",
+        "rodzina",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "list do żony napisany z więzienia w Antwerpii",
+        "przedruk z Martyrs Mirror, str. 652"
+      ]
+    }
+  ],
+  "warnings": [
+    "2020-06-16: autor ustalony z treści listu (Joos Verbeeck), brak podpisu „—”",
+    "2020-06-14: numer rozdziału (11) z nagłówka artykułu, spis podaje tylko część szóstą"
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "schema_version": "1.0",
+  "issue": {
+    "number": null,
+    "year": 2014,
+    "month": 9,
+    "pages": 44,
+    "source_file": "2014_09.pdf",
+    "urls": [
+      "https://drive.google.com/file/d/1HaieXwegQVI2sQ_ozCckF2bYN9qoXWPI/view"
+    ],
+    "cover_highlights": [
+      "Trudności",
+      "Podejście do dzieci",
+      "Zapadka",
+      "Przynaglająca miłość",
+      "Ziemniaki do podziału"
+    ]
+  },
+  "articles": [
+    {
+      "id": "2014-09-01",
+      "order": 1,
+      "category": "Słowo od redakcji",
+      "category_label": "Artykuł wstępny",
+      "title": "Trudności",
+      "title_clean": "Trudności",
+      "page": 3,
+      "authors": [
+        "Alvin Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "narzekanie",
+        "cierpienie",
+        "odpowiedzialność",
+        "zaufanie",
+        "wiara"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-09-02",
+      "order": 2,
+      "category": "Nauczanie",
+      "title": "Wierzący i przyszłe wydarzenia",
+      "title_clean": "Wierzący i przyszłe wydarzenia",
+      "page": 5,
+      "authors": [],
+      "form": "article",
+      "series": {
+        "title": "Instrukcje życia chrześcijańskiego i członkostwa w kościele",
+        "original_title": "Instructions for Christian Living and Church Membership",
+        "kind": "book",
+        "part": null,
+        "chapter": null,
+        "part_label": null
+      },
+      "tags": [
+        "śmierć",
+        "zmartwychwstanie",
+        "powtórne przyjście Chrystusa",
+        "wieczność",
+        "sąd"
+      ],
+      "notes": [
+        "lekcja z pytaniami do przemyślenia",
+        "zaczerpnięto z Instructions for Christian Living and Church Membership, Eastern Mennonite Publications"
+      ]
+    },
+    {
+      "id": "2014-09-03",
+      "order": 3,
+      "category": "Nauczanie",
+      "title": "Boże królestwo pokoju (część 2)",
+      "title_clean": "Boże królestwo pokoju",
+      "page": 8,
+      "authors": [
+        "Dale Burkholder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Boże królestwo pokoju",
+        "original_title": "The Peaceable Kingdom of God",
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "Kościół",
+        "uczniostwo",
+        "społeczność",
+        "prawda",
+        "odłączenie od świata"
+      ],
+      "notes": [
+        "fragment The Peaceable Kingdom of God, Grace Press",
+        "nagłówek artykułu błędnie: „Część 1”"
+      ]
+    },
+    {
+      "id": "2014-09-04",
+      "order": 4,
+      "category": "Nauczanie",
+      "title": "„Zapisz to dla pamięci w Księdze”",
+      "title_clean": "Zapisz to dla pamięci w Księdze",
+      "page": 12,
+      "authors": [
+        "Lloyd L. Mast"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "pisanie",
+        "książki",
+        "Pismo Święte",
+        "historia"
+      ],
+      "notes": [
+        "zaczerpnięto z The Christian Contender, styczeń 2012",
+        "zwycięstwo nad Amalekitami (Wj 17)"
+      ]
+    },
+    {
+      "id": "2014-09-05",
+      "order": 5,
+      "category": "Dla rodziców",
+      "title": "Podejście do dzieci",
+      "title_clean": "Podejście do dzieci",
+      "page": 14,
+      "authors": [
+        "Grant B. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "wychowanie dzieci",
+        "rodzina",
+        "odpowiedzialność",
+        "aborcja",
+        "modlitwa"
+      ],
+      "notes": [
+        "zaczerpnięto z Light of Life, tom 32 nr 3",
+        "Anna i Samuel jako przykład chcianego dziecka"
+      ]
+    },
+    {
+      "id": "2014-09-06",
+      "order": 6,
+      "category": "Dla rodziców",
+      "title": "Niezauważona służba Szunamitki",
+      "title_clean": "Niezauważona służba Szunamitki",
+      "page": 15,
+      "authors": [
+        "David K. Siegrist"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "służba",
+        "gościnność",
+        "pokora",
+        "dom",
+        "Szunamitka"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons"
+      ]
+    },
+    {
+      "id": "2014-09-07",
+      "order": 7,
+      "category": "Dla rodziców",
+      "title": "Zapamiętywanie wersetów biblijnych",
+      "title_clean": "Zapamiętywanie wersetów biblijnych",
+      "page": 16,
+      "authors": [
+        "Marcus R. Martin"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "Pismo Święte",
+        "edukacja",
+        "szkoła",
+        "wychowanie dzieci"
+      ],
+      "notes": [
+        "zaczerpnięto z The Christian School Builder, czerwiec 2012",
+        "metody nauki wersetów na pamięć"
+      ]
+    },
+    {
+      "id": "2014-09-08",
+      "order": 8,
+      "category": "Część historyczna",
+      "title": "Waldensi (część 2)",
+      "title_clean": "Waldensi",
+      "page": 18,
+      "authors": [
+        "David Bercot"
+      ],
+      "form": "article",
+      "series": {
+        "title": "Waldensi",
+        "original_title": "The Kingdom That Turned The World Upside Down",
+        "kind": "book",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "waldensi",
+        "historia Kościoła",
+        "prześladowanie",
+        "męczeństwo",
+        "Kościół a państwo"
+      ],
+      "notes": [
+        "zaczerpnięto z The Kingdom That Turned The World Upside Down, © 2003 David W. Bercot, Scroll Publishing",
+        "masakry piemonckie"
+      ]
+    },
+    {
+      "id": "2014-09-09",
+      "order": 9,
+      "category": "Część historyczna",
+      "title": "Zapadka",
+      "title_clean": "Zapadka",
+      "page": 20,
+      "authors": [
+        "Roger L. Berry"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zbawienie",
+        "Jezus Chrystus",
+        "zwycięstwo",
+        "powtórne przyjście Chrystusa",
+        "Indianie"
+      ],
+      "notes": [
+        "zaczerpnięto z Reaching Out",
+        "drewniana zapadka w domach osadników Ameryki kolonialnej"
+      ]
+    },
+    {
+      "id": "2014-09-10",
+      "order": 10,
+      "category": "Część praktyczna",
+      "title": "Cuda stworzenia — ucho ludzkie",
+      "title_clean": "Cuda stworzenia — ucho ludzkie",
+      "page": 22,
+      "authors": [
+        "Joel Carpenter"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "ciało człowieka",
+        "stworzenie",
+        "słuchanie"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons"
+      ]
+    },
+    {
+      "id": "2014-09-11",
+      "order": 11,
+      "category": "Część praktyczna",
+      "title": "Zależy od punktu widzenia",
+      "title_clean": "Zależy od punktu widzenia",
+      "page": 24,
+      "authors": [
+        "Morris Yoder"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "astronomia",
+        "stworzenie",
+        "przesąd",
+        "Bóg"
+      ],
+      "notes": [
+        "zaczerpnięto z Nature Friend Magazine",
+        "gwiazdy, astrologia, kalendarz Majów"
+      ]
+    },
+    {
+      "id": "2014-09-12",
+      "order": 12,
+      "category": "Dla młodzieży",
+      "title": "Piętnastoosobowa rodzina",
+      "title_clean": "Piętnastoosobowa rodzina",
+      "page": 25,
+      "authors": [
+        "Norma Plank"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "zwierzęta",
+        "przyroda",
+        "stworzenie",
+        "Boża opatrzność"
+      ],
+      "notes": [
+        "o oposach",
+        "zaczerpnięto z Partners, marzec 2012"
+      ]
+    },
+    {
+      "id": "2014-09-13",
+      "order": 13,
+      "category": "Dla młodzieży",
+      "title": "Dzielenie się Bożą miłością (część 2)",
+      "title_clean": "Dzielenie się Bożą miłością",
+      "page": 26,
+      "authors": [
+        "Mary Alice Champ"
+      ],
+      "form": "story",
+      "series": {
+        "title": "Dzielenie się Bożą miłością",
+        "original_title": null,
+        "kind": "article_series",
+        "part": 2,
+        "chapter": null,
+        "part_label": "część 2"
+      },
+      "tags": [
+        "ewangelizacja",
+        "współczucie",
+        "starość",
+        "choroba",
+        "modlitwa"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons"
+      ]
+    },
+    {
+      "id": "2014-09-14",
+      "order": 14,
+      "category": "Dla młodzieży",
+      "title": "Przynaglająca miłość",
+      "title_clean": "Przynaglająca miłość",
+      "page": 29,
+      "authors": [
+        "Joanne Wilson"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "misja",
+        "misjonarze",
+        "poświęcenie",
+        "pieniądze",
+        "Adoniram Judson"
+      ],
+      "notes": [
+        "akcja: Myanmar (Birma), Misja Judson",
+        "zaczerpnięto z Companions, październik 2011"
+      ]
+    },
+    {
+      "id": "2014-09-15",
+      "order": 15,
+      "category": "Kącik dla dzieci",
+      "title": "Ziemniaki do podziału",
+      "title_clean": "Ziemniaki do podziału",
+      "page": 31,
+      "authors": [
+        "Hope Rotelle"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "hojność",
+        "egoizm",
+        "wdzięczność",
+        "rodzina"
+      ],
+      "notes": [
+        "zaczerpnięto z Home Horizons"
+      ]
+    },
+    {
+      "id": "2014-09-16",
+      "order": 16,
+      "category": "Kącik dla dzieci",
+      "title": "Kto się boi Skauta?",
+      "title_clean": "Kto się boi Skauta?",
+      "page": 32,
+      "authors": [
+        "Leslie May"
+      ],
+      "form": "story",
+      "series": null,
+      "tags": [
+        "strach",
+        "zaufanie",
+        "Boża opatrzność",
+        "zmartwienie",
+        "praca"
+      ],
+      "notes": [
+        "Skaut to pies dziadka; ojciec traci pracę",
+        "zaczerpnięto z Story Mates, październik 2011"
+      ]
+    },
+    {
+      "id": "2014-09-17",
+      "order": 17,
+      "category": "Fragment książki",
+      "title": "Dobra odmiana (część 3)",
+      "title_clean": "Dobra odmiana",
+      "page": 34,
+      "authors": [
+        "Harvey Yoder"
+      ],
+      "form": "book_excerpt",
+      "series": {
+        "title": "Zmiana na lepsze",
+        "original_title": "A Good Different",
+        "kind": "book",
+        "part": 3,
+        "chapter": 6,
+        "part_label": "część 3"
+      },
+      "tags": [
+        "ubóstwo",
+        "dzieciństwo",
+        "macierzyństwo",
+        "rodzina"
+      ],
+      "notes": [
+        "rozdział 6",
+        "fragment A Good Different ©2011 TGS International",
+        "ciąg dalszy nastąpi"
+      ]
+    },
+    {
+      "id": "2014-09-18",
+      "order": 18,
+      "category": "Poezja",
+      "title": "Boże obietnice",
+      "title_clean": "Boże obietnice",
+      "page": 43,
+      "authors": [
+        "Agnieszka Szczepanik"
+      ],
+      "form": "poem",
+      "series": null,
+      "tags": [
+        "zaufanie",
+        "pokój",
+        "wiara",
+        "grzech"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2014-09-19",
+      "order": 19,
+      "category": "Ostatnia strona",
+      "title": "Objawienie",
+      "title_clean": "Objawienie",
+      "page": 44,
+      "authors": [
+        "Ben Coblentz"
+      ],
+      "form": "article",
+      "series": null,
+      "tags": [
+        "modlitwa",
+        "pokora",
+        "pycha",
+        "usprawiedliwienie"
+      ],
+      "notes": [
+        "przypowieść o faryzeuszu i celniku (Łk 18,9–14)"
+      ]
+    }
+  ],
+  "warnings": [
+    "Strony PDF to rozkładówki: strona 1 = okładka, strony drukowane 2–41 leżą po dwie na stronach PDF 2–21 (strona drukowana N = strona PDF N//2+1), strony 42, 43, 44 = strony PDF 22, 23, 24; kotwice #page=N nie odpowiadają numerom stron",
+    "2014-09-03: nagłówek artykułu podaje „Część 1”, spis „część 2”; przyjęto część 2 (w 2014-08 spis ma „Boże królestwo pokoju (część 1)”)",
+    "2014-09-08: forma „article” mimo że tekst pochodzi z książki The Kingdom That Turned The World Upside Down (nota „Zaczerpnięto z”, nie „Fragment książki”); seria jako book – do przejrzenia",
+    "2014-09-08: autor w podpisie „David W Bercot”, w nocie „David W. Bercot”; ujednolicono do „David Bercot” jak w przyjętym numerze 2020-10",
+    "2014-09-13: seria „Dzielenie się Bożą miłością” oznaczona jako article_series (opowiadanie w odcinkach z Home Horizons); część 1 w 2014-08",
+    "2014-09-17: tytuł serii „Zmiana na lepsze” wzięty z rejestru (2014-07, original_title A Good Different); w tym numerze polski tytuł to „Dobra odmiana”"
+  ]
+}
